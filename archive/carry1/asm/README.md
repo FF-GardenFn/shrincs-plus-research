@@ -1,6 +1,6 @@
 # Carry1: machine tooling, dense decoder and 2,874-byte signing and verification images
 
-Design: [../SPEC.md](../SPEC.md); machine map: [../../radical/b3-machine.md](../../radical/b3-machine.md).
+Design: [../SPEC.md](../SPEC.md); machine map: [../../../challenge/radical/b3-machine.md](../../../challenge/radical/b3-machine.md).
 Base: the accepted 2,881-byte scheme (#418, organizer master `9c3a123c`).
 Donor: the earlier accepted family (#403); the routines derived from it
 carry the Apache 2.0 notice in their file header. Stage 1 (sections 1 to 5): tooling, the group in its own test

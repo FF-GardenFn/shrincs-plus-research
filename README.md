@@ -22,12 +22,13 @@ anyone else.
 
 | To | Go to |
 |---|---|
-| see every research direction on one page, each with its question, result and status | [challenge/README.md](challenge/README.md) |
+| see every research direction on one page, each with its question, result and status | [challenge/README.md](challenge/README.md): current work first, then the archive |
 | reuse the ranking decoder | [The ranking decoder](#the-ranking-decoder): its files, proofs, routine and ports |
 | reuse the subtree search | [The subtree search](#the-subtree-search): contract, security argument, programs |
 | check what the challenge organizer verified | [Status of each part](#status-of-each-part): four entries, each with its pull request |
 | continue the unfinished 2,822-byte design | [Continuing the 2,822-byte design](#continuing-the-2822-byte-design) |
 | see why this design family stops at 2,820 bytes, and what was tried and failed | [The floor and the negative results](#the-floor-and-the-negative-results) |
+| look at the earlier encodings and one-byte steps | [archive/](archive/), indexed in [archive/README.md](archive/README.md) |
 | know what not to take at face value | [KNOWN-ISSUES.md](KNOWN-ISSUES.md) |
 | know whose work this builds on | [NOTICE.md](NOTICE.md) |
 
@@ -81,13 +82,15 @@ anyone else.
 | [challenge/p848](challenge/p848/) | the same on a third tree ([pull request 508](https://github.com/Layr-Labs/shrincs.golf/pull/508)) | 2,848 B | VERIFIED |
 | [challenge/p844f](challenge/p844f/) | folded tables ([pull request 520](https://github.com/Layr-Labs/shrincs.golf/pull/520)) | 2,844 B | VERIFIED |
 | [challenge/p831](challenge/p831/) | the subtree search in the top tree | 2,831 B | CERTIFIED |
+| [challenge/p848f](challenge/p848f/) | folded tables on the 2,848-byte entry | 2,848 B | CERTIFIED |
 | [challenge/f5](challenge/f5/) | dense labels on the 2,871-byte tree | 2,870 B | CERTIFIED |
-| [challenge/tail8](challenge/tail8/), [challenge/tail7](challenge/tail7/) | earlier one-byte steps | 2,886 B, 2,887 B | CERTIFIED |
+| [archive/tail8](archive/tail8/), [archive/tail7](archive/tail7/) | earlier one-byte steps | 2,886 B, 2,887 B | CERTIFIED |
 | [challenge/p824](challenge/p824/) | the search in three trees: specification, security plan, reference, programs, and the Lean files that compile (definitions, counts and correctness, budgets, the three machine theorems, two of ten security groups). **Unfinished.** | 2,822 B | PARTIAL BUILD, PAPER |
-| [challenge/carry1](challenge/carry1/) | a carry plan toward 2,874 bytes, partly built | 2,874 B | PARTIAL BUILD |
+| [challenge/p826](challenge/p826/) | the subtree search with fixed addresses, on paper | 2,826 B | PAPER |
+| [archive/carry1](archive/carry1/) | a carry plan toward 2,874 bytes, partly built | 2,874 B | PARTIAL BUILD |
 | [challenge/radical](challenge/radical/) | design studies and refutations | | PAPER |
 | [frontier](frontier/) | a size-bounded Merkle opening selected by rank | | LOCAL |
-| the other folders under [challenge](challenge/) | earlier encodings (fixed sums, packed and windowed wires, pads, matched fields), from 5,232 down to 2,886 bytes | | LOCAL, partly kernel-checked |
+| the other folders under [archive](archive/) | earlier encodings (fixed sums, packed and windowed wires, pads, matched fields), from 5,232 bytes down | | mostly LOCAL; each has its status in [the archive index](archive/README.md) |
 
 The unfinished 2,822-byte design contains proofs marked as skeletons (statements with the proof omitted) under
 `challenge/p824/skel/` and uncompiled drafts under `challenge/p824/lanes/`. They are labelled; do not mistake them for
@@ -193,7 +196,8 @@ ranks, [opening.py](frontier/opening.py) opens and verifies and reproduces [vect
 
 | Path | Contents |
 |---|---|
-| [challenge/](challenge/) | 39 research directions, one folder each; the index is [challenge/README.md](challenge/README.md) |
+| [challenge/](challenge/) | the 10 current directions, one folder each; [challenge/README.md](challenge/README.md) indexes these and the archive |
+| [archive/](archive/) | the 29 earlier directions, superseded and kept in full; index in [archive/README.md](archive/README.md) |
 | [frontier/](frontier/) | the Merkle opening study above |
 | [NOTICE.md](NOTICE.md) | what this work builds on, entry by entry |
 | [KNOWN-ISSUES.md](KNOWN-ISSUES.md) | points in the documents not to take at face value |
@@ -229,3 +233,6 @@ participants, all under the same licence; see [NOTICE.md](NOTICE.md).
 ## Authors
 
 F&F
+
+Parts of this work were written with AI models (Claude by Anthropic; GPT by OpenAI) under human direction. Every Lean
+proof stated as VERIFIED or CERTIFIED was checked by the Lean kernel in a clean build.

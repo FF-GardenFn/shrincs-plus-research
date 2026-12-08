@@ -1,6 +1,6 @@
 # Carry1: four layer digits and full counters on the 2,881-byte base
 
-The second version uses the accepted 2,881-byte base. Port maps: [../radical/b1-scheme.md](../radical/b1-scheme.md), [../radical/b2-security.md](../radical/b2-security.md), [../radical/b3-machine.md](../radical/b3-machine.md) (Astra; their CONJECTURE lines are unproved), our tail design [../tail9/SPEC.md](../tail9/SPEC.md).
+The second version uses the accepted 2,881-byte base. Port maps: [../../challenge/radical/b1-scheme.md](../../challenge/radical/b1-scheme.md), [../../challenge/radical/b2-security.md](../../challenge/radical/b2-security.md), [../../challenge/radical/b3-machine.md](../../challenge/radical/b3-machine.md) (Astra; their CONJECTURE lines are unproved), our tail design [../tail9/SPEC.md](../tail9/SPEC.md).
 
 Trees: **`G` = the base**, the accepted 2,881 leader (organizer master `9c3a123c`): the 2,883 leader plus the message-digest carry (the low 16 bits of `auth[3][8]` ride in the message gate; `GateCarry.lean`), an upfront table of the two top halves in the signer, both top halves disclosed from the start, `HT_CANDS = 3`. `L` = the 2,883 leader; its `Codebook.lean` is identical to `G`'s. `O` = the earlier accepted family, donor of the layer-carry proofs and machine routines. The organizer's repository is under the Apache 2.0 licence; every file we derive from `O` or `G` says so in its header.
 
