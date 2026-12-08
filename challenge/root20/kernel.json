@@ -1,0 +1,278 @@
+{
+  "command": "python3 -B root20/proof.py",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "compiler_arguments": [
+    "-j1",
+    "-M540",
+    "38s per module"
+  ],
+  "image_revision": "56a16f14dba18a92eb40f0aed659097cfb41fa7d",
+  "public_comparison_revision": "1dd11c4f7cc45772b12d2c726e4c3ba47309a5c0",
+  "vector_receipt_sha256": "a199ad0d0439723849d6c87fa939757361b46c98eb18aab37622f4f3d582564d",
+  "image_manifest_sha256": "d0e09006ce791890f4459659bb14cac4f774a03cbbe1ca7c18701b6112bb028e",
+  "source_sha256": {
+    "RootWire.lean": "56c8cd6e36be0ce1df1bef21ca8642c68c6f2f1f44c65196f2e3cda8e1494006",
+    "RootScan.lean": "a6c71ee0c74bcc76de120d6576aca481f083b61d44cf0e9b205f8e4458827c29",
+    "RootDigits.lean": "9fffaa7b62b31f3d7e6d94944f7bc31d4e6c8292f6ce692fa6134d6f69a29189",
+    "RootCost.lean": "502bce2540a97f0c2b6cc081b718faea42cd77773b9e1b20bb27ce435c47faa2",
+    "RootRelabel.lean": "1122be965f3def5506d34d8016859902debc6443f0a0241d407b3f02800cbefe",
+    "RootMoment.lean": "0408cacb312a0d8a402fedee4a7a37a35e7ffc0413c72d6ea8e3571759a79bab",
+    "proof.py": "506a8f55e42dcd1e0d980caa98f84576ee535ed48f0e1f2ea63cef2dab43773e"
+  },
+  "imported_mixed_radix_source_sha256": "870fd55eb1e5adb6bb51bde26c847a4e3620bbf6116576ac1c57843eec340e3e",
+  "compilation_driver_sha256": "f20585ef9366b47b6e0bec843d71dbcdd14549b2b2688f76ba1d4bc06c4bf1f3",
+  "modules_sha256": {
+    "Canonical": "dda832399bb44d761970f9c029227589a87d329de98e8afb86dc987d4d91a9eb",
+    "Language": "43566c8ef1f96d245b0971f25bf81ccc3f3851fa183b45fb9a3ae84ec7eb3d7d",
+    "AlphabetCount": "b2b967e4c70e9ea0015f919005934b19551591f51710ef8c95bdae0c04325dd0",
+    "Fiber": "22331d41da28794a0afeafe16e90dc9c7c7bc302098012f27a6d5affabf0929e",
+    "RootWire": "e774663ca82bc66f2ecf32141999a545eb410a613536ff6662a069af1137f2c8",
+    "RootScan": "d61a229f24293c24cbd1ed2690b597442e1a92a4e2a49eb65e101b8e88277c7b",
+    "RootDigits": "f70e4fc4e7071e796dc55d8575e65507b964096a29265148d956743617e60f34",
+    "RootCost": "9b3336270683abf93e04591da7841df6c9b7356d9729b3159969d561d345e360",
+    "RootRelabel": "ab933b6aefe12515237662527f8683e7d936b7b027967d15c3bd5093b96ce2ab",
+    "RootMoment": "620aa0435d7f034d98fb26ebc99d927c897564b49985e9f20cb825dc6be32d82"
+  },
+  "physical_table_transport": {
+    "previous_receipt_sha256": "0679c67cbebe92f54d2e0dbce311479eb043a7cbd888045b2ce0cf45f63eb6e2",
+    "exact_row_prefixes": {
+      "sign": {
+        "cells": 38524,
+        "bytes": 616384,
+        "rows": 84,
+        "sha256": "29d46ccf6d15c7455999830d3a290977b621536abdad9cc50ae0504e5f47b6b1"
+      },
+      "verify": {
+        "cells": 38524,
+        "bytes": 616384,
+        "rows": 84,
+        "sha256": "29d46ccf6d15c7455999830d3a290977b621536abdad9cc50ae0504e5f47b6b1"
+      }
+    }
+  },
+  "declarations": {
+    "size_low": [],
+    "size_high": [],
+    "low_prod20": [
+      "propext"
+    ],
+    "limits20": [],
+    "cut_cat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cat_cut": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shape_put": [
+      "propext",
+      "Quot.sound"
+    ],
+    "put_shape": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decode_put": [
+      "propext",
+      "Quot.sound"
+    ],
+    "put_decode": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unique_short": [
+      "propext",
+      "Quot.sound"
+    ],
+    "true_node": [
+      "propext"
+    ],
+    "true_node_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lift_projects": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "different_candidates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "at_most_twenty": [
+      "propext"
+    ],
+    "last_partial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "scan_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scan_sound": [
+      "propext"
+    ],
+    "scan_complete": [
+      "propext"
+    ],
+    "honest_terminal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fresh_completion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "structural_arithmetic": [],
+    "charged_completion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "new_early": [
+      "propext",
+      "Quot.sound"
+    ],
+    "new_late": [
+      "propext",
+      "Quot.sound"
+    ],
+    "new_top": [
+      "propext",
+      "Quot.sound"
+    ],
+    "capacities": [],
+    "low_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "low_read": [
+      "propext",
+      "Quot.sound"
+    ],
+    "emit_reads": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "select_info": [],
+    "restore_selected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vec_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "early_fiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "late_fiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "top_fiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "decoded_legal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decoded_chain_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "forest_54": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recorded_schedule": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "rank_bound20": [
+      "propext",
+      "Quot.sound"
+    ],
+    "other_reject20": [],
+    "swap_keeps_others": [
+      "propext",
+      "Quot.sound"
+    ],
+    "swap_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "selected_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "swap_twice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "first_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "patch_seen": [
+      "propext"
+    ],
+    "patch_twice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "first_patch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "hiMul_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encl_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "enc_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rat_upper": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fresh_upper": [
+      "propext",
+      "Quot.sound"
+    ],
+    "direct_misses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "envelopes": [],
+    "cached_ranges": [],
+    "outer_witness": []
+  },
+  "scope": "Actual-width mathematical wire and partial-quotient guard; exact WOTS fixed-vector/label fibres, first-hit rank/index preservation under an accepted-label involution and disclosed-table agreement; fresh counter-miss tails and rational moment coefficients; structural compression schedule on decoded WOTS vectors, honest bounded terminal selection and conditional fixed-oracle transcript/charge transfer. All 38,524 records per RV image are exact row prefixes of the prior kernel-checked table. The keygen call-floor model and companion cost arithmetic are not machine or game refinement theorems. No official security, resource or checker result.",
+  "official_checker": false,
+  "official_score": null
+}

@@ -1,0 +1,118 @@
+{
+  "official_checker": false,
+  "source": {
+    "Machine/VerifyProof": {
+      "sha256": "43d91a9c1394de883c550cf527892b5aedca45348a13dbaa2d7113ee0dd7648a",
+      "line_numbers": {
+        "hstHM0 : Steps verifyImage s\u2080 27 27 _": 2414,
+        "cost.cycles \u2264 510000": 2225,
+        "(verifyIdeal (msg, pk, sig)) 122100": 2398
+      }
+    },
+    "Machine/SignProof": {
+      "sha256": "d9a7efafe7b0a5fd9d6d61ef24366637332917c908b6ff646b445950e99c5018",
+      "line_numbers": {
+        "1 + kBwc + 21": 2932,
+        "c.cycles \u2264 46000000000": 2942,
+        "c.cycles \u2264 35000000000": 3057
+      }
+    },
+    "Machine/Helpers": {
+      "sha256": "d14d314bc4c25b35a69f3b6c1172e1ea8c4237523a521256df29bbd65a287967",
+      "line_numbers": {
+        "k \u2264 52500 \u2227": 3696
+      }
+    },
+    "Params": {
+      "sha256": "6ccf0e5bd94f3eaaeb91cf2d9fc64863ce09705b172cf76f2a20623901fc8fc5",
+      "line_numbers": {
+        "KEYGEN_BLOCKS      : Nat := 367871": 116,
+        "VERIFY_MAX_BLOCKS  : Nat := 2830": 118
+      }
+    },
+    "Scheme": {
+      "sha256": "4e86480fb18a068bef014eedce98125d67b7e4563efe34754ba97dd0f7879679",
+      "line_numbers": {
+        "theorem compBlocks_verifyIdeal_le": 516,
+        "compBlocks h (verifyWctLoop posBv.toNat coords p.nodes rem roots) = 46 * rem": 535,
+        "theorem compBlocks_verifyTreeM": 482
+      }
+    }
+  },
+  "claim": {
+    "S": 3452,
+    "A": 6832,
+    "C": 510323
+  },
+  "arithmetic_score": 231659805360,
+  "adapter_cfg": {
+    "sign": {
+      "minimum_and_maximum_cycles_including_entry_word": {
+        "success": [
+          164,
+          164
+        ],
+        "reject": [
+          22,
+          103
+        ]
+      },
+      "ordinary_and_halt_raw_words_audited": 152,
+      "reads_offset_range": [
+        3434,
+        3452
+      ],
+      "writes_offset_range": [
+        3434,
+        3451
+      ],
+      "hash_ecalls": 0,
+      "image_sha256": "2b28736e38cf59a69abc0e79000b2f41e16855baed50c61e5a0fc4d87158a5cb"
+    },
+    "verify": {
+      "minimum_and_maximum_cycles_including_entry_word": {
+        "handoff": [
+          166,
+          166
+        ],
+        "reject": [
+          18,
+          18
+        ]
+      },
+      "ordinary_and_halt_raw_words_audited": 151,
+      "reads_offset_range": [
+        3434,
+        3451
+      ],
+      "writes_offset_range": [
+        3434,
+        3452
+      ],
+      "hash_ecalls": 0,
+      "image_sha256": "308d1b0611308e4302d028bef73dc63a5af52d68118ab20419307c6f6fc01076"
+    }
+  },
+  "verification": {
+    "source_certified_blocks": 2830,
+    "allowed_blocks": 2831,
+    "exact_block_derivation": 2830,
+    "old_prefix_ordinary": 27,
+    "message_hash_cycles": 130,
+    "old_after_message_hash_bound": 510000,
+    "final_halt_cycles": 1,
+    "adapter_extra_at_most": 165,
+    "derived_cycle_max": 510323,
+    "allowed_cycles": 690400
+  },
+  "sign": {
+    "derived_cycle_max": 46000052816,
+    "adapter_extra_at_most": 163,
+    "strict_limit": 68719476736
+  },
+  "keygen": {
+    "identical_image": true,
+    "compressions": 367871
+  },
+  "scope": "Acyclic adapter bounds ignore branch correlations, so are conservative. Original oracle and cycle bounds transfer conditional on the full machine handoff; no new algorithmic hash calls. The two test runs are not used for these ceilings."
+}

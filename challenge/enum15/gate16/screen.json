@@ -1,0 +1,74 @@
+{
+  "command": "python3 -B enum15/gate16/screen.py",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "signed_image_revision": "9916d240a002cb69b3939f12ecd8c21828305a22",
+  "public_parent_revision": "1dd11c4f7cc45772b12d2c726e4c3ba47309a5c0",
+  "source_archive_sha256": "3288044a3f3051b7f89efc1500b7b9622464400b95d0422a4c5decb99e44ac5f",
+  "upstream_sources_sha256": {
+    "Bgs4/Codebook.lean": "09ada885a0edbee8142cafada0c5e14767d104db81020c4a385963e479cf2b62",
+    "Bgs4/Ext2899/D180/Codebook.lean": "15d7886c7c8ba25c265cd2ba09520844db214603240fd67f1241c7e98623c374",
+    "Bgs4/D180Sel.lean": "079fc67424a5013be4ed045c2bf747438634bce2f2de19c00ab2012a024867fe",
+    "ShrincsGolf/Parameters.lean": "38907d68f0dd57675f6bf740055b67f5890e314da0b06b140d24042d43d09481",
+    "ShrincsGolf/Statements.lean": "06e93637254be1fce15c1c6482d94926ee0df727ab828ba7ded64762ccc68f1a",
+    "ShrincsGolf/Riscv.lean": "f9e9058359898cbe07de6a32a4ddc65d1708e1535347d4d3e913efb4f55d69c2",
+    "Bgs4/Params.lean": "d655f1796c943d33d048ee74bb846f9aad4a0b202056e34ea6de6c27af8708e9",
+    "Bgs4/SchemeCodec.lean": "51d07c2fad72741de6584c2f287f7534b8ac141d805ab5ad946a6bcb1c9b6dc9",
+    "Bgs4/GateCarry.lean": "23f94bbd7f86398c7dcb29acc3956c8407503029423297eb9deb5c379384991d"
+  },
+  "sources_sha256": {
+    "GateWire.lean": "7cf603695dc9d8bcd07f62fd372e595e9c79ff401b99a17d9bde62f2cd42ac55",
+    "screen.py": "d16cf55f8040cc245bbe7067315cc639077ed655b5c013e712e372be8db0fdfe"
+  },
+  "kernel_driver_sha256": "f20585ef9366b47b6e0bec843d71dbcdd14549b2b2688f76ba1d4bc06c4bf1f3",
+  "checked_module_sha256": "e93223e300503e5d42f48cb2894e3feaa61b0d1c9c3f2c6557ad06e79b09c1e5",
+  "checked_declarations": {
+    "chop_whole": [
+      "propext",
+      "Quot.sound"
+    ],
+    "whole_chop": [
+      "propext",
+      "Quot.sound"
+    ],
+    "restore_strip": [
+      "propext",
+      "Quot.sound"
+    ],
+    "strip_restore": [
+      "propext",
+      "Quot.sound"
+    ],
+    "preserved_prefix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "node_parts": [
+      "propext"
+    ],
+    "separate_slot": []
+  },
+  "projected_fixture_checks": {
+    "ascending": {
+      "original_signature_sha256": "f10ca1af125eda627c44d9458b4c649351c3fdd36ad67f0222d9286d65ea2ce5",
+      "projection_bytes": 2889,
+      "projection_sha256": "2a6ff1f9ef7d20a6864c3dd3c3419582a32728230674c5fe9929b046c24c5cb3",
+      "omitted_node_fragment": 46567,
+      "hash_gate_fragment": 0,
+      "gate_matches": false
+    },
+    "tagged": {
+      "original_signature_sha256": "c0d0bc03bf04736cf0cced9fecb8c9c745e431a48fe89a033dd836bd79cdf94b",
+      "projection_bytes": 2889,
+      "projection_sha256": "afc02b712637d776e0c624e839d799e88175f6d97719ccb44a5492a6b42e9d6f",
+      "omitted_node_fragment": 58954,
+      "hash_gate_fragment": 0,
+      "gate_matches": false
+    }
+  },
+  "proposed_bytes": 2889,
+  "verification_cycle_ceiling": 577800,
+  "verification_compression_ceiling": 2369,
+  "scope": "Wire projection and its inverse given the missing fragment only. The two projected old vectors fail the new required gate; neither is a 2,889-byte signature. No combined signer, verifier, adaptive game or official result is inferred.",
+  "official_checker": false,
+  "official_score": null
+}

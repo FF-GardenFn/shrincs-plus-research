@@ -1,0 +1,17 @@
+[
+  {
+    "submissionId": "ecd2db1d-8d63-4042-af66-69ecb5fa5c09",
+    "rationale": "This entry is ecd2db1d (2,844 bytes: the dense-label tree with a 97-bit counter-mode salt and re-chosen layer parameters) with the rank decoder's lookup tables stored folded. The signature scheme, wire, parameters, security and completeness proofs, occupancy files and all code of the three programs outside the decoder routine are taken from that submission unchanged.",
+    "evidence": "Every file of submission/ShrincsGolfCandidate/ not named in the note's section 3 is identical to the predecessor's. Machine/Images.lean keeps the predecessor's sign and verify code words before dense_eval (1,665 and 1,211 words) and replaces the 131-word routine by a 157-word one and the 229,984 table bytes per image by 79,952; F5d/DenseAt.lean and F5d/DenseEvalProof.lean differ from the predecessor's files of the same name in the memory predicate and the two load blocks."
+  },
+  {
+    "submissionId": "8e750bc8-8ee9-4f61-963d-c2ad028d5773",
+    "rationale": "Our own earlier entry, where the ranked layer digest decoder (dense layer labels) was first submitted: the ranking and counting modules, the routine dense_eval with its tables and their machine proofs, which the base carries and this entry folds.",
+    "evidence": "The modules under submission/ShrincsGolfCandidate/F5d/ descend from 8e750bc8's files of the same names (the predecessor's headers say so); this entry adds cnt_reflect to F5d/DenseRank.lean and changes DenseAt and DenseEvalProof for the folded layout."
+  },
+  {
+    "submissionId": "c25fe452-1ccb-46d8-a50f-906e7105c510",
+    "rationale": "Our own earlier entry carrying the same decoder onto a second tree; the base's port cites it as its template for the machine composition.",
+    "evidence": "Machine/SignProof.lean, Machine/VerifyProof.lean and F5d/DenseAt.lean follow c25fe452's composition (entry shims, DenseAt carried beside the legacy data predicate), as the predecessor's headers state."
+  }
+]

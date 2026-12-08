@@ -1,0 +1,287 @@
+# PC    RV word   RV64IM instruction (absolute labels; one instruction per line)
+
+sign:  # 2501 words; old end 0x34b8
+
+1004  4b40206f  jal zero, build_search  # was 025000ef
+
+12c8  3c80206f  jal zero, finish_attempt  # was 63d010ef
+
+2b58  2350006f  jal zero, retain_right  # was 00013083
+
+2f50  64c0006f  jal zero, lower_search  # was 08a13023
+
+1064  1a200693  addi a3, zero, 418  # was 1a300693
+
+1e18  f1078793  addi a5, a5, -240  # was f1878793
+
+1e20  dc880813  addi a6, a6, -568  # was dd080813
+1e24  1a300893  addi a7, zero, 419  # was 1a400893
+
+1f18  34600313  addi t1, zero, 838  # was 34800313
+
+build_search:
+34b8  b70fe0ef  jal ra, build_l3_heap
+top_search:
+34bc  00050e37  lui t3, 0x50
+34c0  00000713  addi a4, zero, 0
+34c4  00000893  addi a7, zero, 0
+34c8  040e3503  ld a0, 64(t3)
+34cc  048e3583  ld a1, 72(t3)
+34d0  09c000ef  jal ra, mod161
+34d4  00028f93  addi t6, t0, 0
+34d8  060e3503  ld a0, 96(t3)
+34dc  068e3583  ld a1, 104(t3)
+34e0  08c000ef  jal ra, mod161
+34e4  09f28263  beq t0, t6, selected
+34e8  1e0e3f03  ld t5, 480(t3)
+34ec  00100e93  addi t4, zero, 1
+top_trial:
+34f0  60033537  lui a0, 0x60033
+34f4  20050513  addi a0, a0, 512
+34f8  00000593  addi a1, zero, 0
+34fc  1c0e3603  ld a2, 448(t3)
+3500  1c8e3683  ld a3, 456(t3)
+3504  01df47b3  xor a5, t5, t4
+3508  1e8e3803  ld a6, 488(t3)
+350c  e31fd0ef  jal ra, hash_merge_m
+3510  df9fd0ef  jal ra, hout_nodem
+3514  00050793  addi a5, a0, 0
+3518  00058813  addi a6, a1, 0
+351c  70013537  lui a0, 0x70013
+3520  20050513  addi a0, a0, 512
+3524  00000593  addi a1, zero, 0
+3528  0c0e3603  ld a2, 192(t3)
+352c  0c8e3683  ld a3, 200(t3)
+3530  e0dfd0ef  jal ra, hash_merge_m
+3534  dd5fd0ef  jal ra, hout_nodem
+3538  034000ef  jal ra, mod161
+353c  01f28a63  beq t0, t6, top_commit
+3540  001e8e93  addi t4, t4, 1
+3544  00fed293  srli t0, t4, 15
+3548  fa0284e3  beq t0, zero, top_trial
+354c  d71fd06f  jal zero, sg_fail
+top_commit:
+3550  01df4f33  xor t5, t5, t4
+3554  1fee3023  sd t5, 480(t3)
+3558  0efe3023  sd a5, 224(t3)
+355c  0f0e3423  sd a6, 232(t3)
+3560  06ae3023  sd a0, 96(t3)
+3564  06be3423  sd a1, 104(t3)
+selected:
+3568  aa1fd06f  jal zero, after_build
+mod161:
+356c  0a100393  addi t2, zero, 161
+3570  027572b3  remu t0, a0, t2
+3574  0275f333  remu t1, a1, t2
+3578  07900693  addi a3, zero, 121
+357c  02d30333  mul t1, t1, a3
+3580  006282b3  add t0, t0, t1
+3584  0272f2b3  remu t0, t0, t2
+3588  00008067  jalr zero, 0(ra)
+retain_right:
+358c  02f13823  sd a5, 48(sp)
+3590  03013c23  sd a6, 56(sp)
+3594  00013083  ld ra, 0(sp)
+3598  dc4ff06f  jal zero, subtree_ep
+lower_search:
+359c  00200293  addi t0, zero, 2
+35a0  0e5a7463  bgeu s4, t0, lower_return
+35a4  06814f83  lbu t6, 104(sp)
+35a8  0ff57293  andi t0, a0, 255
+35ac  0df28e63  beq t0, t6, lower_return
+35b0  00100e93  addi t4, zero, 1
+35b4  00000713  addi a4, zero, 0
+35b8  00000893  addi a7, zero, 0
+lower_trial:
+35bc  f0010e13  addi t3, sp, -256
+35c0  00500f13  addi t5, zero, 5
+35c4  030e3783  ld a5, 48(t3)
+35c8  01d7c7b3  xor a5, a5, t4
+35cc  038e3803  ld a6, 56(t3)
+lower_join:
+35d0  00fe3023  sd a5, 0(t3)
+35d4  010e3423  sd a6, 8(t3)
+35d8  020e3603  ld a2, 32(t3)
+35dc  028e3683  ld a3, 40(t3)
+35e0  20000513  addi a0, zero, 512
+35e4  01e55533  srl a0, a0, t5
+35e8  fff50513  addi a0, a0, -1
+35ec  01051513  slli a0, a0, 16
+35f0  01cf1293  slli t0, t5, 28
+35f4  00556533  or a0, a0, t0
+35f8  00ca1293  slli t0, s4, 12
+35fc  00556533  or a0, a0, t0
+3600  20056513  ori a0, a0, 512
+3604  000a8593  addi a1, s5, 0
+3608  d35fd0ef  jal ra, hash_merge_m
+360c  cfdfd0ef  jal ra, hout_nodem
+3610  00050793  addi a5, a0, 0
+3614  00058813  addi a6, a1, 0
+3618  040e0e13  addi t3, t3, 64
+361c  001f0f13  addi t5, t5, 1
+3620  fa2e18e3  bne t3, sp, lower_join
+3624  0ff57293  andi t0, a0, 255
+3628  01f28c63  beq t0, t6, lower_hit
+362c  001e8e93  addi t4, t4, 1
+3630  00fed293  srli t0, t4, 15
+3634  f80284e3  beq t0, zero, lower_trial
+lower_exhausted:
+3638  ffe00513  addi a0, zero, -2
+363c  a8dff06f  jal zero, hs_ret
+lower_hit:
+3640  052b6463  bltu s6, s2, lower_return
+3644  00800293  addi t0, zero, 8
+3648  30000313  addi t1, zero, 768
+364c  fc010393  addi t2, sp, -64
+lower_height:
+3650  006b6c63  bltu s6, t1, lower_patch
+3654  fff28293  addi t0, t0, -1
+3658  fc038393  addi t2, t2, -64
+365c  40030313  addi t1, t1, 1024
+3660  00135313  srli t1, t1, 1
+3664  fedff06f  jal zero, lower_height
+lower_patch:
+3668  0005c337  lui t1, 0x5c
+366c  60030313  addi t1, t1, 1536
+3670  00529293  slli t0, t0, 5
+3674  00530333  add t1, t1, t0
+3678  0003b283  ld t0, 0(t2)
+367c  00533023  sd t0, 0(t1)
+3680  0083b283  ld t0, 8(t2)
+3684  00533423  sd t0, 8(t1)
+lower_return:
+3688  08a13023  sd a0, 128(sp)
+368c  8c9ff06f  jal zero, right_hi
+finish_attempt:
+3690  00150293  addi t0, a0, 1
+3694  00028463  beq t0, zero, pack_compact
+3698  c25fd06f  jal zero, sg_fail
+pack_compact:
+369c  00001f37  lui t5, 1
+36a0  090f3503  ld a0, 144(t5)
+36a4  098f3583  ld a1, 152(t5)
+36a8  0a100613  addi a2, zero, 161
+36ac  b4cfe0ef  jal ra, divmod_128_64
+36b0  03855293  srli t0, a0, 56
+36b4  00859593  slli a1, a1, 8
+36b8  0055e5b3  or a1, a1, t0
+36bc  00851513  slli a0, a0, 8
+36c0  08af3823  sd a0, 144(t5)
+36c4  08bf3c23  sd a1, 152(t5)
+36c8  a3dff0ef  jal ra, pack_sig
+compact:
+36cc  000012b7  lui t0, 1
+36d0  8de28293  addi t0, t0, -1826
+36d4  08628313  addi t1, t0, 134
+compact1:
+36d8  0012c383  lbu t2, 1(t0)
+36dc  00728023  sb t2, 0(t0)
+36e0  00128293  addi t0, t0, 1
+36e4  fe629ae3  bne t0, t1, compact1
+36e8  0ef28313  addi t1, t0, 239
+compact2:
+36ec  0022c383  lbu t2, 2(t0)
+36f0  00728023  sb t2, 0(t0)
+36f4  00128293  addi t0, t0, 1
+36f8  fe629ae3  bne t0, t1, compact2
+36fc  10328313  addi t1, t0, 259
+compact3:
+3700  0032c383  lbu t2, 3(t0)
+3704  00728023  sb t2, 0(t0)
+3708  00128293  addi t0, t0, 1
+370c  fe629ae3  bne t0, t1, compact3
+3710  bbdfd06f  jal zero, sg_ok
+
+verify:  # 1633 words; old end 0x28b0
+
+1000  0b1010ef  jal ra, expand  # was 4cd000ef
+
+1078  0580006f  jal zero, vf_bgs_call  # was 000012b7
+restore_add:
+107c  01d30333  add t1, t1, t4  # was 09028293
+1080  01d33f33  sltu t5, t1, t4  # was 0002b303
+1084  01e383b3  add t2, t2, t5  # was 0082b383
+
+10a4  00be8eb3  add t4, t4, a1  # was 008e8eb3
+10a8  00bebfb3  sltu t6, t4, a1  # was 008ebfb3
+
+10b8  006fe463  bltu t6, t1, vf_store_top  # was 0a6ff663
+10bc  7b40106f  jal zero, hv_fail  # was 000012b7
+vf_store_top:
+10c0  0002b823  sd zero, 16(t0)  # was 34028293
+
+10cc  6bc0106f  jal zero, hv_sib_ready  # was 0002b823
+
+2768  1bc0006f  jal zero, restore_top  # was 0200006f
+
+2818  0f40006f  jal zero, restore_lower  # was 0002b303
+
+10f8  1a200693  addi a3, zero, 418  # was 1a300693
+
+175c  f1078793  addi a5, a5, -240  # was f1878793
+
+1764  dc880813  addi a6, a6, -568  # was dd080813
+1768  1a300893  addi a7, zero, 419  # was 1a400893
+
+185c  34600313  addi t1, zero, 838  # was 34800313
+
+expand:
+28b0  000012b7  lui t0, 1
+28b4  b5828293  addi t0, t0, -1192
+28b8  efd28313  addi t1, t0, -259
+expand3:
+28bc  ffd2c383  lbu t2, -3(t0)
+28c0  00728023  sb t2, 0(t0)
+28c4  fff28293  addi t0, t0, -1
+28c8  fe629ae3  bne t0, t1, expand3
+28cc  00028023  sb zero, 0(t0)
+28d0  fff28293  addi t0, t0, -1
+28d4  f1128313  addi t1, t0, -239
+expand2:
+28d8  ffe2c383  lbu t2, -2(t0)
+28dc  00728023  sb t2, 0(t0)
+28e0  fff28293  addi t0, t0, -1
+28e4  fe629ae3  bne t0, t1, expand2
+28e8  00028023  sb zero, 0(t0)
+28ec  fff28293  addi t0, t0, -1
+28f0  f7a28313  addi t1, t0, -134
+expand1:
+28f4  fff2c383  lbu t2, -1(t0)
+28f8  00728023  sb t2, 0(t0)
+28fc  fff28293  addi t0, t0, -1
+2900  fe629ae3  bne t0, t1, expand1
+2904  00028023  sb zero, 0(t0)
+2908  bc4ff06f  jal zero, unpack_sig
+restore_lower:
+290c  0002b303  ld t1, 0(t0)
+2910  00200393  addi t2, zero, 2
+2914  00747663  bgeu s0, t2, lower_ready
+2918  0ffa7393  andi t2, s4, 255
+291c  00736333  or t1, t1, t2
+lower_ready:
+2920  efdff06f  jal zero, travel_hi
+restore_top:
+2924  dc82b583  ld a1, -568(t0)
+2928  0a100613  addi a2, zero, 161
+292c  02ca7eb3  remu t4, s4, a2
+2930  02caff33  remu t5, s5, a2
+2934  07900f93  addi t6, zero, 121
+2938  03ff0f33  mul t5, t5, t6
+293c  01ee8eb3  add t4, t4, t5
+2940  02c5ff33  remu t5, a1, a2
+2944  0a1e8e93  addi t4, t4, 161
+2948  41ee8eb3  sub t4, t4, t5
+294c  01600f13  addi t5, zero, 22
+2950  03ee8eb3  mul t4, t4, t5
+2954  02cefeb3  remu t4, t4, a2
+2958  d502b303  ld t1, -688(t0)
+295c  d582b383  ld t2, -680(t0)
+2960  00835313  srli t1, t1, 8
+2964  03839f93  slli t6, t2, 56
+2968  01f36333  or t1, t1, t6
+296c  0083d393  srli t2, t2, 8
+2970  02c33f33  mulhu t5, t1, a2
+2974  02c30333  mul t1, t1, a2
+2978  02c383b3  mul t2, t2, a2
+297c  01e383b3  add t2, t2, t5
+2980  efcfe06f  jal zero, restore_add

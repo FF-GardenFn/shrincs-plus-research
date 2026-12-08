@@ -1,0 +1,246 @@
+{
+  "official_checker": false,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "source_archive": "f89a4638dea34fe98d882b16610952a5fa1901c4b3c81c15c7d19e83e019fdfa",
+  "riscv_archive": "6f717244e7d67bef46e0424664e37520a3c03c627308d897c06eebaa81cd9e06",
+  "module_sha256": {
+    "ShrincsGolfCandidate.CounterRank.Images": "61bd37d6acc44a43f88daca254ab100acc6da9d83403d14063085a67f03b3a0c",
+    "ShrincsGolfCandidate.CounterRank.Micro": "2d527d49ac453f3963210a5539bbf4a2a9ac65cdc08de06b4e0f3be662c2d015",
+    "ShrincsGolfCandidate.CounterRank.RawRows": "353112de6186b0fef81d920b5af11e65d0b046540212a874a1a73044d2ae8fae"
+  },
+  "reused_source_sha256": {
+    "RiscvZkvm/Interpreter/Decode.lean": "f0da10aced876faf09cf6f3ace0a647ddb4938dd01346e45df919585e724dd77",
+    "RiscvZkvm/Rv64/Basic.lean": "60288b835a8f8376240e642d273422e7e0ca7e72251487c8b96aceb98b3a24b9",
+    "RiscvZkvm/Rv64/Execution.lean:execInstrBr": "9aa77d2b4647e6d0a64b7f99a33fefb99361e4750a7cea544e7fa3cf3465100c",
+    "RiscvZkvm/Rv64/Instructions.lean:signExtend12": "318e2ef4a0845150531abde3e1b0821fa1bd6a964fb0cbbb094baaacf897e0d4",
+    "RiscvZkvm/Rv64/Instructions.lean:signExtend13": "15d2cb07c3df98f7aab5832d077f86a4dae79670c965186073f2f036c44afa90",
+    "RiscvZkvm/Rv64/Instructions.lean:signExtend21": "3786f5a1096c67113ac70ae5af7af04be8ba553ba3e4d618546e2bdccde40b43",
+    "RiscvZkvm/Rv64/Instructions.lean:rv64_div": "68f20dbcf65c2c45e3cb3c4143e092883365b797f8e74522a017f5b4d0439546",
+    "RiscvZkvm/Rv64/Instructions.lean:rv64_divu": "d25814fa0978d9a75762f7fa116f3473b020c9d6344945a9941c091c440ca6ad",
+    "RiscvZkvm/Rv64/Instructions.lean:rv64_rem": "a909e72f4554091e64268a36e3eea172a6e920711f38bff33811067b81c18dd1",
+    "RiscvZkvm/Rv64/Instructions.lean:rv64_remu": "76f7af0d1c7ea717beebfc789e30d3f0c61ed709b81f7391b9c697583ecdbb92",
+    "RiscvZkvm/Rv64/Instructions.lean:rv64_mulh": "f8d309e6db53cb84e98c6307e9e81ee8243de1eafd47069dca0c52d28db2096a",
+    "RiscvZkvm/Rv64/Instructions.lean:rv64_mulhsu": "08aa9fb74df87199fb17c73d4b37c31d1987ca4c85040bae4a2495db3edf644d",
+    "RiscvZkvm/Rv64/Instructions.lean:rv64_mulhu": "c6b20e7a81df9fb2397df24aeca16e82ec799b2a9a011225ead7408c32eddefc",
+    "RiscvZkvm/Rv64/StepOn.lean:memAccess": "fc5e4e542ef813a697e61c460d25f93dd0f17f010b9695212106300ad3a3d497",
+    "RiscvZkvm/Rv64/Word.lean": "548da82615fafd40cfe25c24f5825d8a41e7640ee8b1d66054b544a011904283",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:keccakRC": "e91a4d373bd626aa6594afbb9e9c3160c010fedc7c10fe02eb53a9ce5a478195",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:rhoOff": "c9f6b2ed64303005a584f650a5e9d1b8f44f242ceb30c9102060571477c794d1",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:keccakRound": "80ff64ed0f889dad7d32ef4b3815766e1a11b35cf6315f1fe1df7964a6bd38bb",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:keccakF": "5aeba36c141f2457edc6dd2a44484b2644720bc914c8d403afc1b46061c7bd8c",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:keccakRounds": "ff4ba4a8bb73da48636caf3877fe2653946debc0092237c12668ef6998c30318",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:sha256K": "64ae9c99965d6d8f027c0b4b48e78861a5e9ecf20cedb4eed02266494ea9b99a",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:sha256W": "ff58456f6551e3618298c7c73e5aa4b7c8049132ce6b3b7345dadaf37ce692cb",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:sha256Compress": "a36e8dc297d93ba18b8efbe3c9a961971d4651824239f559b9b1905bdbac86db",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:leLimbsToNat": "a42dcaf975945368255b535c09fa76872148e9a8b6ad18d82271655e22cad39f",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:natToLeLimbs": "7afeb7a995b907c195e15825c684b996057aab0802de0304c8c017a87dda16bd",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:arith256Mod": "8c0a94e5bc49cccfdd8f2e713c4c0cdb36e492fa247205f79d832d8014f6bceb",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:blake2Sigma": "88cdd4a3bbf31932a99d8856c2f88a650e6c49532a79f55cb61cdde08a8f678a",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:blakeG": "bdc2a7ccce0ce1e330e617e6ddc8ed74a90535ad42aa27b6837292edcf1c2688",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:blake2bRound": "0b84aa9c388e205bcd310300b403c129ec5e6f1985712d1f36f0cb5e983a7334",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:powModAux": "d3c84cbfd974be3836accd3c841a09d8d9a493c04d78bd6fbde4f9dbed93d44e",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:powMod": "8afc1358f96dd2b55073b22a53894b3e136fdabe4840ed7d3823412b7813e264",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:invMod": "5657bf8e43d141abb4bc3d9b3ee9d3633288c2a6fa11d0748f7e6c9c5a532fba",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:curveAdd": "d56a3d5dae3938f66f60b5a89500085d598923d1bf702f1d4bd09402d48679e8",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:curveDbl": "fafa46f62da3a127ffd85c8718f9c0fb702287e92e11c062d82f7a09e445633c",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:curveAddL": "3f8a82074acea95ab2935c05f357db33968f63a6dc6e50d123a3edcba3a8011c",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:curveDblL": "cc1f76e088491b0323ed086975dcfda7b7368f000c7470d6a2a39f37d9d4b8cd",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:ptValid": "233cd6edd22e3b3cdd5b8db0a92a0a76f62d191f9b989d5840e90eddc4b3ffd6",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:secpP": "1345dd00ea3f0259df94261482e9848177714d902329115171df0aef8d87b958",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:complexAddL": "5488613a05dac4c9ce6f612194755683b8f4ea944712b418b655b75eb9f6a79e",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:complexSubL": "fa573c22a574dc41b3018cdacf9c3c2b891f01480b74f8a0ea2246f98166c5aa",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:complexMulL": "e2b84e12372178bb47c746d0c08684da115ec3a235e2cbf600c7097d42d83313",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:bn254P": "b5cf96a8aa98f1f83a3fafe543961a7878214b2e4522a5af13f76e43f6204980",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:bls12P": "91a7dc34f43edf612896175e3b80522a82fbf92ab5e32e34b7d25b6fcf1b7203",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:dwordsToU32s": "56f6b470a37332108a66e8442c075deb788ede186d076d07c19b4d3444030c5f",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:byteSwap32": "0b6546189b0f7a29a77486adf7d4fe65e8b502fd51f27c3d306964127d54f193",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:dwordBE": "acff1334474552cb0b53edbe9294a071bc85f123ae152b0665548ae7541c0428",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:dwordsToU32sBE": "995d78cae6bb2c5fd560f10dcaf40328aef80a97f3ff09b6c23c0be2060bab4b",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:u32sToDwords": "77e6c5ba2fb9aa243acc1b307a5014abd97e5b58ce7c6b7539f2259ffb207c77",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:u32PairWord": "3e8d6dfb3c6efac1bdd90685698757c63760073f8ec3ec5bc233475f0f40aeb7",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:csrsWrite": "23b955b907b7c98e8171fb458cc40393cfd995cb6e9552efd4bea34f68e892ea",
+    "RiscvZkvm/Rv64/ZiskAccel.lean:execCsrs": "e9c61e7f1291af1f604ba9fc695706e1ef6d829b56de2d927a1424865137d75c",
+    "ShrincsGolf/Parameters.lean:Byte": "0c641a8e6ac81ea7e1efaf144bd823ad0d0fd058ef8ef359e06be458ecd3dab5",
+    "ShrincsGolf/Parameters.lean:Bytes": "dabf928cd03622fe92c90cfd084aa2c1755c6c754be5531795dfd6952c951951",
+    "ShrincsGolf/Parameters.lean:MEMORY_BYTES": "e659ca130a371752b43e09ce99e71455cef8c29b1daa73cd00652cc21832e366",
+    "ShrincsGolf/Riscv.lean:Image": "4efa5f5291da0be92b8ca75debdc48afef2bebc8d7a6244e8abb1b4352e197fe",
+    "ShrincsGolf/Riscv.lean:Image.byteSize": "0461b411aa0c4db4f06b96bbf74f75368492767e75f8e91c735b89e44bd11ef9",
+    "ShrincsGolf/Riscv.lean:WordOp": "4922d96cc82c12deb279f151a86cae6db2610ea861fd1f5826f3b7a9cb496db2",
+    "ShrincsGolf/Riscv.lean:Instruction": "77e2f6a1e6b824aad83145a38bc86fe0369296e0ddafa1c809d83b71fa5b2511",
+    "ShrincsGolf/Riscv.lean:decodeInstruction": "b73268362019bcdb071499484d040a218886695493c48d1547a45f11d5a818cf",
+    "ShrincsGolf/Riscv.lean:instructionCycles": "d7b0ebf0c6a1c90e40e4b22111f6d9f1fe9a20a89fb85a4b06d55b16d192f6a0",
+    "ShrincsGolf/Riscv.lean:rangeValid": "d4820b84b5115e48114101c616e9ece73b88bab357d314fe8beef0329ffdd01e",
+    "ShrincsGolf/Riscv.lean:accessValid": "866d18e930d9f880ff123fe8dce190a6d214f07cb0528d692d42122a23ebdc86",
+    "ShrincsGolf/Riscv.lean:wordResult": "5746a443cec4cc88a482d3aac124903927a408abe9bd126b231a02549910b7f6",
+    "ShrincsGolf/Riscv.lean:memoryArgumentsValid": "34510c9f8860ee0299aa77b6daf30ea176bba8ccdbe4d05d2f636b07208a1c6d",
+    "ShrincsGolf/Riscv.lean:ordinaryStep": "bffbd8462b8ba4aadd4806047609a1aa8ae51954c0d5fd0b17a2a9711b3301b3",
+    "ShrincsGolf/Riscv.lean:fetch": "4810ca63fba5500cb0cec84bbad0e7ac7908037ebd4c7d4c6e6c7c0f57b8fcbe",
+    "ShrincsGolfCandidate/Wct5/Machine/Rv.lean:Steps": "ef11a51ad3497079542b9dc7b8a8d440fae5036502fdd9339a2adfacaa6cecc3"
+  },
+  "theorems": {
+    "Micro.real_effect": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Micro.real_price": [
+      "propext"
+    ],
+    "Micro.real_fetch": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Micro.cert_segment": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Micro.cert_join": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Micro.certified_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Micro.real_path": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Micro.walk_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Micro.select_valid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RawRows.signCertified": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RawRows.signValidSize": [
+      "propext"
+    ],
+    "RawRows.signValidSteps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RawRows.signReject0Size": [
+      "propext"
+    ],
+    "RawRows.signReject0Steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RawRows.signReject1Size": [
+      "propext"
+    ],
+    "RawRows.signReject1Steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RawRows.signReject2Size": [
+      "propext"
+    ],
+    "RawRows.signReject2Steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RawRows.signReject3Size": [
+      "propext"
+    ],
+    "RawRows.signReject3Steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RawRows.signReject4Size": [
+      "propext"
+    ],
+    "RawRows.signReject4Steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RawRows.signReject5Size": [
+      "propext"
+    ],
+    "RawRows.signReject5Steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RawRows.verifyCertified": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RawRows.verifyValidSize": [
+      "propext"
+    ],
+    "RawRows.verifyValidSteps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RawRows.verifyReject0Size": [
+      "propext"
+    ],
+    "RawRows.verifyReject0Steps": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "paths": {
+    "signValid": {
+      "ordinary_steps": 148,
+      "ordinary_cycles": 163,
+      "next_word": 761,
+      "terminal_halt_cycle": 1
+    },
+    "signReject0": {
+      "ordinary_steps": 21,
+      "ordinary_cycles": 21,
+      "next_word": 764,
+      "terminal_halt_cycle": 1
+    },
+    "signReject1": {
+      "ordinary_steps": 34,
+      "ordinary_cycles": 34,
+      "next_word": 764,
+      "terminal_halt_cycle": 1
+    },
+    "signReject2": {
+      "ordinary_steps": 48,
+      "ordinary_cycles": 51,
+      "next_word": 764,
+      "terminal_halt_cycle": 1
+    },
+    "signReject3": {
+      "ordinary_steps": 62,
+      "ordinary_cycles": 68,
+      "next_word": 764,
+      "terminal_halt_cycle": 1
+    },
+    "signReject4": {
+      "ordinary_steps": 76,
+      "ordinary_cycles": 85,
+      "next_word": 764,
+      "terminal_halt_cycle": 1
+    },
+    "signReject5": {
+      "ordinary_steps": 90,
+      "ordinary_cycles": 102,
+      "next_word": 764,
+      "terminal_halt_cycle": 1
+    },
+    "verifyValid": {
+      "ordinary_steps": 148,
+      "ordinary_cycles": 166,
+      "next_word": 1,
+      "terminal_halt_cycle": 0
+    },
+    "verifyReject0": {
+      "ordinary_steps": 17,
+      "ordinary_cycles": 17,
+      "next_word": 651,
+      "terminal_halt_cycle": 1
+    }
+  },
+  "adapter_rows": 303,
+  "scope": "Exact official fetch, decoder, ordinaryStep, price, access checks and upstream Steps. All 303 adapter rows match the actual raw images. A successful checked walk on any of nine paths implies official Steps with exact length and cost, before a terminal ECALL or verifier handoff. Existence of every walk and the adapter data postconditions are separate; the external symbolic solver is not an axiom in this proof."
+}

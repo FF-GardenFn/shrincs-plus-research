@@ -1,0 +1,54 @@
+{
+  "grouped_parent": "c1107e648b06941a11b4986cf957f65ae206fa66",
+  "parent_source_sha256": "c4e2dff48b032b62e69004ce99fe0c7e5822002bb809fd24f553f716e1bd163c",
+  "underlying_parent": "7b89c4f1258c9b3d18ccacf472d5bebc46537f0b1da5c2b80a904c0eb5f06f06",
+  "S": 3307,
+  "A": 9616,
+  "images": {
+    "keygen": {
+      "words": 197,
+      "code_sha256": "420d9d793190f26296390b523fbb42ba51d72e4b835b66a9a55d05afc19edb89",
+      "data_sha256": "56552e2a35379d4d0b15fc6c76b59207953b65897e79f0b6069b6b3737d6e978",
+      "bytes": 1716
+    },
+    "sign": {
+      "words": 773,
+      "code_sha256": "f3029a2e3a72af117316e8608d83c2a17ed2f532f530e98f320e9943932f5587",
+      "data_sha256": "56552e2a35379d4d0b15fc6c76b59207953b65897e79f0b6069b6b3737d6e978",
+      "bytes": 4020
+    },
+    "verify": {
+      "words": 738,
+      "code_sha256": "82d042479da6bb0e897b94bb8581bddf51b9d93ccb999e231c2d0be0dd1d521e",
+      "data_sha256": "56552e2a35379d4d0b15fc6c76b59207953b65897e79f0b6069b6b3737d6e978",
+      "bytes": 3880
+    }
+  },
+  "labels": {
+    "sign": {
+      "dReady": 690,
+      "cLoop": 695,
+      "cDone": 702,
+      "bLoop": 703,
+      "bDone": 709,
+      "bad": 770
+    },
+    "verify": {
+      "dReady": 630,
+      "cLoop": 635,
+      "cDone": 642,
+      "bLoop": 643,
+      "bDone": 649,
+      "bad": 735
+    }
+  },
+  "digest_window": 256,
+  "layer_windows": [
+    64,
+    64,
+    64,
+    64
+  ],
+  "official_checker": false,
+  "official_score": null
+}

@@ -1,0 +1,100 @@
+{
+  "command": "python3 -B shared50/replay.py",
+  "parent_revision": "1c9a69efa50180c93d497817654399e11216bea0",
+  "component_manifest": {
+    "scope": "Isolated WOTS counter recovery with four synthetic public child-root pairs; no complete signature verifier.",
+    "isa": "RV64IM",
+    "table_sha256": "9a3acfb02d9ba94323e689ffcc78f2331183ea240ac75022dfc3ff0bd90f4e1c",
+    "source_sha256": "7f86b2391683262eaa6e79b417b9ca0e6a16b689bc8025c68acf7317e165cf71",
+    "code_bytes": 1108,
+    "data_bytes": 1496,
+    "code_sha256": "ea81152ca711d97b86e9c56dffa49bc170ce1069683eed1fdf939e640a7ff401",
+    "data_sha256": "40fd9359ee704b466d57d8412469a4d98e9f3849dc0056bf5b3d6f9dff5fac28"
+  },
+  "interpreter_sha256": "d908d1e491e8664996c5950788c8f6ae644a2e7b95b78a324cf19d8ab2fa63ea",
+  "test_driver_sha256": "df9e1eec38548d292c578a0c2b2baa384bb51dd905c4da592dc9e3aa55d9d420",
+  "exhaustive": {
+    "tuples": 84,
+    "accepted_state_predicate_pairs": 154
+  },
+  "cases": {
+    "ascending": {
+      "counter_state": 1796219973776671735,
+      "counters": [
+        26090,
+        38664,
+        32347,
+        234355
+      ],
+      "measured": {
+        "exit": 0,
+        "cycles": 4877,
+        "blocks": 13,
+        "calls": 13,
+        "trace": "7a4b16fc108bede5574c274569b62a77459a8ea6179c57ca4ce43289acbaf08b"
+      },
+      "remaining_slots": 37,
+      "wire_sha256": "b5c2c49c81d7389cefda7ddf86ece8422754bf06eada73bdbb5cbbf8e3cf0f5e",
+      "sha256_signer_search_queries": 331460
+    },
+    "tagged": {
+      "counter_state": 3588551551898687001,
+      "counters": [
+        52124,
+        47317,
+        12218,
+        32817
+      ],
+      "measured": {
+        "exit": 0,
+        "cycles": 3641,
+        "blocks": 5,
+        "calls": 5,
+        "trace": "767973a50be83f64beccb5948cc7fe8f65bcb6a8e18f25d19017f6a763bbc2df"
+      },
+      "remaining_slots": 45,
+      "wire_sha256": "49f34ef3a75dd139eb5892e60279d048f4bcc27f1197bdb929dd7119a3a1f131",
+      "sha256_signer_search_queries": 144480
+    },
+    "all-50": {
+      "counter_state": 0,
+      "counters": [
+        1021059,
+        0,
+        0,
+        0
+      ],
+      "measured": {
+        "exit": 0,
+        "cycles": 11217,
+        "blocks": 50,
+        "calls": 50,
+        "trace": "b8657aa3e30df386b8b7f7f01e71a2c1e802b684fd02ab41890f5b206be3b47f"
+      },
+      "remaining_slots": 0
+    },
+    "no-hit": {
+      "counter_state": 0,
+      "counters": null,
+      "measured": {
+        "exit": 1,
+        "cycles": 7995,
+        "blocks": 47,
+        "calls": 47,
+        "trace": "8d5d3e57e312f4fa3f1246be038d90b9bd6cdef0fdfc248ca7251b97be66e2a6"
+      }
+    },
+    "reserved": {
+      "counter_state": 5623737805098915840,
+      "counters": null,
+      "measured": {
+        "exit": 1,
+        "cycles": 31,
+        "blocks": 0,
+        "calls": 0,
+        "trace": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "scope": "Two real SHA-256 WOTS search/recovery examples on supplied public child roots and two codec wire fixtures. They are not complete signatures. The forced boundary uses a synthetic oracle; no official score."
+}

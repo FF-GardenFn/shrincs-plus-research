@@ -1,0 +1,528 @@
+{
+  "command": "python3 -B enum15/full/replay.py",
+  "parent_revision": "658f5ff29e11b5927e7de1d1346c38026dbace98",
+  "parent_archive_sha256": "3bfa5219125a4291ea30df51c4083db8de7964ffe892573442b85eab84c62f97",
+  "images": {
+    "signature_bytes": 2891,
+    "images": {
+      "keygen": {
+        "code_bytes": 436,
+        "data_bytes": 0,
+        "code_sha256": "cc10a3402c8d6759c369f09fbf8eb7a0bb09ff3d9213fa0160cd6680a30a4fc4",
+        "data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "parent_code_sha256": "cc10a3402c8d6759c369f09fbf8eb7a0bb09ff3d9213fa0160cd6680a30a4fc4",
+        "parent_data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "changed_parent_words": {}
+      },
+      "sign": {
+        "code_bytes": 9692,
+        "data_bytes": 621488,
+        "code_sha256": "22a757d9d99ad9c2973e1a0463cfb73e8dfcc563824e2c31dcf0e667d2b6a8fb",
+        "data_sha256": "e1e2dae5814103b7eb5cf1072e6c03068317dd29174686d80842adb7c83c2ef4",
+        "parent_code_sha256": "416acb5fd21d21ee7b86795310fc3161544ca9d6121f124b61cb4dcddf73adfa",
+        "parent_data_sha256": "7f75291a9f9960220463d332ed04f7ea9fc066b6b1a5b41d97f65978f3ba575e",
+        "changed_parent_words": {
+          "0x19e4": [
+            "00751293",
+            "0680106f"
+          ],
+          "0x24d4": [
+            "ff010113",
+            "3b50006f"
+          ],
+          "0x13a0": [
+            "00719293",
+            "00779b13"
+          ],
+          "0x13a4": [
+            "00003337",
+            "031b5b13"
+          ],
+          "0x13a8": [
+            "c0030313",
+            "0180006f"
+          ],
+          "0x14bc": [
+            "00000513",
+            "00000013"
+          ]
+        }
+      },
+      "verify": {
+        "code_bytes": 7456,
+        "data_bytes": 621488,
+        "code_sha256": "e2041a6aa660b666a78b952662f0c52f346f701b46aca398203d521dd6831ef7",
+        "data_sha256": "e1e2dae5814103b7eb5cf1072e6c03068317dd29174686d80842adb7c83c2ef4",
+        "parent_code_sha256": "c0b607133910b820cdc0470a4843036e77f51657857bece616fe96dfb63ecae3",
+        "parent_data_sha256": "7f75291a9f9960220463d332ed04f7ea9fc066b6b1a5b41d97f65978f3ba575e",
+        "changed_parent_words": {
+          "0x1a88": [
+            "00751293",
+            "02d0006f"
+          ],
+          "0x1fe0": [
+            "ff010113",
+            "1110006f"
+          ],
+          "0x14d8": [
+            "070d3e03",
+            "03981e13"
+          ],
+          "0x14dc": [
+            "030e0e33",
+            "02af1e93"
+          ],
+          "0x14e0": [
+            "01ee0e33",
+            "01c7e7b3"
+          ],
+          "0x14e4": [
+            "078d3e83",
+            "01d7e7b3"
+          ],
+          "0x14e8": [
+            "04300393",
+            "00000813"
+          ],
+          "0x14ec": [
+            "03900293",
+            "01c0006f"
+          ]
+        }
+      }
+    },
+    "algorithm_bytes": 1260560,
+    "parent_revision": "658f5ff29e11b5927e7de1d1346c38026dbace98",
+    "parent_archive_sha256": "3bfa5219125a4291ea30df51c4083db8de7964ffe892573442b85eab84c62f97",
+    "table_sha256": "d6a94ee78fd45d05d446f00f6f94f1a40237fccea8f31ee42d607e01661710f4",
+    "source_sha256": {
+      "build.py": "e54500151ad4c476847f86dcab18f1acb17fb67972c549f6fed4317e7206d0ed",
+      "parent.py": "c49d8e6fb70024f3737604c3c969ef547f9423132516c70abf042c16a6e4e374",
+      "adapter.c": "47234fc713b557ccebf396c304cdb9ba0d9dcc7ffdd10b9ce50e9ffcd237b586",
+      "unrank.c": "97592e1ed7bba7b67633789fda6461543d1a629877e2fc805c2a5693b2e3a841",
+      "codec.py": "a436daed8cb9d93f2aff3397db7abbe6665fac49dac9409ee392045f48ffd119"
+    },
+    "official_checker": false,
+    "official_score": null
+  },
+  "source_sha256": {
+    "adapter.c": "47234fc713b557ccebf396c304cdb9ba0d9dcc7ffdd10b9ce50e9ffcd237b586",
+    "parent.py": "c49d8e6fb70024f3737604c3c969ef547f9423132516c70abf042c16a6e4e374",
+    "lab.py": "8207c2ca08a9da17be1f04d42e6b55a97b475dcb82f2dd585f92992602b683ac",
+    "build.py": "e54500151ad4c476847f86dcab18f1acb17fb67972c549f6fed4317e7206d0ed",
+    "reference.py": "772acb8517ba114a7467fa60ece07242e4a180b226c938f26116c6f4416afa63",
+    "d180-select.bin": "0524c4f80144ef5ceb4f8f60ba4194699ed1abfe70a00261157fea4aac7790a4",
+    "replay.py": "43fdf6b70b4d213837f0102d63ed6d0fb982f86abbe483296fe75b5efd1fa869"
+  },
+  "local_interpreter_sha256": "fb93bc8337fa23343991c2a84180e8986360fe063253788a56e801ba5b668a74",
+  "vectors": {
+    "ascending": {
+      "synthetic_seed": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "message": "1f1e1d1c1b1a191817161514131211100f0e0d0c0b0a09080706050403020100",
+      "public_key": "f46df939f22359f8d0fee774b333098f",
+      "signature_sha256": "f10ca1af125eda627c44d9458b4c649351c3fdd36ad67f0222d9286d65ea2ce5",
+      "signature_bytes": 2891,
+      "sign_counters": [
+        4241,
+        11445,
+        28804,
+        172657
+      ],
+      "layers": [
+        {
+          "layer": 0,
+          "counter": 4241,
+          "carry": 11838,
+          "digits": [
+            10,
+            31,
+            58,
+            59,
+            47,
+            53,
+            35,
+            5,
+            15,
+            0,
+            14,
+            47,
+            28,
+            19,
+            6,
+            21,
+            19,
+            30,
+            4,
+            23
+          ]
+        },
+        {
+          "layer": 1,
+          "counter": 11445,
+          "carry": 16047,
+          "digits": [
+            18,
+            17,
+            13,
+            30,
+            34,
+            4,
+            44,
+            18,
+            19,
+            50,
+            4,
+            1,
+            0,
+            50,
+            2,
+            58,
+            60,
+            11,
+            36,
+            55
+          ]
+        },
+        {
+          "layer": 2,
+          "counter": 28804,
+          "carry": 12225,
+          "digits": [
+            6,
+            0,
+            30,
+            29,
+            30,
+            33,
+            23,
+            12,
+            15,
+            32,
+            24,
+            26,
+            16,
+            4,
+            26,
+            4,
+            0,
+            8,
+            6,
+            33,
+            3,
+            42
+          ]
+        },
+        {
+          "layer": 3,
+          "counter": 172657,
+          "carry": 4205,
+          "digits": [
+            1,
+            2,
+            34,
+            16,
+            27,
+            37,
+            25,
+            25,
+            29,
+            5,
+            12,
+            12,
+            34,
+            9,
+            12,
+            1,
+            18,
+            32,
+            4,
+            26,
+            21,
+            20
+          ]
+        }
+      ],
+      "keygen": {
+        "exit": 0,
+        "cycles": 59759363,
+        "blocks": 392639,
+        "calls": 390079,
+        "steps": 7950151,
+        "mul": 0,
+        "divrem": 385407,
+        "ordered_sha256": "30bd4c68a1abe9a73002928e71e4a6ab9859888ac7d5649864548b25aaa1aa0b"
+      },
+      "sign": {
+        "exit": 0,
+        "cycles": 607767661,
+        "blocks": 3736774,
+        "calls": 3723959,
+        "steps": 115756448,
+        "mul": 1983,
+        "divrem": 3316201,
+        "ordered_sha256": "e0d096634373971878cd339a5363a58492ace52e545e030f9b944bb999b9e37f"
+      },
+      "verify": {
+        "exit": 0,
+        "cycles": 462642,
+        "blocks": 2356,
+        "calls": 2336,
+        "steps": 139540,
+        "mul": 2028,
+        "divrem": 4358,
+        "ordered_sha256": "3432186fbcb3e49e61e01c5bfb75446ae921db02090a1d3eaa56fe21f0c17370"
+      }
+    },
+    "tagged": {
+      "synthetic_seed": "6f330f1a1fbd71fac710832dc2df50c331f21111cc06f93c7e586c1696000728",
+      "message": "2736c18fdc876f61e7865ba49389f4e702c66f73a017be97bdabc31e3cc70a95",
+      "public_key": "bdced7931c2d18a0210a8c28cd1e88ee",
+      "signature_sha256": "c0d0bc03bf04736cf0cced9fecb8c9c745e431a48fe89a033dd836bd79cdf94b",
+      "signature_bytes": 2891,
+      "sign_counters": [
+        1640,
+        976,
+        72896,
+        35511
+      ],
+      "layers": [
+        {
+          "layer": 0,
+          "counter": 1640,
+          "carry": 1018,
+          "digits": [
+            17,
+            57,
+            12,
+            3,
+            5,
+            19,
+            52,
+            59,
+            0,
+            47,
+            5,
+            11,
+            10,
+            8,
+            5,
+            61,
+            6,
+            52,
+            54,
+            41
+          ]
+        },
+        {
+          "layer": 1,
+          "counter": 976,
+          "carry": 189,
+          "digits": [
+            19,
+            49,
+            22,
+            34,
+            31,
+            15,
+            6,
+            5,
+            15,
+            23,
+            32,
+            49,
+            35,
+            9,
+            61,
+            21,
+            19,
+            17,
+            47,
+            15
+          ]
+        },
+        {
+          "layer": 2,
+          "counter": 72896,
+          "carry": 3132,
+          "digits": [
+            25,
+            23,
+            27,
+            14,
+            2,
+            27,
+            3,
+            7,
+            9,
+            7,
+            14,
+            25,
+            8,
+            18,
+            2,
+            16,
+            26,
+            41,
+            20,
+            34,
+            21,
+            33
+          ]
+        },
+        {
+          "layer": 3,
+          "counter": 35511,
+          "carry": 22880,
+          "digits": [
+            37,
+            2,
+            15,
+            39,
+            25,
+            9,
+            10,
+            0,
+            32,
+            13,
+            24,
+            2,
+            41,
+            28,
+            2,
+            5,
+            9,
+            42,
+            11,
+            8,
+            9,
+            39
+          ]
+        }
+      ],
+      "keygen": {
+        "exit": 0,
+        "cycles": 59759363,
+        "blocks": 392639,
+        "calls": 390079,
+        "steps": 7950151,
+        "mul": 0,
+        "divrem": 385407,
+        "ordered_sha256": "41afd21f5a8bf374f66609303cd6c19c8c7ca77d7e81f0b65b9431e77ad60fb6"
+      },
+      "sign": {
+        "exit": 0,
+        "cycles": 571332802,
+        "blocks": 3541885,
+        "calls": 3529070,
+        "steps": 104462270,
+        "mul": 1983,
+        "divrem": 3316201,
+        "ordered_sha256": "225a5f793c689e58cf475410728a2014a173d478feb2ac6e36eafdd59fe4142a"
+      },
+      "verify": {
+        "exit": 0,
+        "cycles": 467607,
+        "blocks": 2356,
+        "calls": 2336,
+        "steps": 144505,
+        "mul": 2028,
+        "divrem": 4358,
+        "ordered_sha256": "b9d8df13a66ed1be31b78c1da05750dfefa5b46d57f804dc47a1625a3ff96f40"
+      }
+    }
+  },
+  "rejected_cases": {
+    "ascending-wrong-key": {
+      "cycles": 462639,
+      "blocks": 2356,
+      "calls": 2336,
+      "trace_sha256": "3432186fbcb3e49e61e01c5bfb75446ae921db02090a1d3eaa56fe21f0c17370"
+    },
+    "ascending-wrong-message": {
+      "cycles": 50023,
+      "blocks": 1,
+      "calls": 1,
+      "trace_sha256": "7630978f8a30e6e6fa451aa33b06271ebd3f61a88c477ea1834bbffc2102586f"
+    },
+    "ascending-changed-step-node": {
+      "cycles": 321294,
+      "blocks": 1521,
+      "calls": 1511,
+      "trace_sha256": "4dfa1c1d5b109cac327e4545727a60ed233264feaf64fe48ae1fb582caee15b8"
+    },
+    "ascending-changed-salt": {
+      "cycles": 50023,
+      "blocks": 1,
+      "calls": 1,
+      "trace_sha256": "487409d81d70876ca2f7b73e65bbb5a846a4cacc8b826445c806594b5879c921"
+    },
+    "ascending-changed-parity": {
+      "cycles": 462348,
+      "blocks": 2356,
+      "calls": 2336,
+      "trace_sha256": "4c8562b58380f8f3a4ae252f3b5a1789ed55cf46b66fd995fbaa2fa84ac207da"
+    },
+    "ascending-changed-auth": {
+      "cycles": 462372,
+      "blocks": 2356,
+      "calls": 2336,
+      "trace_sha256": "2edf86eb94644884cf9ce80974eaf514597492a47363a9feae29357468e173d0"
+    },
+    "tagged-wrong-key": {
+      "cycles": 467604,
+      "blocks": 2356,
+      "calls": 2336,
+      "trace_sha256": "b9d8df13a66ed1be31b78c1da05750dfefa5b46d57f804dc47a1625a3ff96f40"
+    },
+    "tagged-wrong-message": {
+      "cycles": 50023,
+      "blocks": 1,
+      "calls": 1,
+      "trace_sha256": "c1db1369e8afbb5bd832e128303c200ed0f6fbc7434f061d9308a2eb08f0c222"
+    },
+    "tagged-changed-step-node": {
+      "cycles": 467664,
+      "blocks": 2356,
+      "calls": 2336,
+      "trace_sha256": "83526ecd6d5bdabe069fb138794ea0231e5d758394e08208e633a6ccc435e85a"
+    },
+    "tagged-changed-salt": {
+      "cycles": 50023,
+      "blocks": 1,
+      "calls": 1,
+      "trace_sha256": "f3650b7499b1a68c96695b56059081ac21e4fb7bc5b44cf9826bc4573b343614"
+    },
+    "tagged-changed-parity": {
+      "cycles": 236961,
+      "blocks": 982,
+      "calls": 977,
+      "trace_sha256": "5df59f62f074339aba83416476cbfd4ccec5a3ffeae35ee82192df004e7148d4"
+    },
+    "tagged-changed-auth": {
+      "cycles": 147464,
+      "blocks": 443,
+      "calls": 443,
+      "trace_sha256": "e1456b5dc53b74c0ccd99c39ab45f330f82b896235149553cfb3d75ccefa38e5"
+    }
+  },
+  "codec_boundary": {
+    "first-reserved": {
+      "cycles": 40471,
+      "blocks": 0,
+      "calls": 0
+    },
+    "last-reserved": {
+      "cycles": 40471,
+      "blocks": 0,
+      "calls": 0
+    },
+    "last-canonical": {
+      "cycles": 326240,
+      "blocks": 1521,
+      "calls": 1511
+    }
+  },
+  "official_checker": false,
+  "official_score": null,
+  "scope": "Two complete synthetic signatures. A standalone Python verifier agrees with every byte of all public RISC-V hash queries for positive and negative cases. Measurements are finite, not universal machine or adaptive-security certificates."
+}

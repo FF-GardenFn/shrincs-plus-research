@@ -1,0 +1,29 @@
+{
+  "official_checker": false,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "source_sha256": "6e1e296a0d1b293a67295931a08fed86417f265a0f1e7bbee11589f624e7f2d8",
+  "original_declarations_sha256": {
+    "MAX_PROGRAM_BYTES": "84a224250bb210d538b13f313fcc100e4b0791ed200e48400edf150d467de105",
+    "MAX_SIGNATURE_BYTES": "37218f88b27b280fbb6958dbccd1fa9ace22e2dfa503cf6d7336fae54f461c3e",
+    "VERIFICATION_CYCLES_PER_BYTE": "7fe3041ffe5267eafc5e25c8b19b82c95617a669e554f527020852f62969b7b5",
+    "Program": "5c1970f49a3cc99ca856f12e1369907e27cdf6f5b29525467a4831b7c1bf9739",
+    "Sizes": "ef295ad90dc3cf47fbfe9727e01e3f67551c55112e7e2a35fb33e0abf778d02c",
+    "Layout": "1c596d77f539d2a9e151d60c76230cca8764ce9a6a4c08a573056a789315a8bf",
+    "Sizes.Valid": "bd465c3e695a57190ac430567a720887a7dd8399beebaa9e4b41ece405d570cb",
+    "dataBase": "4e545e34b7783458f2bbc19720e3dc428ac6e9a118c9e37110b127018e166c6e",
+    "layoutBuffers": "5602ade8c78ad296571873dc9fd9878ad25a75f9abc63a637d6d86008230893a",
+    "DisjointBuffers": "119aa3932556a97493c03f1022aab47f84c3c356c91b38b432187f4faf991623",
+    "LayoutValid": "a50af555024d6621473d84d0fd40220a611fcc057a305a8c4e76afd46d49752e",
+    "Image.Valid": "c3e8b9904fc88e1eef615c2b537a88b97cbcf85c8c73e5b14abee10604cfd866",
+    "Submission": "277b6caa3283f8ef378d1a90484465d0d5fd82cdf9b64714d6d68554e4ead7b0",
+    "Submission.Admission": "5c18a7edf820cbc89676b22fbf5bc15c3efc2d700e24fe7886364a978ca25606"
+  },
+  "theorems": {
+    "signature_bytes": [],
+    "layout_offsets": [],
+    "algorithm_bytes": [],
+    "admission": [],
+    "verificationCycleLimit": []
+  },
+  "scope": "Genuine official Admission predicate and exact numerical verificationCycleLimit for the literal candidate Submission using previously checked image modules. This discharges these two proposition shapes in a native source projection; it does not create a Certificate or an official checker receipt."
+}

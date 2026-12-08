@@ -1,0 +1,467 @@
+{
+  "command": "python3 -B v3window/gate_check.py --receipt v3window/gate.json",
+  "local_source_base": "cd919d4727556717c9c6e3ee1c0950bbbc66477e",
+  "source_revision": "4696508b6dd813c157c38dd97a28d62d9fdc7551",
+  "archive_sha256": "742e33b425fd57f2d8da2b8bc27eadc379471dda83938e78c97416933c5fc182",
+  "verifier_sha256": "779ae92825de068044c7bdbf177b1e8d5623d4bd1451f5eadd90cd0359ebd66e",
+  "rv_semantics_sha256": "6f717244e7d67bef46e0424664e37520a3c03c627308d897c06eebaa81cd9e06",
+  "shared_sources": {
+    "ShrincsGolf/Parameters.lean": "38907d68f0dd57675f6bf740055b67f5890e314da0b06b140d24042d43d09481",
+    "ShrincsGolf/Riscv.lean": "f9e9058359898cbe07de6a32a4ddc65d1708e1535347d4d3e913efb4f55d69c2",
+    "lake-manifest.json": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996"
+  },
+  "upstream_declaration_sha256": {
+    "ZiskAccel:keccakRC": "e91a4d373bd626aa6594afbb9e9c3160c010fedc7c10fe02eb53a9ce5a478195",
+    "ZiskAccel:rhoOff": "c9f6b2ed64303005a584f650a5e9d1b8f44f242ceb30c9102060571477c794d1",
+    "ZiskAccel:keccakRound": "80ff64ed0f889dad7d32ef4b3815766e1a11b35cf6315f1fe1df7964a6bd38bb",
+    "ZiskAccel:keccakF": "5aeba36c141f2457edc6dd2a44484b2644720bc914c8d403afc1b46061c7bd8c",
+    "ZiskAccel:keccakRounds": "ff4ba4a8bb73da48636caf3877fe2653946debc0092237c12668ef6998c30318",
+    "ZiskAccel:sha256K": "64ae9c99965d6d8f027c0b4b48e78861a5e9ecf20cedb4eed02266494ea9b99a",
+    "ZiskAccel:sha256W": "ff58456f6551e3618298c7c73e5aa4b7c8049132ce6b3b7345dadaf37ce692cb",
+    "ZiskAccel:sha256Compress": "a36e8dc297d93ba18b8efbe3c9a961971d4651824239f559b9b1905bdbac86db",
+    "ZiskAccel:leLimbsToNat": "a42dcaf975945368255b535c09fa76872148e9a8b6ad18d82271655e22cad39f",
+    "ZiskAccel:natToLeLimbs": "7afeb7a995b907c195e15825c684b996057aab0802de0304c8c017a87dda16bd",
+    "ZiskAccel:arith256Mod": "8c0a94e5bc49cccfdd8f2e713c4c0cdb36e492fa247205f79d832d8014f6bceb",
+    "ZiskAccel:blake2Sigma": "88cdd4a3bbf31932a99d8856c2f88a650e6c49532a79f55cb61cdde08a8f678a",
+    "ZiskAccel:blakeG": "bdc2a7ccce0ce1e330e617e6ddc8ed74a90535ad42aa27b6837292edcf1c2688",
+    "ZiskAccel:blake2bRound": "0b84aa9c388e205bcd310300b403c129ec5e6f1985712d1f36f0cb5e983a7334",
+    "ZiskAccel:powModAux": "d3c84cbfd974be3836accd3c841a09d8d9a493c04d78bd6fbde4f9dbed93d44e",
+    "ZiskAccel:powMod": "8afc1358f96dd2b55073b22a53894b3e136fdabe4840ed7d3823412b7813e264",
+    "ZiskAccel:invMod": "5657bf8e43d141abb4bc3d9b3ee9d3633288c2a6fa11d0748f7e6c9c5a532fba",
+    "ZiskAccel:curveAdd": "d56a3d5dae3938f66f60b5a89500085d598923d1bf702f1d4bd09402d48679e8",
+    "ZiskAccel:curveDbl": "fafa46f62da3a127ffd85c8718f9c0fb702287e92e11c062d82f7a09e445633c",
+    "ZiskAccel:curveAddL": "3f8a82074acea95ab2935c05f357db33968f63a6dc6e50d123a3edcba3a8011c",
+    "ZiskAccel:curveDblL": "cc1f76e088491b0323ed086975dcfda7b7368f000c7470d6a2a39f37d9d4b8cd",
+    "ZiskAccel:ptValid": "233cd6edd22e3b3cdd5b8db0a92a0a76f62d191f9b989d5840e90eddc4b3ffd6",
+    "ZiskAccel:secpP": "1345dd00ea3f0259df94261482e9848177714d902329115171df0aef8d87b958",
+    "ZiskAccel:complexAddL": "5488613a05dac4c9ce6f612194755683b8f4ea944712b418b655b75eb9f6a79e",
+    "ZiskAccel:complexSubL": "fa573c22a574dc41b3018cdacf9c3c2b891f01480b74f8a0ea2246f98166c5aa",
+    "ZiskAccel:complexMulL": "e2b84e12372178bb47c746d0c08684da115ec3a235e2cbf600c7097d42d83313",
+    "ZiskAccel:bn254P": "b5cf96a8aa98f1f83a3fafe543961a7878214b2e4522a5af13f76e43f6204980",
+    "ZiskAccel:bls12P": "91a7dc34f43edf612896175e3b80522a82fbf92ab5e32e34b7d25b6fcf1b7203",
+    "ZiskAccel:dwordsToU32s": "56f6b470a37332108a66e8442c075deb788ede186d076d07c19b4d3444030c5f",
+    "ZiskAccel:byteSwap32": "0b6546189b0f7a29a77486adf7d4fe65e8b502fd51f27c3d306964127d54f193",
+    "ZiskAccel:dwordBE": "acff1334474552cb0b53edbe9294a071bc85f123ae152b0665548ae7541c0428",
+    "ZiskAccel:dwordsToU32sBE": "995d78cae6bb2c5fd560f10dcaf40328aef80a97f3ff09b6c23c0be2060bab4b",
+    "ZiskAccel:u32sToDwords": "77e6c5ba2fb9aa243acc1b307a5014abd97e5b58ce7c6b7539f2259ffb207c77",
+    "ZiskAccel:u32PairWord": "3e8d6dfb3c6efac1bdd90685698757c63760073f8ec3ec5bc233475f0f40aeb7",
+    "ZiskAccel:csrsWrite": "23b955b907b7c98e8171fb458cc40393cfd995cb6e9552efd4bea34f68e892ea",
+    "ZiskAccel:execCsrs": "e9c61e7f1291af1f604ba9fc695706e1ef6d829b56de2d927a1424865137d75c",
+    "Instructions:signExtend12": "318e2ef4a0845150531abde3e1b0821fa1bd6a964fb0cbbb094baaacf897e0d4",
+    "Instructions:signExtend13": "15d2cb07c3df98f7aab5832d077f86a4dae79670c965186073f2f036c44afa90",
+    "Instructions:signExtend21": "3786f5a1096c67113ac70ae5af7af04be8ba553ba3e4d618546e2bdccde40b43",
+    "Instructions:rv64_div": "68f20dbcf65c2c45e3cb3c4143e092883365b797f8e74522a017f5b4d0439546",
+    "Instructions:rv64_divu": "d25814fa0978d9a75762f7fa116f3473b020c9d6344945a9941c091c440ca6ad",
+    "Instructions:rv64_rem": "a909e72f4554091e64268a36e3eea172a6e920711f38bff33811067b81c18dd1",
+    "Instructions:rv64_remu": "76f7af0d1c7ea717beebfc789e30d3f0c61ed709b81f7391b9c697583ecdbb92",
+    "Instructions:rv64_mulh": "f8d309e6db53cb84e98c6307e9e81ee8243de1eafd47069dca0c52d28db2096a",
+    "Instructions:rv64_mulhsu": "08aa9fb74df87199fb17c73d4b37c31d1987ca4c85040bae4a2495db3edf644d",
+    "Instructions:rv64_mulhu": "c6b20e7a81df9fb2397df24aeca16e82ec799b2a9a011225ead7408c32eddefc",
+    "Execution:execInstrBr": "9aa77d2b4647e6d0a64b7f99a33fefb99361e4750a7cea544e7fa3cf3465100c",
+    "StepOn:memAccess": "fc5e4e542ef813a697e61c460d25f93dd0f17f010b9695212106300ad3a3d497",
+    "Parameters:Byte": "0c641a8e6ac81ea7e1efaf144bd823ad0d0fd058ef8ef359e06be458ecd3dab5",
+    "Parameters:Bytes": "dabf928cd03622fe92c90cfd084aa2c1755c6c754be5531795dfd6952c951951",
+    "Parameters:MEMORY_BYTES": "e659ca130a371752b43e09ce99e71455cef8c29b1daa73cd00652cc21832e366",
+    "Parameters:MAX_PROGRAM_BYTES": "84a224250bb210d538b13f313fcc100e4b0791ed200e48400edf150d467de105",
+    "Parameters:MAX_SIGNATURE_BYTES": "37218f88b27b280fbb6958dbccd1fa9ace22e2dfa503cf6d7336fae54f461c3e",
+    "Parameters:VERIFICATION_CYCLES_PER_BYTE": "7fe3041ffe5267eafc5e25c8b19b82c95617a669e554f527020852f62969b7b5",
+    "Parameters:Program": "5c1970f49a3cc99ca856f12e1369907e27cdf6f5b29525467a4831b7c1bf9739",
+    "Parameters:Sizes": "ef295ad90dc3cf47fbfe9727e01e3f67551c55112e7e2a35fb33e0abf778d02c",
+    "Parameters:Layout": "1c596d77f539d2a9e151d60c76230cca8764ce9a6a4c08a573056a789315a8bf",
+    "Parameters:Sizes.Valid": "bd465c3e695a57190ac430567a720887a7dd8399beebaa9e4b41ece405d570cb",
+    "Riscv:Image": "4efa5f5291da0be92b8ca75debdc48afef2bebc8d7a6244e8abb1b4352e197fe",
+    "Riscv:Image.byteSize": "0461b411aa0c4db4f06b96bbf74f75368492767e75f8e91c735b89e44bd11ef9",
+    "Riscv:WordOp": "4922d96cc82c12deb279f151a86cae6db2610ea861fd1f5826f3b7a9cb496db2",
+    "Riscv:Instruction": "77e2f6a1e6b824aad83145a38bc86fe0369296e0ddafa1c809d83b71fa5b2511",
+    "Riscv:decodeInstruction": "b73268362019bcdb071499484d040a218886695493c48d1547a45f11d5a818cf",
+    "Riscv:instructionCycles": "d7b0ebf0c6a1c90e40e4b22111f6d9f1fe9a20a89fb85a4b06d55b16d192f6a0",
+    "Riscv:rangeValid": "d4820b84b5115e48114101c616e9ece73b88bab357d314fe8beef0329ffdd01e",
+    "Riscv:accessValid": "866d18e930d9f880ff123fe8dce190a6d214f07cb0528d692d42122a23ebdc86",
+    "Riscv:wordResult": "5746a443cec4cc88a482d3aac124903927a408abe9bd126b231a02549910b7f6",
+    "Riscv:memoryArgumentsValid": "34510c9f8860ee0299aa77b6daf30ea176bba8ccdbe4d05d2f636b07208a1c6d",
+    "Riscv:ordinaryStep": "bffbd8462b8ba4aadd4806047609a1aa8ae51954c0d5fd0b17a2a9711b3301b3",
+    "Riscv:fetch": "4810ca63fba5500cb0cec84bbad0e7ac7908037ebd4c7d4c6e6c7c0f57b8fcbe",
+    "Riscv:dataBase": "4e545e34b7783458f2bbc19720e3dc428ac6e9a118c9e37110b127018e166c6e",
+    "Riscv:layoutBuffers": "5602ade8c78ad296571873dc9fd9878ad25a75f9abc63a637d6d86008230893a",
+    "Riscv:DisjointBuffers": "119aa3932556a97493c03f1022aab47f84c3c356c91b38b432187f4faf991623",
+    "Riscv:LayoutValid": "a50af555024d6621473d84d0fd40220a611fcc057a305a8c4e76afd46d49752e",
+    "Riscv:Image.Valid": "c3e8b9904fc88e1eef615c2b537a88b97cbcf85c8c73e5b14abee10604cfd866",
+    "Programs:Submission": "277b6caa3283f8ef378d1a90484465d0d5fd82cdf9b64714d6d68554e4ead7b0",
+    "Statements:Submission.Admission": "5c18a7edf820cbc89676b22fbf5bc15c3efc2d700e24fe7886364a978ca25606",
+    "Bgs4/Machine/Rv:Steps": "ef11a51ad3497079542b9dc7b8a8d440fae5036502fdd9339a2adfacaa6cecc3",
+    "hashArgumentsValid": "66c372cb064b0e6adb6b14b770ed34d60b923243729db197ff5d1f358d590698",
+    "writeHash": "527ee7010ef252d26717f79ce51426ab633846a3e991c8ea8a76a50d1742a2dd"
+  },
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "module_sha256": {
+    "RiscvZkvm.Rv64.Word": "548da82615fafd40cfe25c24f5825d8a41e7640ee8b1d66054b544a011904283",
+    "RiscvZkvm.Rv64.Basic": "60288b835a8f8376240e642d273422e7e0ca7e72251487c8b96aceb98b3a24b9",
+    "RiscvZkvm.Interpreter.Decode": "f0da10aced876faf09cf6f3ace0a647ddb4938dd01346e45df919585e724dd77",
+    "RiscvZkvm.Rv64.ZiskAccel": "7c7276c20691340d3fe0e276c68331115207375f6e4da9d8cb754beca31494ab",
+    "RiscvZkvm.Rv64.Instructions": "13c295d56bde0f4c5c2b73788da67d0ab6ced9f16ca6ea9ebd8598d55c40fe3e",
+    "RiscvZkvm.Rv64.Execution": "9db44fc3a2a586d54e46903ca57724a3c6e90fb013ef432d53a319267225fcea",
+    "RiscvZkvm.Rv64.StepOn": "36fce3a20ea783b28cfc6d1ae5a8ca48cac646425559c386393006e26a19bb7d",
+    "ShrincsGolf.Parameters": "07f03755c61408d4bfd000d91c5316e5d20d57553cb1095e74500a4bc7d0ed7d",
+    "ShrincsGolf.Riscv": "a4c7bc961cf97daff73e4ef42c47e130c9e2e9b14857fedb1225f4ea65eb90ad",
+    "ShrincsGolf.LocalHashDeclarations": "56bf54a3f05ba1932931785ee42e884cdafb2dcd3251af482437749fad29b5c1",
+    "ShrincsGolfCandidate.V3Window.Price": "1270053bc44a06df522491462bf340a97fe3b6f43a0280b6b8019c0813b3befd",
+    "ShrincsGolfCandidate.V3Window.VerifyPart0": "5ef47bf03a9966b2c103589277c23ad6cad16f9459dea067a547d19e0f6e68cc",
+    "ShrincsGolfCandidate.V3Window.VerifyPart1": "063a640f596e3a83d5fe7d535a117bce767c80f7befa7b76676852ac722c341f",
+    "ShrincsGolfCandidate.V3Window.VerifyPart2": "7f7ca711c5c34a22ec7d155a3339fc5faa39ed8dfef708870ac8476d47975434",
+    "ShrincsGolfCandidate.V3Window.VerifyPart3": "3b083bf6f9649f71b49bb7a77443e48d67e910d45253d7ba757bf93bc18a9574",
+    "ShrincsGolfCandidate.V3Window.VerifyGroup0": "48ce484ffcd75e4c0bb20f8d21fd0067ea74ad10d5777a24ff277c9a30f8ffbb",
+    "ShrincsGolfCandidate.V3Window.VerifyPart4": "ab2336808bb734fc7314356a9cb7d5743b24c910d910ca9de0b15b16b6f9748c",
+    "ShrincsGolfCandidate.V3Window.VerifyPart5": "2b39550d31b8a3bd66e7508db192a0c3874f43a885d6dea8a765ac5484b88c06",
+    "ShrincsGolfCandidate.V3Window.VerifyPart6": "a464717790813987d3a13bff47d6f557b168a80601d9de2786822c55458a2e79",
+    "ShrincsGolfCandidate.V3Window.VerifyPart7": "3ce093c78a0154ffeaa0263e41609159b813c521d1d84b4cd7ca5f2fad38aa22",
+    "ShrincsGolfCandidate.V3Window.VerifyGroup1": "e00d7cb26eb211c6a81a8184fce7ec0776ea3428bcda6d6039ce6cacb16385fd",
+    "ShrincsGolfCandidate.V3Window.VerifyPart8": "baa23d8f929aa2efe687a4a12cb763d2d38b8b316587659d274b4305574af663",
+    "ShrincsGolfCandidate.V3Window.VerifyPart9": "199b9d93b4c1fba7ff6e08023b3a8221e7d3c9d2f1fd62e26a964da078c3e946",
+    "ShrincsGolfCandidate.V3Window.VerifyPart10": "3cd7e2c8a1b63942e16ae06f1a6a047e4af2f051c2bb060293896d719798458d",
+    "ShrincsGolfCandidate.V3Window.VerifyPart11": "af6f587d6e42ef594849c8087405b8a821ea91360ac17e95be1fdccdd3636c95",
+    "ShrincsGolfCandidate.V3Window.VerifyGroup2": "25f816a0b19397adb23a74fbaac2dc6f88224cf756ebbb4f75ed8f8dc23bc753",
+    "ShrincsGolfCandidate.V3Window.VerifyPart12": "42aaf0c9ebd079eb410796fe6e62399410152751412fb0235bfea4c162709cbb",
+    "ShrincsGolfCandidate.V3Window.VerifyPart13": "fee282da427d9abb31c2b7c682c71434cbe7fd05aaf94956db9cdc2d5de3b4e1",
+    "ShrincsGolfCandidate.V3Window.VerifyPart14": "9c6ee4faa116a1760f4c2c3e24c1b58b454fec79b06d694d127e74b1f4692950",
+    "ShrincsGolfCandidate.V3Window.VerifyPart15": "4a6a1fcb901bdb3ade88c36ee2431f981c69917750c2d13cd53a8877c7ce4e1c",
+    "ShrincsGolfCandidate.V3Window.VerifyGroup3": "47f68a5af7babb6c4cc49dfc6dc7b98cc2d1ce930549888c7bd9f4acae826e71",
+    "ShrincsGolfCandidate.V3Window.VerifyPart16": "321d37733c17e9b9369828c264f129a9fa83f9ec04c1fd76c3bf91c15625b793",
+    "ShrincsGolfCandidate.V3Window.VerifyPart17": "9f8f57a127255d8460eecbcdbe2275d1a66155b0465c691a14095b5b17695e5b",
+    "ShrincsGolfCandidate.V3Window.VerifyPart18": "4b75842f446852980fc02bb83fad9b412cd7871e9933f2d8e93b9befd5e7d991",
+    "ShrincsGolfCandidate.V3Window.VerifyPart19": "ec16cbdf1c802f2a343e62fc69aa4192fe28403098ba4e74b2e44ccd42511ba6",
+    "ShrincsGolfCandidate.V3Window.VerifyGroup4": "c41fc92c608ac23a3360262fac8f9cc4161ab33b5fd817247d9abf3f474e8ac0",
+    "ShrincsGolfCandidate.V3Window.VerifyPart20": "c3a31ce86ef444565f2198c0f26129bb27795c2c154fe157ad9450c75d5de673",
+    "ShrincsGolfCandidate.V3Window.VerifyPart21": "3020041a5c923a09ca3769e3fd681104bf8b6f9656eb562865162c0e22d69c54",
+    "ShrincsGolfCandidate.V3Window.VerifyPart22": "a8d5c6199eb939094641e1c7cae5ef5c4a4536f2d9b8c10ec6a9096cb2487ced",
+    "ShrincsGolfCandidate.V3Window.VerifyPart23": "9d6461b077e6c0f95bded783aa11fd07a8cd187bfb0dc94154a041a4aac6503b",
+    "ShrincsGolfCandidate.V3Window.VerifyGroup5": "cfa8141aaf71eb84b1c4769fcaa90d46866ecbe844ddff77f779150787b1e296",
+    "ShrincsGolfCandidate.V3Window.VerifyPart24": "69da77a455c390a025bf0269c639a20b4679051661da1f8b9856e6e24f8b9090",
+    "ShrincsGolfCandidate.V3Window.VerifyGroup6": "a946e8d590ccbc629051d69bf915011ae0b365707b5614815a97e4b1a2bd0096",
+    "ShrincsGolfCandidate.V3Window.Verify": "07c774c9146d9f144c11b99bc93004d78ca03ec813c304565e30ff6868f1c147",
+    "ShrincsGolfCandidate.V3Window.FtsGateFetch0": "b25cf3c591ced5d6053b777c3b339d5a8fa1b5b7160ccb2e0a4903194bfa4166",
+    "ShrincsGolfCandidate.V3Window.Steps": "7f228bd397e45a1edc2c4ccb72b21db7f1bf2de49c4236bb4f2f5f2c80e29618",
+    "ShrincsGolfCandidate.V3Window.FtsGateBase": "a15cbbf1ebf2d03da11184ac018b7c6507a800c7a07fb4b8debd1e24a08880cc",
+    "ShrincsGolfCandidate.V3Window.FtsGateStates": "7df7fdd9d7000704e63f53db2845972994aacb08c6097311da3c29866ecb4e7c",
+    "ShrincsGolfCandidate.V3Window.FtsGateOps0": "b8197872165569e860d0200a8420cc5832160cce9f27fa025666ab9fd9969b99",
+    "ShrincsGolfCandidate.V3Window.FtsGatePath0": "41ffd93ae513ba26a76f4c08e894d1ccdb066c0c9ec142732a68d48b83c3598a",
+    "ShrincsGolfCandidate.V3Window.FtsGateFetch1": "fa375b3f942eb036fb2439415282a6db754303c3ab5f1d76198c8f103a5382b8",
+    "ShrincsGolfCandidate.V3Window.FtsGateOps1": "79037a2a18e71ea3bff3767a954bcadf531a3aab7756ec118e6f3b49c0bc99ce",
+    "ShrincsGolfCandidate.V3Window.FtsGatePath1": "c9ceefbeb1df769ed56afe45eaf8c478e2879b068c8ef9d6ad0f89aed6749fdc",
+    "ShrincsGolfCandidate.V3Window.FtsGateFetch2": "113b2760c03bb12c25aaa3d99b2b38acf3c7fd47c27cfbd851a9a95fe21b9dad",
+    "ShrincsGolfCandidate.V3Window.FtsGateOps2": "763f99f326cff8d3990ebf254d4116759acd9c3ff9895a0beeef1fc85419409a",
+    "ShrincsGolfCandidate.V3Window.FtsGatePath2": "557657e61423d53e544514b9d4798508643c6e60aeee649021e1057cf3780646",
+    "ShrincsGolfCandidate.V3Window.FtsGateFetch3": "b9b5c7bf110268f233f79df57c586a9fbf39d68ecb6c37b0d51e738e9543aca6",
+    "ShrincsGolfCandidate.V3Window.FtsGateOps3": "e829ff9ad1c7e4e40e35d28267d1eeb5013e849a76e6b3ad46d2ad240be5d9f2",
+    "ShrincsGolfCandidate.V3Window.FtsGatePath3": "f6860978dcfd47369a89e72616812bdd8326dfc864d0a63da784284b0055d2b5",
+    "ShrincsGolfCandidate.V3Window.FtsGatePath4": "54a8353f2dda9e29312d93b0463817fc3cb2e5a0900412e2043268ef94b2489e",
+    "ShrincsGolfCandidate.V3Window.FtsGate": "2eec8b7e76471b53b493e8673072bfe01ceb1afe4263ad8d8cbf6d604371b81e",
+    "ShrincsGolfCandidate.V3Window.FtsGateAfterHash": "8496f6a9c37168dbe7099572d2675e8a53a3f0e27ef981291404b500b6287f58",
+    "ShrincsGolfCandidate.V3Window.RetryCore": "effe6c0bae0c7fe3dd390a17600af5928314185179957cbd72c6282705bd5383",
+    "ShrincsGolfCandidate.V3Window.FtsFetch": "67a062ac519cd97f142ca9178a76ca4e6e7175097bcf9c072984a0af43b01715",
+    "ShrincsGolfCandidate.V3Window.FtsRetry": "7e832660dda0233ab6ff6e3c362f0f674a338dab521dbe180cdd04b0b6eda7e0",
+    "ShrincsGolfCandidate.V3Window.FtsGateCycle": "71adedec21f1bc6f31230375c1e078eec20d500b751d50ae05a1e1ea05fa12eb"
+  },
+  "local_sources": {
+    "gate_check.py": "a6c27b6087031f4b582124bedb30f10150af80c039ea6139efbfd77a7210c07e",
+    "gate_source.py": "e86f32f36225f4cfdf90b57e946217961f27d10382a8f933d10079506feb2c36",
+    "machine_check.py": "a86a1428d7ae897d9c4b7076dafa760c22917e6c08b63a52296cb2ff2560062c",
+    "FtsGate.lean": "2eec8b7e76471b53b493e8673072bfe01ceb1afe4263ad8d8cbf6d604371b81e",
+    "FtsGateBase.lean": "a15cbbf1ebf2d03da11184ac018b7c6507a800c7a07fb4b8debd1e24a08880cc",
+    "FtsGateAfterHash.lean": "6676dae47ae8f0afa4af7b9ed2b6c5eb4a05a7ef5d7f673e247f4042106a4911",
+    "FtsGateCycle.lean": "71adedec21f1bc6f31230375c1e078eec20d500b751d50ae05a1e1ea05fa12eb",
+    "reference.py": "f0e89f393156b15f19c0b42b6f261235cb1f45addea01ab4063785f701394d55",
+    "log_source.py": "4a300d1dbd0f0809f746e2ad4258629da9fa19e9233687488e8d8a62c6bda87c",
+    "../wct/source.py": "8a99f5eb1f1a33d0591d330a332c1bb1240f7fcd611ccaaca0998e0de151068b"
+  },
+  "new_theorems": {
+    "fgFetch1384": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgFetch1385": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgFetch1386": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgFetch1387": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lowWordBits": [
+      "propext"
+    ],
+    "ftsIndexBits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "gateRead": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gateBranchLT": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gateBranchGE": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1384": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1385": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1386": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgField0": [
+      "propext"
+    ],
+    "fgStep1387LT": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1387GE": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgPath0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgFetch1388": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgFetch1389": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgFetch1390": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1388": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1389": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgField1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fgStep1390LT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fgStep1390GE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fgPath1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fgFetch1391": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgFetch1392": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgFetch1393": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgFetch1394": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1391": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1392": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1393": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgField2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1394LT": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1394GE": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgPath2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fgFetch1395": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgFetch1396": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgFetch1397": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgFetch1398": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgFetch1399": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1395": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1396": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1397": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgField3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1398LT": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1398GE": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgStep1399": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fgPath3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fgPath4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fts_gate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fts_hash_ready": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fts_stored": [
+      "propext"
+    ],
+    "fts_digest_fields": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fts_digest_gate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "gate_chain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fts_header_outside_answer": [
+      "propext"
+    ],
+    "fts_miss_to_hash": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fts_last_to_restore": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "entry_pc": 9632,
+  "on_accept_pc": 9720,
+  "on_failure_pc": 9696,
+  "ordinary_cycles": {
+    "failed_fields": [
+      4,
+      7,
+      11,
+      15
+    ],
+    "accepted": 16,
+    "miss_to_next_hash": [
+      10,
+      13,
+      17,
+      21
+    ],
+    "last_miss_to_restore": [
+      6,
+      9,
+      13,
+      17
+    ]
+  },
+  "image_words": [
+    "00063303",
+    "02031393",
+    "0203d393",
+    "0303fa63",
+    "02035393",
+    "1ff3f393",
+    "0313f463",
+    "01063383",
+    "00c39393",
+    "00c3d393",
+    "0123fc63",
+    "01863383",
+    "00d39393",
+    "00d3d393",
+    "0133f463",
+    "01c0006f"
+  ],
+  "official_checker": false,
+  "scope": "The actual post-HASH message predicate on all response words for the stated PC, response pointer and thresholds. Exact branch destination, memory frame, retry-register preservation and ordinary cycle cost. Binds an arbitrary 256-bit digest through the pinned writeHash, with exact ECALL fetch and argument-validity facts. For a miss, composes the actual retry or exhausted instruction path; a next attempt increments the request header by 256. Does not step the probabilistic execute function or prove setup, restore or whole-program resources."
+}

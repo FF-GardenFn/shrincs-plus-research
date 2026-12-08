@@ -1,0 +1,19 @@
+{
+  "scope": "Arithmetic component only; there is no sign/verify image or challenge score for Enum15.",
+  "isa": "RV64IM",
+  "parent_revision": "658f5ff29e11b5927e7de1d1346c38026dbace98",
+  "code_bytes": 1308,
+  "data_bytes": 619744,
+  "table_bytes": 619712,
+  "code_sha256": "22be4ed9e4840c4a517ab351964e15753d396a214275c81a49bd1b857791a348",
+  "data_sha256": "759efef50b8e3a5a6680615011a9a3bd7e47c1a0ed8447810b0c8d6c643b99c5",
+  "table_sha256": "d6a94ee78fd45d05d446f00f6f94f1a40237fccea8f31ee42d607e01661710f4",
+  "source_sha256": {
+    "codec.py": "a436daed8cb9d93f2aff3397db7abbe6665fac49dac9409ee392045f48ffd119",
+    "unrank.c": "97592e1ed7bba7b67633789fda6461543d1a629877e2fc805c2a5693b2e3a841",
+    "build15.py": "60db65d74e88cac8007c006fb0db1f9c9054159e35fe187e2587fe87556b2e86"
+  },
+  "data_base": 16157472,
+  "table_base": 16157504,
+  "table_order": "profile, remaining length, special allowance, suffix sum; UInt128 LE"
+}

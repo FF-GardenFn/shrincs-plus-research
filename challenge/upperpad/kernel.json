@@ -1,0 +1,118 @@
+{
+  "command": "python3 -B upperpad/proof.py",
+  "native_arguments": [
+    "-j1",
+    "-M540",
+    "38s per module"
+  ],
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "image_revision": "52842c56397ba1985a0b5eebcc494213bd05642a",
+  "parent_revision": "32ba72f44fa7ee76f08acb94aab64ab25cb61502",
+  "archive_sha256": "00a1d719b8866e76a5b0c06207aed01919896a9e7eb703d652f006866548043a",
+  "upstream_source_sha256": {
+    "Params": "3268bf19a6cdfad8af6e5528dbe306d27e5ef3b93d518fe872a93086a3f50b17",
+    "Scheme": "a3ee996b72e60bd309aa3226a068caf421d78dee61341a4cf9ec4e6181edd67f",
+    "Wire": "85016ec2596bbce915c7cbdfc22490ddb75d2df477a91bb81cd74f75467413f5"
+  },
+  "source_sha256": {
+    "Language": "cd0f1444870fee438764f3826ab6e93ca231308c3e22e2b030f754913d02e2f1",
+    "AlphabetCount": "a330254e620ee989dbd16a798af6789877a1563326b184a9a16f5e2336b37973",
+    "Fiber": "49cfdaed5578de9ac2d9fd8ac95a72bac705e5aea29e0a120128de8db2bf568b",
+    "RootDigits": "9fffaa7b62b31f3d7e6d94944f7bc31d4e6c8292f6ce692fa6134d6f69a29189",
+    "RootMoment": "0408cacb312a0d8a402fedee4a7a37a35e7ffc0413c72d6ea8e3571759a79bab",
+    "PadWire": "b4178be8e176ff69aa4fb437d8bf04a9ee6aa57e6dec43ee9e150b77baabb3ca",
+    "PadRetry": "9e14d161177277bdf417e7ff5c1629dffbf20c4e2f526fb92775f1024fecddfb",
+    "proof.py": "59546e9b9885dd8fa8ff857109bf21c352f2e6ac251771cbe9a9a37029265873"
+  },
+  "component_receipt_sha256": "496f210289f129e43523beb96195655f5a7322203df8ee4f6663f9d7225af105",
+  "image_manifest_sha256": "1d168410150eb0b4e71fe18b2125c3d913f8618e2b1599ea13289b8963d5cf5b",
+  "vector_receipt_sha256": "fb5f684736807224743eea9d485a26186aeea2a235eda9ab06693f8c00e452ab",
+  "module_sha256": {
+    "Language": "43566c8ef1f96d245b0971f25bf81ccc3f3851fa183b45fb9a3ae84ec7eb3d7d",
+    "AlphabetCount": "b2b967e4c70e9ea0015f919005934b19551591f51710ef8c95bdae0c04325dd0",
+    "Fiber": "22331d41da28794a0afeafe16e90dc9c7c7bc302098012f27a6d5affabf0929e",
+    "RootDigits": "f70e4fc4e7071e796dc55d8575e65507b964096a29265148d956743617e60f34",
+    "RootMoment": "620aa0435d7f034d98fb26ebc99d927c897564b49985e9f20cb825dc6be32d82",
+    "PadWire": "d28de50916e9b3dd0ace10965430e22c69c645e25994120edd6ff5fd932d81ac",
+    "PadRetry": "c046a561552b5933452f01094f3ff93c6b00135dd57b6115398345f205fd8eaf"
+  },
+  "declarations": {
+    "split_join": [
+      "propext",
+      "Quot.sound"
+    ],
+    "join_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compact_embed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "embed_compact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "charge_limits": [],
+    "dense_side": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "phy_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "relay_disjoint": [],
+    "work_schedule": [],
+    "answer_parts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "parts_answer": [
+      "propext",
+      "Quot.sound"
+    ],
+    "slice_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "slice_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "atom_envelope": [],
+    "conditional_hazard": [
+      "propext",
+      "Quot.sound"
+    ],
+    "failure_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "joint_failure_room": [],
+    "loMul_bound": [
+      "propext"
+    ],
+    "below_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lo_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "z_above": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mgf_enclosures": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mgf_numeric": []
+  },
+  "scope": "Mathematical wire bijection, logical/physical indices, exact known-bit fibre, deterministic charge arithmetic, rational upper bound on finite exhaustion and coefficients of the keygen exponential moment under the specified per-history hazard. No full oracle/cost refinement, SUF security theorem, executable all-input bound or official score.",
+  "official_checker": false,
+  "official_score": null
+}

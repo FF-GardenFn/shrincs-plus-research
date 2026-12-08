@@ -1,0 +1,324 @@
+{
+  "source_revision": "f9e8506ff2ad6f69462833372f39b66789818969",
+  "source_archive_sha256": "4a16a544c8df89f5d53f37d1a895e3674bf7d6e6456de99826b4d50734709485",
+  "S": 2981,
+  "A": 9860,
+  "official_checker": false,
+  "official_score": null,
+  "runner_sha256": "65ae9ce45aa87723838d4666d2282c46a2c87d3722a3b8bc811266c955c9efce",
+  "runner_patch_sha256": "399ff36c99f4f5746a30d6b76b3fdc7caf788c37fe397f0a8a635d7bac2e35f5",
+  "command": "python3 -B bgs37/compact190/replay.py",
+  "vectors": {
+    "ascending": {
+      "synthetic_seed_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "message_hex": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+      "public_key_hex": "bf8cc145b9282a974714dd361e49f908",
+      "signature_sha256": "718098f0df5abe4c697b2c66a6cad8c8b93ad3494fa0d71ad749478e9abe1506",
+      "expanded_sha256": "4f21eaed01c75262e3b68b052f6cece5412a2e96b1908148d0c417e0d4c5eb77",
+      "counters": [
+        9349,
+        88236,
+        37229,
+        11500,
+        57425
+      ],
+      "keygen": {
+        "divrem_instructions": 0,
+        "mode": "keygen",
+        "exit": 0,
+        "cycles": 51371106,
+        "compressions": 347391,
+        "calls": 346111,
+        "instructions_including_ecalls": 6556387,
+        "mul_instructions": 0,
+        "ordered_query_sha256": "23a772033e22d5e4e8a7bfa6981246e1f7dfcde156f9a0af70e0183e34caf676",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "sign": {
+        "divrem_instructions": 57362,
+        "mode": "sign",
+        "exit": 0,
+        "cycles": 558806518,
+        "compressions": 3715356,
+        "calls": 3701276,
+        "instructions_including_ecalls": 79339326,
+        "mul_instructions": 34,
+        "ordered_query_sha256": "c2e339086ef3653cd04dc7daaca05d57e9c9072b76b2c32fd2b48201d1d73dec",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "verify": {
+        "divrem_instructions": 192,
+        "mode": "verify",
+        "exit": 0,
+        "cycles": 379964,
+        "compressions": 2445,
+        "calls": 2425,
+        "instructions_including_ecalls": 63873,
+        "mul_instructions": 30,
+        "ordered_query_sha256": "e1fd618b417efef47d1e802947d8cf8a141d1003fc2bce26718da9d12d98fc22",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "expanded_sign": {
+        "divrem_instructions": 57362,
+        "mode": "sign",
+        "exit": 0,
+        "cycles": 558806369,
+        "compressions": 3715356,
+        "calls": 3701276,
+        "instructions_including_ecalls": 79339189,
+        "mul_instructions": 30,
+        "ordered_query_sha256": "c2e339086ef3653cd04dc7daaca05d57e9c9072b76b2c32fd2b48201d1d73dec",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "expanded_verify": {
+        "divrem_instructions": 186,
+        "mode": "verify",
+        "exit": 0,
+        "cycles": 379808,
+        "compressions": 2445,
+        "calls": 2425,
+        "instructions_including_ecalls": 63735,
+        "mul_instructions": 30,
+        "ordered_query_sha256": "e1fd618b417efef47d1e802947d8cf8a141d1003fc2bce26718da9d12d98fc22",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      }
+    },
+    "tagged": {
+      "synthetic_seed_hex": "0a1a83b0d37598f815fab41b214f64d1cacf13c4b420e9a271794a0dc034259c",
+      "message_hex": "a8d6aa8f4f63359af6b61333fbeb2da1eb8cde65d80037525f650a2041072579",
+      "public_key_hex": "810057161335fec95cf37dc780335403",
+      "signature_sha256": "d1bec1aa0973aa90a00a3254dcaba585c6d3cd07d5a2ae2530b20fb766d447c1",
+      "expanded_sha256": "978a325f1b45b3b0a3685ada58315827f608a8ced083236f24ca32bf4c17352b",
+      "counters": [
+        49465,
+        1662,
+        13300,
+        57976,
+        41461
+      ],
+      "keygen": {
+        "divrem_instructions": 0,
+        "mode": "keygen",
+        "exit": 0,
+        "cycles": 51371106,
+        "compressions": 347391,
+        "calls": 346111,
+        "instructions_including_ecalls": 6556387,
+        "mul_instructions": 0,
+        "ordered_query_sha256": "df5e893a7437d35e9d8b7e9f7a07df786dcb8ea6c787b09a3d60e2220d9303b7",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "sign": {
+        "divrem_instructions": 42686,
+        "mode": "sign",
+        "exit": 0,
+        "cycles": 552275756,
+        "compressions": 3675481,
+        "calls": 3661401,
+        "instructions_including_ecalls": 77996467,
+        "mul_instructions": 34,
+        "ordered_query_sha256": "3ff973e2208caa0420d4e2d86fd9e55caa36e2506e8a31a2e931170c0d881591",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "verify": {
+        "divrem_instructions": 192,
+        "mode": "verify",
+        "exit": 0,
+        "cycles": 379851,
+        "compressions": 2445,
+        "calls": 2425,
+        "instructions_including_ecalls": 63760,
+        "mul_instructions": 30,
+        "ordered_query_sha256": "7ffa98689153c4801a8fe45b8ef5a61334e3bcc26120879a27d6aa5e9d72ee00",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "expanded_sign": {
+        "divrem_instructions": 42686,
+        "mode": "sign",
+        "exit": 0,
+        "cycles": 552275607,
+        "compressions": 3675481,
+        "calls": 3661401,
+        "instructions_including_ecalls": 77996330,
+        "mul_instructions": 30,
+        "ordered_query_sha256": "3ff973e2208caa0420d4e2d86fd9e55caa36e2506e8a31a2e931170c0d881591",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "expanded_verify": {
+        "divrem_instructions": 186,
+        "mode": "verify",
+        "exit": 0,
+        "cycles": 379695,
+        "compressions": 2445,
+        "calls": 2425,
+        "instructions_including_ecalls": 63622,
+        "mul_instructions": 30,
+        "ordered_query_sha256": "7ffa98689153c4801a8fe45b8ef5a61334e3bcc26120879a27d6aa5e9d72ee00",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      }
+    }
+  },
+  "edges": {
+    "ascending_node": {
+      "exit": 1,
+      "calls": 328,
+      "cycles": 60886
+    },
+    "ascending_tail": {
+      "exit": 1,
+      "calls": 1,
+      "cycles": 5198
+    },
+    "ascending_pad": {
+      "exit": 1,
+      "calls": 0,
+      "cycles": 163
+    },
+    "ascending_public_key": {
+      "exit": 1,
+      "calls": 2425,
+      "cycles": 379962
+    },
+    "ascending_message": {
+      "exit": 1,
+      "calls": 1,
+      "cycles": 5198
+    },
+    "tagged_node": {
+      "exit": 1,
+      "calls": 328,
+      "cycles": 60738
+    },
+    "tagged_tail": {
+      "exit": 1,
+      "calls": 1,
+      "cycles": 5198
+    },
+    "tagged_pad": {
+      "exit": 1,
+      "calls": 0,
+      "cycles": 163
+    },
+    "tagged_public_key": {
+      "exit": 1,
+      "calls": 2425,
+      "cycles": 379849
+    },
+    "tagged_message": {
+      "exit": 1,
+      "calls": 1,
+      "cycles": 5198
+    },
+    "bgs577": {
+      "candidate": {
+        "divrem_instructions": 192,
+        "mode": "verify",
+        "exit": 0,
+        "cycles": 379551,
+        "compressions": 2445,
+        "calls": 2425,
+        "instructions_including_ecalls": 63460,
+        "mul_instructions": 30,
+        "ordered_query_sha256": "a45bca7a7ea2f0f68b4c07813aab6c57c3c244e282985df38b73c2554c00f749",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "parent": {
+        "divrem_instructions": 186,
+        "mode": "verify",
+        "exit": 1,
+        "cycles": 290953,
+        "compressions": 1854,
+        "calls": 1839,
+        "instructions_including_ecalls": 51124,
+        "mul_instructions": 30,
+        "ordered_query_sha256": "c175f7b2fcea9d320bd163990c9b3125143e7b8fd7c524e9ef675b620dbd5af8",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      }
+    },
+    "bgs578": {
+      "candidate": {
+        "divrem_instructions": 192,
+        "mode": "verify",
+        "exit": 1,
+        "cycles": 291109,
+        "compressions": 1854,
+        "calls": 1839,
+        "instructions_including_ecalls": 51262,
+        "mul_instructions": 30,
+        "ordered_query_sha256": "c175f7b2fcea9d320bd163990c9b3125143e7b8fd7c524e9ef675b620dbd5af8",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "parent": {
+        "divrem_instructions": 186,
+        "mode": "verify",
+        "exit": 0,
+        "cycles": 379542,
+        "compressions": 2446,
+        "calls": 2426,
+        "instructions_including_ecalls": 63340,
+        "mul_instructions": 30,
+        "ordered_query_sha256": "86f0c9383100677b27dbb363bc5a6b3e5223f393b57c760b119512e9d5a8d725",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      }
+    },
+    "rank_120527": {
+      "exit": 0,
+      "calls": 2425,
+      "cycles": 379551
+    },
+    "rank_120528": {
+      "exit": 1,
+      "calls": 0,
+      "cycles": 16
+    },
+    "rank_131071": {
+      "exit": 1,
+      "calls": 0,
+      "cycles": 16
+    },
+    "signer_upper_-1": {
+      "exit": 0,
+      "calls": 0,
+      "cycles": 150
+    },
+    "signer_upper_0": {
+      "exit": 1,
+      "calls": 0,
+      "cycles": 21
+    },
+    "signer_upper_1": {
+      "exit": 1,
+      "calls": 0,
+      "cycles": 40
+    },
+    "signer_upper_2": {
+      "exit": 1,
+      "calls": 0,
+      "cycles": 58
+    },
+    "signer_upper_3": {
+      "exit": 1,
+      "calls": 0,
+      "cycles": 75
+    },
+    "signer_upper_4": {
+      "exit": 1,
+      "calls": 0,
+      "cycles": 92
+    }
+  }
+}

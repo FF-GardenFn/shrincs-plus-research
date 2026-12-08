@@ -1,0 +1,74 @@
+{
+  "command": "python3 -B v3window/domain_floor.py --receipt v3window/domain-floor.json",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorems": {
+    "box_windows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "box_identifiers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "box_exceeds_29_bytes": [],
+    "extreme_ranges": [],
+    "floor_bits": [],
+    "next_caps": []
+  },
+  "local_source_base": "cd919d4727556717c9c6e3ee1c0950bbbc66477e",
+  "source_sha256": {
+    "DomainFloor.lean": "7ba85d982e1b24df24d0128623b9eb1993de6cfcefe607e8aa8a2e2877301f60",
+    "domain_floor.py": "042acf6646e44d161993633bc71597dd038b6b8c749a2e41545b5cf68305a2f7",
+    "codec.py": "8389b6708ca48b4bf1bbd9f60de0babdfecef98ed9756ae6b83f22dc4d22602f",
+    "screen.py": "4b8a5dee7b6d6a2d7491c5db6f9fcfad84d97ad03da5329451c82beebd162e1a",
+    "wire.json": "5268df4bd596ace34552548a72b290ccb05da61d97a38da64d13870501d8e4a7",
+    "vectors/receipt.json": "23f75bbaf261d1dce1bdc609e301ce04409fd7e3fe056f15b3c8b62a6d941ff3"
+  },
+  "promoted_revision": "78cbce0d341f11a083545f55785de3e8474cc4ae",
+  "comparator_receipt_sha256": "17ed1e49b13d30ce240fd9154330185dcdb4c2f03aebc891e59e31ecdfe809b1",
+  "official_bytes": 2942,
+  "independent_message_window_count": 4194304,
+  "rank_tuples_checked": 3876,
+  "truncated_tuples": [
+    {
+      "highs": [
+        0,
+        0,
+        15,
+        0
+      ],
+      "whole_lane_windows": [
+        47104,
+        114688,
+        100352,
+        67584
+      ]
+    },
+    {
+      "highs": [
+        0,
+        0,
+        0,
+        15
+      ],
+      "whole_lane_windows": [
+        47104,
+        114688,
+        133120,
+        34816
+      ]
+    }
+  ],
+  "windows": 789995699894662805429539569664,
+  "rectangular_witness_windows": 52187060896851764042363043840,
+  "arbitrary_flags_bits": 140,
+  "minimum_bits_for_all_windows_and_flags": 240,
+  "strict_target_bytes": 2941,
+  "strict_compression_cap": 2412,
+  "strict_cycle_cap": 588200,
+  "current_last_hit_compressions": 2413,
+  "official_checker": false,
+  "scope": "Fixed 2,912-byte prefix and all mathematically usable counter windows with 140 independent flags. This is a limit on lossless repacking of the current standalone wire domain, not on signatures in general or a constrained cryptographic sublanguage."
+}

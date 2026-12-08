@@ -1,0 +1,127 @@
+{
+  "command": "python3 -B enum15/gate16/fastproof.py",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "signed_image_revision": "334eef7a430eefcc8ee875b48a5c6cdd01e98e90",
+  "public_parent_revision": "1dd11c4f7cc45772b12d2c726e4c3ba47309a5c0",
+  "native_arguments": [
+    "-j1",
+    "-M540",
+    "-R",
+    "<fresh-dir>",
+    "-o",
+    "<module>.olean",
+    "<module>.lean"
+  ],
+  "source_sha256": {
+    "Fiber": "49cfdaed5578de9ac2d9fd8ac95a72bac705e5aea29e0a120128de8db2bf568b",
+    "Language": "cd0f1444870fee438764f3826ab6e93ca231308c3e22e2b030f754913d02e2f1",
+    "Search": "947b590bfe00c1739f738b896899a4bba7ea9b60c3ea823af154fb3626359d6c",
+    "AlphabetCount": "a330254e620ee989dbd16a798af6789877a1563326b184a9a16f5e2336b37973",
+    "VectorFiber": "6cb05003563361bcd1bc12cc33564f8992720ee60936481a79dbb5042ed5a8b2",
+    "Profiles": "93fb878f00787905876e77a3dfb7e4b8808505b6fa35e8cbad35c90f3835a3fc",
+    "Fast": "878c11ab9cf27432ec2d44e1d1ec6b778e6f6b1f081effcad1cd4302fb981450",
+    "CodeFiber": "dcaecfeafc85dfa40bf0c555cca9c3bd91782b0a61758ce980f89d658b830864"
+  },
+  "kernel_driver_sha256": "712b13e7d13c792e63fc6c54bd591eb6d9f81c9e39f8a0b2e182ca77a04336d5",
+  "helper_driver_sha256": "a24d005fd2573eac320017efc6e00ef30f7958cb8f64c111f518e789341d1eca",
+  "table_receipt_sha256": "0679c67cbebe92f54d2e0dbce311479eb043a7cbd888045b2ce0cf45f63eb6e2",
+  "c_decoder_sha256": "97592e1ed7bba7b67633789fda6461543d1a629877e2fc805c2a5693b2e3a841",
+  "machine_images": {
+    "sign": {
+      "code_sha256": "0fae02422726746683a1343ccd29bb7fa3ac9d864dad03a531e28f3e589489fa",
+      "data_sha256": "e92b5ac6e05dc71481f22b281c8665c0c1292e186fdc9186ddc190a88015d5f0",
+      "data_base": 16146768
+    },
+    "verify": {
+      "code_sha256": "15e038a1d4768ff51e32fdde9dc196e038b0caeeedd3f78544878462716cf230",
+      "data_sha256": "e92b5ac6e05dc71481f22b281c8665c0c1292e186fdc9186ddc190a88015d5f0",
+      "data_base": 16146768
+    }
+  },
+  "generated_modules_sha256": {
+    "Fiber": "c32bbd77f2339a569635f25c1436ca470655a4550e50f67cfbce773607325ae2",
+    "Language": "d48ec12f43cc6f543fe485efa22ea7bb5df88fdf3e7aa4d022634e4ceaacd823",
+    "Search": "789e539c1f73938480d259373d554bb66351dfb041ea5162058b850de4b807ac",
+    "AlphabetCount": "1fbeb3a1998e12ee13c528bcc9903855b7c46d3e036385a1e910840ec65374f7",
+    "VectorFiber": "cb5c1a5d20e99393fcf2eee7c2d7be24654cceede04714a65773ec929d5b37ae",
+    "Profiles": "7fce0721fbaeeb988131faa2b95724defc2efdd6ceafbba7dc259023ef663100",
+    "Fast": "f26211fc95fcb52c78c6254e864e3e89f3ccb46267a49b4f3e77b8e53ff8b473",
+    "CodeFiber": "c3c9fa3cf956cc721d04ba78a65b0eeb02fc99563e0f126c22204a5e6ad991fe"
+  },
+  "checked_declarations": {
+    "ShrincsGolfCandidate.Enum15.Language.row_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.row_point": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.row_left": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.ordinary_prefix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.before_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.exceptional_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.fast_bucket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.fast_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.fast_in_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.fast_agrees": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.last_digit_state": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.code_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.code_agrees": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.fixedCode_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.earlyCodeFiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.lateCodeFiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "official_checker": false,
+  "official_score": null,
+  "scope": "Natural-number algorithm with the same ordinary, exceptional, last-bucket and direct final-digit cases as unrank.c. It agrees with lexicographic unranking at every admitted rank for both actual profiles. Each fixed target and legal vector has exactly 489 times 2^120 answers. The row receipt separately establishes the physical constants. This is not an instruction-semantics refinement or adaptive SUF theorem."
+}

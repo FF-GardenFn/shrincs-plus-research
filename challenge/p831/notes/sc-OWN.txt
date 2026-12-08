@@ -1,0 +1,3 @@
+leader-2832/submission/ShrincsGolfCandidate/M167_2832/SchemeCounts.lean (rewritten)
+leader-2832/submission/ShrincsGolfCandidate/M167_2832/SchemeCorrect.lean (rewritten)
+leader-2832/submission/ShrincsGolfCandidate/M167_2832/SchemeTopSearch.lean (new; rewritten from the draft)

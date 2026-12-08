@@ -1,0 +1,17 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "proof_sha256": "f2ae545a074154c6ba7d30740040c55ec0285bc972cf3bb0a9f5f24fb0fbabe6",
+  "theorems": {
+    "terminal_map": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counted_state_relabel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "event_domination": []
+  },
+  "scope": "The actual WCT5 counter with genuine VCVio simulateQ and Lean StateT: any lazy table handler, initial table and starting count yield identical charges after terminal relabeling. Event domination for any lawful event functional, explicitly assuming pushforward and monotonicity. No rebuild of ENNReal/SPMF or machine refinement claimed."
+}

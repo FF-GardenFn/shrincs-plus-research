@@ -1,0 +1,26 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "full_vcvio_build": false,
+  "theorem": "sign_domain",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_source_sha256": {
+    "WCT_K": "10247e2e3f6fe68ea1336cc7d068e4310fdf2aca838e94ebe6cc00cd85cf5185",
+    "ansNode": "17fc533c597b1c31af5b769b9c58e4ad87f150c0cd5acd2224800c3e4ff0600b",
+    "GoodDigest": "fdee7d617542f5435218ae60186adb9d0e9580ac74499ccb6d1bb459a488eafc",
+    "extractWctCoord": "f5031f754ad6ad97796e12fa5ba8c3a6f0184a742309f365913e4e766aa25559",
+    "decodeHMsg": "0bcae5ec0182affbfa55f22a93f3dc3aaa8535c93955ce5ccf6610ca4192a93b",
+    "skPrfOf": "f79fca326f227346df4cd141b8909e15eede06775cf6372ee9d5f7c43607d128",
+    "skSeedOf": "df8c2784256a6aeb207cc3776a8112c1a273266df774371bf20f1369b9d469ab",
+    "searchLoop": "9c3ad0b6138b52c55012b41aff596880a2ed57b1dc16e73e9667c65b417eeb81",
+    "evalWithAnswerFn_searchLoop_some": "3ef406e9ca3ae3694e94ba75bf11c7352efca2dd62d74c6704afaa0cde9b5c1c",
+    "signIdeal": "eac76a02d21259d15308c07577fe592d2c1096daaa8ec39d7f38bc947a8414bb"
+  },
+  "overlay_bridge_sha256": "75a9ce77c4196943fe1f97d714339c63cf16064b43f3a62e37cbd511157dbe65",
+  "projection_sha256": "5da4beaf00e999c87a44a4cd8bd809ddd4b9bb3a4fe15a83379efa1f2d3bbd04",
+  "scope": "Verbatim original signIdeal, searchLoop, successful-search theorem, H_msg gate/coordinates and native signature encoder. Fixed-answer reader; typed PRF/HMsg/forest frames and arbitrary fixed forest/HT outcomes. Covers failure and success for any such outcomes. The same bridge is staged against real VCVio; its full-project import is not checked by this driver."
+}

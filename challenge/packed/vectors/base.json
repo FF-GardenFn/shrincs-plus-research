@@ -1,0 +1,128 @@
+{
+  "official_checker": false,
+  "oracle": "SHA-256 on each full framed query",
+  "upstream_images": {
+    "upstream": "e6525251c23886d0659c40027564cf6eb5eb8257",
+    "archive_sha256": "b03780caf6a5db62511d3abb046fd7859ba549294eee037670537ecba039bd6f",
+    "images": {
+      "keygen": {
+        "instructions": 168,
+        "code_sha256": "05ee18ba93a751ab8d21db8d2aa04437ee0522eb49c361b678f13b4153352635"
+      },
+      "sign": {
+        "instructions": 623,
+        "code_sha256": "2f91e578fc79693c818d16ecf78ac06bd2e39dc7d04666c814cb328664c12ac4"
+      },
+      "verify": {
+        "instructions": 402,
+        "code_sha256": "d0ce2d1174e742691cf19db59c568aae80ea17261f284bb109320ce3abd18dcf"
+      }
+    }
+  },
+  "vectors": {
+    "ascending": {
+      "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "message": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+      "public_key": "1660afb9b6a2e62335d155ac1273e55d",
+      "pow": 248442,
+      "wots": [
+        60411,
+        4328,
+        5652,
+        63315,
+        12880
+      ],
+      "packed_sha256": "31254ca98a22b2b866be63ac9c7bab52734c114df0d6ab562cfbfc002f3feac8",
+      "base_sha256": "e93929068a0c9e7769a3a49cb7836b031307571d5386043e72f0337aef8f03ac",
+      "decode": {
+        "calls": 208,
+        "compressions": 210
+      },
+      "packed_calls_blocks": [
+        3383,
+        3412
+      ],
+      "traces": {
+        "base_keygen": {
+          "mode": "keygen",
+          "exit": 0,
+          "cycles": 47292255,
+          "compressions": 326911,
+          "calls": 325631,
+          "instructions_including_ecalls": 5119456,
+          "mul_instructions": 0
+        },
+        "base_sign": {
+          "mode": "sign",
+          "exit": 0,
+          "cycles": 489702585,
+          "compressions": 3338002,
+          "calls": 3327759,
+          "instructions_including_ecalls": 59090084,
+          "mul_instructions": 0
+        },
+        "base_verify": {
+          "mode": "verify",
+          "exit": 0,
+          "cycles": 491998,
+          "compressions": 3202,
+          "calls": 3175,
+          "instructions_including_ecalls": 78913,
+          "mul_instructions": 0
+        }
+      }
+    },
+    "tagged": {
+      "key": "73bf43c861725a6ce263731e88269adcb7fe87336b8c0db4c1ce0819ffe39ce5",
+      "message": "fe0aace539f38c9665e4e4daa8379a225ec955511cb0b9f913fb1f9009bb7fe2",
+      "public_key": "d323b2344816261fd08f06b8cc73cf70",
+      "pow": 320033,
+      "wots": [
+        24315,
+        55718,
+        46786,
+        83195,
+        23073
+      ],
+      "packed_sha256": "26ac1c0d78414db669e1507a47229bc373f4c8f9561a08a3e20acfc27b62a897",
+      "base_sha256": "ccb47f0117491d7e333a382719530e4fd58f29d1ea7b6c64fde56161cbab0e14",
+      "decode": {
+        "calls": 183,
+        "compressions": 185
+      },
+      "packed_calls_blocks": [
+        3358,
+        3387
+      ],
+      "traces": {
+        "base_keygen": {
+          "mode": "keygen",
+          "exit": 0,
+          "cycles": 47292255,
+          "compressions": 326911,
+          "calls": 325631,
+          "instructions_including_ecalls": 5119456,
+          "mul_instructions": 0
+        },
+        "base_sign": {
+          "mode": "sign",
+          "exit": 0,
+          "cycles": 512361326,
+          "compressions": 3496094,
+          "calls": 3485851,
+          "instructions_including_ecalls": 61354957,
+          "mul_instructions": 0
+        },
+        "base_verify": {
+          "mode": "verify",
+          "exit": 0,
+          "cycles": 491966,
+          "compressions": 3202,
+          "calls": 3175,
+          "instructions_including_ecalls": 78881,
+          "mul_instructions": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "official_checker": false,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "original_riscv_archive": "6f717244e7d67bef46e0424664e37520a3c03c627308d897c06eebaa81cd9e06",
+  "source_archive": "f89a4638dea34fe98d882b16610952a5fa1901c4b3c81c15c7d19e83e019fdfa",
+  "modules_sha256": {
+    "RiscvZkvm.Rv64.Word": "548da82615fafd40cfe25c24f5825d8a41e7640ee8b1d66054b544a011904283",
+    "RiscvZkvm.Rv64.Basic": "60288b835a8f8376240e642d273422e7e0ca7e72251487c8b96aceb98b3a24b9",
+    "RiscvZkvm.Interpreter.Decode": "f0da10aced876faf09cf6f3ace0a647ddb4938dd01346e45df919585e724dd77",
+    "ShrincsGolf.Parameters": "d3a89de109ec815c376b8b931254f32c9db3cab691f6558cce24efb14eb60b13",
+    "ShrincsGolf.Riscv": "5c186c04ad329147addb8481063705dc25f1f979323c79a7732b4ebfb64f12a9",
+    "ShrincsGolf.Statements": "fbaffdf08db5bb457010c8c5639efd1f15765c4f49bc083c4b93747887b80298",
+    "ShrincsGolfCandidate.Wct5.Machine.Images": "204bdc3023632103cd034dc0fd421c2403c467e2b7a5343b2fa96f3fa352a40d",
+    "ShrincsGolfCandidate.CounterRank.Images": "2f2593729450d63c1a65c7b4530f2584a69b63b329816f7d2df1ac8ea02d9fe8",
+    "ShrincsGolfCandidate.CounterRank.Submission": "5048c0357d7f6594561b982430bbc6793266b14686328229297452bfd9736b8d"
+  },
+  "original_declarations_sha256": {
+    "Byte": "0c641a8e6ac81ea7e1efaf144bd823ad0d0fd058ef8ef359e06be458ecd3dab5",
+    "Bytes": "dabf928cd03622fe92c90cfd084aa2c1755c6c754be5531795dfd6952c951951",
+    "MEMORY_BYTES": "e659ca130a371752b43e09ce99e71455cef8c29b1daa73cd00652cc21832e366",
+    "MAX_PROGRAM_BYTES": "84a224250bb210d538b13f313fcc100e4b0791ed200e48400edf150d467de105",
+    "MAX_SIGNATURE_BYTES": "37218f88b27b280fbb6958dbccd1fa9ace22e2dfa503cf6d7336fae54f461c3e",
+    "VERIFICATION_CYCLES_PER_BYTE": "7fe3041ffe5267eafc5e25c8b19b82c95617a669e554f527020852f62969b7b5",
+    "Program": "5c1970f49a3cc99ca856f12e1369907e27cdf6f5b29525467a4831b7c1bf9739",
+    "Sizes": "ef295ad90dc3cf47fbfe9727e01e3f67551c55112e7e2a35fb33e0abf778d02c",
+    "Layout": "1c596d77f539d2a9e151d60c76230cca8764ce9a6a4c08a573056a789315a8bf",
+    "Sizes.Valid": "bd465c3e695a57190ac430567a720887a7dd8399beebaa9e4b41ece405d570cb",
+    "Image": "4efa5f5291da0be92b8ca75debdc48afef2bebc8d7a6244e8abb1b4352e197fe",
+    "Image.byteSize": "0461b411aa0c4db4f06b96bbf74f75368492767e75f8e91c735b89e44bd11ef9",
+    "WordOp": "4922d96cc82c12deb279f151a86cae6db2610ea861fd1f5826f3b7a9cb496db2",
+    "Instruction": "77e2f6a1e6b824aad83145a38bc86fe0369296e0ddafa1c809d83b71fa5b2511",
+    "decodeInstruction": "b73268362019bcdb071499484d040a218886695493c48d1547a45f11d5a818cf",
+    "instructionCycles": "d7b0ebf0c6a1c90e40e4b22111f6d9f1fe9a20a89fb85a4b06d55b16d192f6a0",
+    "dataBase": "4e545e34b7783458f2bbc19720e3dc428ac6e9a118c9e37110b127018e166c6e",
+    "layoutBuffers": "5602ade8c78ad296571873dc9fd9878ad25a75f9abc63a637d6d86008230893a",
+    "DisjointBuffers": "119aa3932556a97493c03f1022aab47f84c3c356c91b38b432187f4faf991623",
+    "LayoutValid": "a50af555024d6621473d84d0fd40220a611fcc057a305a8c4e76afd46d49752e",
+    "Image.Valid": "c3e8b9904fc88e1eef615c2b537a88b97cbcf85c8c73e5b14abee10604cfd866",
+    "Submission": "277b6caa3283f8ef378d1a90484465d0d5fd82cdf9b64714d6d68554e4ead7b0",
+    "Submission.Admission": "5c18a7edf820cbc89676b22fbf5bc15c3efc2d700e24fe7886364a978ca25606",
+    "keygenCode": "95c8af3029455420015a00400bf475a9df01c0fce35d42d7722d1c0b85153621",
+    "signCode": "c3187f01a4aa5ef3aa996796f8b9408a7240f6545333107a47d7450e8768e862",
+    "verifyCode": "47ee2f42ef62b0a9164796ca6491e5911347eec5a9efe01a67f819c429722f06",
+    "keygenImage": "0993bc3d9c1ed74941623d4f44c565f24dd0a0d4b29a8ea0d576fe0229574c40",
+    "signImage": "26bea8efe3a6f347814f352c6141ad4a1a60e25f4387e0e2525304bd71577312",
+    "verifyImage": "7eed55c1f4b39824d40b0dd09fa968ad4bdcfea8723c579b1af82aeca2d842a1"
+  },
+  "theorems": {
+    "keygen_raw": [],
+    "keygen_bytes": [],
+    "keygen_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_raw": [],
+    "sign_bytes": [],
+    "sign_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verify_raw": [],
+    "verify_bytes": [],
+    "verify_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signature_bytes": [],
+    "layout_offsets": [],
+    "program_bytes": [],
+    "admission42": [],
+    "cycle_limit42": []
+  },
+  "words_checked": 1708,
+  "scope": "Pinned complete RISC-V instruction decoder, verbatim original pricing and admission definitions, literal 1,708-word candidate. Every word decodes and has the claimed ordinary dispatch price (four for MUL, DIVU and REMU, one for the other instructions, ECALL pricing separate). Actual Admission and numerical cycleLimit proposition shapes; run-time refinement and all other certificate fields require separate proof."
+}

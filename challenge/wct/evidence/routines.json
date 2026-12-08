@@ -1,0 +1,116 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "original_declaration_sha256": {
+    "SG_PC_build_tree": "2cf798c78cda5fc849dd16825a3ae47e8f8c13e0fd8670eba35a4a1bda496513",
+    "SG_PC_build_wct_cnt": "70e028c57b9fd5c8e9565e794c3cdf331e5abf1e9e8e63cf0928e39c1aa4d291",
+    "SG_PC_decode_wots": "6a2a2476aa1b1c600a65b8dd556924358d3fc38faf8b2a4068c984cc792155f8",
+    "SG_PC_run_chain": "c1b6db7c2377f104ae9c09196a164d6c33eb266e1703417c613a56d06c76c76e",
+    "SG_PC_wct_unrank": "b8c61a45d265e0bf1663eac466a08b9a1608fe4b06b79b76ef54d369a07253cd",
+    "SG_PC_write_sig_node": "455308a7ee14baf5a0214a8df7001782f1f66342e7ec5aed8967aef8ce1dc4c5",
+    "VR_PC_build_wct_cnt": "dd1158f0d1eba0693616e717b9f54c1f41e73949aa35b1482fd5d10b5286c9f2",
+    "VR_PC_decode_wots": "079f56071a4fd00017538bf3d536f1636fadb904672827f6bba02e495496cc26",
+    "VR_PC_read_sig_node": "7bdb96932af018e1125db0242a0d39878a7c6101f0d26faae58fdc1b51c250df",
+    "VR_PC_run_chain": "0c070655ef18f28395cf05199740e8ff46bd6886665bc2e89e5612ee7e7d4f9b",
+    "VR_PC_ver_tree": "abe1b15a0859834a90b8a46e9f1d1cb5554aefde7696938115b500e902615da2",
+    "VR_PC_wct_unrank": "c60c67daec9fbd7ea75230af68c75c657183a4466e133989c9ccf04ddd6878fd",
+    "getElem?_of_prefix_drop": "6f601fcbede26e2cf108b45c3c35a628e1afecf8152d873ec647d6fbc9cc554c",
+    "CodeAt.fetch": "95fd31a9d4a8bbdad30a30a1880bbfe0fc874fe6757d973503f5935ca21bc430",
+    "CodeAt.of_take": "b80c2ccdc97e1a3b11eb044fa447f50d92a2bf1a81667c1b95dfb2d28f9f5578",
+    "Steps.of_jal_ra": "89dc672cc688fa14e7a1047b0a4a0cb95acf337eee2d9f2ba3216126922406f6",
+    "runChainCode": "a26b297fc53c8793a38cc8e62a45cb64ae7ebb394f4a4adb0a10005419a282a1",
+    "writeSigNodeCode": "3dd034529347d400af001d0510364d10705bad50e304bd0513a4bab81ddc2c81",
+    "buildWctCntCode": "5d6ad247544c0732837ce072ed4641f74a8cc55c82f9dcbdba68b1b900aa56c0",
+    "wctUnrankCode": "e1fffff6ed04632a5b2c76ac2020cd057718a22c10a0eba80ee1b290a6bb11bb",
+    "decodeWotsCode": "00b86fb61abc5b6b0b0d2478267fab451738281f9aedd349f2726bfe7c947a59",
+    "readSigNodeCode": "c00c5b6bcb23f9b826f61e24f34e46c67b958a48d3d8ade17f505e1a8a410858",
+    "codeAt_buildWctCnt_sign": "0f7d3216469f7a9098e98f42138e1ce229dafff2ca2b0c8ec870d69a68b8d411",
+    "codeAt_buildWctCnt_verify": "bcbd5fb1657f5ebf17f21fc133a6ba8eddd8d66a5aceb92fa16de4875fd739c7",
+    "codeAt_decodeWots_sign": "6b9eee25f907a3ecbbb447f605ba7a97ebb4388a5824456476ad6009558fd00c",
+    "codeAt_decodeWots_verify": "a9a6737b825e688dc108896fe6e8ef66c72b0a6a484032f0c79cf62e623cfc4d",
+    "codeAt_readSigNode_verify": "a1d0f8b2c52f0c96d5a88862de8c72c46a23a9124fb723a21181c114d7519071",
+    "codeAt_runChain_sign": "7cfac0a9f8daa53aa794d91197e79cc682466a55ec40b87caad9cb09937a4d19",
+    "codeAt_runChain_verify": "b391a109b7286a5f803fc22707f5ba3a97d6ede4b52bac181861074bb17c5ab9",
+    "codeAt_wctUnrank_sign": "67adb7f942623e1fac0e201e596465768e4ef7db0a7c39a0d7ad393ffb213d4d",
+    "codeAt_wctUnrank_verify": "d1efd4001b482dc4168d42f568ce1dd5aeb83f587865ea5d099efaee373c2e9c",
+    "codeAt_writeSigNode_sign": "a2c3954d15d083a8674d86f265ad4f16a3a9c13b9cc15fe5a464d7ac1d55da54",
+    "verTreeCode": "7535b684e9ffab94c4c356f399db1cb672724a37ed375c7fd9e381c7de1d9d3d",
+    "verTreeCode_len": "1adb25da06e5a6a2e5d819c3a3a4ffd9f0729a6d2e3defed8bd60de3881dc530",
+    "verTreeCode_take_eq": "a2edfc0ead4b6edffc8eeba4b21a5bd02600e233c9223f85fbe9d33b9e6205a4",
+    "codeAt_verTree_verify": "a82afe3f83c72a1ce8f981a7d70d056e70ca35c2c532755baa8894b75782add8",
+    "btSeg0": "8b1c872f0a89d94b9c65cf491d01beaca75d5d84e3b9825fb1cbf2bab0a46bbf",
+    "btSeg1": "2d22317488e242078b3fd629b92fa912062bf76e9efa3c6a6f995f605c9a345e",
+    "btSeg2": "4e8ca5168542749093078e6e1c1172cdec9d6962dc666b8c42b381d10c099623",
+    "btSeg3": "6f7a999dae2f43a5d760e383215e023b442d259a29d11004e82a137e27395959",
+    "BuildTreeLayout": "3abfc12b7a4bf32544323d271ebf4ee4861b3750b275113692644fa3fad42ccd",
+    "Steps.of_jal_ra_at": "de85b1b271af6519e5d47835f9430e9a23f19d07293b820070c609cebf7ac6ce",
+    "buildTreeLayout_sign": "260f35da7d7389391ab84221f6b57ce515ddb574f6ba9d6d72524843ebf63e80"
+  },
+  "native_module_sha256": {
+    "NativeRoutines": "7961b74c34b4ca8c78b07d4df476efae1bdfafba1bc6dce81c4b928ab9446cb9",
+    "ShrincsGolfCandidate.WctCompact.Routines": "e9eb31df7136688d15a58292dab00408e5c71cfc353531f2323fdaf4e805d878"
+  },
+  "theorems": {
+    "sg_routine_chain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "vr_routine_chain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sg_routine_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "vr_routine_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sg_routine_unrank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "vr_routine_unrank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sg_routine_wots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "vr_routine_wots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sg_routine_write": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "vr_routine_read": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "vr_routine_tree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sg_tree_layout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Exact upstream subroutine PC constants, arrays, actual CodeAt witnesses and all eleven fields of the original BuildTreeLayout structure for the compact signer, including its five call instructions. Verifier tree segment and shared helpers use exact original words. This allows reuse of polymorphic proofs but is not a full master-program certificate."
+}

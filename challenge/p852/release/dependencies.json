@@ -1,0 +1,7 @@
+[
+  {
+    "submissionId": "23aece34-c9e2-4488-89cf-951af828e23c",
+    "rationale": "This entry is 23aece34 (the F5_2871 tree with the 16-bit gate carry and the re-shaped guardless round) with a different layer digest decoder. The whole scheme (hash frames, forest, salt walk, message gate and gate carry, hypertree shape, counters, key generation), its security and completeness proofs, its occupancy files and its three programs are taken from that submission. This entry replaces the one-pass digest carry by a ranking of the fixed-sum digit tuples (labels of 15 bits on every layer instead of 13, 13, 12, 11), raises the target sums of layers 0 and 1 from 507 to 508 to meet the verifier compression cap at 2,852 bytes, shortens the wire by sixteen bits, adds one decoder routine with its tables to the sign and verify images, and re-proves the statements that depend on those.",
+    "evidence": "Every file of submission/ShrincsGolfCandidate/F5_2871/ not named in the note's section 4 is identical to the predecessor's. Compare F5_2871/DigitsCarry.lean (wotsValidC, payloadC, extractDigitC re-defined on F5d/DenseRank.lean and F5d/DenseFiber.lean) with the predecessor's file of the same name; Digits.lean differs in the target sums and tuple counts of layers 0 and 1; Spec.lean differs in SIG_BYTES, MID_BYTES, REM_MID_BITS, TOP_BITS and the tail-limit proof; Machine/Images.lean keeps the predecessor's code words except the patched words listed in the note's section 3 and appends the decoder routine."
+  }
+]

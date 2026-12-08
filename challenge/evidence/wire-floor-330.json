@@ -1,0 +1,29 @@
+{
+  "command": "python3 -B research/score_floor_330.py",
+  "promoted_revision": "1c9a69efa50180c93d497817654399e11216bea0",
+  "promoted_bytes": 2897,
+  "strict_target_bytes": 2896,
+  "target_compression_ceiling": 2375,
+  "sparsejoint": {
+    "unchanged_authentication_bits": 23306,
+    "bytes_even_if_counters_were_free": 2914,
+    "prefix_bits_over_target": 138,
+    "measured_compressions": {
+      "ascending": 2400,
+      "tagged": 2400
+    },
+    "scope": "Fixed prefix as serialized and the two saved verifier runs."
+  },
+  "promoted_wire": {
+    "raw_bits": 22005,
+    "radix_141_digits": 12,
+    "radix_67_digits": 168,
+    "counter_radix": 94208,
+    "declared_counter_tuple_count": 78768238957686685696,
+    "bits_for_full_cartesian_product": 23176,
+    "minimum_bytes": 2897,
+    "max_counter_tuples_at_target_with_original_node_digits": 336270486039722604,
+    "max_equal_radix_for_four_counters_at_target": 24080,
+    "scope": "Lossless encoding of all declared field combinations; does not assert every tuple is signed or rule out a new scheme."
+  }
+}

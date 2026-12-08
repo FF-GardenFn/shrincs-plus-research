@@ -1,0 +1,74 @@
+{
+  "official_checker": false,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "per_module_memory_limit_mb": 500,
+  "scope": "wire bit bijection; arbitrary first-success recovery; finite adaptive client, state/log equality and strong freshness; numerical limits; not VCVio or RV64IM refinement",
+  "signer_base_conservative": 18810318473,
+  "signer_with_encoder": 18810373764,
+  "modules": {
+    "FieldBits": {
+      "source_sha256": "f2026f82166a4268423dba883626e52d4aaf3da2d0597ae8c38671e03e8972d8",
+      "exit": 0,
+      "theorems": {
+        "FixedSumFields.parse_assemble": [
+          "propext"
+        ],
+        "FixedSumFields.assemble_parse": [],
+        "FixedSumFields.fixed_field_fiber": [
+          "propext"
+        ],
+        "FixedSumFields.fiber_parameter_unique": [
+          "propext"
+        ]
+      }
+    },
+    "PackedFirst": {
+      "source_sha256": "47b225577d8e1b54bfcf8237313602b968c8c9666827ccd4ec45f8bfb1410c82",
+      "exit": 0,
+      "theorems": {
+        "PackedFirst.minimal": [],
+        "PackedFirst.recover_parts": [
+          "propext"
+        ],
+        "PackedFirst.no_plain_34_byte_header": [],
+        "PackedFirst.bounds": []
+      }
+    },
+    "PackedWire": {
+      "source_sha256": "79a2943155f361eec7c881befd7d43c14163d5b245c881a31ea12a254fa7721f",
+      "exit": 0,
+      "theorems": {
+        "PackedWire.read_pack": [
+          "propext"
+        ],
+        "PackedWire.pack_read": [],
+        "PackedWire.encode_fill": [
+          "propext"
+        ],
+        "PackedWire.fill_encode": [
+          "propext"
+        ]
+      }
+    },
+    "PackedTransfer": {
+      "source_sha256": "ca729bd7adb2eec074495d50dc4657afd60cc626eb9824bb0a89dd9a592f3877",
+      "exit": 0,
+      "theorems": {
+        "PackedTransfer.same_interaction": [],
+        "PackedTransfer.run_reduce": [
+          "propext"
+        ],
+        "PackedTransfer.strong_fresh": [],
+        "PackedTransfer.lifetime": [],
+        "PackedTransfer.same_final": []
+      }
+    },
+    "PackedSignerCeiling": {
+      "source_sha256": "a70e0fd05ec32f3579eb4efad852954f4f300995ab50b475d9fd339b8ac95ea5",
+      "exit": 0,
+      "theorems": {
+        "PackedSignerFuel.sign_with_encoder_lt": []
+      }
+    }
+  }
+}

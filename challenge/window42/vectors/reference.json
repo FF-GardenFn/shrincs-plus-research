@@ -1,0 +1,14 @@
+{
+  "official_checker": false,
+  "independent_implementations_agree": [
+    "ascending",
+    "tagged"
+  ],
+  "ordered_query_bytes_match": true,
+  "source_sha256": {
+    "window42/candidate_ref.py": "382c6a29c3294d27cbfec3251f4cb952edfe8e66ecf8a95f56b9cd7577121cd7",
+    "window42/codec.py": "a6abd049d8c44c8042a6ad411fff0f2ab8ad3fd1303f9d0dbd9fbf82eb41d64a",
+    "wct42/reference.py": "3af178b1adfbc110790bfeb5ca2b120d32a9e1efada0dd5e4d11eef2c295f63f",
+    "wct42/wire.py": "13791fa3611b65ed28b94074e93f6e0e549ee581f4940c47795e5e9bf4c9cebc"
+  }
+}

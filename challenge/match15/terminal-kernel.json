@@ -1,0 +1,346 @@
+{
+  "command": "python3 -B match15/terminalproof.py",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "native_arguments": [
+    "-j1",
+    "-M540",
+    "38s per module"
+  ],
+  "signed_image_revision": "7f61f422430422183babfc06ce4e3597ef71b849",
+  "parent_revision": "32ba72f44fa7ee76f08acb94aab64ab25cb61502",
+  "parent_archive_sha256": "00a1d719b8866e76a5b0c06207aed01919896a9e7eb703d652f006866548043a",
+  "restore_receipt_sha256": "d42f78bb6c8b41b769f46531b68ffc7c2c838015834575d21eed54933a8e04c9",
+  "code_sha256": "9d56ac86e7a059755ef8cf029f3c42c0f4c1c7509898de9627d6c426661a5ffa",
+  "data_sha256": "24ff740f8be87bfa5cf14ae34ac9b8ff3e96e707276fe46e043343c97c4a4262",
+  "decoded": {
+    "0x22e0": ".SLLI .x5 .x10 5#6",
+    "0x22e4": ".LUI .x6 3#20",
+    "0x22e8": ".ADD .x5 .x5 .x6",
+    "0x22ec": ".LD .x14 .x5 0#12",
+    "0x22f0": ".LD .x15 .x5 8#12",
+    "0x22f4": ".LD .x16 .x5 16#12",
+    "0x22f8": ".JALR .x0 .x1 0#12",
+    "0x2424": ".ADDI .x28 .x14 0#12",
+    "0x2428": ".ADDI .x29 .x15 0#12",
+    "0x242c": ".ADDI .x30 .x16 0#12",
+    "0x2430": ".ADD .x10 .x8 .x22",
+    "0x2434": ".JAL .x1 2096812#21",
+    "0x243c": ".BNE .x22 .x5 24#13",
+    "0x2440": ".ADDI .x5 .x0 3#12",
+    "0x2444": ".BEQ .x9 .x5 16#13",
+    "0x2454": ".LUI .x6 1#20",
+    "0x2458": ".ANDI .x5 .x23 1#12",
+    "0x245c": ".BNE .x5 .x0 32#13",
+    "0x2460": ".SD .x6 .x28 16#12",
+    "0x2464": ".SD .x6 .x29 24#12",
+    "0x2468": ".SD .x6 .x14 32#12",
+    "0x246c": ".SD .x6 .x15 40#12",
+    "0x2470": ".SLLI .x7 .x16 1#6",
+    "0x2474": ".OR .x30 .x30 .x7",
+    "0x2478": ".JAL .x0 28#21",
+    "0x247c": ".SD .x6 .x14 16#12",
+    "0x2480": ".SD .x6 .x15 24#12",
+    "0x2484": ".SD .x6 .x28 32#12",
+    "0x2488": ".SD .x6 .x29 40#12",
+    "0x248c": ".SLLI .x30 .x30 1#6",
+    "0x2490": ".OR .x30 .x16 .x30",
+    "0x2494": ".SRLI .x23 .x23 1#6",
+    "0x2498": ".ADDI .x5 .x0 512#12",
+    "0x249c": ".SLLI .x7 .x9 12#6",
+    "0x24a0": ".OR .x5 .x5 .x7",
+    "0x24a4": ".SLLI .x7 .x23 16#6",
+    "0x24a8": ".OR .x5 .x5 .x7",
+    "0x24ac": ".SLLI .x7 .x22 28#6",
+    "0x24b0": ".OR .x5 .x5 .x7",
+    "0x24b4": ".SLLI .x30 .x30 40#6",
+    "0x24b8": ".OR .x5 .x5 .x30",
+    "0x24bc": ".SD .x6 .x5 0#12",
+    "0x24c0": ".SD .x6 .x18 8#12",
+    "0x24c4": ".SD .x6 .x0 48#12",
+    "0x24c8": ".SD .x6 .x0 56#12",
+    "0x24cc": ".ADDI .x5 .x0 0#12",
+    "0x24d0": ".LUI .x10 1#20",
+    "0x24d4": ".ADDI .x11 .x0 64#12",
+    "0x24d8": ".LUI .x12 1#20",
+    "0x24dc": ".ADDI .x12 .x12 512#12",
+    "0x24e0": ".ECALL"
+  },
+  "source_sha256": {
+    "Reader.lean": "141a05a8b1081e0178476c6be3c04d741dedd158879868ff6ec355e4d5028b71",
+    "terminalproof.py": "dd31ccc2d948cf2307e178d3d8fd27065828c5ced957209d7ff833a80d9b7c8a",
+    "framepath.py": "7ebed34f361ed1f6b1daf667f8146ed4c00dbc5002ffe06ac268cbea442c5390"
+  },
+  "generated_modules_sha256": {
+    "RiscvZkvm.Rv64.Word": "ce60c89c8adca680cf838ca27fb5974af246b7c0e40711db1570b499d7ec5de0",
+    "RiscvZkvm.Rv64.Basic": "08bfde11f638e24f1d1d5a7e09a912b33aa6b2ae8e29359c3f6b5adae9df6cae",
+    "RiscvZkvm.Interpreter.Decode": "a657e6239e8d14585400aaebc7aae24a3a8d36930fdc987ba51b380a24030d78",
+    "RiscvZkvm.Rv64.ZiskAccel": "66c088141b0584255f130b8a072f64caf1024b92b3934f289be3c66e619d6e23",
+    "RiscvZkvm.Rv64.Instructions": "37f2ac807b8f22578a518e7eef17763e81a414fedf88e19c60ee45796b72fcdf",
+    "RiscvZkvm.Rv64.Execution": "bce49c8f3dc9ab062778a9be96ea059f81d9a36eee48b9a50e2257f73f3b9b61",
+    "RiscvZkvm.Rv64.StepOn": "f86a6d17d7dfeb89cee6c9af10486aadb9a2ec2f376b685396699516d2ac966f",
+    "ShrincsGolf.Parameters": "127afe36fcc05704c3e515ec4d30ccbcd7b8f2f3f80a7e42b1abd8fa447486d6",
+    "ShrincsGolf.Riscv": "014e7596825dc8b6df141574d12c56ede84ba2898c0f9b922d36aa4ea63eea73",
+    "ShrincsGolf.Statements": "d0e4e4b218c850b2ccdb2e6f03eaa46597793d22f5beff680f299f130b7ddb4a",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.Steps": "a05cb037e92fb90acd584f17959a4cf323a404586168f05ff40c89cc7cf87ecf",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.Front": "c73b79a6553511f96c90d9368f0c865a56eb20c6bdc9abc8b40f826a901ac4d4",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.Middle": "50c82421d81f771f186caa371175199343af8cdcddd98e19961d72f734bf272f",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.Fetch": "902e2be33bf41331bc008b7c01baac3ebbc49f37f5f17a1b7eac8b01d0d66d06",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.Restore": "9c36173d4efddadcc49bbcd18c3f0e87e14854ff5188686b9426c93adc94c40c",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.Span22E0": "b2f86edd529afb4e5c1c91e8d66999aae6f91f3e10cc03939426cf7af54f1548",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.Span2424": "d241bb18ba93003e7b3f1bffd0f67c225110c0bb441abdc21a628c8cf91e7c1d",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.Span243C": "5e0b100774e3468a47865bb0c5a71954ab32371a56fc389b6b91057557b1aded",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.TerminalFetch": "595ee94966f91e148eaa326f528023f85b4f909e8a36ed0e58f177e59fedcbb7",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.Reader": "b5b6390861225147d872e590ec30c4e5f42580f436c3aaef165951ef4256f9cf",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.HashContract": "4517ed893bf297326ce3274533b2e021334c1ff1274e692c0fdbeb2e0550678f",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.FrameBase": "a7d6c34bbd1dc47be9f4f3a170f92af251b631626933dc939bc5c858b084c5dd",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.FrameLeft": "fc8e4071cf2bd1018a9836b825233c281de24ae0e1693cd4c93910b1671038c3",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.FrameRight": "990c50439e80fc49d3a90e2aa03ee11ad450b3ae0c0b6f996b209d8335d0d211",
+    "ShrincsGolfCandidate.Enum15.Full.Match15.FrameLink": "ec5ec8b77ee938db973fc1e6fdc9ffa306403b06b8ab849ed16de0f26c836ebf"
+  },
+  "checked_declarations": {
+    "word22e0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word22e4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word22e8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word22ec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word22f0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word22f4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word22f8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2424": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2428": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word242c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2430": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2434": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word243c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2440": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2444": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2454": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2458": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word245c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2460": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2464": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2468": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word246c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2470": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2474": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2478": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word247c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2480": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2484": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2488": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word248c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2490": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2494": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word2498": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word249c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24a0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24a4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24a8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24ac": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24b0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24b4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24b8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24bc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24c0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24c4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24c8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24cc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24d0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24d4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24d8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24dc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word24e0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "append_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "read_terminal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reader_to_recovery": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "final_args_valid": [
+      "propext"
+    ],
+    "frame_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "frame_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "place_frame": [
+      "propext",
+      "Quot.sound"
+    ],
+    "terminal_hash_frame": [
+      "propext",
+      "Quot.sound"
+    ],
+    "honest_terminal_hash": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "From PC 0x2424 to the ready HASH ECALL at 0x24e0 on either physical side: 54/53 ordinary cycles, all eight little-endian words in order, valid one-block syscall and reconstructed sibling. Applies to arbitrary words satisfying the stated register/array contract; this stops before the syscall executes. Unpacker, physical traversal, return to caller and whole certificate remain open.",
+  "official_checker": false,
+  "official_score": null
+}

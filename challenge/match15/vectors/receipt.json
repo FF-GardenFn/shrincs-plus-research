@@ -1,0 +1,311 @@
+{
+  "command": "python3 -B match15/fullmatch.py",
+  "parent_revision": "32ba72f44fa7ee76f08acb94aab64ab25cb61502",
+  "parent_archive_sha256": "00a1d719b8866e76a5b0c06207aed01919896a9e7eb703d652f006866548043a",
+  "image_manifest_sha256": "db850b2646b58f55219376d864da82ef69756ff13576ae9b784e18c62efa9234",
+  "signature_bytes": 2886,
+  "algorithm_bytes": 25500,
+  "source_sha256": {
+    "tree15.py": "e1c4ad307230b4afeefdd8594cea68aaeb26d3f2c74b34d4f527049743158b5d",
+    "match.c": "191d8984efa280b78c3c2a32e7f508c82de0a204147114a4d8f99365c2ac3df7",
+    "buildmatch.py": "6dcce5c68ef5e2dbb36392af087ff3996f37298301176427492e2863c54343b3",
+    "lab15.py": "d34efb49a1b3db31126bb15d65b6471d24e6135940aa58502532612dabccd8f1",
+    "fullmatch.py": "3f97dbd02929104e3090503c01fc22517de15f2a1d2c3b81c8a04054a6a16ab6"
+  },
+  "diagnostic_interpreter_sha256": "fc4b81d3ab136c84c8fc82f6b50b84bdfdab0e5ddf68af2acaef850c4dda565f",
+  "vectors": {
+    "right": {
+      "synthetic_secret_key": "d57098a474ef1c4f787a5067669a88dad97d85d876742aa69b68300e64e118f2",
+      "message": "3199e1bac43d1211548987684ed3d4976d0d772a8a008cefe908b7a9a3c76535",
+      "public_key": "14e1a7d967c426e1232c255795db66f2",
+      "signature_bytes": 2886,
+      "signature_sha256": "ab5a1f59ee468d0bb85f8b82d456804798832567fc8a9884a44e24d037b4ff8c",
+      "keygen": {
+        "exit": 0,
+        "cycles": 64302968,
+        "blocks": 394240,
+        "calls": 392160,
+        "steps": 12281176,
+        "mul": 0,
+        "divrem": 387584,
+        "ordered_sha256": "353a4892cd5f0056a50e840ce6177fccdce4f6d002ea7c780555b127d7f25bad"
+      },
+      "half_root_trials": [
+        160,
+        576
+      ],
+      "winning_left_counter": 140,
+      "matching_label": 9693,
+      "sign": {
+        "exit": 0,
+        "cycles": 570020474,
+        "blocks": 3512710,
+        "calls": 3500375,
+        "steps": 104988615,
+        "mul": 297887,
+        "divrem": 3662091,
+        "ordered_sha256": "9fec82b3788c76c359d26d957f9dbd640a98cc2e9a11a6a6a1ca332a0138d3e1"
+      },
+      "verify": {
+        "exit": 0,
+        "cycles": 512525,
+        "blocks": 2367,
+        "calls": 2347,
+        "steps": 184926,
+        "mul": 2645,
+        "divrem": 4767,
+        "ordered_sha256": "88ae17f3d98d7c24ec7caec67475f63f5bf7416c7c64620264f8d9dd1d5d234c"
+      },
+      "top": {
+        "logical": 394,
+        "physical": 426,
+        "parent_accepted": false,
+        "matching_label": 9693,
+        "correct_full_parent_accepted": false,
+        "public_completion_sha256": "64e5ad57a40ec191eaaa21e9b0786f4a594714757337d572cd143794d07c5e6e"
+      },
+      "last_frame_sha256": "14e1a7d967c426e1232c255795db66f259bbacefd55f258fdd10c1706788370d"
+    },
+    "left": {
+      "synthetic_secret_key": "d57098a474ef1c4f787a5067669a88dad97d85d876742aa69b68300e64e118f2",
+      "message": "e752a2bce7baff2a5a4c6f578b16bb652ae3935d6d74f31a836a0efae6a64892",
+      "public_key": "14e1a7d967c426e1232c255795db66f2",
+      "signature_bytes": 2886,
+      "signature_sha256": "f09800e092faec014b5caad64260527dc7b3baebb17c608c4171fe6926b62942",
+      "keygen": {
+        "exit": 0,
+        "cycles": 64302968,
+        "blocks": 394240,
+        "calls": 392160,
+        "steps": 12281176,
+        "mul": 0,
+        "divrem": 387584,
+        "ordered_sha256": "353a4892cd5f0056a50e840ce6177fccdce4f6d002ea7c780555b127d7f25bad"
+      },
+      "half_root_trials": [
+        160,
+        576
+      ],
+      "winning_left_counter": 140,
+      "matching_label": 9693,
+      "sign": {
+        "exit": 0,
+        "cycles": 605492825,
+        "blocks": 3681810,
+        "calls": 3669475,
+        "steps": 116525637,
+        "mul": 564359,
+        "divrem": 4102762,
+        "ordered_sha256": "b8963f2ba90843f657d50e89cdd459a1d791a67d0d4c7693998e769cdfea1364"
+      },
+      "verify": {
+        "exit": 0,
+        "cycles": 513544,
+        "blocks": 2367,
+        "calls": 2347,
+        "steps": 185945,
+        "mul": 2645,
+        "divrem": 4767,
+        "ordered_sha256": "f787c1025e3e401879e351f425387730c4fa7b0600827a28c5e44de84791c774"
+      },
+      "top": {
+        "logical": 135,
+        "physical": 135,
+        "parent_accepted": false,
+        "matching_label": 9693,
+        "correct_full_parent_accepted": true,
+        "public_completion_sha256": "c6c9a7589f4cf14a3276670807cfeff73e93db6880ddb3238e961cfd8e18c686"
+      },
+      "last_frame_sha256": "14e1a7d967c426e1232c255795db66f259bbacefd55f258fdd10c1706788370d"
+    },
+    "crossed": {
+      "synthetic_secret_key": "d57098a474ef1c4f787a5067669a88dad97d85d876742aa69b68300e64e118f2",
+      "message": "0dbf4d04de3e0efc8ef6ed2deb04cbb445458d727d543007741223ef1090484d",
+      "public_key": "14e1a7d967c426e1232c255795db66f2",
+      "signature_bytes": 2886,
+      "signature_sha256": "6b5fcafcf173349c8a0e1af0ef892dcf04a78eab8a5a739200329fbf76bcb999",
+      "keygen": {
+        "exit": 0,
+        "cycles": 64302968,
+        "blocks": 394240,
+        "calls": 392160,
+        "steps": 12281176,
+        "mul": 0,
+        "divrem": 387584,
+        "ordered_sha256": "353a4892cd5f0056a50e840ce6177fccdce4f6d002ea7c780555b127d7f25bad"
+      },
+      "half_root_trials": [
+        160,
+        576
+      ],
+      "winning_left_counter": 140,
+      "matching_label": 9693,
+      "sign": {
+        "exit": 0,
+        "cycles": 589460068,
+        "blocks": 3610792,
+        "calls": 3598457,
+        "steps": 109838225,
+        "mul": 766631,
+        "divrem": 3839149,
+        "ordered_sha256": "d095b4ec1a75f8aee2c5eac794fab23ecc55ff93555e805067c77b293ab5e707"
+      },
+      "verify": {
+        "exit": 0,
+        "cycles": 514007,
+        "blocks": 2367,
+        "calls": 2347,
+        "steps": 186414,
+        "mul": 2645,
+        "divrem": 4765,
+        "ordered_sha256": "31888146177bb5c2ee39a188e18694c627b3d99911a25663e5bc12f52c56ea3e"
+      },
+      "top": {
+        "logical": 248,
+        "physical": 280,
+        "parent_accepted": false,
+        "matching_label": 9693,
+        "correct_full_parent_accepted": false,
+        "public_completion_sha256": "5f31476718fe1335ccdfe4d76cc96fb8e293183459999c27aa78761be2f49ce9"
+      },
+      "last_frame_sha256": "14e1a7d967c426e1232c255795db66f259bbacefd55f258fdd10c1706788370d"
+    },
+    "fresh": {
+      "synthetic_secret_key": "5f8d10b52425f35f54a8408bbd7e0c3971caac1d8d24106d98fcfc28aba35f00",
+      "message": "3cfa734adc08f55b4f774b4f8f624fd609d29cf30450b7ee40acec319deebec2",
+      "public_key": "0934f99fda16b49a017f5d944c510bfc",
+      "signature_bytes": 2886,
+      "signature_sha256": "4502f15f9d95b2966fcc3f7929321458ec1af64893b1fd894a2967f2a61b1df4",
+      "keygen": {
+        "exit": 0,
+        "cycles": 64031227,
+        "blocks": 392923,
+        "calls": 390843,
+        "steps": 12183279,
+        "mul": 0,
+        "divrem": 386267,
+        "ordered_sha256": "5d373df10b9bd61675015bc7605a4474f7d2ac407b3d3362515a0c42d7419d11"
+      },
+      "half_root_trials": [
+        160,
+        137
+      ],
+      "winning_left_counter": 27,
+      "matching_label": 28458,
+      "sign": {
+        "exit": 0,
+        "cycles": 560878404,
+        "blocks": 3471793,
+        "calls": 3459458,
+        "steps": 101274472,
+        "mul": 391539,
+        "divrem": 3518561,
+        "ordered_sha256": "40dcb1fc582e420800b3f4172001352c0342bc18cbf131ca878f6140783907d6"
+      },
+      "verify": {
+        "exit": 0,
+        "cycles": 513133,
+        "blocks": 2367,
+        "calls": 2347,
+        "steps": 185528,
+        "mul": 2645,
+        "divrem": 4769,
+        "ordered_sha256": "37c84d7287fd40e525c6e65e4fa1403d192b9243b483618b665e858d68e9b32d"
+      },
+      "top": {
+        "logical": 63,
+        "physical": 63,
+        "parent_accepted": false,
+        "matching_label": 28458,
+        "correct_full_parent_accepted": true,
+        "public_completion_sha256": "f72e128331b1b820bd56cd992e87ce654607c7d41f4c20497fe0d22829e90ba3"
+      },
+      "last_frame_sha256": "0934f99fda16b49a017f5d944c510bfc3e80bf56798c29faff01bab48e90de28"
+    }
+  },
+  "negative_cases": {
+    "right/changed-key": {
+      "cycles": 512522,
+      "blocks": 2367,
+      "ordered_sha256": "88ae17f3d98d7c24ec7caec67475f63f5bf7416c7c64620264f8d9dd1d5d234c"
+    },
+    "right/changed-message": {
+      "cycles": 513796,
+      "blocks": 2367,
+      "ordered_sha256": "e56ddf6c6915207e104a5c982af98826432b42d4634a025e9e1edc1c9237f5fc"
+    },
+    "right/changed-final-quotient": {
+      "cycles": 512522,
+      "blocks": 2367,
+      "ordered_sha256": "27c5ac1a54687f91b4a62252ff324987b14a459849fd118d2edefe9e8b6b58d3"
+    },
+    "right/reserved-small": {
+      "cycles": 28727,
+      "blocks": 0,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "left/changed-key": {
+      "cycles": 513541,
+      "blocks": 2367,
+      "ordered_sha256": "f787c1025e3e401879e351f425387730c4fa7b0600827a28c5e44de84791c774"
+    },
+    "left/changed-message": {
+      "cycles": 514548,
+      "blocks": 2367,
+      "ordered_sha256": "0eb787b6ce57e59165d7266f30760f6239efb05b33f916eb3b01c40f2d1acf87"
+    },
+    "left/changed-final-quotient": {
+      "cycles": 513541,
+      "blocks": 2367,
+      "ordered_sha256": "f9a4945de36f2829b323ff18b5d1b1bbd3315bee50f8bd43cc82bae62e53222e"
+    },
+    "left/reserved-small": {
+      "cycles": 28727,
+      "blocks": 0,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "crossed/changed-key": {
+      "cycles": 514004,
+      "blocks": 2367,
+      "ordered_sha256": "31888146177bb5c2ee39a188e18694c627b3d99911a25663e5bc12f52c56ea3e"
+    },
+    "crossed/changed-message": {
+      "cycles": 512893,
+      "blocks": 2367,
+      "ordered_sha256": "cc48ffe9ffa3c08f7b42afe8b4f12e6ccb62701122c8b01b8cbc3cf784eab8e9"
+    },
+    "crossed/changed-final-quotient": {
+      "cycles": 514004,
+      "blocks": 2367,
+      "ordered_sha256": "27baa2bb5d422e7dffb12240078163aabfba90e15b4efc4098ebfd42263bf597"
+    },
+    "crossed/reserved-small": {
+      "cycles": 28727,
+      "blocks": 0,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fresh/changed-key": {
+      "cycles": 513130,
+      "blocks": 2367,
+      "ordered_sha256": "37c84d7287fd40e525c6e65e4fa1403d192b9243b483618b665e858d68e9b32d"
+    },
+    "fresh/changed-message": {
+      "cycles": 513567,
+      "blocks": 2367,
+      "ordered_sha256": "594f7caf1ebf66503c6d00a99fd46816446cc518d39d4daca8ec056e2ff81aed"
+    },
+    "fresh/changed-final-quotient": {
+      "cycles": 513130,
+      "blocks": 2367,
+      "ordered_sha256": "31169f9af7d281bb3b988e58b3f8f8c84415345cd2b2bd91210030d4ee58890a"
+    },
+    "fresh/reserved-small": {
+      "cycles": 28727,
+      "blocks": 0,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "scope": "Complete RV64IM keygen, signer and public verifier; compared complete ordered keygen traces to separate Python and every verifier frame to the unmodified compact-parent prefix plus independent Python physical-path and matched-field reconstruction. All 416 authentication paths tested on both keys; actually reissued winning left path charged. A public full-node completion is recorded. All tests use synthetic secrets. No universal bound, adaptive security theorem or official checker receipt.",
+  "official_checker": false,
+  "official_score": null
+}

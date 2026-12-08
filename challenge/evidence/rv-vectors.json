@@ -1,0 +1,159 @@
+{
+  "official_checker": false,
+  "oracle_unless_specified": "SHA-256",
+  "traces": {
+    "keygen": {
+      "mode": "keygen",
+      "exit": 0,
+      "cycles": 56139237,
+      "compressions": 375807,
+      "calls": 372223,
+      "instructions_including_ecalls": 7656550,
+      "mul_instructions": 0
+    },
+    "sign": {
+      "mode": "sign",
+      "exit": 0,
+      "cycles": 530268398,
+      "compressions": 3452797,
+      "calls": 3434873,
+      "instructions_including_ecalls": 84839661,
+      "mul_instructions": 0
+    },
+    "valid": {
+      "mode": "verify",
+      "exit": 0,
+      "cycles": 320201,
+      "compressions": 1911,
+      "calls": 1873,
+      "instructions_including_ecalls": 73644,
+      "mul_instructions": 0
+    },
+    "changed_pk": {
+      "mode": "verify",
+      "exit": 1,
+      "cycles": 320041,
+      "compressions": 1911,
+      "calls": 1873,
+      "instructions_including_ecalls": 73484,
+      "mul_instructions": 0
+    },
+    "changed_message": {
+      "mode": "verify",
+      "exit": 1,
+      "cycles": 320080,
+      "compressions": 1911,
+      "calls": 1873,
+      "instructions_including_ecalls": 73523,
+      "mul_instructions": 0
+    },
+    "signature_bit_0": {
+      "mode": "verify",
+      "exit": 1,
+      "cycles": 320161,
+      "compressions": 1911,
+      "calls": 1873,
+      "instructions_including_ecalls": 73604,
+      "mul_instructions": 0
+    },
+    "signature_bit_16": {
+      "mode": "verify",
+      "exit": 1,
+      "cycles": 320081,
+      "compressions": 1911,
+      "calls": 1873,
+      "instructions_including_ecalls": 73524,
+      "mul_instructions": 0
+    },
+    "signature_bit_32": {
+      "mode": "verify",
+      "exit": 1,
+      "cycles": 320137,
+      "compressions": 1911,
+      "calls": 1873,
+      "instructions_including_ecalls": 73580,
+      "mul_instructions": 0
+    },
+    "signature_bit_2192": {
+      "mode": "verify",
+      "exit": 1,
+      "cycles": 320178,
+      "compressions": 1911,
+      "calls": 1873,
+      "instructions_including_ecalls": 73621,
+      "mul_instructions": 0
+    },
+    "signature_bit_2656": {
+      "mode": "verify",
+      "exit": 1,
+      "cycles": 320093,
+      "compressions": 1911,
+      "calls": 1873,
+      "instructions_including_ecalls": 73536,
+      "mul_instructions": 0
+    },
+    "signature_bit_5231": {
+      "mode": "verify",
+      "exit": 1,
+      "cycles": 320201,
+      "compressions": 1911,
+      "calls": 1873,
+      "instructions_including_ecalls": 73644,
+      "mul_instructions": 0
+    },
+    "zero_oracle": {
+      "mode": "verify",
+      "exit": 0,
+      "cycles": 320970,
+      "compressions": 1911,
+      "calls": 1873,
+      "instructions_including_ecalls": 74413,
+      "mul_instructions": 0
+    },
+    "ones_oracle": {
+      "mode": "verify",
+      "exit": 0,
+      "cycles": 319746,
+      "compressions": 1911,
+      "calls": 1873,
+      "instructions_including_ecalls": 73189,
+      "mul_instructions": 0
+    },
+    "tagged_keygen": {
+      "mode": "keygen",
+      "exit": 0,
+      "cycles": 56139237,
+      "compressions": 375807,
+      "calls": 372223,
+      "instructions_including_ecalls": 7656550,
+      "mul_instructions": 0
+    },
+    "tagged_sign": {
+      "mode": "sign",
+      "exit": 0,
+      "cycles": 530268289,
+      "compressions": 3452797,
+      "calls": 3434873,
+      "instructions_including_ecalls": 84839552,
+      "mul_instructions": 0
+    },
+    "tagged_valid": {
+      "mode": "verify",
+      "exit": 0,
+      "cycles": 320103,
+      "compressions": 1911,
+      "calls": 1873,
+      "instructions_including_ecalls": 73546,
+      "mul_instructions": 0
+    },
+    "cross_key": {
+      "mode": "verify",
+      "exit": 1,
+      "cycles": 320139,
+      "compressions": 1911,
+      "calls": 1873,
+      "instructions_including_ecalls": 73582,
+      "mul_instructions": 0
+    }
+  }
+}

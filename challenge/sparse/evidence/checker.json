@@ -1,0 +1,38 @@
+{
+  "source_policy_exit": 0,
+  "source_policy": {
+    "bytes": 2931925,
+    "claim": {
+      "A": 5464,
+      "C": 513413,
+      "S": 4226,
+      "layout": {
+        "message": 0,
+        "public_key": 64,
+        "secret_key": 32,
+        "signature": 128
+      }
+    },
+    "errors": [],
+    "files": 80,
+    "ok": true
+  },
+  "host": "Darwin",
+  "official_checker": false,
+  "official_kernel_build_run": false,
+  "candidate_certificate_exported": false,
+  "overlay_sha256": {
+    "ShrincsGolfCandidate/Sparse/WireRules.lean": "7b5d63fd8621f6d8c5094db71af02eb0451a953b277dbcc199a86cbd8e1fa33c",
+    "ShrincsGolfCandidate/Sparse/FirstSuccess.lean": "75cc53d933cbd9d471c3c2e9059726a3c3c2fd4aceba0bf027dad0e06946bf1a",
+    "ShrincsGolfCandidate/Sparse/Wire.lean": "598b227e706d54f75bfbb59d00c50ccc2dbda55e44f861b414ac88f3fee8244f",
+    "ShrincsGolfCandidate/Sparse/Fields.lean": "aa5c228f291c5cb3b91f2ddcf6ac08266745c696ce1f2c8f8b79b662c01dbe16",
+    "ShrincsGolfCandidate/Sparse/Spec.lean": "f9e014108046824351116f3e5a8201566c784fdc0fdc38dfdf33bb7dc891b94f",
+    "ShrincsGolfCandidate/Sparse/GrindBridge.lean": "debc2bb61fe4af0900629ce0979a6bf7e93a92cc3636858e795a7a62f4062d02",
+    "ShrincsGolfCandidate/Sparse/Blocks.lean": "234f71d29333ff0fc9700b3f5d3930c8fa6b8cacf3a7a165a568b641ec68470f",
+    "ShrincsGolfCandidate/Sparse/Images.lean": "d1568f87fde06da101f9acbcdd625c1c5599a6e51aa789692125cd30d865cff1",
+    "Solution.lean": "4c43e1a56b7fbfe0acd60bdd5a6a903a64bdc53a59b8f5ba54205e0d8d1f1061",
+    "claim.json": "4d0572bc8e422dfd3ad425c726154e99dccae84e0ffb7df4abab229a7b126890"
+  },
+  "official_driver_exit": 1,
+  "official_driver_diagnostic": "Official verification requires Linux; the upstream macOS mode is unsandboxed"
+}

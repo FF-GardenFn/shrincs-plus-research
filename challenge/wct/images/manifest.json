@@ -1,0 +1,23 @@
+{
+  "source": "15a012a61b44310584e650c10585b4470f0c2621",
+  "archive_sha256": "7f9fcf90a91c9a5ebf8bc075bdbbaca10c33296a9b35c837e039ccea8289745c",
+  "signature_bytes": 3598,
+  "images": {
+    "keygen": {
+      "words": 291,
+      "bytes": 1164,
+      "sha256": "9b80064a1d7f92a36e6cbae4a7a46cc8cc04c1690375d6cdcbf15a7ef94cf4aa"
+    },
+    "sign": {
+      "words": 590,
+      "bytes": 2360,
+      "sha256": "f544eea005b7b5325b2140e48c242100e52b7acd756f4fb74d3920cf03af2db5"
+    },
+    "verify": {
+      "words": 487,
+      "bytes": 1948,
+      "sha256": "c214f3133e8c47cc49b854893b0cb5d82830c318efa43e0c210656b29773c7ed"
+    }
+  },
+  "algorithm_bytes": 5472
+}

@@ -1,0 +1,156 @@
+{
+  "command": "python3 -B upperpad/replay.py",
+  "parent_revision": "32ba72f44fa7ee76f08acb94aab64ab25cb61502",
+  "source_sha256": {
+    "tree.py": "35517afb4235e6fdb77be5b5f0deca9034ae58dc8f10b290cdd15bff2c2ee48c",
+    "replay.py": "aff61035532309d0eb2f377e3665c4f5ba62f7378dcaf73789c96b0dd0a8c41f"
+  },
+  "synthetic_secret_key": "d57098a474ef1c4f787a5067669a88dad97d85d876742aa69b68300e64e118f2",
+  "parent_control": {
+    "public_key": "91841d536f158e83e66c8e6959a227ab",
+    "code_sha256": "2ce2732385861cc8471440e597eb9c0c855e9093590adbaa79857e49971de724",
+    "ordered_sha256": "fe27d9fea545bac421103bdf6e0ede6eb8d54456e2a766cafc8ecf97e9ff2670",
+    "blocks": 392639,
+    "calls": 390079
+  },
+  "variants": {
+    "compact370": {
+      "known_bits": 7,
+      "cap_per_side": 16384,
+      "public_key": "bd1ac5d4639b7b1cc1dcfb5011e166a0",
+      "children": [
+        "0x4be961288a9750d9d7339c0c6c000ad8",
+        "0x80919d9672c2ea4da48178ff64008509"
+      ],
+      "trials": [
+        76,
+        44
+      ],
+      "blocks": 392304,
+      "calls": 390224,
+      "charge_split": [
+        391867,
+        304,
+        132,
+        1
+      ],
+      "ordered_sha256": "be042d7d6a713fcf9a246b754ff262ae7ec5f6d32bed9b9795100bb507dc2604",
+      "all_416_paths": true,
+      "boundary_paths": {
+        "0": {
+          "physical": 0,
+          "sibling_side": 1,
+          "top_carry": 56121,
+          "old_address_agrees": true,
+          "ordered_path_sha256": "007413b06a0da9d940f4acd09774c561dfe9a119c2d0bab550f15b9082b99ce1"
+        },
+        "223": {
+          "physical": 223,
+          "sibling_side": 1,
+          "top_carry": 56121,
+          "old_address_agrees": true,
+          "ordered_path_sha256": "ef4c46c5d36f21397e57b9751f6f323a9beca751bc86037265bd5d83987d8daa"
+        },
+        "224": {
+          "physical": 256,
+          "sibling_side": 0,
+          "top_carry": 13526,
+          "old_address_agrees": false,
+          "ordered_path_sha256": "f7d6802089234019451455f733ca6690153ad06189efa6a7f45f4b41dc9df291"
+        },
+        "255": {
+          "physical": 287,
+          "sibling_side": 0,
+          "top_carry": 13526,
+          "old_address_agrees": false,
+          "ordered_path_sha256": "250eaef274e225a922d6bed9e3bbbf0db47ab0b2819596cd212af829aadf1f07"
+        },
+        "256": {
+          "physical": 288,
+          "sibling_side": 0,
+          "top_carry": 13526,
+          "old_address_agrees": false,
+          "ordered_path_sha256": "8c51773f58bca9d88250c4a6d29c111de46d56a70718a50c00e557bfc730a4f1"
+        },
+        "415": {
+          "physical": 447,
+          "sibling_side": 0,
+          "top_carry": 13526,
+          "old_address_agrees": false,
+          "ordered_path_sha256": "c4e138497169eac973824bdd773ef01a9b2093b8fd3dec2ed268cef81b4f0561"
+        }
+      },
+      "forced_miss_charge": 12
+    },
+    "root20control": {
+      "known_bits": 8,
+      "cap_per_side": 16384,
+      "public_key": "0e51d454d4f9053ad33d1802b184c1e4",
+      "children": [
+        "0x288a70becee070c245fd09878001a46",
+        "0x5ce436a6e497193cfdb758b8b6004a66"
+      ],
+      "trials": [
+        120,
+        177
+      ],
+      "blocks": 392879,
+      "calls": 390799,
+      "charge_split": [
+        391867,
+        480,
+        531,
+        1
+      ],
+      "ordered_sha256": "085553f18149f8139a8108e18be3db6d822d58ac32e0c889149a5ed7652756cc",
+      "all_416_paths": true,
+      "boundary_paths": {
+        "0": {
+          "physical": 0,
+          "sibling_side": 1,
+          "top_carry": 19046,
+          "old_address_agrees": true,
+          "ordered_path_sha256": "f4440c2c2b3f8112d94e0b0ee61653e75e801d605b5385be574b3c0384e11db6"
+        },
+        "223": {
+          "physical": 223,
+          "sibling_side": 1,
+          "top_carry": 19046,
+          "old_address_agrees": true,
+          "ordered_path_sha256": "89c37030b2d545928befbb04fb1f0297bc3ac392a9fc8ea6313de192a2756da6"
+        },
+        "224": {
+          "physical": 256,
+          "sibling_side": 0,
+          "top_carry": 6726,
+          "old_address_agrees": false,
+          "ordered_path_sha256": "c95dc7e41e4b0764ba2767d7ee11208f5213d34bcdcf71e2c698fff92e92fa5f"
+        },
+        "255": {
+          "physical": 287,
+          "sibling_side": 0,
+          "top_carry": 6726,
+          "old_address_agrees": false,
+          "ordered_path_sha256": "ccc4cb31c440c4f1d04f9df19f81c4244aa592da9e4ff5ebf456907f14f4ca6e"
+        },
+        "256": {
+          "physical": 288,
+          "sibling_side": 0,
+          "top_carry": 6726,
+          "old_address_agrees": false,
+          "ordered_path_sha256": "f14a6a156265714280dd039a3dc26094e516f775ec656f3cb3f940542b89506e"
+        },
+        "415": {
+          "physical": 447,
+          "sibling_side": 0,
+          "top_carry": 6726,
+          "old_address_agrees": false,
+          "ordered_path_sha256": "d048fb0bdf324370ae4712ba0a2167d36468ec9589552338b1e805b2ca41d9fe"
+        }
+      },
+      "forced_miss_charge": 12
+    }
+  },
+  "scope": "Complete modified top key generation and all 416 public authentication paths; no complete modified signer, RISC-V candidate, security or official score.",
+  "official_score": null
+}

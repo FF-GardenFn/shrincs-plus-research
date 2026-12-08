@@ -1,0 +1,86 @@
+{
+  "official_candidate_checker": false,
+  "baseline_is_organizer_verified": true,
+  "official_receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/124#issuecomment-7404128317",
+  "archive_sha256": "ff35ac62c0dccd4801067f58e55855df4e1a67346d99eddabbfd03bc1ed8c0a1",
+  "images": {
+    "keygen": {
+      "words": 257,
+      "bytes": 1028,
+      "sha256": "97f279cd4fcf970f4827e90b31bcf550de69963105850be50d12af5ef0b81b58"
+    },
+    "sign": {
+      "words": 656,
+      "bytes": 2624,
+      "sha256": "9694cc9776ef7dd7d19181f8fec76e09f4670b1b9e5b22dda22466aee2d7df20"
+    },
+    "verify": {
+      "words": 559,
+      "bytes": 2236,
+      "sha256": "5da5fc4fd43765f6307be639e335a9c3cfbf9001c12df5a69f440d6795cb7195"
+    }
+  },
+  "local_replays": {
+    "ascending": {
+      "sig_sha256": "709565ac13f4a434f6c4dc4990e77757630ff27dafd60678d98c600782c9835c",
+      "pk": "842f36e2b60a9ecaaa9cb8c4e6486d66",
+      "sign": {
+        "divrem_instructions": 725120,
+        "mode": "sign",
+        "exit": 0,
+        "cycles": 534652902,
+        "compressions": 3557388,
+        "calls": 3545867,
+        "instructions_including_ecalls": 73562954,
+        "mul_instructions": 5,
+        "ordered_query_sha256": "102c350118898162bb20906e033447199f6a41fdc0b305c8f7cfaac3c25d8dae",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "verify": {
+        "divrem_instructions": 210,
+        "mode": "verify",
+        "exit": 0,
+        "cycles": 461806,
+        "compressions": 2830,
+        "calls": 2799,
+        "instructions_including_ecalls": 96075,
+        "mul_instructions": 0,
+        "ordered_query_sha256": "83913b8452f28cb5f23e015862a3acf7d80d0448df6579ef517cf2c2f9efcdae",
+        "handoff_ram_sha256": "43189db31a3366b7a7aba3e4cfab77ebb5ac264cfd44542d7041ce89d1e97bf4",
+        "handoff_regs_sha256": "0148e9fedcde2901a8d8e73e44617414cf86a6e0e4960c19949946adca678d80"
+      }
+    },
+    "tagged": {
+      "sig_sha256": "b28d25e95ba5c4bc7d176e4c4f54570028be30b6b94651486c3dfa58d7bb36d2",
+      "pk": "ea619bd89f88e68bb5855e65b5d5bae5",
+      "sign": {
+        "divrem_instructions": 394120,
+        "mode": "sign",
+        "exit": 0,
+        "cycles": 487703443,
+        "compressions": 3263862,
+        "calls": 3252341,
+        "instructions_including_ecalls": 65471349,
+        "mul_instructions": 5,
+        "ordered_query_sha256": "1eacdd8056343b43eddbb9c6189b856e2e30aba0302543af8a3ba85b5d75ff6e",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "verify": {
+        "divrem_instructions": 210,
+        "mode": "verify",
+        "exit": 0,
+        "cycles": 461637,
+        "compressions": 2830,
+        "calls": 2799,
+        "instructions_including_ecalls": 95906,
+        "mul_instructions": 0,
+        "ordered_query_sha256": "d2634ed64aff6192f824a02520abb353fd0f02e4b0ddf29a28c5c1c471c1e553",
+        "handoff_ram_sha256": "8dfcb6aeda9f131e20560e688808274d0cdc8e7afde0c68380ce2838510e6817",
+        "handoff_regs_sha256": "0773b4afcf556dccea5ede81e6571e806efea77116b5155458f2558c9c0414a9"
+      }
+    }
+  },
+  "scope": "Same keys and messages as Window42; these are local observations on the actual #124 machine words, separately compared with the radix-120 codec. The linked organizer attestation applies only to #124."
+}

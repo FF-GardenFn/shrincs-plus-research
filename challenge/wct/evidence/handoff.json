@@ -1,0 +1,58 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "actual_proof_fragment_sha256": "84ae6e829b8d43ea23f7ef37a16224f34e647fef4ff0bcc82f4a8f8dd08cd823",
+  "all_source_sha256": "d77a9c018774cffa6b89df5e5ac690e26b5696170e7e1814026328ad8cf407ce",
+  "original_steps_sha256": "1500eb80eafc20f87efe476b2ed6782993673a92462cbca62bb334621ca9b88a",
+  "original_reader_lemma_sha256": "d8e91167f269ab6414c14e4b225e8520416ba441350a6914935f5319e6715068",
+  "theorems": {
+    "ramBits_byte": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ramBits_ext": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sg_whole_buffer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "vr_whole_buffer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "vr_first_addi": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vr_word_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vr_from_entry": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sg_from_halt_pc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vr_sixteen": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vr_word_two_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "read_ram_eq": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Unconditional full RAM-buffer equality for any start state on both raw adapters, plus genuine execution through word 1 into verifier word 2 with x5=3659. Generic reader theorem checked; final three declarations instantiate the original finite-sum ABI reader in the full project and are staged, not locally checked."
+}

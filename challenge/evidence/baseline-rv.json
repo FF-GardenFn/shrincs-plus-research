@@ -1,0 +1,43 @@
+{
+  "official_checker": false,
+  "public_comparator": "cc25945a7da0bdd6a0287bc165d7e3535871a9e6",
+  "oracle": "SHA-256",
+  "fixture": "same synthetic key and message as ascending.json",
+  "traces": {
+    "keygen": {
+      "mode": "keygen",
+      "exit": 0,
+      "cycles": 90314856,
+      "compressions": 292351,
+      "calls": 287743,
+      "instructions_including_ecalls": 52596969,
+      "mul_instructions": 0,
+      "code_bytes": 752,
+      "code_sha256": "223e3082835bd680218221367b66213f76cae8b3863714a6f54188d0fefca344",
+      "public_key": "eede03adf1834388e1e0a542f3a1ef28"
+    },
+    "sign": {
+      "mode": "sign",
+      "exit": 0,
+      "cycles": 3232785777,
+      "compressions": 3326725,
+      "calls": 3299082,
+      "instructions_including_ecalls": 2803610561,
+      "mul_instructions": 16,
+      "code_bytes": 3912,
+      "code_sha256": "483b15cd182f2765b034fbc4d5b3b7b6e202753c27e1c406f78eb9d62ec82b96",
+      "signature_sha256": "d225f8ce2e16e3712e2aff52d3245ee5258488084f39eadbf4f10cbad8630ace"
+    },
+    "verify": {
+      "mode": "verify",
+      "exit": 0,
+      "cycles": 392390,
+      "compressions": 1556,
+      "calls": 1508,
+      "instructions_including_ecalls": 191594,
+      "mul_instructions": 8,
+      "code_bytes": 2560,
+      "code_sha256": "86dad3b61466581e7b36ab7acb9b42d0d8425ea06e16d3dca00a57b9736691e8"
+    }
+  }
+}

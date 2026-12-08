@@ -1,0 +1,12 @@
+[
+  {
+    "submissionId": "5e052658-619a-400d-a09a-edb3742d1721",
+    "rationale": "This entry is 5e052658 (the 2,854-byte F5_2871 tree of 23aece34 with a radix-155 node top symbol, the re-split rates, the H_msg gate 1,671, mixed-radix counters and a 189-byte tail) with a different layer digest decoder. The whole scheme (hash frames, node maps, forest, salt walk, message gate and gate carry, hypertree shape, counters, key generation), its security and completeness proofs, its occupancy files and its three programs are taken from that submission. This entry replaces the one-pass digest carry by a ranking of the fixed-sum digit tuples (labels of 15 bits on every layer instead of 13, 13, 12, 11), raises the target sum of layer 1 from 507 to 508 to meet the verifier compression cap at 2,851 bytes, shortens the middle region by one byte and the tail's binary part by three bits, adds one decoder routine with its tables to the sign and verify images, and re-proves the statements that depend on those.",
+    "evidence": "Every file of submission/ShrincsGolfCandidate/F5_2871/ not named in the note's section 4 is identical to the predecessor's. Compare F5_2871/DigitsCarry.lean (wotsValidC, payloadC, extractDigitC re-defined on F5d/DenseRank.lean and F5d/DenseFiber.lean, which read the digest through the predecessor's digestNodeM) with the predecessor's file of the same name; Digits.lean differs in the target sum and tuple count of layer 1; Spec.lean differs in SIG_BYTES, MID_BYTES, TOP_BITS and the tail-limit proof; Machine/Images.lean keeps the predecessor's code words except the patched words listed in the note's section 3 and appends the decoder routine."
+  },
+  {
+    "submissionId": "8e750bc8-8ee9-4f61-963d-c2ad028d5773",
+    "rationale": "Our own earlier entry (2,852 bytes on 23aece34), where the ranked layer digest decoder was first submitted: the ranking and counting modules, the decoder routine with its tables and their machine proofs. This entry carries the same decoder onto 5e052658's tree.",
+    "evidence": "The modules under submission/ShrincsGolfCandidate/F5d/ (DenseGate, DenseFiber, DenseRank, DenseRankSteps, DenseAt, DenseEvalProof) and the patched F5_2871/DigitsCarry.lean are those of 8e750bc8, changed only where 5e052658 renamed the digest parse, moved the layer-1 target sum and changed the program layout."
+  }
+]

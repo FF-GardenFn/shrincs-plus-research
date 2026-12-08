@@ -1,0 +1,114 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "archive_sha256": "f89a4638dea34fe98d882b16610952a5fa1901c4b3c81c15c7d19e83e019fdfa",
+  "modules_sha256": {
+    "ShrincsGolfCandidate.CounterRank.Rank": "27645406e1322a376960c375d8c1c9a4d8bc1adc630decdd5b93c80860be4dba",
+    "ShrincsGolfCandidate.CounterRank.Tail": "ec71dcddd592d21023b850d1cce04ef0f4885968ddd37eb49f2d16c393e4e97d",
+    "ShrincsGolfCandidate.Window42.First": "dc382fb1d4c16e290cd3de765d313388d8585a3577c8f8bdfd439cbde915b166",
+    "ShrincsGolfCandidate.Window42.Wire": "5465504cf94632e771ebc9800a0d70c3570baff0eb23a054b1459f2d99833050",
+    "ShrincsGolfCandidate.Window42.Recovery": "d686546bd94ba04421d7cbbe7c82bb7b580bf992f170ffdd6867a7b0413b6c62",
+    "ShrincsGolfCandidate.Window42.Codebase": "920730d914ff208b83b50dbc0ab30045e1e8351cd0789ada7bd773a5c8d23edf",
+    "ShrincsGolfCandidate.Window42.CodeRow0": "77764926ef7188fe45333b67eacf07864d4e23e2347d265a18852432cd969384",
+    "ShrincsGolfCandidate.Window42.CodeRow1": "cce9e0ddc60e024a31d52eb006f4f0046d325dcfcd1a6ce7e4f4b6a22e7725f7",
+    "ShrincsGolfCandidate.Window42.CodeRow2": "dd877c58f5e3e11d04ee38c29dd32f3eca2583f92efa0dc0bf7bf0739d37268a",
+    "ShrincsGolfCandidate.Window42.CodeRow3": "107f045a0d0285a6eb7d2a0883201fc6a55cfcb3203207ce4d0571fa32aff8f4",
+    "ShrincsGolfCandidate.Window42.CodeRow4": "bf624618094227e0a23ac51ca930bd5478341b19954a973f396e3e368fa74d75",
+    "ShrincsGolfCandidate.Window42.CodeRow5": "3bdf03961873cfc0f4c7d3343352b36ae4028d972bbf2165b5643af4dfb8e023",
+    "ShrincsGolfCandidate.Window42.CodeRow6": "c2c3a061ee5d29bd03386a606ffb7edf23b7d18134757e4c8cef58e6f5f827f5",
+    "ShrincsGolfCandidate.Window42.CodeRow7": "1ab75e11a51de8ae0d8d471a465f397ca407284d4f95141a64020e5aff013b06",
+    "ShrincsGolfCandidate.Window42.CodeRow8": "9973b86de38ed9be00c54eccd6b22716c5d7fa72011aa188d1b235b672d875bc",
+    "ShrincsGolfCandidate.Window42.CodeRow9": "4ad43ab223529450ec3c18bfd61968030f8913c164395f788bb93799bdd78997",
+    "ShrincsGolfCandidate.Window42.CodeRow10": "cb6c3071505d8bc0509913be695416bd4c3ec2237752cedfad318615c67ec859",
+    "ShrincsGolfCandidate.Window42.CodeRow11": "12001298bfde4df5782ab6931beb5b4b888ff3c5f1653d7aacb1177a6fd80f88",
+    "ShrincsGolfCandidate.Window42.CodeRow12": "ad05edc43c2aa017b3afa187a37e7b984577da8831d4876691b11e07b0bbd547",
+    "ShrincsGolfCandidate.Window42.CodeRow13": "d3fb2dbbb6acb7d8d9e94163530d9a68bdce2bf00866f67bda3ab28cb1349bdf",
+    "ShrincsGolfCandidate.Window42.CodeRow14": "c792ef43a3386477b7e95d959404fdbfc9a11a0b5f1a241aad65d80d3679d79d",
+    "ShrincsGolfCandidate.Window42.CodeRow15": "9310adc0f804ab8638dd0a38e29a1bd032c5fcc94c467ce29719dcbf89a49d50",
+    "ShrincsGolfCandidate.Window42.CodeRow16": "0c1df396691436e8cb75ec4c8a071be3c94f35337bbe311b4a289970de39fc47",
+    "ShrincsGolfCandidate.Window42.CodeRow17": "e7bdd25ce93236c3668d8ee5d6174a017cfce803790f74ec684053efd0c17d29",
+    "ShrincsGolfCandidate.Window42.CodeRow18": "5bf9bb0701388628b4ca917e6ce3d89043bea0844146f543fefeba0627f379f6",
+    "ShrincsGolfCandidate.Window42.CodeRow19": "72116699347826b7dcb5b3f8196cea0f02c144adde089f7753d96e9b86f2e12c",
+    "ShrincsGolfCandidate.Window42.CodeRow20": "7cc24b707b26d1e3f56bd3a6d6448d086c36c6297978551c40e029b85fb4549e",
+    "ShrincsGolfCandidate.Window42.CodebookCheck": "716fa02da91315889682cb67895c747508349aa2398072ce2b9f125d719a5e73",
+    "ShrincsGolfCandidate.Window42.Numbers": "bc60e50ba827c0fa42bce07f44227a014a80bc65b92595010869b9b309499746"
+  },
+  "theorems": {
+    "ShrincsGolfCandidate.Window42.rank_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Window42.rank_unrank": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Window42.fits_unrank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Window42.unrank_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Window42.restore_encode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Window42.encode_restore": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Window42.repacks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Window42.collision_free_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Window42.filtered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Window42.first_in_window": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Window42.all_stages_recover": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Window42.CodebookCheck.wct_poly_coefficients": [],
+    "ShrincsGolfCandidate.Window42.CodebookCheck.sharp_occupancy": [],
+    "ShrincsGolfCandidate.Window42.CodebookCheck.changed_codebook": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Window42.Numbers.fts_power": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Window42.Numbers.ht_power": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Window42.Numbers.union_tail": [],
+    "ShrincsGolfCandidate.Window42.Numbers.fixed_fifth": [],
+    "ShrincsGolfCandidate.Window42.Numbers.verify_budget": [],
+    "ShrincsGolfCandidate.Window42.Numbers.dimensions": [],
+    "ShrincsGolfCandidate.Window42.Numbers.security_payback": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Window42.Numbers.fts_mgf_step": [],
+    "ShrincsGolfCandidate.Window42.Numbers.ht_mgf_step": [],
+    "ShrincsGolfCandidate.Window42.Numbers.mgf_product": []
+  },
+  "scope": "Actual 27,600-bit compact wire plus six recovered residues, restore/encode roundtrips and no alias. Global first successes inside each aligned window for a stateful sequence of public predicates. Changed codebook cardinal integer from the parent sliding-window recurrence; sharpened coverage from the original falling-polynomial recurrence; exact dyadic all-message union bound and integer MGF, payback and resource inequalities. No assertion of full VCVio or executable refinement here."
+}

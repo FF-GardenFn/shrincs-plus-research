@@ -1,0 +1,617 @@
+{
+ "source": "F5_2871/Machine/{Images,AutoLayout}.lean of organizer master de9b7034946b (read only)",
+ "data_base": {
+  "keygen": 16777216,
+  "sign": 16776368,
+  "verify": 16776368
+ },
+ "words": {
+  "keygen": 208,
+  "sign": 1895,
+  "verify": 1465
+ },
+ "data_bytes": {
+  "keygen": 0,
+  "sign": 848,
+  "verify": 848
+ },
+ "A": 15968,
+ "claim": {
+  "S": 2852,
+  "C": 570400,
+  "A": 15968,
+  "layout": {
+   "message": 48,
+   "secret_key": 0,
+   "public_key": 32,
+   "signature": 80
+  }
+ },
+ "addr": {
+  "ADDR_HBUF": 4096,
+  "ADDR_HOUT": 4160,
+  "ADDR_DIG": 4192,
+  "ADDR_CLAIM": 4224,
+  "ADDR_SALT": 4256,
+  "ADDR_CTRS": 4288,
+  "ADDR_POS": 4352,
+  "ADDR_UINIT": 4360,
+  "ADDR_EDGES": 4368,
+  "ADDR_OWNERS": 4464,
+  "ADDR_DIGS": 4608,
+  "ADDR_WOTS_DIG": 5376,
+  "ADDR_WBUF": 5632,
+  "ADDR_MIDBUF": 6144,
+  "ADDR_TAIL": 6400,
+  "ADDR_AUTH0": 6656,
+  "ADDR_MSTACK": 6912,
+  "ADDR_OSTACK": 7424,
+  "ADDR_NARR": 8192,
+  "ADDR_LIMBS": 14336,
+  "ADDR_ROW_A": 16384,
+  "ADDR_ROW_B": 24576,
+  "ADDR_TOP": 32768
+ },
+ "labels": {
+  "keygen": {
+   "start": 4096,
+   "kg_leaf_loop": 4104,
+   "kg_wbuf_zero": 4120,
+   "kg_wots_loop": 4160,
+   "kg_stack_loop": 4408,
+   "kg_stack_merge": 4448,
+   "kg_leaf_next": 4544,
+   "hout_nodec": 4580,
+   "hout_nodem": 4636,
+   "hash_merge_m": 4692,
+   "run_chain_c": 4772,
+   "run_chain_c_loop": 4808,
+   "run_chain_c_done": 4924
+  },
+  "sign": {
+   "start": 4096,
+   "sg_fts_loop": 4240,
+   "sg_fts_ok": 4296,
+   "sg_fail": 4352,
+   "hout_nodec": 4364,
+   "hout_nodem": 4420,
+   "hash_merge_c": 4476,
+   "hash_merge_m": 4540,
+   "run_chain_c": 4620,
+   "run_chain_c_loop": 4656,
+   "run_chain_c_done": 4772,
+   "unrank_shape": 4776,
+   "unrank_k_loop": 4824,
+   "unrank_hi_ok": 4840,
+   "unrank_d_loop": 4848,
+   "unrank_pick_done": 4876,
+   "check_hmsg": 4908,
+   "check_hmsg_fail": 4972,
+   "decode_hmsg": 4980,
+   "dec_edges_loop": 5084,
+   "dec_gl_hi_loop": 5196,
+   "dec_gl_mid_loop": 5248,
+   "dec_gl_lo_loop": 5328,
+   "wots_eval_digest": 5456,
+   "wed_extract": 5588,
+   "wed_lo_loop": 5616,
+   "wed_hi_loop": 5648,
+   "wed_fail": 5708,
+   "muladd_u32": 5720,
+   "muladd_loop": 5740,
+   "bit_put": 5780,
+   "store_le_bytes": 5868,
+   "store_le_loop": 5872,
+   "pack_sig": 5896,
+   "ps_mid_zero": 5944,
+   "ps_chain_loop": 5976,
+   "ps_merkle_loop": 6052,
+   "ps_chk15": 6072,
+   "ps_chk25": 6088,
+   "ps_chk34": 6104,
+   "ps_m_uncarried": 6120,
+   "ps_m_carried": 6180,
+   "ps_m_next": 6280,
+   "ps_mid_copy": 6316,
+   "ps_tail_zero": 6556,
+   "ps_q10_pack": 6592,
+   "ps_q13_grp": 6628,
+   "ps_q13_pack": 6660,
+   "ps_tail_store": 6724,
+   "bgs_build_owner": 6792,
+   "bo_chk5": 6904,
+   "bo_chk11": 6928,
+   "bo_gl": 6956,
+   "bo_meta_done": 6972,
+   "bo_lf_loop": 7020,
+   "bo_guard_full": 7344,
+   "bo_no_guard": 7356,
+   "bo_guard_done": 7368,
+   "bo_child_zero": 7424,
+   "bo_leaf_hash": 7436,
+   "bo_stack_loop": 7488,
+   "bo_edge_full": 7756,
+   "bo_edge_done": 7764,
+   "bo_stack_merge": 7820,
+   "bo_lf_next": 7936,
+   "bgs_sign": 8020,
+   "bs_round_loop": 8068,
+   "bs_not_r0": 8080,
+   "bs_ow_loop": 8104,
+   "bs_top5_loop": 8252,
+   "bs_top_lvl": 8344,
+   "bs_top_pair": 8416,
+   "bs_top_done": 8536,
+   "wots_leaf_sign": 8624,
+   "wl_wbuf_zero": 8736,
+   "wl_loop": 8792,
+   "wl_no_tap": 9028,
+   "wl_store_end": 9052,
+   "ht_sign": 9204,
+   "hs_layer_loop": 9264,
+   "hs_grind_loop": 9468,
+   "hs_grind_ok": 9544,
+   "hs_tree_loop": 9572,
+   "hs_compute_leaf": 9604,
+   "hs_have_leaf": 9640,
+   "hs_stack_loop": 9648,
+   "hs_auth_store": 9700,
+   "hs_no_auth_tap": 9712,
+   "hs_stack_merge": 9752,
+   "hs_root_ready": 9856,
+   "hs_tree_next": 9904,
+   "hs_exit": 9928,
+   "gc_tb": 9988,
+   "gc_gx": 10188,
+   "gc_l3": 10240,
+   "pack_sig2": 10712,
+   "p2_mid_zero": 10756,
+   "p2_chain_loop": 10788,
+   "p2_merkle_loop": 10868,
+   "p2_m_uncarried": 10928,
+   "p2_m_carried": 10992,
+   "p2_m_next": 11100,
+   "p2_mid_copy": 11136,
+   "p2_tail_zero": 11408,
+   "p2_grp": 11468,
+   "p2_tail_store": 11524,
+   "sym_horner": 11608,
+   "sh_loop": 11612
+  },
+  "verify": {
+   "start": 4096,
+   "ver_fail": 4244,
+   "hout_nodec": 4256,
+   "hout_nodem": 4312,
+   "hash_merge_c": 4368,
+   "hash_merge_m": 4432,
+   "run_chain_c": 4512,
+   "run_chain_c_loop": 4548,
+   "run_chain_c_done": 4664,
+   "unrank_shape": 4668,
+   "unrank_k_loop": 4716,
+   "unrank_hi_ok": 4732,
+   "unrank_d_loop": 4740,
+   "unrank_pick_done": 4768,
+   "check_hmsg": 4800,
+   "check_hmsg_fail": 4864,
+   "decode_hmsg": 4872,
+   "dec_edges_loop": 4976,
+   "dec_gl_hi_loop": 5088,
+   "dec_gl_mid_loop": 5140,
+   "dec_gl_lo_loop": 5220,
+   "wots_eval_digest": 5348,
+   "wed_extract": 5480,
+   "wed_lo_loop": 5508,
+   "wed_hi_loop": 5540,
+   "wed_fail": 5600,
+   "divmod_u32": 5612,
+   "divmod_loop": 5632,
+   "bit_get": 5672,
+   "load_le_bytes": 5756,
+   "load_le_loop": 5772,
+   "unpack_sig": 5804,
+   "us_tail_load": 5860,
+   "us_q13_grp": 5904,
+   "us_q13_inner": 5928,
+   "us_q10_inner": 5984,
+   "us_chk_top": 6032,
+   "us_mid_zero": 6268,
+   "us_mid_copy": 6304,
+   "us_chain_loop": 6352,
+   "us_merkle_loop": 6436,
+   "us_chk15": 6456,
+   "us_chk25": 6472,
+   "us_chk34": 6488,
+   "us_m_uncarried": 6504,
+   "us_m_carried": 6572,
+   "us_m_next": 6692,
+   "us_invalid": 6712,
+   "us_exit": 6716,
+   "bgs_verify": 6752,
+   "bv_round_loop": 6836,
+   "bv_chk5": 6900,
+   "bv_chk11": 6924,
+   "bv_is_gl": 6952,
+   "bv_shape_done": 6968,
+   "bv_no_guard": 7108,
+   "bv_do_leaf": 7120,
+   "bv_climb_loop": 7184,
+   "bv_sib_left": 7468,
+   "bv_do_merge": 7492,
+   "bv_top5_swap": 7636,
+   "bv_top5_hash": 7660,
+   "bv_top_loop": 7704,
+   "bv_top_swap": 7768,
+   "bv_top_hash": 7792,
+   "bv_top_done": 7860,
+   "ht_verify": 7968,
+   "hv_layer_loop": 8024,
+   "hv_wbuf_zero": 8256,
+   "hv_wots_loop": 8328,
+   "hv_xmss_loop": 8540,
+   "hv_no_splice": 8576,
+   "hv_xmss_swap": 8616,
+   "hv_xmss_hash": 8640,
+   "hv_xmss_done": 8708,
+   "hv_check_pk": 8772,
+   "hv_fail": 8808,
+   "hv_exit": 8812,
+   "gc_hook": 8868,
+   "gc_cstub": 8912,
+   "unpack_sig2": 8928,
+   "u2_tail_load": 8984,
+   "u2_grp": 9060,
+   "u2_inner4": 9080,
+   "u2_inner1": 9136,
+   "u2_chk_top": 9188,
+   "u2_mid_zero": 9420,
+   "u2_mid_copy": 9456,
+   "u2_chain_loop": 9504,
+   "u2_merkle_loop": 9588,
+   "u2_m_uncarried": 9648,
+   "u2_m_carried": 9716,
+   "u2_m_next": 9828,
+   "u2_sym_loop": 9852,
+   "u2_invalid": 9916,
+   "u2_exit": 9920
+  }
+ },
+ "slices": {
+  "keygen": [
+   {
+    "name": "start",
+    "addr": 4096,
+    "word": 0,
+    "len": 121,
+    "list": "KG_CODE_start"
+   },
+   {
+    "name": "hout_nodec",
+    "addr": 4580,
+    "word": 121,
+    "len": 14,
+    "list": "CODE_hout_nodec"
+   },
+   {
+    "name": "hout_nodem",
+    "addr": 4636,
+    "word": 135,
+    "len": 14,
+    "list": "CODE_hout_nodem"
+   },
+   {
+    "name": "hash_merge_m",
+    "addr": 4692,
+    "word": 149,
+    "len": 20,
+    "list": "CODE_hash_merge_m"
+   },
+   {
+    "name": "run_chain_c",
+    "addr": 4772,
+    "word": 169,
+    "len": 39,
+    "list": "CODE_run_chain_c"
+   }
+  ],
+  "sign": [
+   {
+    "name": "start",
+    "addr": 4096,
+    "word": 0,
+    "len": 67,
+    "list": "SG_CODE_start"
+   },
+   {
+    "name": "hout_nodec",
+    "addr": 4364,
+    "word": 67,
+    "len": 14,
+    "list": "CODE_hout_nodec"
+   },
+   {
+    "name": "hout_nodem",
+    "addr": 4420,
+    "word": 81,
+    "len": 14,
+    "list": "CODE_hout_nodem"
+   },
+   {
+    "name": "hash_merge_c",
+    "addr": 4476,
+    "word": 95,
+    "len": 16,
+    "list": "CODE_hash_merge_c"
+   },
+   {
+    "name": "hash_merge_m",
+    "addr": 4540,
+    "word": 111,
+    "len": 20,
+    "list": "CODE_hash_merge_m"
+   },
+   {
+    "name": "run_chain_c",
+    "addr": 4620,
+    "word": 131,
+    "len": 39,
+    "list": "CODE_run_chain_c"
+   },
+   {
+    "name": "unrank_shape",
+    "addr": 4776,
+    "word": 170,
+    "len": 33,
+    "list": "CODE_unrank_shape"
+   },
+   {
+    "name": "check_hmsg",
+    "addr": 4908,
+    "word": 203,
+    "len": 18,
+    "list": "CODE_check_hmsg"
+   },
+   {
+    "name": "decode_hmsg",
+    "addr": 4980,
+    "word": 221,
+    "len": 119,
+    "list": "CODE_decode_hmsg"
+   },
+   {
+    "name": "wots_eval_digest",
+    "addr": 5456,
+    "word": 340,
+    "len": 66,
+    "list": "CODE_wots_eval_digest"
+   },
+   {
+    "name": "muladd_u32",
+    "addr": 5720,
+    "word": 406,
+    "len": 15,
+    "list": "SG_CODE_muladd_u32"
+   },
+   {
+    "name": "bit_put",
+    "addr": 5780,
+    "word": 421,
+    "len": 22,
+    "list": "SG_CODE_bit_put"
+   },
+   {
+    "name": "store_le_bytes",
+    "addr": 5868,
+    "word": 443,
+    "len": 7,
+    "list": "SG_CODE_store_le_bytes"
+   },
+   {
+    "name": "pack_sig",
+    "addr": 5896,
+    "word": 450,
+    "len": 224,
+    "list": "SG_CODE_pack_sig"
+   },
+   {
+    "name": "bgs_build_owner",
+    "addr": 6792,
+    "word": 674,
+    "len": 307,
+    "list": "SG_CODE_bgs_build_owner"
+   },
+   {
+    "name": "bgs_sign",
+    "addr": 8020,
+    "word": 981,
+    "len": 151,
+    "list": "SG_CODE_bgs_sign"
+   },
+   {
+    "name": "wots_leaf_sign",
+    "addr": 8624,
+    "word": 1132,
+    "len": 145,
+    "list": "SG_CODE_wots_leaf_sign"
+   },
+   {
+    "name": "ht_sign",
+    "addr": 9204,
+    "word": 1277,
+    "len": 196,
+    "list": "SG_CODE_ht_sign"
+   },
+   {
+    "name": "gc_tb",
+    "addr": 9988,
+    "word": 1473,
+    "len": 50,
+    "list": "SG_CODE_gc_tb"
+   },
+   {
+    "name": "gc_gx",
+    "addr": 10188,
+    "word": 1523,
+    "len": 13,
+    "list": "SG_CODE_gc_gx"
+   },
+   {
+    "name": "gc_l3",
+    "addr": 10240,
+    "word": 1536,
+    "len": 118,
+    "list": "SG_CODE_gc_l3"
+   },
+   {
+    "name": "pack_sig2",
+    "addr": 10712,
+    "word": 1654,
+    "len": 224,
+    "list": "SG_CODE_pack_sig2"
+   },
+   {
+    "name": "sym_horner",
+    "addr": 11608,
+    "word": 1878,
+    "len": 17,
+    "list": "SG_CODE_sym_horner"
+   }
+  ],
+  "verify": [
+   {
+    "name": "start",
+    "addr": 4096,
+    "word": 0,
+    "len": 40,
+    "list": "VF_CODE_start"
+   },
+   {
+    "name": "hout_nodec",
+    "addr": 4256,
+    "word": 40,
+    "len": 14,
+    "list": "CODE_hout_nodec"
+   },
+   {
+    "name": "hout_nodem",
+    "addr": 4312,
+    "word": 54,
+    "len": 14,
+    "list": "CODE_hout_nodem"
+   },
+   {
+    "name": "hash_merge_c",
+    "addr": 4368,
+    "word": 68,
+    "len": 16,
+    "list": "CODE_hash_merge_c"
+   },
+   {
+    "name": "hash_merge_m",
+    "addr": 4432,
+    "word": 84,
+    "len": 20,
+    "list": "CODE_hash_merge_m"
+   },
+   {
+    "name": "run_chain_c",
+    "addr": 4512,
+    "word": 104,
+    "len": 39,
+    "list": "CODE_run_chain_c"
+   },
+   {
+    "name": "unrank_shape",
+    "addr": 4668,
+    "word": 143,
+    "len": 33,
+    "list": "CODE_unrank_shape"
+   },
+   {
+    "name": "check_hmsg",
+    "addr": 4800,
+    "word": 176,
+    "len": 18,
+    "list": "CODE_check_hmsg"
+   },
+   {
+    "name": "decode_hmsg",
+    "addr": 4872,
+    "word": 194,
+    "len": 119,
+    "list": "CODE_decode_hmsg"
+   },
+   {
+    "name": "wots_eval_digest",
+    "addr": 5348,
+    "word": 313,
+    "len": 66,
+    "list": "CODE_wots_eval_digest"
+   },
+   {
+    "name": "divmod_u32",
+    "addr": 5612,
+    "word": 379,
+    "len": 15,
+    "list": "VF_CODE_divmod_u32"
+   },
+   {
+    "name": "bit_get",
+    "addr": 5672,
+    "word": 394,
+    "len": 21,
+    "list": "VF_CODE_bit_get"
+   },
+   {
+    "name": "load_le_bytes",
+    "addr": 5756,
+    "word": 415,
+    "len": 12,
+    "list": "VF_CODE_load_le_bytes"
+   },
+   {
+    "name": "unpack_sig",
+    "addr": 5804,
+    "word": 427,
+    "len": 237,
+    "list": "VF_CODE_unpack_sig"
+   },
+   {
+    "name": "bgs_verify",
+    "addr": 6752,
+    "word": 664,
+    "len": 304,
+    "list": "VF_CODE_bgs_verify"
+   },
+   {
+    "name": "ht_verify",
+    "addr": 7968,
+    "word": 968,
+    "len": 225,
+    "list": "VF_CODE_ht_verify"
+   },
+   {
+    "name": "gc_hook",
+    "addr": 8868,
+    "word": 1193,
+    "len": 11,
+    "list": "VF_CODE_gc_hook"
+   },
+   {
+    "name": "gc_cstub",
+    "addr": 8912,
+    "word": 1204,
+    "len": 4,
+    "list": "VF_CODE_gc_cstub"
+   },
+   {
+    "name": "unpack_sig2",
+    "addr": 8928,
+    "word": 1208,
+    "len": 257,
+    "list": "VF_CODE_unpack_sig2"
+   }
+  ]
+ }
+}

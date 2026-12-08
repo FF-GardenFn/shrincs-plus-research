@@ -1,0 +1,41 @@
+{
+  "command": "python3 -B research/residueproof.py",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "definitions_sha256": "795afeead4a38069b1bca3359ec26e1e9c3b19f2f09c2df1d3bd7a3b2d69ec46",
+  "audited_source_module_sha256": "a5a6a84691bde94b2a1ce5262338cdfb42b14b0fa64c44a9b1532469977bb88f",
+  "driver_sha256": "404c8bfaeeee48611ceeefbc855b092bc3e41b95a68586fba9ad760f2250b6fa",
+  "compilation_helper_sha256": "f20585ef9366b47b6e0bec843d71dbcdd14549b2b2688f76ba1d4bc06c4bf1f3",
+  "comparison_revision": "2086b08ca3cb2d3589ec8f5494af1837624908cf",
+  "declarations": {
+    "extend_len": [
+      "propext"
+    ],
+    "tapes_len": [
+      "propext"
+    ],
+    "extend_hits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "actual_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "partition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_label_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "probe_cap": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Finite independent answer tapes with a first-public-hit selector and equal target multiplicities. No adaptive oracle, machine or full challenge theorem.",
+  "official_checker": false
+}

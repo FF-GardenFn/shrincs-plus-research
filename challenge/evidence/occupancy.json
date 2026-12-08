@@ -1,0 +1,57 @@
+{
+  "official_checker": false,
+  "model": "iid 2^40 signing tape; numerical concentration audit, not a coupling to the actual scheme",
+  "sum_of_weighted_caps": 10340467053232,
+  "bucket_count": 35184372088832,
+  "first_nontrivial_to_last_cap": [
+    28257035616,
+    292122104,
+    2249267,
+    13973,
+    185,
+    21,
+    9,
+    5,
+    4,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "all_21_finite_inequalities": true,
+  "large_index_geometric_tail": true,
+  "expected_clipped_volume_at_most": "2^45 / 2^133",
+  "mean_excess_density_at_most": "2^-261",
+  "adaptive_charge_hypotheses": [
+    "same marginal iid full history",
+    "fresh reply uniform before observing it",
+    "at most Q-1 bad-event probes on a budget-Q run; one independent charged honest call",
+    "Q<=2^127"
+  ],
+  "toy_counts": [
+    {
+      "buckets": 2,
+      "symbols": 2,
+      "dimensions": 2,
+      "signatures": 2,
+      "tape_target_pairs": 512,
+      "covered": 136
+    },
+    {
+      "buckets": 3,
+      "symbols": 2,
+      "dimensions": 3,
+      "signatures": 2,
+      "tape_target_pairs": 13824,
+      "covered": 1416
+    }
+  ]
+}

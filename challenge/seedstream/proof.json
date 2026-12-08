@@ -1,0 +1,261 @@
+{
+  "command": "python3 -B seedstream/prove.py --receipt seedstream/proof.json",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "parent_revision": "4696508b6dd813c157c38dd97a28d62d9fdc7551",
+  "parent_archive_sha256": "742e33b425fd57f2d8da2b8bc27eadc379471dda83938e78c97416933c5fc182",
+  "source_sha256": {
+    "seedstream/prove.py": "54b3aae97ca1aa4009f0b9f631c6a977aa40b92665fd60c88bd15c67265f5c1a",
+    "seedstream/SeedSlices.lean": "13fcb2141cfd0143b55561bc09fb403dff1f4d4a27e7b54a52fb1a6fe884a731",
+    "seedstream/seedwire.py": "c620abf04145f43c64d781ab9b110f0977acd555b8dc98376b3145e42bd01d4e",
+    "v3window/screen.py": "4b8a5dee7b6d6a2d7491c5db6f9fcfad84d97ad03da5329451c82beebd162e1a",
+    "wct42/Tail.lean": "ec71dcddd592d21023b850d1cce04ef0f4885968ddd37eb49f2d16c393e4e97d"
+  },
+  "generated_module_sha256": {
+    "ShrincsGolfCandidate.CounterRank.Tail": "6405e445f728b2eca9b58d4341bb9c46d250610827af7c4fd0a1303fa524f62b",
+    "ShrincsGolfCandidate.SeedStream.Slices": "7cfe949795963bc3bd65839a2abfd85e9a6d14b04c8499225f3398fa938e62c5",
+    "ShrincsGolfCandidate.SeedStream.Tail0": "552367201df96cfe27970bb66965aa69b42aea9b7e30f008947dae06b1314d0d",
+    "ShrincsGolfCandidate.SeedStream.Tail1": "60627ecea579d30af5ee5d3eea3ea97bdb70cf1c5bcb0c0af1d4e5af10edac94",
+    "ShrincsGolfCandidate.SeedStream.Tail2": "5d2d54c15b27c78b5d96e8866ef03d61b65d657736e19cf5d2c776af8c38da6a",
+    "ShrincsGolfCandidate.SeedStream.Tail3": "74d71446f04089a77e31fa176eafa2f058eaf74959bebbc1ccb38170731d09b5",
+    "ShrincsGolfCandidate.SeedStream.Tail4": "ba6baeba75a1fc04bcf195df947e08d8fb3079066faaf9843eb040fbdc599e35",
+    "ShrincsGolfCandidate.SeedStream.Momentdet": "8a3dc20ea0971f70a5c5d8b0c9fd5616d8732d8ca93438fc96999198335ac81b",
+    "ShrincsGolfCandidate.SeedStream.Momentbudget": "6d2ead400d61c5f5b5b18f61b69891d53a67dd0cc441bae1d6591180e7beeebf",
+    "ShrincsGolfCandidate.SeedStream.Arithmetic": "74f0d4772cbea5ee0f8ca9ee783fba545af71b37a09324f385bcff8821752d37"
+  },
+  "theorems": {
+    "capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "read_combined": [
+      "propext",
+      "Quot.sound"
+    ],
+    "remainder_combined": [
+      "propext",
+      "Quot.sound"
+    ],
+    "combine_reads": [
+      "propext",
+      "Quot.sound"
+    ],
+    "distinct_seed_positions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "equal_fiber_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "site0_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site0_lifetime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site1_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site1_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site1_chunk": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site2_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site2_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site2_chunk": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site3_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site3_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site3_chunk": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site4_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site4_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site4_chunk": [
+      "propext",
+      "Quot.sound"
+    ],
+    "det_power": [
+      "propext",
+      "Quot.sound"
+    ],
+    "budget_power": [
+      "propext",
+      "Quot.sound"
+    ],
+    "digits0": [],
+    "digits1": [],
+    "digits2": [],
+    "digits3": [],
+    "geometric0": [],
+    "geometric1": [],
+    "geometric2": [],
+    "geometric3": [],
+    "geometric4": [],
+    "moment_product": [],
+    "budget_scaling": [],
+    "prefix_and_lanes": [],
+    "resource": [],
+    "private_blocks": [],
+    "deterministic": [],
+    "union_failure": []
+  },
+  "profile": {
+    "bases": [
+      56,
+      45,
+      68,
+      46
+    ],
+    "chains": [
+      21,
+      22,
+      20,
+      22
+    ],
+    "targets": [
+      698,
+      562,
+      809,
+      588
+    ],
+    "rates_per_billion": [
+      12526,
+      22022,
+      20095,
+      17286,
+      23796
+    ],
+    "windows": [
+      13,
+      13,
+      13,
+      13,
+      13
+    ],
+    "radices": [
+      7264,
+      7961,
+      9254,
+      6723
+    ],
+    "fts_groups": 1651597
+  },
+  "conditional_tail_powers": [
+    {
+      "half_life": 55337,
+      "bounds": [
+        [
+          "lifetime",
+          21470761,
+          388
+        ]
+      ]
+    },
+    {
+      "half_life": 31475,
+      "bounds": [
+        [
+          "cap",
+          8388601,
+          266
+        ],
+        [
+          "chunk",
+          94432,
+          3
+        ]
+      ]
+    },
+    {
+      "half_life": 34494,
+      "bounds": [
+        [
+          "cap",
+          8388601,
+          243
+        ],
+        [
+          "chunk",
+          103493,
+          3
+        ]
+      ]
+    },
+    {
+      "half_life": 40099,
+      "bounds": [
+        [
+          "cap",
+          8388601,
+          209
+        ],
+        [
+          "chunk",
+          120302,
+          3
+        ]
+      ]
+    },
+    {
+      "half_life": 29129,
+      "bounds": [
+        [
+          "cap",
+          4194294,
+          143
+        ],
+        [
+          "chunk",
+          87399,
+          3
+        ]
+      ]
+    }
+  ],
+  "sign_moment_upper": {
+    "numerator": "281818623588923949354759489896528587981008569647091529127704065981787274287683640620500923932626023062040833128908698813174140910806",
+    "denominator": "4334565175189020026631127493675849201689312090314801109353345654694912436464336216404080559070372821732394095415101849744703488",
+    "upper_decimal_for_display": 65016.58463968869,
+    "limit": 65536
+  },
+  "accepted_low_128": [
+    7493799159609620714074304544047310,
+    6838295363337546775861711846637770,
+    5882406034741602786215063444214020,
+    8097694511314439345541560141051474
+  ],
+  "official_checker": false,
+  "scope": "Integer bounds plus seed-bit recombination. No probability transfer, resource refinement of a machine, or full-game certificate."
+}

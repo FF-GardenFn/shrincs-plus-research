@@ -1,0 +1,4 @@
+k2-catalog 56027 checked; 56027 physical exclusions; 0 baseline upper endpoints
+k2-fixed 4096 checked; 4094 physical exclusions; 2 baseline upper endpoints
+k2-finalists 71 checked; 71 physical exclusions; 0 baseline upper endpoints
+nine non-bank probability intervals; all six short designs excluded

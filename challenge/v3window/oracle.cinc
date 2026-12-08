@@ -1,0 +1,22 @@
+else if (!strncmp(oracle,"v3",2)){
+    /* Deterministic public diagnostic functions, independent of query order. */
+    unsigned tag=mem[src],l=(mem[src+1]&15),site=tag==3?0:l+1;
+    U w=get(src,8);unsigned many=!strcmp(oracle,"v3many"),last=!strcmp(oracle,"v3last");
+    unsigned miss=strlen(oracle)==7 && !strncmp(oracle,"v3miss",6) && oracle[6]>='0' && oracle[6]<='4';
+    if(!many && !last && !miss)stop("diagnostic oracle");
+    memset(digest,0,32);
+    if(tag==3 || tag==36){
+        unsigned width=site<2?8:4;
+        unsigned offset=(w>>(tag==3?8:24))&(width-1);
+        if((miss && site==(unsigned)(oracle[6]-'0')) || (offset!=width-1 && !(many && offset==1)))memset(digest,255,32);
+        else if(tag==36){
+            static const unsigned base[]={54,44,66,46},len[]={21,22,20,22},sum[]={639,534,762,580};
+            if(l>3)stop("layer");
+            for(unsigned half=0;half<2;half++){
+                unsigned first=half?len[l]/2:0,end=half?len[l]:len[l]/2;
+                U v=0;for(unsigned j=end;j>first;j--)v=v*base[l]+sum[l]/len[l]+((j-1)<sum[l]%len[l]);
+                memcpy(digest+8*half,&v,8);
+            }
+        }
+    }
+}

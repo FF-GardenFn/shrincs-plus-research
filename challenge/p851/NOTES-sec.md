@@ -1,0 +1,8 @@
+Working notes from the build of the 2,851-byte security proof; kept for their technical detail.
+
+# Security on 483's tree (2,851 bytes)
+
+- Changed against 483's text: `prep/ShrincsGolfCandidate/F5_2871/SecFinishMid.lean` = 483's file + the typed `rfl` in `signLayer_at`'s `none` branch (483:625, same line as N) + a 6-line public header (submission 5e052658); 483's own hunks (`merkleWords` -> `rootWords`, 483:1267, :1334) are elsewhere; the diff against 483 equals our 2,852 diff against N (sha 215ba170).
+- The source check left two questions: whether the typed `rfl` is still needed (it was at 2,871 and is harmless) and whether `receiptZeroInvalid`'s `decide +kernel` still reduces `merkleWords 0` through `digestNodeM` (same function as N's `loNodeM`, so expected yes). Read: 483's Sec* hunks touch only `rootWords` and the binding weights; no decoder name; the digest charge is still one fixed `merkleWords` pair (`uniform_merkleWords` via `uniform_digestNodeM`, mass 1.6 * 2^-128 <= `merkleMass` = 1.6516 * 2^-128 <= `rHi`): more slack than on N (margin rHi - digest mass about 0.052 * 2^-128 here, 13 / (5 * 2^256) on N).
+- Most sensitive dependencies: `DigitsCarry` and `F5d/DenseFiber` (`loNodeM` -> `digestNodeM` in the fiber proofs), before any Sec* file is reached; in this chain, nothing beyond SecFinishMid.
+- Build on accepted base tree 76f70a6ac409: `tools/vmbuild.sh f-sec ShrincsGolfCandidate.F5_2871.SecFinish ShrincsGolfCandidate.F5_2871.Security` on the shared overlay (no pins; SecFinishMid 215ba170, DigitsCarry 6fc5fa3a, Spec c6f05633, Wire 6ee89e64, CarryFacts 6e0f79e1, Digits 5534442e): `BUILD_EXIT=0 LOG=f-sec-20261206T133854.log`, 3,480 jobs, no sorry; the build uses Occ* from the base.

@@ -1,0 +1,317 @@
+{
+  "command": "python3 -B research/origin_residues.py",
+  "image_revision": "334eef7a430eefcc8ee875b48a5c6cdd01e98e90",
+  "counter_rule_source": "2086b08ca3cb2d3589ec8f5494af1837624908cf",
+  "detached_game_source": "1dd11c4f7cc45772b12d2c726e4c3ba47309a5c0",
+  "source_sha256": "a9a81d4b54d719a4afeba59596a1d123265f348f1160be401ad059f1a98a659b",
+  "dependencies_sha256": {
+    "research/residue365.py": "0cf0286f1d94f6aaf447e7eba4bf15ddeacfe6423bf6f09d8aab41eb37726160",
+    "enum15/full/reference.py": "772acb8517ba114a7467fa60ece07242e4a180b226c938f26116c6f4416afa63",
+    "sources/PROMOTION-2889-365.json": "5caf031a8ce6bb1112b7546753c8ae89342052909b726d53fa1daad84e5ab632",
+    "sources/PROMOTION-2890-356.json": "3792d80f42bdd3362088fa38ef697f16245eaa9891ffe29fb6497b0b4e35efbf",
+    "research/residue-kernel.json": "058c941045af0d3c302ee10b6687310be3b75ea849bc5c5d4e4ef72799c202f7"
+  },
+  "lifetime": 1099511627776,
+  "message_trials": 33554432,
+  "uniform_origin_bits": [
+    90,
+    91,
+    92,
+    93,
+    94
+  ],
+  "target_per_vector_multiplicity": 489,
+  "maximum_fixed_target_wots_rate": "863392008756457831867471736996437989/43556142965880123323311949751266331066368",
+  "result": {
+    "2888": {
+      "all_other_work_free": {
+        "probes_at_each_layer": 2366,
+        "rows": {
+          "90": {
+            "optimistic_T": 15441834,
+            "raw_nohit_exponent_upper_millibits": 552395,
+            "single_message_obstruction": false,
+            "conditional_all_message_obstruction": false
+          },
+          "91": {
+            "optimistic_T": 10232572,
+            "raw_nohit_exponent_upper_millibits": 366045,
+            "single_message_obstruction": false,
+            "conditional_all_message_obstruction": true
+          },
+          "92": {
+            "optimistic_T": 5116286,
+            "raw_nohit_exponent_upper_millibits": 183022,
+            "single_message_obstruction": false,
+            "conditional_all_message_obstruction": true
+          },
+          "93": {
+            "optimistic_T": 2558143,
+            "raw_nohit_exponent_upper_millibits": 91511,
+            "single_message_obstruction": true,
+            "conditional_all_message_obstruction": true
+          },
+          "94": {
+            "optimistic_T": 1279071,
+            "raw_nohit_exponent_upper_millibits": 45756,
+            "single_message_obstruction": true,
+            "conditional_all_message_obstruction": true
+          }
+        }
+      },
+      "block_ceiling": 2368,
+      "spare_reserved": 2,
+      "max_wots_probes_granted_to_each_layer": 23,
+      "lower_bound_R_over_C": "3476897204880177905028514516792435434152238142403819184365953103/167279677603349884047698530723313212418248128081341068691374080",
+      "original_gate_max_origin_upper_bound": 1356317963269728895327295016,
+      "rows": {
+        "90": {
+          "upper_gate_width": 16918458,
+          "capped_at_original_width": 15441834,
+          "raw_nohit_exponent_lower_millibits": 552388,
+          "raw_nohit_exponent_upper_millibits": 552395,
+          "single_message_obstruction_even_at_optimistic_width": false,
+          "independent_all_message_obstruction_even_at_optimistic_width": false,
+          "detached": {
+            "126": {
+              "load_at_p_one": 68719476736,
+              "load_at_p_zero": 137438953472,
+              "inherited_rate_and_load": "no p"
+            },
+            "127": {
+              "load_at_p_one": 137438953472,
+              "load_at_p_zero": 274877906944,
+              "inherited_rate_and_load": "no p"
+            }
+          }
+        },
+        "91": {
+          "upper_gate_width": 8459229,
+          "capped_at_original_width": 8459229,
+          "raw_nohit_exponent_lower_millibits": 302605,
+          "raw_nohit_exponent_upper_millibits": 302608,
+          "single_message_obstruction_even_at_optimistic_width": false,
+          "independent_all_message_obstruction_even_at_optimistic_width": true,
+          "detached": {
+            "126": {
+              "load_at_p_one": 34359738368,
+              "load_at_p_zero": 68719476736,
+              "inherited_rate_and_load": "no p"
+            },
+            "127": {
+              "load_at_p_one": 68719476736,
+              "load_at_p_zero": 137438953472,
+              "inherited_rate_and_load": "no p"
+            }
+          }
+        },
+        "92": {
+          "upper_gate_width": 4229614,
+          "capped_at_original_width": 4229614,
+          "raw_nohit_exponent_lower_millibits": 151302,
+          "raw_nohit_exponent_upper_millibits": 151304,
+          "single_message_obstruction_even_at_optimistic_width": false,
+          "independent_all_message_obstruction_even_at_optimistic_width": true,
+          "detached": {
+            "126": {
+              "load_at_p_one": 17179869184,
+              "load_at_p_zero": 34359738368,
+              "inherited_rate_and_load": "no p"
+            },
+            "127": {
+              "load_at_p_one": 34359738368,
+              "load_at_p_zero": 68719476736,
+              "inherited_rate_and_load": "no p"
+            }
+          }
+        },
+        "93": {
+          "upper_gate_width": 2114807,
+          "capped_at_original_width": 2114807,
+          "raw_nohit_exponent_lower_millibits": 75651,
+          "raw_nohit_exponent_upper_millibits": 75652,
+          "single_message_obstruction_even_at_optimistic_width": true,
+          "independent_all_message_obstruction_even_at_optimistic_width": true,
+          "detached": {
+            "126": {
+              "load_at_p_one": 8589934592,
+              "load_at_p_zero": 17179869184,
+              "inherited_rate_and_load": "p=1 only"
+            },
+            "127": {
+              "load_at_p_one": 17179869184,
+              "load_at_p_zero": 34359738368,
+              "inherited_rate_and_load": "p=1 only"
+            }
+          }
+        },
+        "94": {
+          "upper_gate_width": 1057403,
+          "capped_at_original_width": 1057403,
+          "raw_nohit_exponent_lower_millibits": 37825,
+          "raw_nohit_exponent_upper_millibits": 37826,
+          "single_message_obstruction_even_at_optimistic_width": true,
+          "independent_all_message_obstruction_even_at_optimistic_width": true,
+          "detached": {
+            "126": {
+              "load_at_p_one": 4294967296,
+              "load_at_p_zero": 8589934592,
+              "inherited_rate_and_load": "every p"
+            },
+            "127": {
+              "load_at_p_one": 8589934592,
+              "load_at_p_zero": 17179869184,
+              "inherited_rate_and_load": "every p"
+            }
+          }
+        }
+      }
+    },
+    "2889": {
+      "all_other_work_free": {
+        "probes_at_each_layer": 2367,
+        "rows": {
+          "90": {
+            "optimistic_T": 15441834,
+            "raw_nohit_exponent_upper_millibits": 552395,
+            "single_message_obstruction": false,
+            "conditional_all_message_obstruction": false
+          },
+          "91": {
+            "optimistic_T": 15441834,
+            "raw_nohit_exponent_upper_millibits": 552395,
+            "single_message_obstruction": false,
+            "conditional_all_message_obstruction": false
+          },
+          "92": {
+            "optimistic_T": 15441834,
+            "raw_nohit_exponent_upper_millibits": 552395,
+            "single_message_obstruction": false,
+            "conditional_all_message_obstruction": false
+          },
+          "93": {
+            "optimistic_T": 15441834,
+            "raw_nohit_exponent_upper_millibits": 552395,
+            "single_message_obstruction": false,
+            "conditional_all_message_obstruction": false
+          },
+          "94": {
+            "optimistic_T": 15441834,
+            "raw_nohit_exponent_upper_millibits": 552395,
+            "single_message_obstruction": false,
+            "conditional_all_message_obstruction": false
+          }
+        }
+      },
+      "block_ceiling": 2369,
+      "spare_reserved": 2,
+      "max_wots_probes_granted_to_each_layer": 24,
+      "lower_bound_R_over_C": "14986328675084728586268118603926182567553943926526286124875543/721033093117887431240079873807384536285552276212677020221440",
+      "original_gate_max_origin_upper_bound": 347244943399385056494792726372,
+      "rows": {
+        "90": {
+          "upper_gate_width": 4331468894,
+          "capped_at_original_width": 15441834,
+          "raw_nohit_exponent_lower_millibits": 552388,
+          "raw_nohit_exponent_upper_millibits": 552395,
+          "single_message_obstruction_even_at_optimistic_width": false,
+          "independent_all_message_obstruction_even_at_optimistic_width": false,
+          "detached": {
+            "126": {
+              "load_at_p_one": 68719476736,
+              "load_at_p_zero": 137438953472,
+              "inherited_rate_and_load": "no p"
+            },
+            "127": {
+              "load_at_p_one": 137438953472,
+              "load_at_p_zero": 274877906944,
+              "inherited_rate_and_load": "no p"
+            }
+          }
+        },
+        "91": {
+          "upper_gate_width": 2165734447,
+          "capped_at_original_width": 15441834,
+          "raw_nohit_exponent_lower_millibits": 552388,
+          "raw_nohit_exponent_upper_millibits": 552395,
+          "single_message_obstruction_even_at_optimistic_width": false,
+          "independent_all_message_obstruction_even_at_optimistic_width": false,
+          "detached": {
+            "126": {
+              "load_at_p_one": 34359738368,
+              "load_at_p_zero": 68719476736,
+              "inherited_rate_and_load": "no p"
+            },
+            "127": {
+              "load_at_p_one": 68719476736,
+              "load_at_p_zero": 137438953472,
+              "inherited_rate_and_load": "no p"
+            }
+          }
+        },
+        "92": {
+          "upper_gate_width": 1082867223,
+          "capped_at_original_width": 15441834,
+          "raw_nohit_exponent_lower_millibits": 552388,
+          "raw_nohit_exponent_upper_millibits": 552395,
+          "single_message_obstruction_even_at_optimistic_width": false,
+          "independent_all_message_obstruction_even_at_optimistic_width": false,
+          "detached": {
+            "126": {
+              "load_at_p_one": 17179869184,
+              "load_at_p_zero": 34359738368,
+              "inherited_rate_and_load": "no p"
+            },
+            "127": {
+              "load_at_p_one": 34359738368,
+              "load_at_p_zero": 68719476736,
+              "inherited_rate_and_load": "no p"
+            }
+          }
+        },
+        "93": {
+          "upper_gate_width": 541433611,
+          "capped_at_original_width": 15441834,
+          "raw_nohit_exponent_lower_millibits": 552388,
+          "raw_nohit_exponent_upper_millibits": 552395,
+          "single_message_obstruction_even_at_optimistic_width": false,
+          "independent_all_message_obstruction_even_at_optimistic_width": false,
+          "detached": {
+            "126": {
+              "load_at_p_one": 8589934592,
+              "load_at_p_zero": 17179869184,
+              "inherited_rate_and_load": "p=1 only"
+            },
+            "127": {
+              "load_at_p_one": 17179869184,
+              "load_at_p_zero": 34359738368,
+              "inherited_rate_and_load": "p=1 only"
+            }
+          }
+        },
+        "94": {
+          "upper_gate_width": 270716805,
+          "capped_at_original_width": 15441834,
+          "raw_nohit_exponent_lower_millibits": 552388,
+          "raw_nohit_exponent_upper_millibits": 552395,
+          "single_message_obstruction_even_at_optimistic_width": false,
+          "independent_all_message_obstruction_even_at_optimistic_width": false,
+          "detached": {
+            "126": {
+              "load_at_p_one": 4294967296,
+              "load_at_p_zero": 8589934592,
+              "inherited_rate_and_load": "every p"
+            },
+            "127": {
+              "load_at_p_one": 8589934592,
+              "load_at_p_zero": 17179869184,
+              "inherited_rate_and_load": "every p"
+            }
+          }
+        }
+      }
+    }
+  },
+  "scope": "Direct salt and one message probe in verification; original 44-bit position/gate regrouping, gate width at most T0, all declared field products, WOTS sums within three of each original, arbitrary equal carry labels and first-public-hit residue counts. Two spare verifier compressions. Per-layer class miss <=2^-30; all independent-message assertions require independent message tapes conditional on the target table. Optimistic upper bounds, not existence, security or performance.",
+  "official_score": null
+}

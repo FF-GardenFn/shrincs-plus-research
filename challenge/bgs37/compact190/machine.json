@@ -1,0 +1,417 @@
+{
+  "source_revision": "f9e8506ff2ad6f69462833372f39b66789818969",
+  "source_sha256": "4a16a544c8df89f5d53f37d1a895e3674bf7d6e6456de99826b4d50734709485",
+  "riscv_sha256": "6f717244e7d67bef46e0424664e37520a3c03c627308d897c06eebaa81cd9e06",
+  "official_checker": false,
+  "certificate_exported": false,
+  "command": "python3 -B bgs37/compact190/machine.py --receipt bgs37/compact190/machine.json",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "image_sha256": {
+    "keygen": "14a6f5aa86682d4c928b628b6021588bd2728773506661fea5cc90c1101022ce",
+    "sign": "b1b8785fa8671ba17816e8519d9bd4eaac233313e7f645fe632b4b8a243d6dad",
+    "verify": "9a2f4d619602ff0578274898772013e414a27d2d32cfddf4b217651389351717"
+  },
+  "image_words": {
+    "keygen": 264,
+    "sign": 1234,
+    "verify": 967
+  },
+  "source_policy": {
+    "bytes": 74480,
+    "claim": {
+      "A": 9860,
+      "C": 596200,
+      "S": 2981,
+      "layout": {
+        "message": 48,
+        "public_key": 32,
+        "secret_key": 0,
+        "signature": 80
+      }
+    },
+    "errors": [],
+    "files": 56,
+    "ok": true
+  },
+  "source_policy_exit": 0,
+  "module_sha256": {
+    "RiscvZkvm.Rv64.Word": "548da82615fafd40cfe25c24f5825d8a41e7640ee8b1d66054b544a011904283",
+    "RiscvZkvm.Rv64.Basic": "60288b835a8f8376240e642d273422e7e0ca7e72251487c8b96aceb98b3a24b9",
+    "RiscvZkvm.Interpreter.Decode": "f0da10aced876faf09cf6f3ace0a647ddb4938dd01346e45df919585e724dd77",
+    "RiscvZkvm.Rv64.ZiskAccel": "7c7276c20691340d3fe0e276c68331115207375f6e4da9d8cb754beca31494ab",
+    "RiscvZkvm.Rv64.Instructions": "13c295d56bde0f4c5c2b73788da67d0ab6ced9f16ca6ea9ebd8598d55c40fe3e",
+    "RiscvZkvm.Rv64.Execution": "9db44fc3a2a586d54e46903ca57724a3c6e90fb013ef432d53a319267225fcea",
+    "RiscvZkvm.Rv64.StepOn": "36fce3a20ea783b28cfc6d1ae5a8ca48cac646425559c386393006e26a19bb7d",
+    "ShrincsGolf.Parameters": "07f03755c61408d4bfd000d91c5316e5d20d57553cb1095e74500a4bc7d0ed7d",
+    "ShrincsGolf.Riscv": "a4c7bc961cf97daff73e4ef42c47e130c9e2e9b14857fedb1225f4ea65eb90ad",
+    "ShrincsGolf.Statements": "fbaffdf08db5bb457010c8c5639efd1f15765c4f49bc083c4b93747887b80298",
+    "ShrincsGolfCandidate.BgsCompact190.Steps": "41f8935e860f852d0860b3b69af6755380416f00a02bce8c5ca38ef5ef32ffcc",
+    "ShrincsGolfCandidate.BgsCompact190.TopOps": "1a842be38414cf295c384e9a31de843ebfa85908310d20d900aa99dc63e69330",
+    "ShrincsGolfCandidate.BgsCompact190.Price": "42c2dba43b1537201bcac93518a9adc42344e8a4c09a59eca7ca64ee6080261f",
+    "ShrincsGolfCandidate.BgsCompact190.KeygenSlice0": "188b84e42d78c9ee10efc1d98cb2290ca13183fca8d2ec0054f14b1c5757a08f",
+    "ShrincsGolfCandidate.BgsCompact190.KeygenSlice1": "2ceff87d2d83b6f93809ad5f72925996ecd15dc7e90fa17f074c56decf4e144f",
+    "ShrincsGolfCandidate.BgsCompact190.KeygenSlice2": "1360593770609fde6e6c9e72484f4a43e2f87e1eda6283caba53549baf8b9b8a",
+    "ShrincsGolfCandidate.BgsCompact190.KeygenSlice3": "f4b43c7842abd02ceeb78c34dab26d98aa509d6f8b582094a06a05b2f28209ae",
+    "ShrincsGolfCandidate.BgsCompact190.KeygenSlice4": "5e2c40e00a6e24c17be0c4ac4b01d60bbd01d94a4c1893bcedb455e7633d6753",
+    "ShrincsGolfCandidate.BgsCompact190.Keygen": "55446dd2a7e511530fe00717e4ee62fb0ff0fbbf94ce1b487cabd3ddc99a98e4",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice0": "bf8b9bedccd056ee9046d488858e466126b812642ece1af7bd9dfb324a272496",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice1": "17488c6fa814c3fe5cee7b0bf61b64258cde3bfc6faaa4ff7ea67b1c465fb603",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice2": "5ea0bd1e32ab01973961dc1923021a9a151e0632b7af121261141c17dc055c80",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice3": "447f7217e67174b8b476cacf7976dbde17e49379468da5c22daf7cc25a01c08e",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice4": "b733e9a2edc9f6e4ce4118c2cc43f29ef4aea7acc6b0fe267a931f57fabe5d9c",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice5": "dccb49dcbca89fd1ed69edff35a46148849ee49f9d6058c6523538acbbd324ca",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice6": "661bb1c68d78f53219fbc6fa699c35499841ff6ec8328caab0da2da4358c2d94",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice7": "631f1324249fcd43e59fdcabaf9f822fd2ded9db38107a71de2670d149d549d2",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice8": "6e7de07f99eb7cb687f73c7f0aac7affc123a6ef551c42d59e72fff4cbfb5060",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice9": "da3116ded658b4ccb1d5228be8ada7d3a825927af11cd77987f381488e571b2f",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice10": "ae1336b90126e79afabd252cd20c9d29acc1ecd727aa073298e0b6de6c38d63d",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice11": "2b8c79bcc6ed0769758a27cab4dc4ee1fe09fc370a526ba1691c6c70cd8bcc14",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice12": "2e7e409588413346191218bcdf2959e79a67c598d44cc3b08040a695a8c2335d",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice13": "48f0c768e3e224d2518892a660ab618fee921856afded8029ba537ea3d1d33ab",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice14": "e80badfdff5a14539b253e44771817385aca330e0c03d7831d42d8e0833a88ab",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice15": "d67d3b81b0f3e3a7205ed1216e4b232dcd8ded2a4d35365cdf3d22b8c5855c93",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice16": "c2bb6a98e1833976cfc8e8d8ef03f19f9a6b7a09153e6d4be9bf79ee1736245f",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice17": "74133fcc002c29334e2701b77830e5c3dded17120d4b350ec2b22d38884be030",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice18": "98227a980d0b4e9e785ef588e2cc1846ab2a6bd500169087a396a02d0a090a6b",
+    "ShrincsGolfCandidate.BgsCompact190.SignSlice19": "e955cfc142d94209010666f7bb6a83c62c1317b7d5a147713309f93ac982a52f",
+    "ShrincsGolfCandidate.BgsCompact190.Sign": "08fb1d0110de281c36cfb3c0a8c8996a6af1a51d0336e747579fd7c0a8393706",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice0": "20104b7fecdda4e80a4a08630991af39ddb9c2ca8f8c48374d0381e6ccff4813",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice1": "eadc0924d7adc558b937b0bc8c4b419cd7b7047c6ca3512a85d5fb7acad7531c",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice2": "fe282dae04aea4f871150a624a574a3ad4074f9ac21ec13baabf285d1d6d3ef6",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice3": "261c44a0b540deb2329518941057ba290708a83b056200268ac00305d824e925",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice4": "d89c8cf3dc58343fb7f00d16d1356ed3e33961ba35c3e7581dba2b9101863a46",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice5": "723e039f39724d438655b063f68641c9d0485d97b000ee0a7e70de2ae805f2db",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice6": "5d80679b42d810e9ae62a83e7194be19ce8b8eb80eba0fb57a59a115077a2317",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice7": "d2ce1bc42d3f1699107a8861189982f75b3e22a48f9241added217efe128521e",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice8": "5f027168f3811cf911984675f1579edb37f8eb0d6ac48490f40917b96145336a",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice9": "b0ad40b23cc425e9958647f169ee2b123b1fc9ff511afb95e47881ccb3ef6aa5",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice10": "fd61d321de6f2ef5bbf7260575bc882e49838b366f074811a072be82d1501747",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice11": "bef47fb64f041c16214b819a42f332c4fd39bb2b77679461c7bcc9ee45f077d1",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice12": "f85047ff4c92b22dfdb24c51947349d1722c53052ac6a3be902b0c3223861883",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice13": "68c6932d8dccf5ecf27828db3fe44acf89dd224dbbd4205037dec503ac779ca9",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice14": "6adf95aa1dc28a80db6173bf47970bc13b661fcb29d72ffc3a1106747554b822",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice15": "a3e56a68441059a79da48de07465e61e80e3f9ede2c957d35fff8585c55c7082",
+    "ShrincsGolfCandidate.BgsCompact190.Verify": "18f3634ab79b4d4581b44f91371c0ab99c4bd2e46d76477150f5c29e07f785bf",
+    "ShrincsGolfCandidate.BgsCompact190.Images": "170d1655a9c1deee0e0e41204cb16824e8bf935d35cd85985954902bc2b9c513",
+    "ShrincsGolfCandidate.BgsCompact190.SignTop": "2e6dc26033593d4c17741a9b00bae691d06b48e2ded22bea81bee3e3d8b2d1ec",
+    "ShrincsGolfCandidate.BgsCompact190.VerifyTop": "75a2a5cdb15ec5ef0b7fdf2bca898cca28e828db66d64ad6ef1b9be7ec9d392a",
+    "ShrincsGolfCandidate.BgsCompact190.Submission": "f891d3b8a5dc95b8eb243666a50e91afc0d3ca6cd2d35a163e04742b41e01a17"
+  },
+  "upstream_declarations_sha256": {
+    "ZiskAccel:keccakRC": "e91a4d373bd626aa6594afbb9e9c3160c010fedc7c10fe02eb53a9ce5a478195",
+    "ZiskAccel:rhoOff": "c9f6b2ed64303005a584f650a5e9d1b8f44f242ceb30c9102060571477c794d1",
+    "ZiskAccel:keccakRound": "80ff64ed0f889dad7d32ef4b3815766e1a11b35cf6315f1fe1df7964a6bd38bb",
+    "ZiskAccel:keccakF": "5aeba36c141f2457edc6dd2a44484b2644720bc914c8d403afc1b46061c7bd8c",
+    "ZiskAccel:keccakRounds": "ff4ba4a8bb73da48636caf3877fe2653946debc0092237c12668ef6998c30318",
+    "ZiskAccel:sha256K": "64ae9c99965d6d8f027c0b4b48e78861a5e9ecf20cedb4eed02266494ea9b99a",
+    "ZiskAccel:sha256W": "ff58456f6551e3618298c7c73e5aa4b7c8049132ce6b3b7345dadaf37ce692cb",
+    "ZiskAccel:sha256Compress": "a36e8dc297d93ba18b8efbe3c9a961971d4651824239f559b9b1905bdbac86db",
+    "ZiskAccel:leLimbsToNat": "a42dcaf975945368255b535c09fa76872148e9a8b6ad18d82271655e22cad39f",
+    "ZiskAccel:natToLeLimbs": "7afeb7a995b907c195e15825c684b996057aab0802de0304c8c017a87dda16bd",
+    "ZiskAccel:arith256Mod": "8c0a94e5bc49cccfdd8f2e713c4c0cdb36e492fa247205f79d832d8014f6bceb",
+    "ZiskAccel:blake2Sigma": "88cdd4a3bbf31932a99d8856c2f88a650e6c49532a79f55cb61cdde08a8f678a",
+    "ZiskAccel:blakeG": "bdc2a7ccce0ce1e330e617e6ddc8ed74a90535ad42aa27b6837292edcf1c2688",
+    "ZiskAccel:blake2bRound": "0b84aa9c388e205bcd310300b403c129ec5e6f1985712d1f36f0cb5e983a7334",
+    "ZiskAccel:powModAux": "d3c84cbfd974be3836accd3c841a09d8d9a493c04d78bd6fbde4f9dbed93d44e",
+    "ZiskAccel:powMod": "8afc1358f96dd2b55073b22a53894b3e136fdabe4840ed7d3823412b7813e264",
+    "ZiskAccel:invMod": "5657bf8e43d141abb4bc3d9b3ee9d3633288c2a6fa11d0748f7e6c9c5a532fba",
+    "ZiskAccel:curveAdd": "d56a3d5dae3938f66f60b5a89500085d598923d1bf702f1d4bd09402d48679e8",
+    "ZiskAccel:curveDbl": "fafa46f62da3a127ffd85c8718f9c0fb702287e92e11c062d82f7a09e445633c",
+    "ZiskAccel:curveAddL": "3f8a82074acea95ab2935c05f357db33968f63a6dc6e50d123a3edcba3a8011c",
+    "ZiskAccel:curveDblL": "cc1f76e088491b0323ed086975dcfda7b7368f000c7470d6a2a39f37d9d4b8cd",
+    "ZiskAccel:ptValid": "233cd6edd22e3b3cdd5b8db0a92a0a76f62d191f9b989d5840e90eddc4b3ffd6",
+    "ZiskAccel:secpP": "1345dd00ea3f0259df94261482e9848177714d902329115171df0aef8d87b958",
+    "ZiskAccel:complexAddL": "5488613a05dac4c9ce6f612194755683b8f4ea944712b418b655b75eb9f6a79e",
+    "ZiskAccel:complexSubL": "fa573c22a574dc41b3018cdacf9c3c2b891f01480b74f8a0ea2246f98166c5aa",
+    "ZiskAccel:complexMulL": "e2b84e12372178bb47c746d0c08684da115ec3a235e2cbf600c7097d42d83313",
+    "ZiskAccel:bn254P": "b5cf96a8aa98f1f83a3fafe543961a7878214b2e4522a5af13f76e43f6204980",
+    "ZiskAccel:bls12P": "91a7dc34f43edf612896175e3b80522a82fbf92ab5e32e34b7d25b6fcf1b7203",
+    "ZiskAccel:dwordsToU32s": "56f6b470a37332108a66e8442c075deb788ede186d076d07c19b4d3444030c5f",
+    "ZiskAccel:byteSwap32": "0b6546189b0f7a29a77486adf7d4fe65e8b502fd51f27c3d306964127d54f193",
+    "ZiskAccel:dwordBE": "acff1334474552cb0b53edbe9294a071bc85f123ae152b0665548ae7541c0428",
+    "ZiskAccel:dwordsToU32sBE": "995d78cae6bb2c5fd560f10dcaf40328aef80a97f3ff09b6c23c0be2060bab4b",
+    "ZiskAccel:u32sToDwords": "77e6c5ba2fb9aa243acc1b307a5014abd97e5b58ce7c6b7539f2259ffb207c77",
+    "ZiskAccel:u32PairWord": "3e8d6dfb3c6efac1bdd90685698757c63760073f8ec3ec5bc233475f0f40aeb7",
+    "ZiskAccel:csrsWrite": "23b955b907b7c98e8171fb458cc40393cfd995cb6e9552efd4bea34f68e892ea",
+    "ZiskAccel:execCsrs": "e9c61e7f1291af1f604ba9fc695706e1ef6d829b56de2d927a1424865137d75c",
+    "Instructions:signExtend12": "318e2ef4a0845150531abde3e1b0821fa1bd6a964fb0cbbb094baaacf897e0d4",
+    "Instructions:signExtend13": "15d2cb07c3df98f7aab5832d077f86a4dae79670c965186073f2f036c44afa90",
+    "Instructions:signExtend21": "3786f5a1096c67113ac70ae5af7af04be8ba553ba3e4d618546e2bdccde40b43",
+    "Instructions:rv64_div": "68f20dbcf65c2c45e3cb3c4143e092883365b797f8e74522a017f5b4d0439546",
+    "Instructions:rv64_divu": "d25814fa0978d9a75762f7fa116f3473b020c9d6344945a9941c091c440ca6ad",
+    "Instructions:rv64_rem": "a909e72f4554091e64268a36e3eea172a6e920711f38bff33811067b81c18dd1",
+    "Instructions:rv64_remu": "76f7af0d1c7ea717beebfc789e30d3f0c61ed709b81f7391b9c697583ecdbb92",
+    "Instructions:rv64_mulh": "f8d309e6db53cb84e98c6307e9e81ee8243de1eafd47069dca0c52d28db2096a",
+    "Instructions:rv64_mulhsu": "08aa9fb74df87199fb17c73d4b37c31d1987ca4c85040bae4a2495db3edf644d",
+    "Instructions:rv64_mulhu": "c6b20e7a81df9fb2397df24aeca16e82ec799b2a9a011225ead7408c32eddefc",
+    "Execution:execInstrBr": "9aa77d2b4647e6d0a64b7f99a33fefb99361e4750a7cea544e7fa3cf3465100c",
+    "StepOn:memAccess": "fc5e4e542ef813a697e61c460d25f93dd0f17f010b9695212106300ad3a3d497",
+    "Parameters:Byte": "0c641a8e6ac81ea7e1efaf144bd823ad0d0fd058ef8ef359e06be458ecd3dab5",
+    "Parameters:Bytes": "dabf928cd03622fe92c90cfd084aa2c1755c6c754be5531795dfd6952c951951",
+    "Parameters:MEMORY_BYTES": "e659ca130a371752b43e09ce99e71455cef8c29b1daa73cd00652cc21832e366",
+    "Parameters:MAX_PROGRAM_BYTES": "84a224250bb210d538b13f313fcc100e4b0791ed200e48400edf150d467de105",
+    "Parameters:MAX_SIGNATURE_BYTES": "37218f88b27b280fbb6958dbccd1fa9ace22e2dfa503cf6d7336fae54f461c3e",
+    "Parameters:VERIFICATION_CYCLES_PER_BYTE": "7fe3041ffe5267eafc5e25c8b19b82c95617a669e554f527020852f62969b7b5",
+    "Parameters:Program": "5c1970f49a3cc99ca856f12e1369907e27cdf6f5b29525467a4831b7c1bf9739",
+    "Parameters:Sizes": "ef295ad90dc3cf47fbfe9727e01e3f67551c55112e7e2a35fb33e0abf778d02c",
+    "Parameters:Layout": "1c596d77f539d2a9e151d60c76230cca8764ce9a6a4c08a573056a789315a8bf",
+    "Parameters:Sizes.Valid": "bd465c3e695a57190ac430567a720887a7dd8399beebaa9e4b41ece405d570cb",
+    "Riscv:Image": "4efa5f5291da0be92b8ca75debdc48afef2bebc8d7a6244e8abb1b4352e197fe",
+    "Riscv:Image.byteSize": "0461b411aa0c4db4f06b96bbf74f75368492767e75f8e91c735b89e44bd11ef9",
+    "Riscv:WordOp": "4922d96cc82c12deb279f151a86cae6db2610ea861fd1f5826f3b7a9cb496db2",
+    "Riscv:Instruction": "77e2f6a1e6b824aad83145a38bc86fe0369296e0ddafa1c809d83b71fa5b2511",
+    "Riscv:decodeInstruction": "b73268362019bcdb071499484d040a218886695493c48d1547a45f11d5a818cf",
+    "Riscv:instructionCycles": "d7b0ebf0c6a1c90e40e4b22111f6d9f1fe9a20a89fb85a4b06d55b16d192f6a0",
+    "Riscv:rangeValid": "d4820b84b5115e48114101c616e9ece73b88bab357d314fe8beef0329ffdd01e",
+    "Riscv:accessValid": "866d18e930d9f880ff123fe8dce190a6d214f07cb0528d692d42122a23ebdc86",
+    "Riscv:wordResult": "5746a443cec4cc88a482d3aac124903927a408abe9bd126b231a02549910b7f6",
+    "Riscv:memoryArgumentsValid": "34510c9f8860ee0299aa77b6daf30ea176bba8ccdbe4d05d2f636b07208a1c6d",
+    "Riscv:ordinaryStep": "bffbd8462b8ba4aadd4806047609a1aa8ae51954c0d5fd0b17a2a9711b3301b3",
+    "Riscv:fetch": "4810ca63fba5500cb0cec84bbad0e7ac7908037ebd4c7d4c6e6c7c0f57b8fcbe",
+    "Riscv:dataBase": "4e545e34b7783458f2bbc19720e3dc428ac6e9a118c9e37110b127018e166c6e",
+    "Riscv:layoutBuffers": "5602ade8c78ad296571873dc9fd9878ad25a75f9abc63a637d6d86008230893a",
+    "Riscv:DisjointBuffers": "119aa3932556a97493c03f1022aab47f84c3c356c91b38b432187f4faf991623",
+    "Riscv:LayoutValid": "a50af555024d6621473d84d0fd40220a611fcc057a305a8c4e76afd46d49752e",
+    "Riscv:Image.Valid": "c3e8b9904fc88e1eef615c2b537a88b97cbcf85c8c73e5b14abee10604cfd866",
+    "Programs:Submission": "277b6caa3283f8ef378d1a90484465d0d5fd82cdf9b64714d6d68554e4ead7b0",
+    "Statements:Submission.Admission": "5c18a7edf820cbc89676b22fbf5bc15c3efc2d700e24fe7886364a978ca25606",
+    "Bgs4/Machine/Rv:Steps": "ef11a51ad3497079542b9dc7b8a8d440fae5036502fdd9339a2adfacaa6cecc3"
+  },
+  "theorems": {
+    "wrote_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wrote_only_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "store_core": [
+      "propext",
+      "Quot.sound"
+    ],
+    "read_core": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gate_core": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygenSlice0_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygenSlice1_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygenSlice2_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygenSlice3_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygenSlice4_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygen_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygen_length": [],
+    "keygen_bytes": [],
+    "signSlice0_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice1_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice2_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice3_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice4_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice5_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice6_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice7_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice8_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice9_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice10_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice11_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice12_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice13_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice14_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice15_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice16_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice17_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice18_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSlice19_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_length": [],
+    "sign_bytes": [],
+    "verifySlice0_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice1_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice2_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice3_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice4_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice5_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice6_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice7_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice8_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice9_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice10_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice11_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice12_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice13_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice14_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifySlice15_priced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verify_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verify_length": [],
+    "verify_bytes": [],
+    "sign_write_top": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_read_top": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_return_verdict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verify_write_top": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verify_read_top": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verify_return_verdict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signature_bytes": [],
+    "layout_offsets": [],
+    "algorithm_bytes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "admission": [],
+    "cycle_limit": []
+  },
+  "scope": "Admission, byte sizes, all instruction decode/prices, and the actual top-row initialization, parameter read and accumulator verdict in both images (2, 1, 3 ordinary steps/cycles). Each segment states its entry PC/register/memory preconditions. Intervening decoder loops, all-input runtime, and the full security/completeness certificate remain open."
+}

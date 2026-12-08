@@ -1,0 +1,1419 @@
+start:
+    0 001000 4e8000ef  jal ra, +1256                  | jal 1256  -> vf_entry_shim
+    1 001004 08051863  bne a0, zero, +144             | bnez a0, 144  -> ver_fail
+    2 001008 000012b7  lui t0, 0x1                    | lui t0, 1
+    3 00100c 0a028293  addi t0, t0, 160               | addi t0, t0, 160
+    4 001010 0002b303  ld t1, 0(t0)                   | ld t1, 0(t0)
+    5 001014 0082b383  ld t2, 8(t0)                   | ld t2, 8(t0)
+    6 001018 0102be03  ld t3, 16(t0)                  | ld t3, 16(t0)
+    7 00101c 008e1e13  slli t3, t3, 8                 | slli t3, t3, 8
+    8 001020 003e6e13  ori t3, t3, 3                  | ori t3, t3, 3
+    9 001024 00001eb7  lui t4, 0x1                    | lui t4, 1
+   10 001028 01ceb023  sd t3, 0(t4)                   | sd t3, 0(t4)
+   11 00102c 000eb423  sd zero, 8(t4)                 | sd zero, 8(t4)
+   12 001030 006eb823  sd t1, 16(t4)                  | sd t1, 16(t4)
+   13 001034 007ebc23  sd t2, 24(t4)                  | sd t2, 24(t4)
+   14 001038 03003303  ld t1, 48(zero)                | ld t1, 48(zero)
+   15 00103c 026eb023  sd t1, 32(t4)                  | sd t1, 32(t4)
+   16 001040 03803303  ld t1, 56(zero)                | ld t1, 56(zero)
+   17 001044 026eb423  sd t1, 40(t4)                  | sd t1, 40(t4)
+   18 001048 04003303  ld t1, 64(zero)                | ld t1, 64(zero)
+   19 00104c 026eb823  sd t1, 48(t4)                  | sd t1, 48(t4)
+   20 001050 04803303  ld t1, 72(zero)                | ld t1, 72(zero)
+   21 001054 026ebc23  sd t1, 56(t4)                  | sd t1, 56(t4)
+   22 001058 00000293  addi t0, zero, 0               | li t0, 0
+   23 00105c 00001537  lui a0, 0x1                    | lui a0, 1
+   24 001060 04000593  addi a1, zero, 64              | li a1, 64
+   25 001064 00001637  lui a2, 0x1                    | lui a2, 1
+   26 001068 06060613  addi a2, a2, 96                | addi a2, a2, 96
+   27 00106c 00000073  ecall                          | ecall
+   28 001070 250000ef  jal ra, +592                   | jal 592  -> check_hmsg
+   29 001074 02050063  beq a0, zero, +32              | beqz a0, 32  -> ver_fail
+   30 001078 290000ef  jal ra, +656                   | jal 656  -> decode_hmsg
+   31 00107c 1e5000ef  jal ra, +2532                  | jal 2532  -> bgs_verify
+   32 001080 6a1000ef  jal ra, +3744                  | jal 3744  -> ht_verify
+   33 001084 00051863  bne a0, zero, +16              | bnez a0, 16  -> ver_fail
+   34 001088 00100293  addi t0, zero, 1               | li t0, 1
+   35 00108c 00000513  addi a0, zero, 0               | li a0, 0
+   36 001090 00000073  ecall                          | ecall
+ver_fail:
+   37 001094 00100293  addi t0, zero, 1               | li t0, 1
+   38 001098 00100513  addi a0, zero, 1               | li a0, 1
+   39 00109c 00000073  ecall                          | ecall
+hout_nodec:
+   40 0010a0 000012b7  lui t0, 0x1                    | lui t0, 1
+   41 0010a4 04028293  addi t0, t0, 64                | addi t0, t0, 64
+   42 0010a8 0002b503  ld a0, 0(t0)                   | ld a0, 0(t0)
+   43 0010ac 0082b583  ld a1, 8(t0)                   | ld a1, 8(t0)
+   44 0010b0 00259593  slli a1, a1, 2                 | slli a1, a1, 2
+   45 0010b4 0025d593  srli a1, a1, 2                 | srli a1, a1, 2
+   46 0010b8 0102b303  ld t1, 16(t0)                  | ld t1, 16(t0)
+   47 0010bc 0182b383  ld t2, 24(t0)                  | ld t2, 24(t0)
+   48 0010c0 00500613  addi a2, zero, 5               | li a2, 5
+   49 0010c4 02c37333  remu t1, t1, a2                | remu t1, t1, a2
+   50 0010c8 02c3f3b3  remu t2, t2, a2                | remu t2, t2, a2
+   51 0010cc 00730333  add t1, t1, t2                 | add t1, t1, t2
+   52 0010d0 02c37633  remu a2, t1, a2                | remu a2, t1, a2
+   53 0010d4 00008067  jalr zero, 0(ra)               | ret
+hout_nodem:
+   54 0010d8 000012b7  lui t0, 0x1                    | lui t0, 1
+   55 0010dc 04028293  addi t0, t0, 64                | addi t0, t0, 64
+   56 0010e0 0002b503  ld a0, 0(t0)                   | ld a0, 0(t0)
+   57 0010e4 0082b583  ld a1, 8(t0)                   | ld a1, 8(t0)
+   58 0010e8 00359593  slli a1, a1, 3                 | slli a1, a1, 3
+   59 0010ec 0035d593  srli a1, a1, 3                 | srli a1, a1, 3
+   60 0010f0 0102b303  ld t1, 16(t0)                  | ld t1, 16(t0)
+   61 0010f4 0182b383  ld t2, 24(t0)                  | ld t2, 24(t0)
+   62 0010f8 00500613  addi a2, zero, 5               | li a2, 5
+   63 0010fc 02c37333  remu t1, t1, a2                | remu t1, t1, a2
+   64 001100 02c3f3b3  remu t2, t2, a2                | remu t2, t2, a2
+   65 001104 00730333  add t1, t1, t2                 | add t1, t1, t2
+   66 001108 02c37633  remu a2, t1, a2                | remu a2, t1, a2
+   67 00110c 00008067  jalr zero, 0(ra)               | ret
+hash_merge_c:
+   68 001110 00001337  lui t1, 0x1                    | lui t1, 1
+   69 001114 00a33023  sd a0, 0(t1)                   | sd a0, 0(t1)
+   70 001118 00b33423  sd a1, 8(t1)                   | sd a1, 8(t1)
+   71 00111c 00c33823  sd a2, 16(t1)                  | sd a2, 16(t1)
+   72 001120 00d33c23  sd a3, 24(t1)                  | sd a3, 24(t1)
+   73 001124 02f33023  sd a5, 32(t1)                  | sd a5, 32(t1)
+   74 001128 03033423  sd a6, 40(t1)                  | sd a6, 40(t1)
+   75 00112c 02e33823  sd a4, 48(t1)                  | sd a4, 48(t1)
+   76 001130 03133c23  sd a7, 56(t1)                  | sd a7, 56(t1)
+   77 001134 00000293  addi t0, zero, 0               | li t0, 0
+   78 001138 00030513  addi a0, t1, 0                 | mv a0, t1
+   79 00113c 04000593  addi a1, zero, 64              | li a1, 64
+   80 001140 00001637  lui a2, 0x1                    | lui a2, 1
+   81 001144 04060613  addi a2, a2, 64                | addi a2, a2, 64
+   82 001148 00000073  ecall                          | ecall
+   83 00114c 00008067  jalr zero, 0(ra)               | ret
+hash_merge_m:
+   84 001150 00001337  lui t1, 0x1                    | lui t1, 1
+   85 001154 03d71393  slli t2, a4, 61                | slli t2, a4, 61
+   86 001158 0076e3b3  or t2, a3, t2                  | or t2, a3, t2
+   87 00115c 03d89e13  slli t3, a7, 61                | slli t3, a7, 61
+   88 001160 01c86e33  or t3, a6, t3                  | or t3, a6, t3
+   89 001164 00a33023  sd a0, 0(t1)                   | sd a0, 0(t1)
+   90 001168 00b33423  sd a1, 8(t1)                   | sd a1, 8(t1)
+   91 00116c 00c33823  sd a2, 16(t1)                  | sd a2, 16(t1)
+   92 001170 00733c23  sd t2, 24(t1)                  | sd t2, 24(t1)
+   93 001174 02f33023  sd a5, 32(t1)                  | sd a5, 32(t1)
+   94 001178 03c33423  sd t3, 40(t1)                  | sd t3, 40(t1)
+   95 00117c 02033823  sd zero, 48(t1)                | sd zero, 48(t1)
+   96 001180 02033c23  sd zero, 56(t1)                | sd zero, 56(t1)
+   97 001184 00000293  addi t0, zero, 0               | li t0, 0
+   98 001188 00030513  addi a0, t1, 0                 | mv a0, t1
+   99 00118c 04000593  addi a1, zero, 64              | li a1, 64
+  100 001190 00001637  lui a2, 0x1                    | lui a2, 1
+  101 001194 04060613  addi a2, a2, 64                | addi a2, a2, 64
+  102 001198 00000073  ecall                          | ecall
+  103 00119c 00008067  jalr zero, 0(ra)               | ret
+run_chain_c:
+  104 0011a0 08088c63  beq a7, zero, +152             | beqz a7, 152  -> run_chain_c_done
+  105 0011a4 00050e13  addi t3, a0, 0                 | mv t3, a0
+  106 0011a8 00058e93  addi t4, a1, 0                 | mv t4, a1
+  107 0011ac 00060f13  addi t5, a2, 0                 | mv t5, a2
+  108 0011b0 00001fb7  lui t6, 0x1                    | lui t6, 1
+  109 0011b4 00efb423  sd a4, 8(t6)                   | sd a4, 8(t6)
+  110 0011b8 020fb023  sd zero, 32(t6)                | sd zero, 32(t6)
+  111 0011bc 020fb423  sd zero, 40(t6)                | sd zero, 40(t6)
+  112 0011c0 020fbc23  sd zero, 56(t6)                | sd zero, 56(t6)
+run_chain_c_loop:
+  113 0011c4 00f81333  sll t1, a6, a5                 | sll t1, a6, a5
+  114 0011c8 00d36333  or t1, t1, a3                  | or t1, t1, a3
+  115 0011cc 006fb023  sd t1, 0(t6)                   | sd t1, 0(t6)
+  116 0011d0 01cfb823  sd t3, 16(t6)                  | sd t3, 16(t6)
+  117 0011d4 01dfbc23  sd t4, 24(t6)                  | sd t4, 24(t6)
+  118 0011d8 03efb823  sd t5, 48(t6)                  | sd t5, 48(t6)
+  119 0011dc 00000293  addi t0, zero, 0               | li t0, 0
+  120 0011e0 000f8513  addi a0, t6, 0                 | mv a0, t6
+  121 0011e4 04000593  addi a1, zero, 64              | li a1, 64
+  122 0011e8 00001637  lui a2, 0x1                    | lui a2, 1
+  123 0011ec 04060613  addi a2, a2, 64                | addi a2, a2, 64
+  124 0011f0 00000073  ecall                          | ecall
+  125 0011f4 00063e03  ld t3, 0(a2)                   | ld t3, 0(a2)
+  126 0011f8 00863e83  ld t4, 8(a2)                   | ld t4, 8(a2)
+  127 0011fc 002e9e93  slli t4, t4, 2                 | slli t4, t4, 2
+  128 001200 002ede93  srli t4, t4, 2                 | srli t4, t4, 2
+  129 001204 01063303  ld t1, 16(a2)                  | ld t1, 16(a2)
+  130 001208 01863383  ld t2, 24(a2)                  | ld t2, 24(a2)
+  131 00120c 00500f13  addi t5, zero, 5               | li t5, 5
+  132 001210 03e37333  remu t1, t1, t5                | remu t1, t1, t5
+  133 001214 03e3f3b3  remu t2, t2, t5                | remu t2, t2, t5
+  134 001218 00730333  add t1, t1, t2                 | add t1, t1, t2
+  135 00121c 03e37f33  remu t5, t1, t5                | remu t5, t1, t5
+  136 001220 00180813  addi a6, a6, 1                 | addi a6, a6, 1
+  137 001224 fff88893  addi a7, a7, -1                | addi a7, a7, -1
+  138 001228 f8089ee3  bne a7, zero, -100             | bnez a7, -100  -> run_chain_c_loop
+  139 00122c 000e0513  addi a0, t3, 0                 | mv a0, t3
+  140 001230 000e8593  addi a1, t4, 0                 | mv a1, t4
+  141 001234 000f0613  addi a2, t5, 0                 | mv a2, t5
+run_chain_c_done:
+  142 001238 00008067  jalr zero, 0(ra)               | ret
+unrank_shape:
+  143 00123c 010002b7  lui t0, 0x1000                 | lui t0, 4096
+  144 001240 ed028293  addi t0, t0, -304              | addi t0, t0, -304
+  145 001244 00351313  slli t1, a0, 3                 | slli t1, a0, 3
+  146 001248 006282b3  add t0, t0, t1                 | add t0, t0, t1
+  147 00124c 0052c683  lbu a3, 5(t0)                  | lbu a3, 5(t0)
+  148 001250 0062c703  lbu a4, 6(t0)                  | lbu a4, 6(t0)
+  149 001254 0072c303  lbu t1, 7(t0)                  | lbu t1, 7(t0)
+  150 001258 00431313  slli t1, t1, 4                 | slli t1, t1, 4
+  151 00125c 010007b7  lui a5, 0x1000                 | lui a5, 4096
+  152 001260 ef078793  addi a5, a5, -272              | addi a5, a5, -272
+  153 001264 006787b3  add a5, a5, t1                 | add a5, a5, t1
+  154 001268 00000813  addi a6, zero, 0               | li a6, 0
+unrank_k_loop:
+  155 00126c 01028333  add t1, t0, a6                 | add t1, t0, a6
+  156 001270 00034383  lbu t2, 0(t1)                  | lbu t2, 0(t1)
+  157 001274 00e3e463  bltu t2, a4, +8                | bltu t2, a4, 8  -> unrank_hi_ok
+  158 001278 00070393  addi t2, a4, 0                 | mv t2, a4
+unrank_hi_ok:
+  159 00127c 00000e13  addi t3, zero, 0               | li t3, 0
+  160 001280 02038063  beq t2, zero, +32              | beqz t2, 32  -> unrank_pick_done
+unrank_d_loop:
+  161 001284 41c70eb3  sub t4, a4, t3                 | sub t4, a4, t3
+  162 001288 01d78eb3  add t4, a5, t4                 | add t4, a5, t4
+  163 00128c 000ecf03  lbu t5, 0(t4)                  | lbu t5, 0(t4)
+  164 001290 01e5e863  bltu a1, t5, +16               | bltu a1, t5, 16  -> unrank_pick_done
+  165 001294 41e585b3  sub a1, a1, t5                 | sub a1, a1, t5
+  166 001298 001e0e13  addi t3, t3, 1                 | addi t3, t3, 1
+  167 00129c fe7e64e3  bltu t3, t2, -24               | bltu t3, t2, -24  -> unrank_d_loop
+unrank_pick_done:
+  168 0012a0 00381e93  slli t4, a6, 3                 | slli t4, a6, 3
+  169 0012a4 01d60eb3  add t4, a2, t4                 | add t4, a2, t4
+  170 0012a8 01ceb023  sd t3, 0(t4)                   | sd t3, 0(t4)
+  171 0012ac 41c70733  sub a4, a4, t3                 | sub a4, a4, t3
+  172 0012b0 01078793  addi a5, a5, 16                | addi a5, a5, 16
+  173 0012b4 00180813  addi a6, a6, 1                 | addi a6, a6, 1
+  174 0012b8 fad86ae3  bltu a6, a3, -76               | bltu a6, a3, -76  -> unrank_k_loop
+  175 0012bc 00008067  jalr zero, 0(ra)               | ret
+check_hmsg:
+  176 0012c0 000012b7  lui t0, 0x1                    | lui t0, 1
+  177 0012c4 06028293  addi t0, t0, 96                | addi t0, t0, 96
+  178 0012c8 01000337  lui t1, 0x1000                 | lui t1, 4096
+  179 0012cc eb030313  addi t1, t1, -336              | addi t1, t1, -336
+  180 0012d0 0002b383  ld t2, 0(t0)                   | ld t2, 0(t0)
+  181 0012d4 0253d393  srli t2, t2, 37                | srli t2, t2, 37
+  182 0012d8 56e00e13  addi t3, zero, 1390            | li t3, 1390
+  183 0012dc 03c3f263  bgeu t2, t3, +36               | bgeu t2, t3, 36  -> check_hmsg_fail
+  184 0012e0 0102b383  ld t2, 16(t0)                  | ld t2, 16(t0)
+  185 0012e4 00033e03  ld t3, 0(t1)                   | ld t3, 0(t1)
+  186 0012e8 01c3fc63  bgeu t2, t3, +24               | bgeu t2, t3, 24  -> check_hmsg_fail
+  187 0012ec 0182b383  ld t2, 24(t0)                  | ld t2, 24(t0)
+  188 0012f0 01033e03  ld t3, 16(t1)                  | ld t3, 16(t1)
+  189 0012f4 01c3f663  bgeu t2, t3, +12               | bgeu t2, t3, 12  -> check_hmsg_fail
+  190 0012f8 00100513  addi a0, zero, 1               | li a0, 1
+  191 0012fc 00008067  jalr zero, 0(ra)               | ret
+check_hmsg_fail:
+  192 001300 00000513  addi a0, zero, 0               | li a0, 0
+  193 001304 00008067  jalr zero, 0(ra)               | ret
+decode_hmsg:
+  194 001308 fc010113  addi sp, sp, -64               | addi sp, sp, -64
+  195 00130c 00113023  sd ra, 0(sp)                   | sd ra, 0(sp)
+  196 001310 00813423  sd s0, 8(sp)                   | sd s0, 8(sp)
+  197 001314 00913823  sd s1, 16(sp)                  | sd s1, 16(sp)
+  198 001318 01213c23  sd s2, 24(sp)                  | sd s2, 24(sp)
+  199 00131c 03313023  sd s3, 32(sp)                  | sd s3, 32(sp)
+  200 001320 03413423  sd s4, 40(sp)                  | sd s4, 40(sp)
+  201 001324 000012b7  lui t0, 0x1                    | lui t0, 1
+  202 001328 06028293  addi t0, t0, 96                | addi t0, t0, 96
+  203 00132c 0002b303  ld t1, 0(t0)                   | ld t1, 0(t0)
+  204 001330 01b31313  slli t1, t1, 27                | slli t1, t1, 27
+  205 001334 01b35313  srli t1, t1, 27                | srli t1, t1, 27
+  206 001338 000013b7  lui t2, 0x1                    | lui t2, 1
+  207 00133c 10038393  addi t2, t2, 256               | addi t2, t2, 256
+  208 001340 0063b023  sd t1, 0(t2)                   | sd t1, 0(t2)
+  209 001344 0082b303  ld t1, 8(t0)                   | ld t1, 8(t0)
+  210 001348 02f35e13  srli t3, t1, 47                | srli t3, t1, 47
+  211 00134c 03fe7e13  andi t3, t3, 63                | andi t3, t3, 63
+  212 001350 01c3b423  sd t3, 8(t2)                   | sd t3, 8(t2)
+  213 001354 00001eb7  lui t4, 0x1                    | lui t4, 1
+  214 001358 110e8e93  addi t4, t4, 272               | addi t4, t4, 272
+  215 00135c 00001f37  lui t5, 0x1                    | lui t5, 1
+  216 001360 170f0f13  addi t5, t5, 368               | addi t5, t5, 368
+  217 001364 01cf3023  sd t3, 0(t5)                   | sd t3, 0(t5)
+  218 001368 00000f93  addi t6, zero, 0               | li t6, 0
+  219 00136c 00b00513  addi a0, zero, 11              | li a0, 11
+dec_edges_loop:
+  220 001370 00f37593  andi a1, t1, 15                | andi a1, t1, 15
+  221 001374 003f9613  slli a2, t6, 3                 | slli a2, t6, 3
+  222 001378 00ce86b3  add a3, t4, a2                 | add a3, t4, a2
+  223 00137c 00b6b023  sd a1, 0(a3)                   | sd a1, 0(a3)
+  224 001380 00fe7e13  andi t3, t3, 15                | andi t3, t3, 15
+  225 001384 004e1e13  slli t3, t3, 4                 | slli t3, t3, 4
+  226 001388 00be6e33  or t3, t3, a1                  | or t3, t3, a1
+  227 00138c 00cf06b3  add a3, t5, a2                 | add a3, t5, a2
+  228 001390 01c6b423  sd t3, 8(a3)                   | sd t3, 8(a3)
+  229 001394 00435313  srli t1, t1, 4                 | srli t1, t1, 4
+  230 001398 001f8f93  addi t6, t6, 1                 | addi t6, t6, 1
+  231 00139c fcafeae3  bltu t6, a0, -44               | bltu t6, a0, -44  -> dec_edges_loop
+  232 0013a0 00737593  andi a1, t1, 7                 | andi a1, t1, 7
+  233 0013a4 04bebc23  sd a1, 88(t4)                  | sd a1, 88(t4)
+  234 0013a8 01000337  lui t1, 0x1000                 | lui t1, 4096
+  235 0013ac eb030313  addi t1, t1, -336              | addi t1, t1, -336
+  236 0013b0 0102b403  ld s0, 16(t0)                  | ld s0, 16(t0)
+  237 0013b4 00833383  ld t2, 8(t1)                   | ld t2, 8(t1)
+  238 0013b8 02747433  remu s0, s0, t2                | remu s0, s0, t2
+  239 0013bc 10600393  addi t2, zero, 262             | li t2, 262
+  240 0013c0 027475b3  remu a1, s0, t2                | remu a1, s0, t2
+  241 0013c4 02745433  divu s0, s0, t2                | divu s0, s0, t2
+  242 0013c8 00000513  addi a0, zero, 0               | li a0, 0
+  243 0013cc 00001637  lui a2, 0x1                    | lui a2, 1
+  244 0013d0 20060613  addi a2, a2, 512               | addi a2, a2, 512
+  245 0013d4 e69ff0ef  jal ra, -408                   | jal -408  -> unrank_shape
+  246 0013d8 00100493  addi s1, zero, 1               | li s1, 1
+  247 0013dc 00500913  addi s2, zero, 5               | li s2, 5
+dec_gl_hi_loop:
+  248 0013e0 09700393  addi t2, zero, 151             | li t2, 151
+  249 0013e4 027475b3  remu a1, s0, t2                | remu a1, s0, t2
+  250 0013e8 02745433  divu s0, s0, t2                | divu s0, s0, t2
+  251 0013ec 00100513  addi a0, zero, 1               | li a0, 1
+  252 0013f0 00649613  slli a2, s1, 6                 | slli a2, s1, 6
+  253 0013f4 00001e37  lui t3, 0x1                    | lui t3, 1
+  254 0013f8 200e0e13  addi t3, t3, 512               | addi t3, t3, 512
+  255 0013fc 01c60633  add a2, a2, t3                 | add a2, a2, t3
+  256 001400 e3dff0ef  jal ra, -452                   | jal -452  -> unrank_shape
+  257 001404 00148493  addi s1, s1, 1                 | addi s1, s1, 1
+  258 001408 fd24ece3  bltu s1, s2, -40               | bltu s1, s2, -40  -> dec_gl_hi_loop
+  259 00140c 00600493  addi s1, zero, 6               | li s1, 6
+  260 001410 00800913  addi s2, zero, 8               | li s2, 8
+dec_gl_mid_loop:
+  261 001414 09700393  addi t2, zero, 151             | li t2, 151
+  262 001418 027475b3  remu a1, s0, t2                | remu a1, s0, t2
+  263 00141c 02745433  divu s0, s0, t2                | divu s0, s0, t2
+  264 001420 00100513  addi a0, zero, 1               | li a0, 1
+  265 001424 00649613  slli a2, s1, 6                 | slli a2, s1, 6
+  266 001428 00001e37  lui t3, 0x1                    | lui t3, 1
+  267 00142c 200e0e13  addi t3, t3, 512               | addi t3, t3, 512
+  268 001430 01c60633  add a2, a2, t3                 | add a2, a2, t3
+  269 001434 e09ff0ef  jal ra, -504                   | jal -504  -> unrank_shape
+  270 001438 00148493  addi s1, s1, 1                 | addi s1, s1, 1
+  271 00143c fd24ece3  bltu s1, s2, -40               | bltu s1, s2, -40  -> dec_gl_mid_loop
+  272 001440 000012b7  lui t0, 0x1                    | lui t0, 1
+  273 001444 06028293  addi t0, t0, 96                | addi t0, t0, 96
+  274 001448 01000337  lui t1, 0x1000                 | lui t1, 4096
+  275 00144c eb030313  addi t1, t1, -336              | addi t1, t1, -336
+  276 001450 0182b403  ld s0, 24(t0)                  | ld s0, 24(t0)
+  277 001454 01833383  ld t2, 24(t1)                  | ld t2, 24(t1)
+  278 001458 02747433  remu s0, s0, t2                | remu s0, s0, t2
+  279 00145c 00800493  addi s1, zero, 8               | li s1, 8
+  280 001460 00b00913  addi s2, zero, 11              | li s2, 11
+dec_gl_lo_loop:
+  281 001464 09700393  addi t2, zero, 151             | li t2, 151
+  282 001468 027475b3  remu a1, s0, t2                | remu a1, s0, t2
+  283 00146c 02745433  divu s0, s0, t2                | divu s0, s0, t2
+  284 001470 00100513  addi a0, zero, 1               | li a0, 1
+  285 001474 00649613  slli a2, s1, 6                 | slli a2, s1, 6
+  286 001478 00001e37  lui t3, 0x1                    | lui t3, 1
+  287 00147c 200e0e13  addi t3, t3, 512               | addi t3, t3, 512
+  288 001480 01c60633  add a2, a2, t3                 | add a2, a2, t3
+  289 001484 db9ff0ef  jal ra, -584                   | jal -584  -> unrank_shape
+  290 001488 00148493  addi s1, s1, 1                 | addi s1, s1, 1
+  291 00148c fd24ece3  bltu s1, s2, -40               | bltu s1, s2, -40  -> dec_gl_lo_loop
+  292 001490 3eb00393  addi t2, zero, 1003            | li t2, 1003
+  293 001494 027475b3  remu a1, s0, t2                | remu a1, s0, t2
+  294 001498 02745433  divu s0, s0, t2                | divu s0, s0, t2
+  295 00149c 00200513  addi a0, zero, 2               | li a0, 2
+  296 0014a0 00001637  lui a2, 0x1                    | lui a2, 1
+  297 0014a4 34060613  addi a2, a2, 832               | addi a2, a2, 832
+  298 0014a8 d95ff0ef  jal ra, -620                   | jal -620  -> unrank_shape
+  299 0014ac 1af00393  addi t2, zero, 431             | li t2, 431
+  300 0014b0 027475b3  remu a1, s0, t2                | remu a1, s0, t2
+  301 0014b4 00300513  addi a0, zero, 3               | li a0, 3
+  302 0014b8 00001637  lui a2, 0x1                    | lui a2, 1
+  303 0014bc 4c060613  addi a2, a2, 1216              | addi a2, a2, 1216
+  304 0014c0 d7dff0ef  jal ra, -644                   | jal -644  -> unrank_shape
+  305 0014c4 00013083  ld ra, 0(sp)                   | ld ra, 0(sp)
+  306 0014c8 00813403  ld s0, 8(sp)                   | ld s0, 8(sp)
+  307 0014cc 01013483  ld s1, 16(sp)                  | ld s1, 16(sp)
+  308 0014d0 01813903  ld s2, 24(sp)                  | ld s2, 24(sp)
+  309 0014d4 02013983  ld s3, 32(sp)                  | ld s3, 32(sp)
+  310 0014d8 02813a03  ld s4, 40(sp)                  | ld s4, 40(sp)
+  311 0014dc 04010113  addi sp, sp, 64                | addi sp, sp, 64
+  312 0014e0 00008067  jalr zero, 0(ra)               | ret
+wots_eval_digest:
+  313 0014e4 5c10006f  jal zero, +3520                | j 3520  -> dense_eval
+vf_entry_shim:
+  314 0014e8 01000137  lui sp, 0x1000                 | lui sp, 4096
+  315 0014ec cb010113  addi sp, sp, -848              | addi sp, sp, -848
+  316 0014f0 1bc0006f  jal zero, +444                 | j 444  -> unpack_sig
+us_top_shim:
+  317 0014f4 ff82b383  ld t2, -8(t0)                  | ld t2, -8(t0)
+  318 0014f8 01f3d393  srli t2, t2, 31                | srli t2, t2, 31
+  319 0014fc 2940006f  jal zero, +660                 | j 660  -> us_chk_top
+  320 001500 0182b383  ld t2, 24(t0)                  | ld t2, 24(t0)
+  321 001504 00500f13  addi t5, zero, 5               | li t5, 5
+  322 001508 03e37333  remu t1, t1, t5                | remu t1, t1, t5
+  323 00150c 03e3f3b3  remu t2, t2, t5                | remu t2, t2, t5
+  324 001510 00730333  add t1, t1, t2                 | add t1, t1, t2
+  325 001514 03e37333  remu t1, t1, t5                | remu t1, t1, t5
+  326 001518 03d31313  slli t1, t1, 61                | slli t1, t1, 61
+  327 00151c 006eeeb3  or t4, t4, t1                  | or t4, t4, t1
+  328 001520 010002b7  lui t0, 0x1000                 | lui t0, 4096
+  329 001524 cb028293  addi t0, t0, -848              | addi t0, t0, -848
+  330 001528 00751313  slli t1, a0, 7                 | slli t1, a0, 7
+  331 00152c 006282b3  add t0, t0, t1                 | add t0, t0, t1
+  332 001530 0302b303  ld t1, 48(t0)                  | ld t1, 48(t0)
+  333 001534 026e5f33  divu t5, t3, t1                | divu t5, t3, t1
+  334 001538 026e7e33  remu t3, t3, t1                | remu t3, t3, t1
+  335 00153c 0402b383  ld t2, 64(t0)                  | ld t2, 64(t0)
+  336 001540 0a7f7063  bgeu t5, t2, +160              | bgeu t5, t2, 160  -> wed_fail
+  337 001544 0382b303  ld t1, 56(t0)                  | ld t1, 56(t0)
+  338 001548 026edfb3  divu t6, t4, t1                | divu t6, t4, t1
+  339 00154c 026efeb3  remu t4, t4, t1                | remu t4, t4, t1
+  340 001550 0482b683  ld a3, 72(t0)                  | ld a3, 72(t0)
+  341 001554 08dff663  bgeu t6, a3, +140              | bgeu t6, a3, 140  -> wed_fail
+  342 001558 03f38733  mul a4, t2, t6                 | mul a4, t2, t6
+  343 00155c 01e70733  add a4, a4, t5                 | add a4, a4, t5
+  344 001560 00058463  beq a1, zero, +8               | beqz a1, 8  -> wed_extract
+  345 001564 06c71e63  bne a4, a2, +124               | bne a4, a2, 124  -> wed_fail
+wed_extract:
+  346 001568 0182b783  ld a5, 24(t0)                  | ld a5, 24(t0)
+  347 00156c 0202b803  ld a6, 32(t0)                  | ld a6, 32(t0)
+  348 001570 0282b883  ld a7, 40(t0)                  | ld a7, 40(t0)
+  349 001574 00001f37  lui t5, 0x1                    | lui t5, 1
+  350 001578 500f0f13  addi t5, t5, 1280              | addi t5, t5, 1280
+  351 00157c 00000f93  addi t6, zero, 0               | li t6, 0
+  352 001580 00000693  addi a3, zero, 0               | li a3, 0
+wed_lo_loop:
+  353 001584 02fe7333  remu t1, t3, a5                | remu t1, t3, a5
+  354 001588 02fe5e33  divu t3, t3, a5                | divu t3, t3, a5
+  355 00158c 006f3023  sd t1, 0(t5)                   | sd t1, 0(t5)
+  356 001590 006f8fb3  add t6, t6, t1                 | add t6, t6, t1
+  357 001594 008f0f13  addi t5, t5, 8                 | addi t5, t5, 8
+  358 001598 00168693  addi a3, a3, 1                 | addi a3, a3, 1
+  359 00159c ff06e4e3  bltu a3, a6, -24               | bltu a3, a6, -24  -> wed_lo_loop
+  360 0015a0 00000693  addi a3, zero, 0               | li a3, 0
+wed_hi_loop:
+  361 0015a4 02fef333  remu t1, t4, a5                | remu t1, t4, a5
+  362 0015a8 02fedeb3  divu t4, t4, a5                | divu t4, t4, a5
+  363 0015ac 006f3023  sd t1, 0(t5)                   | sd t1, 0(t5)
+  364 0015b0 006f8fb3  add t6, t6, t1                 | add t6, t6, t1
+  365 0015b4 008f0f13  addi t5, t5, 8                 | addi t5, t5, 8
+  366 0015b8 00168693  addi a3, a3, 1                 | addi a3, a3, 1
+  367 0015bc ff16e4e3  bltu a3, a7, -24               | bltu a3, a7, -24  -> wed_hi_loop
+  368 0015c0 0502b303  ld t1, 80(t0)                  | ld t1, 80(t0)
+  369 0015c4 01f36e63  bltu t1, t6, +28               | bltu t1, t6, 28  -> wed_fail
+  370 0015c8 41f303b3  sub t2, t1, t6                 | sub t2, t1, t6
+  371 0015cc 00f3fa63  bgeu t2, a5, +20               | bgeu t2, a5, 20  -> wed_fail
+  372 0015d0 007f3023  sd t2, 0(t5)                   | sd t2, 0(t5)
+  373 0015d4 00100513  addi a0, zero, 1               | li a0, 1
+  374 0015d8 00070593  addi a1, a4, 0                 | mv a1, a4
+  375 0015dc 00008067  jalr zero, 0(ra)               | ret
+wed_fail:
+  376 0015e0 00000513  addi a0, zero, 0               | li a0, 0
+  377 0015e4 00000593  addi a1, zero, 0               | li a1, 0
+  378 0015e8 00008067  jalr zero, 0(ra)               | ret
+divmod_u32:
+  379 0015ec 000022b7  lui t0, 0x2                    | lui t0, 2
+  380 0015f0 99828293  addi t0, t0, -1640             | addi t0, t0, -1640
+  381 0015f4 00002337  lui t1, 0x2                    | lui t1, 2
+  382 0015f8 90030313  addi t1, t1, -1792             | addi t1, t1, -1792
+  383 0015fc 00000393  addi t2, zero, 0               | li t2, 0
+divmod_loop:
+  384 001600 0002be03  ld t3, 0(t0)                   | ld t3, 0(t0)
+  385 001604 02039e93  slli t4, t2, 32                | slli t4, t2, 32
+  386 001608 01ceeeb3  or t4, t4, t3                  | or t4, t4, t3
+  387 00160c 02aedf33  divu t5, t4, a0                | divu t5, t4, a0
+  388 001610 02aef3b3  remu t2, t4, a0                | remu t2, t4, a0
+  389 001614 01e2b023  sd t5, 0(t0)                   | sd t5, 0(t0)
+  390 001618 ff828293  addi t0, t0, -8                | addi t0, t0, -8
+  391 00161c fe62f2e3  bgeu t0, t1, -28               | bgeu t0, t1, -28  -> divmod_loop
+  392 001620 00038513  addi a0, t2, 0                 | mv a0, t2
+  393 001624 00008067  jalr zero, 0(ra)               | ret
+bit_get:
+  394 001628 00355293  srli t0, a0, 3                 | srli t0, a0, 3
+  395 00162c 00757313  andi t1, a0, 7                 | andi t1, a0, 7
+  396 001630 000023b7  lui t2, 0x2                    | lui t2, 2
+  397 001634 80038393  addi t2, t2, -2048             | addi t2, t2, -2048
+  398 001638 005383b3  add t2, t2, t0                 | add t2, t2, t0
+  399 00163c 0003ce03  lbu t3, 0(t2)                  | lbu t3, 0(t2)
+  400 001640 0013ce83  lbu t4, 1(t2)                  | lbu t4, 1(t2)
+  401 001644 008e9e93  slli t4, t4, 8                 | slli t4, t4, 8
+  402 001648 01de6e33  or t3, t3, t4                  | or t3, t3, t4
+  403 00164c 0023ce83  lbu t4, 2(t2)                  | lbu t4, 2(t2)
+  404 001650 010e9e93  slli t4, t4, 16                | slli t4, t4, 16
+  405 001654 01de6e33  or t3, t3, t4                  | or t3, t3, t4
+  406 001658 0033ce83  lbu t4, 3(t2)                  | lbu t4, 3(t2)
+  407 00165c 018e9e93  slli t4, t4, 24                | slli t4, t4, 24
+  408 001660 01de6e33  or t3, t3, t4                  | or t3, t3, t4
+  409 001664 006e5e33  srl t3, t3, t1                 | srl t3, t3, t1
+  410 001668 00100e93  addi t4, zero, 1               | li t4, 1
+  411 00166c 00be9eb3  sll t4, t4, a1                 | sll t4, t4, a1
+  412 001670 fffe8e93  addi t4, t4, -1                | addi t4, t4, -1
+  413 001674 01de7533  and a0, t3, t4                 | and a0, t3, t4
+  414 001678 00008067  jalr zero, 0(ra)               | ret
+load_le_bytes:
+  415 00167c 00050293  addi t0, a0, 0                 | mv t0, a0
+  416 001680 00000513  addi a0, zero, 0               | li a0, 0
+  417 001684 00000313  addi t1, zero, 0               | li t1, 0
+  418 001688 00000393  addi t2, zero, 0               | li t2, 0
+load_le_loop:
+  419 00168c 00728e33  add t3, t0, t2                 | add t3, t0, t2
+  420 001690 000e4e83  lbu t4, 0(t3)                  | lbu t4, 0(t3)
+  421 001694 006e9eb3  sll t4, t4, t1                 | sll t4, t4, t1
+  422 001698 01d56533  or a0, a0, t4                  | or a0, a0, t4
+  423 00169c 00830313  addi t1, t1, 8                 | addi t1, t1, 8
+  424 0016a0 00138393  addi t2, t2, 1                 | addi t2, t2, 1
+  425 0016a4 feb3e4e3  bltu t2, a1, -24               | bltu t2, a1, -24  -> load_le_loop
+  426 0016a8 00008067  jalr zero, 0(ra)               | ret
+unpack_sig:
+  427 0016ac fc010113  addi sp, sp, -64               | addi sp, sp, -64
+  428 0016b0 00113023  sd ra, 0(sp)                   | sd ra, 0(sp)
+  429 0016b4 00813423  sd s0, 8(sp)                   | sd s0, 8(sp)
+  430 0016b8 00913823  sd s1, 16(sp)                  | sd s1, 16(sp)
+  431 0016bc 01213c23  sd s2, 24(sp)                  | sd s2, 24(sp)
+  432 0016c0 03313023  sd s3, 32(sp)                  | sd s3, 32(sp)
+  433 0016c4 03413423  sd s4, 40(sp)                  | sd s4, 40(sp)
+  434 0016c8 03513823  sd s5, 48(sp)                  | sd s5, 48(sp)
+  435 0016cc 00001437  lui s0, 0x1                    | lui s0, 1
+  436 0016d0 b3640413  addi s0, s0, -1226             | addi s0, s0, -1226
+  437 0016d4 000024b7  lui s1, 0x2                    | lui s1, 2
+  438 0016d8 90048493  addi s1, s1, -1792             | addi s1, s1, -1792
+  439 0016dc 00000913  addi s2, zero, 0               | li s2, 0
+  440 0016e0 01400993  addi s3, zero, 20              | li s3, 20
+us_tail_load:
+  441 0016e4 00040513  addi a0, s0, 0                 | mv a0, s0
+  442 0016e8 00400593  addi a1, zero, 4               | li a1, 4
+  443 0016ec f91ff0ef  jal ra, -112                   | jal -112  -> load_le_bytes
+  444 0016f0 00a4b023  sd a0, 0(s1)                   | sd a0, 0(s1)
+  445 0016f4 00440413  addi s0, s0, 4                 | addi s0, s0, 4
+  446 0016f8 00848493  addi s1, s1, 8                 | addi s1, s1, 8
+  447 0016fc 00190913  addi s2, s2, 1                 | addi s2, s2, 1
+  448 001700 ff3962e3  bltu s2, s3, -28               | bltu s2, s3, -28  -> us_tail_load
+  449 001704 00000413  addi s0, zero, 0               | li s0, 0
+  450 001708 00d00493  addi s1, zero, 13              | li s1, 13
+  451 00170c 00002937  lui s2, 0x2                    | lui s2, 2
+us_q13_grp:
+  452 001710 48c27537  lui a0, 0x48c27                | lui a0, 298023
+  453 001714 39550513  addi a0, a0, 917               | addi a0, a0, 917
+  454 001718 ed5ff0ef  jal ra, -300                   | jal -300  -> divmod_u32
+  455 00171c 00000293  addi t0, zero, 0               | li t0, 0
+  456 001720 00d00313  addi t1, zero, 13              | li t1, 13
+  457 001724 00500393  addi t2, zero, 5               | li t2, 5
+us_q13_inner:
+  458 001728 02757e33  remu t3, a0, t2                | remu t3, a0, t2
+  459 00172c 02755533  divu a0, a0, t2                | divu a0, a0, t2
+  460 001730 01c93823  sd t3, 16(s2)                  | sd t3, 16(s2)
+  461 001734 02090913  addi s2, s2, 32                | addi s2, s2, 32
+  462 001738 00128293  addi t0, t0, 1                 | addi t0, t0, 1
+  463 00173c fe62e6e3  bltu t0, t1, -20               | bltu t0, t1, -20  -> us_q13_inner
+  464 001740 00140413  addi s0, s0, 1                 | addi s0, s0, 1
+  465 001744 fc9466e3  bltu s0, s1, -52               | bltu s0, s1, -52  -> us_q13_grp
+  466 001748 00950537  lui a0, 0x950                  | lui a0, 2384
+  467 00174c 2f950513  addi a0, a0, 761               | addi a0, a0, 761
+  468 001750 e9dff0ef  jal ra, -356                   | jal -356  -> divmod_u32
+  469 001754 00000293  addi t0, zero, 0               | li t0, 0
+  470 001758 00900313  addi t1, zero, 9               | li t1, 9
+  471 00175c 00500393  addi t2, zero, 5               | li t2, 5
+us_q10_inner:
+  472 001760 02757e33  remu t3, a0, t2                | remu t3, a0, t2
+  473 001764 02755533  divu a0, a0, t2                | divu a0, a0, t2
+  474 001768 01c93823  sd t3, 16(s2)                  | sd t3, 16(s2)
+  475 00176c 02090913  addi s2, s2, 32                | addi s2, s2, 32
+  476 001770 00128293  addi t0, t0, 1                 | addi t0, t0, 1
+  477 001774 fe62e6e3  bltu t0, t1, -20               | bltu t0, t1, -20  -> us_q10_inner
+  478 001778 02757a33  remu s4, a0, t2                | remu s4, a0, t2
+  479 00177c 000022b7  lui t0, 0x2                    | lui t0, 2
+  480 001780 93828293  addi t0, t0, -1736             | addi t0, t0, -1736
+  481 001784 00002337  lui t1, 0x2                    | lui t1, 2
+  482 001788 9a030313  addi t1, t1, -1632             | addi t1, t1, -1632
+  483 00178c d69ff06f  jal zero, -664                 | j -664  -> us_top_shim
+us_chk_top:
+  484 001790 0002be03  ld t3, 0(t0)                   | ld t3, 0(t0)
+  485 001794 01c3e3b3  or t2, t2, t3                  | or t2, t2, t3
+  486 001798 00828293  addi t0, t0, 8                 | addi t0, t0, 8
+  487 00179c fe62eae3  bltu t0, t1, -12               | bltu t0, t1, -12  -> us_chk_top
+  488 0017a0 28039c63  bne t2, zero, +664             | bnez t2, 664  -> us_invalid
+  489 0017a4 000022b7  lui t0, 0x2                    | lui t0, 2
+  490 0017a8 90028293  addi t0, t0, -1792             | addi t0, t0, -1792
+  491 0017ac 0002b303  ld t1, 0(t0)                   | ld t1, 0(t0)
+  492 0017b0 0082b383  ld t2, 8(t0)                   | ld t2, 8(t0)
+  493 0017b4 02039393  slli t2, t2, 32                | slli t2, t2, 32
+  494 0017b8 00736333  or t1, t1, t2                  | or t1, t1, t2
+  495 0017bc 0102b383  ld t2, 16(t0)                  | ld t2, 16(t0)
+  496 0017c0 0182be03  ld t3, 24(t0)                  | ld t3, 24(t0)
+  497 0017c4 020e1e13  slli t3, t3, 32                | slli t3, t3, 32
+  498 0017c8 01c3e3b3  or t2, t2, t3                  | or t2, t2, t3
+  499 0017cc 0202be03  ld t3, 32(t0)                  | ld t3, 32(t0)
+  500 0017d0 0282be83  ld t4, 40(t0)                  | ld t4, 40(t0)
+  501 0017d4 020e9e93  slli t4, t4, 32                | slli t4, t4, 32
+  502 0017d8 01de6e33  or t3, t3, t4                  | or t3, t3, t4
+  503 0017dc 0302be83  ld t4, 48(t0)                  | ld t4, 48(t0)
+  504 0017e0 03f37a93  andi s5, t1, 63                | andi s5, t1, 63
+  505 0017e4 00635f13  srli t5, t1, 6                 | srli t5, t1, 6
+  506 0017e8 03a39f93  slli t6, t2, 58                | slli t6, t2, 58
+  507 0017ec 01ff6f33  or t5, t5, t6                  | or t5, t5, t6
+  508 0017f0 000012b7  lui t0, 0x1                    | lui t0, 1
+  509 0017f4 0a028293  addi t0, t0, 160               | addi t0, t0, 160
+  510 0017f8 01e2b023  sd t5, 0(t0)                   | sd t5, 0(t0)
+  511 0017fc 0063df13  srli t5, t2, 6                 | srli t5, t2, 6
+  512 001800 03ae1f93  slli t6, t3, 58                | slli t6, t3, 58
+  513 001804 01ff6f33  or t5, t5, t6                  | or t5, t5, t6
+  514 001808 01e2b423  sd t5, 8(t0)                   | sd t5, 8(t0)
+  515 00180c 006e5f13  srli t5, t3, 6                 | srli t5, t3, 6
+  516 001810 001f7f13  andi t5, t5, 1                 | andi t5, t5, 1
+  517 001814 01e2b823  sd t5, 16(t0)                  | sd t5, 16(t0)
+  518 001818 000012b7  lui t0, 0x1                    | lui t0, 1
+  519 00181c 0c028293  addi t0, t0, 192               | addi t0, t0, 192
+  520 001820 007e5f13  srli t5, t3, 7                 | srli t5, t3, 7
+  521 001824 029f1f13  slli t5, t5, 41                | slli t5, t5, 41
+  522 001828 029f5f13  srli t5, t5, 41                | srli t5, t5, 41
+  523 00182c 01e2b023  sd t5, 0(t0)                   | sd t5, 0(t0)
+  524 001830 01ee5f13  srli t5, t3, 30                | srli t5, t3, 30
+  525 001834 028f1f13  slli t5, t5, 40                | slli t5, t5, 40
+  526 001838 028f5f13  srli t5, t5, 40                | srli t5, t5, 40
+  527 00183c 01e2b423  sd t5, 8(t0)                   | sd t5, 8(t0)
+  528 001840 036e5f13  srli t5, t3, 54                | srli t5, t3, 54
+  529 001844 3ffeff93  andi t6, t4, 1023              | andi t6, t4, 1023
+  530 001848 00af9f93  slli t6, t6, 10                | slli t6, t6, 10
+  531 00184c 01ff6f33  or t5, t5, t6                  | or t5, t5, t6
+  532 001850 014a1a13  slli s4, s4, 20                | slli s4, s4, 20
+  533 001854 014f6f33  or t5, t5, s4                  | or t5, t5, s4
+  534 001858 01e2b823  sd t5, 16(t0)                  | sd t5, 16(t0)
+  535 00185c 00aedf13  srli t5, t4, 10                | srli t5, t4, 10
+  536 001860 02bf1f13  slli t5, t5, 43                | slli t5, t5, 43
+  537 001864 02bf5f13  srli t5, t5, 43                | srli t5, t5, 43
+  538 001868 01e2bc23  sd t5, 24(t0)                  | sd t5, 24(t0)
+  539 00186c 000022b7  lui t0, 0x2                    | lui t0, 2
+  540 001870 80028293  addi t0, t0, -2048             | addi t0, t0, -2048
+  541 001874 00002337  lui t1, 0x2                    | lui t1, 2
+  542 001878 8c030313  addi t1, t1, -1856             | addi t1, t1, -1856
+us_mid_zero:
+  543 00187c 0002b023  sd zero, 0(t0)                 | sd zero, 0(t0)
+  544 001880 00828293  addi t0, t0, 8                 | addi t0, t0, 8
+  545 001884 fe62ece3  bltu t0, t1, -8                | bltu t0, t1, -8  -> us_mid_zero
+  546 001888 000012b7  lui t0, 0x1                    | lui t0, 1
+  547 00188c a8c28293  addi t0, t0, -1396             | addi t0, t0, -1396
+  548 001890 00002337  lui t1, 0x2                    | lui t1, 2
+  549 001894 80030313  addi t1, t1, -2048             | addi t1, t1, -2048
+  550 001898 00000393  addi t2, zero, 0               | li t2, 0
+  551 00189c 0aa00e13  addi t3, zero, 170             | li t3, 170
+us_mid_copy:
+  552 0018a0 00728eb3  add t4, t0, t2                 | add t4, t0, t2
+  553 0018a4 000ecf03  lbu t5, 0(t4)                  | lbu t5, 0(t4)
+  554 0018a8 00730eb3  add t4, t1, t2                 | add t4, t1, t2
+  555 0018ac 01ee8023  sb t5, 0(t4)                   | sb t5, 0(t4)
+  556 0018b0 00138393  addi t2, t2, 1                 | addi t2, t2, 1
+  557 0018b4 ffc3e6e3  bltu t2, t3, -20               | bltu t2, t3, -20  -> us_mid_copy
+  558 0018b8 0b530523  sb s5, 170(t1)                 | sb s5, 170(t1)
+  559 0018bc 05000413  addi s0, zero, 80              | li s0, 80
+  560 0018c0 000024b7  lui s1, 0x2                    | lui s1, 2
+  561 0018c4 00000913  addi s2, zero, 0               | li s2, 0
+  562 0018c8 08800993  addi s3, zero, 136             | li s3, 136
+  563 0018cc 00000a13  addi s4, zero, 0               | li s4, 0
+us_chain_loop:
+  564 0018d0 00040513  addi a0, s0, 0                 | mv a0, s0
+  565 0018d4 00800593  addi a1, zero, 8               | li a1, 8
+  566 0018d8 da5ff0ef  jal ra, -604                   | jal -604  -> load_le_bytes
+  567 0018dc 00a4b023  sd a0, 0(s1)                   | sd a0, 0(s1)
+  568 0018e0 00840513  addi a0, s0, 8                 | addi a0, s0, 8
+  569 0018e4 00700593  addi a1, zero, 7               | li a1, 7
+  570 0018e8 d95ff0ef  jal ra, -620                   | jal -620  -> load_le_bytes
+  571 0018ec 00050a93  addi s5, a0, 0                 | mv s5, a0
+  572 0018f0 000a0513  addi a0, s4, 0                 | mv a0, s4
+  573 0018f4 00600593  addi a1, zero, 6               | li a1, 6
+  574 0018f8 d31ff0ef  jal ra, -720                   | jal -720  -> bit_get
+  575 0018fc 03851513  slli a0, a0, 56                | slli a0, a0, 56
+  576 001900 00aaeab3  or s5, s5, a0                  | or s5, s5, a0
+  577 001904 0154b423  sd s5, 8(s1)                   | sd s5, 8(s1)
+  578 001908 00f40413  addi s0, s0, 15                | addi s0, s0, 15
+  579 00190c 02048493  addi s1, s1, 32                | addi s1, s1, 32
+  580 001910 006a0a13  addi s4, s4, 6                 | addi s4, s4, 6
+  581 001914 00190913  addi s2, s2, 1                 | addi s2, s2, 1
+  582 001918 fb396ce3  bltu s2, s3, -72               | bltu s2, s3, -72  -> us_chain_loop
+  583 00191c 00000913  addi s2, zero, 0               | li s2, 0
+  584 001920 02a00993  addi s3, zero, 42              | li s3, 42
+us_merkle_loop:
+  585 001924 00000a93  addi s5, zero, 0               | li s5, 0
+  586 001928 00500293  addi t0, zero, 5               | li t0, 5
+  587 00192c 00591663  bne s2, t0, +12                | bne s2, t0, 12  -> us_chk15
+  588 001930 00f00a93  addi s5, zero, 15              | li s5, 15
+  589 001934 0780006f  jal zero, +120                 | j 120  -> us_m_carried
+us_chk15:
+  590 001938 00f00293  addi t0, zero, 15              | li t0, 15
+  591 00193c 00591663  bne s2, t0, +12                | bne s2, t0, 12  -> us_chk25
+  592 001940 01000a93  addi s5, zero, 16              | li s5, 16
+  593 001944 0680006f  jal zero, +104                 | j 104  -> us_m_carried
+us_chk25:
+  594 001948 01900293  addi t0, zero, 25              | li t0, 25
+  595 00194c 00591663  bne s2, t0, +12                | bne s2, t0, 12  -> us_chk34
+  596 001950 00f00a93  addi s5, zero, 15              | li s5, 15
+  597 001954 0580006f  jal zero, +88                  | j 88  -> us_m_carried
+us_chk34:
+  598 001958 02200293  addi t0, zero, 34              | li t0, 34
+  599 00195c 00591663  bne s2, t0, +12                | bne s2, t0, 12  -> us_m_uncarried
+  600 001960 00e00a93  addi s5, zero, 14              | li s5, 14
+  601 001964 0480006f  jal zero, +72                  | j 72  -> us_m_carried
+us_m_uncarried:
+  602 001968 00040513  addi a0, s0, 0                 | mv a0, s0
+  603 00196c 00800593  addi a1, zero, 8               | li a1, 8
+  604 001970 d0dff0ef  jal ra, -756                   | jal -756  -> load_le_bytes
+  605 001974 00a4b023  sd a0, 0(s1)                   | sd a0, 0(s1)
+  606 001978 00840513  addi a0, s0, 8                 | addi a0, s0, 8
+  607 00197c 00600593  addi a1, zero, 6               | li a1, 6
+  608 001980 cfdff0ef  jal ra, -772                   | jal -772  -> load_le_bytes
+  609 001984 00050a93  addi s5, a0, 0                 | mv s5, a0
+  610 001988 000a0513  addi a0, s4, 0                 | mv a0, s4
+  611 00198c 00d00593  addi a1, zero, 13              | li a1, 13
+  612 001990 c99ff0ef  jal ra, -872                   | jal -872  -> bit_get
+  613 001994 03051513  slli a0, a0, 48                | slli a0, a0, 48
+  614 001998 00aaeab3  or s5, s5, a0                  | or s5, s5, a0
+  615 00199c 0154b423  sd s5, 8(s1)                   | sd s5, 8(s1)
+  616 0019a0 00e40413  addi s0, s0, 14                | addi s0, s0, 14
+  617 0019a4 00da0a13  addi s4, s4, 13                | addi s4, s4, 13
+  618 0019a8 07c0006f  jal zero, +124                 | j 124  -> us_m_next
+us_m_carried:
+  619 0019ac 00040513  addi a0, s0, 0                 | mv a0, s0
+  620 0019b0 00800593  addi a1, zero, 8               | li a1, 8
+  621 0019b4 cc9ff0ef  jal ra, -824                   | jal -824  -> load_le_bytes
+  622 0019b8 02a13c23  sd a0, 56(sp)                  | sd a0, 56(sp)
+  623 0019bc 00840513  addi a0, s0, 8                 | addi a0, s0, 8
+  624 0019c0 00400593  addi a1, zero, 4               | li a1, 4
+  625 0019c4 cb9ff0ef  jal ra, -840                   | jal -840  -> load_le_bytes
+  626 0019c8 00050f93  addi t6, a0, 0                 | mv t6, a0
+  627 0019cc 01f4bc23  sd t6, 24(s1)                  | sd t6, 24(s1)
+  628 0019d0 000a0513  addi a0, s4, 0                 | mv a0, s4
+  629 0019d4 01d00293  addi t0, zero, 29              | li t0, 29
+  630 0019d8 415285b3  sub a1, t0, s5                 | sub a1, t0, s5
+  631 0019dc c4dff0ef  jal ra, -948                   | jal -948  -> bit_get
+  632 0019e0 03813303  ld t1, 56(sp)                  | ld t1, 56(sp)
+  633 0019e4 0184b383  ld t2, 24(s1)                  | ld t2, 24(s1)
+  634 0019e8 0004bc23  sd zero, 24(s1)                | sd zero, 24(s1)
+  635 0019ec 02051513  slli a0, a0, 32                | slli a0, a0, 32
+  636 0019f0 00a3e3b3  or t2, t2, a0                  | or t2, t2, a0
+  637 0019f4 01531e33  sll t3, t1, s5                 | sll t3, t1, s5
+  638 0019f8 01c4b023  sd t3, 0(s1)                   | sd t3, 0(s1)
+  639 0019fc 04000e93  addi t4, zero, 64              | li t4, 64
+  640 001a00 415e8eb3  sub t4, t4, s5                 | sub t4, t4, s5
+  641 001a04 01d35f33  srl t5, t1, t4                 | srl t5, t1, t4
+  642 001a08 01539fb3  sll t6, t2, s5                 | sll t6, t2, s5
+  643 001a0c 01ff6f33  or t5, t5, t6                  | or t5, t5, t6
+  644 001a10 01e4b423  sd t5, 8(s1)                   | sd t5, 8(s1)
+  645 001a14 00c40413  addi s0, s0, 12                | addi s0, s0, 12
+  646 001a18 01d00293  addi t0, zero, 29              | li t0, 29
+  647 001a1c 415282b3  sub t0, t0, s5                 | sub t0, t0, s5
+  648 001a20 005a0a33  add s4, s4, t0                 | add s4, s4, t0
+us_m_next:
+  649 001a24 02048493  addi s1, s1, 32                | addi s1, s1, 32
+  650 001a28 00190913  addi s2, s2, 1                 | addi s2, s2, 1
+  651 001a2c ef396ce3  bltu s2, s3, -264              | bltu s2, s3, -264  -> us_merkle_loop
+  652 001a30 00000513  addi a0, zero, 0               | li a0, 0
+  653 001a34 0080006f  jal zero, +8                   | j 8  -> us_exit
+us_invalid:
+  654 001a38 00100513  addi a0, zero, 1               | li a0, 1
+us_exit:
+  655 001a3c 00013083  ld ra, 0(sp)                   | ld ra, 0(sp)
+  656 001a40 00813403  ld s0, 8(sp)                   | ld s0, 8(sp)
+  657 001a44 01013483  ld s1, 16(sp)                  | ld s1, 16(sp)
+  658 001a48 01813903  ld s2, 24(sp)                  | ld s2, 24(sp)
+  659 001a4c 02013983  ld s3, 32(sp)                  | ld s3, 32(sp)
+  660 001a50 02813a03  ld s4, 40(sp)                  | ld s4, 40(sp)
+  661 001a54 03013a83  ld s5, 48(sp)                  | ld s5, 48(sp)
+  662 001a58 04010113  addi sp, sp, 64                | addi sp, sp, 64
+  663 001a5c 00008067  jalr zero, 0(ra)               | ret
+bgs_verify:
+  664 001a60 f9010113  addi sp, sp, -112              | addi sp, sp, -112
+  665 001a64 00113023  sd ra, 0(sp)                   | sd ra, 0(sp)
+  666 001a68 00813423  sd s0, 8(sp)                   | sd s0, 8(sp)
+  667 001a6c 00913823  sd s1, 16(sp)                  | sd s1, 16(sp)
+  668 001a70 01213c23  sd s2, 24(sp)                  | sd s2, 24(sp)
+  669 001a74 03313023  sd s3, 32(sp)                  | sd s3, 32(sp)
+  670 001a78 03413423  sd s4, 40(sp)                  | sd s4, 40(sp)
+  671 001a7c 03513823  sd s5, 48(sp)                  | sd s5, 48(sp)
+  672 001a80 03613c23  sd s6, 56(sp)                  | sd s6, 56(sp)
+  673 001a84 05713023  sd s7, 64(sp)                  | sd s7, 64(sp)
+  674 001a88 05813423  sd s8, 72(sp)                  | sd s8, 72(sp)
+  675 001a8c 05913823  sd s9, 80(sp)                  | sd s9, 80(sp)
+  676 001a90 05a13c23  sd s10, 88(sp)                 | sd s10, 88(sp)
+  677 001a94 07b13023  sd s11, 96(sp)                 | sd s11, 96(sp)
+  678 001a98 000012b7  lui t0, 0x1                    | lui t0, 1
+  679 001a9c 10028293  addi t0, t0, 256               | addi t0, t0, 256
+  680 001aa0 0002ba03  ld s4, 0(t0)                   | ld s4, 0(t0)
+  681 001aa4 00000493  addi s1, zero, 0               | li s1, 0
+  682 001aa8 00000913  addi s2, zero, 0               | li s2, 0
+  683 001aac 00000993  addi s3, zero, 0               | li s3, 0
+  684 001ab0 00b00413  addi s0, zero, 11              | li s0, 11
+bv_round_loop:
+  685 001ab4 00341293  slli t0, s0, 3                 | slli t0, s0, 3
+  686 001ab8 00001337  lui t1, 0x1                    | lui t1, 1
+  687 001abc 17030313  addi t1, t1, 368               | addi t1, t1, 368
+  688 001ac0 00530333  add t1, t1, t0                 | add t1, t1, t0
+  689 001ac4 00033a83  ld s5, 0(t1)                   | ld s5, 0(t1)
+  690 001ac8 00001337  lui t1, 0x1                    | lui t1, 1
+  691 001acc 11030313  addi t1, t1, 272               | addi t1, t1, 272
+  692 001ad0 00530333  add t1, t1, t0                 | add t1, t1, t0
+  693 001ad4 00033b03  ld s6, 0(t1)                   | ld s6, 0(t1)
+  694 001ad8 00400b93  addi s7, zero, 4               | li s7, 4
+  695 001adc 00100c13  addi s8, zero, 1               | li s8, 1
+  696 001ae0 00000f93  addi t6, zero, 0               | li t6, 0
+  697 001ae4 00041863  bne s0, zero, +16              | bnez s0, 16  -> bv_chk5
+  698 001ae8 00000c13  addi s8, zero, 0               | li s8, 0
+  699 001aec 00000c93  addi s9, zero, 0               | li s9, 0
+  700 001af0 0480006f  jal zero, +72                  | j 72  -> bv_shape_done
+bv_chk5:
+  701 001af4 00500293  addi t0, zero, 5               | li t0, 5
+  702 001af8 00541a63  bne s0, t0, +20                | bne s0, t0, 20  -> bv_chk11
+  703 001afc 00200c13  addi s8, zero, 2               | li s8, 2
+  704 001b00 01500c93  addi s9, zero, 21              | li s9, 21
+  705 001b04 00100f93  addi t6, zero, 1               | li t6, 1
+  706 001b08 0300006f  jal zero, +48                  | j 48  -> bv_shape_done
+bv_chk11:
+  707 001b0c 00b00293  addi t0, zero, 11              | li t0, 11
+  708 001b10 00541c63  bne s0, t0, +24                | bne s0, t0, 24  -> bv_is_gl
+  709 001b14 00300b93  addi s7, zero, 3               | li s7, 3
+  710 001b18 00300c13  addi s8, zero, 3               | li s8, 3
+  711 001b1c 02e00c93  addi s9, zero, 46              | li s9, 46
+  712 001b20 00100f93  addi t6, zero, 1               | li t6, 1
+  713 001b24 0140006f  jal zero, +20                  | j 20  -> bv_shape_done
+bv_is_gl:
+  714 001b28 00241c93  slli s9, s0, 2                 | slli s9, s0, 2
+  715 001b2c 00500293  addi t0, zero, 5               | li t0, 5
+  716 001b30 00546463  bltu s0, t0, +8                | bltu s0, t0, 8  -> bv_shape_done
+  717 001b34 001c8c93  addi s9, s9, 1                 | addi s9, s9, 1
+bv_shape_done:
+  718 001b38 080f8663  beq t6, zero, +140             | beqz t6, 140  -> bv_no_guard
+  719 001b3c fffc8293  addi t0, s9, -1                | addi t0, s9, -1
+  720 001b40 00529293  slli t0, t0, 5                 | slli t0, t0, 5
+  721 001b44 00002337  lui t1, 0x2                    | lui t1, 2
+  722 001b48 00530333  add t1, t1, t0                 | add t1, t1, t0
+  723 001b4c 00033503  ld a0, 0(t1)                   | ld a0, 0(t1)
+  724 001b50 00833583  ld a1, 8(t1)                   | ld a1, 8(t1)
+  725 001b54 01033603  ld a2, 16(t1)                  | ld a2, 16(t1)
+  726 001b58 010002b7  lui t0, 0x1000                 | lui t0, 4096
+  727 001b5c ed028293  addi t0, t0, -304              | addi t0, t0, -304
+  728 001b60 003c1313  slli t1, s8, 3                 | slli t1, s8, 3
+  729 001b64 006282b3  add t0, t0, t1                 | add t0, t0, t1
+  730 001b68 017282b3  add t0, t0, s7                 | add t0, t0, s7
+  731 001b6c 0002c383  lbu t2, 0(t0)                  | lbu t2, 0(t0)
+  732 001b70 00641293  slli t0, s0, 6                 | slli t0, s0, 6
+  733 001b74 003b9313  slli t1, s7, 3                 | slli t1, s7, 3
+  734 001b78 006282b3  add t0, t0, t1                 | add t0, t0, t1
+  735 001b7c 00001337  lui t1, 0x1                    | lui t1, 1
+  736 001b80 20030313  addi t1, t1, 512               | addi t1, t1, 512
+  737 001b84 006282b3  add t0, t0, t1                 | add t0, t0, t1
+  738 001b88 0002b883  ld a7, 0(t0)                   | ld a7, 0(t0)
+  739 001b8c 41138833  sub a6, t2, a7                 | sub a6, t2, a7
+  740 001b90 00841693  slli a3, s0, 8                 | slli a3, s0, 8
+  741 001b94 0046e693  ori a3, a3, 4                  | ori a3, a3, 4
+  742 001b98 00ca9293  slli t0, s5, 12                | slli t0, s5, 12
+  743 001b9c 0056e6b3  or a3, a3, t0                  | or a3, a3, t0
+  744 001ba0 014b1293  slli t0, s6, 20                | slli t0, s6, 20
+  745 001ba4 0056e6b3  or a3, a3, t0                  | or a3, a3, t0
+  746 001ba8 000a0713  addi a4, s4, 0                 | mv a4, s4
+  747 001bac 01800793  addi a5, zero, 24              | li a5, 24
+  748 001bb0 df0ff0ef  jal ra, -2576                  | jal -2576  -> run_chain_c
+  749 001bb4 00060713  addi a4, a2, 0                 | mv a4, a2
+  750 001bb8 00058693  addi a3, a1, 0                 | mv a3, a1
+  751 001bbc 00050613  addi a2, a0, 0                 | mv a2, a0
+  752 001bc0 0100006f  jal zero, +16                  | j 16  -> bv_do_leaf
+bv_no_guard:
+  753 001bc4 00000613  addi a2, zero, 0               | li a2, 0
+  754 001bc8 00000693  addi a3, zero, 0               | li a3, 0
+  755 001bcc 00000713  addi a4, zero, 0               | li a4, 0
+bv_do_leaf:
+  756 001bd0 00841513  slli a0, s0, 8                 | slli a0, s0, 8
+  757 001bd4 00856513  ori a0, a0, 8                  | ori a0, a0, 8
+  758 001bd8 00ca9293  slli t0, s5, 12                | slli t0, s5, 12
+  759 001bdc 00556533  or a0, a0, t0                  | or a0, a0, t0
+  760 001be0 014b1293  slli t0, s6, 20                | slli t0, s6, 20
+  761 001be4 00556533  or a0, a0, t0                  | or a0, a0, t0
+  762 001be8 000a0593  addi a1, s4, 0                 | mv a1, s4
+  763 001bec 00048793  addi a5, s1, 0                 | mv a5, s1
+  764 001bf0 00090813  addi a6, s2, 0                 | mv a6, s2
+  765 001bf4 00098893  addi a7, s3, 0                 | mv a7, s3
+  766 001bf8 d18ff0ef  jal ra, -2792                  | jal -2792  -> hash_merge_c
+  767 001bfc ca4ff0ef  jal ra, -2908                  | jal -2908  -> hout_nodec
+  768 001c00 00050493  addi s1, a0, 0                 | mv s1, a0
+  769 001c04 00058913  addi s2, a1, 0                 | mv s2, a1
+  770 001c08 00060993  addi s3, a2, 0                 | mv s3, a2
+  771 001c0c 00000d13  addi s10, zero, 0              | li s10, 0
+bv_climb_loop:
+  772 001c10 fffb8d93  addi s11, s7, -1               | addi s11, s7, -1
+  773 001c14 41ad8db3  sub s11, s11, s10              | sub s11, s11, s10
+  774 001c18 01ab52b3  srl t0, s6, s10                | srl t0, s6, s10
+  775 001c1c 01000337  lui t1, 0x1000                 | lui t1, 4096
+  776 001c20 ed030313  addi t1, t1, -304              | addi t1, t1, -304
+  777 001c24 003c1393  slli t2, s8, 3                 | slli t2, s8, 3
+  778 001c28 00730333  add t1, t1, t2                 | add t1, t1, t2
+  779 001c2c 01b30333  add t1, t1, s11                | add t1, t1, s11
+  780 001c30 00034883  lbu a7, 0(t1)                  | lbu a7, 0(t1)
+  781 001c34 00841693  slli a3, s0, 8                 | slli a3, s0, 8
+  782 001c38 00c6e693  ori a3, a3, 12                 | ori a3, a3, 12
+  783 001c3c 00ca9313  slli t1, s5, 12                | slli t1, s5, 12
+  784 001c40 0066e6b3  or a3, a3, t1                  | or a3, a3, t1
+  785 001c44 014d9313  slli t1, s11, 20               | slli t1, s11, 20
+  786 001c48 0066e6b3  or a3, a3, t1                  | or a3, a3, t1
+  787 001c4c 01729313  slli t1, t0, 23                | slli t1, t0, 23
+  788 001c50 0066e6b3  or a3, a3, t1                  | or a3, a3, t1
+  789 001c54 00048513  addi a0, s1, 0                 | mv a0, s1
+  790 001c58 00090593  addi a1, s2, 0                 | mv a1, s2
+  791 001c5c 00098613  addi a2, s3, 0                 | mv a2, s3
+  792 001c60 000a0713  addi a4, s4, 0                 | mv a4, s4
+  793 001c64 01c00793  addi a5, zero, 28              | li a5, 28
+  794 001c68 00000813  addi a6, zero, 0               | li a6, 0
+  795 001c6c d34ff0ef  jal ra, -2764                  | jal -2764  -> run_chain_c
+  796 001c70 00050493  addi s1, a0, 0                 | mv s1, a0
+  797 001c74 00058913  addi s2, a1, 0                 | mv s2, a1
+  798 001c78 00060993  addi s3, a2, 0                 | mv s3, a2
+  799 001c7c 01bc82b3  add t0, s9, s11                | add t0, s9, s11
+  800 001c80 00529293  slli t0, t0, 5                 | slli t0, t0, 5
+  801 001c84 00002337  lui t1, 0x2                    | lui t1, 2
+  802 001c88 00530333  add t1, t1, t0                 | add t1, t1, t0
+  803 001c8c 00033503  ld a0, 0(t1)                   | ld a0, 0(t1)
+  804 001c90 00833583  ld a1, 8(t1)                   | ld a1, 8(t1)
+  805 001c94 01033603  ld a2, 16(t1)                  | ld a2, 16(t1)
+  806 001c98 01000337  lui t1, 0x1000                 | lui t1, 4096
+  807 001c9c ed030313  addi t1, t1, -304              | addi t1, t1, -304
+  808 001ca0 003c1393  slli t2, s8, 3                 | slli t2, s8, 3
+  809 001ca4 00730333  add t1, t1, t2                 | add t1, t1, t2
+  810 001ca8 01b30333  add t1, t1, s11                | add t1, t1, s11
+  811 001cac 00034383  lbu t2, 0(t1)                  | lbu t2, 0(t1)
+  812 001cb0 00641293  slli t0, s0, 6                 | slli t0, s0, 6
+  813 001cb4 003d9313  slli t1, s11, 3                | slli t1, s11, 3
+  814 001cb8 006282b3  add t0, t0, t1                 | add t0, t0, t1
+  815 001cbc 00001337  lui t1, 0x1                    | lui t1, 1
+  816 001cc0 20030313  addi t1, t1, 512               | addi t1, t1, 512
+  817 001cc4 006282b3  add t0, t0, t1                 | add t0, t0, t1
+  818 001cc8 0002b883  ld a7, 0(t0)                   | ld a7, 0(t0)
+  819 001ccc 41138833  sub a6, t2, a7                 | sub a6, t2, a7
+  820 001cd0 01ab52b3  srl t0, s6, s10                | srl t0, s6, s10
+  821 001cd4 0012c293  xori t0, t0, 1                 | xori t0, t0, 1
+  822 001cd8 00841693  slli a3, s0, 8                 | slli a3, s0, 8
+  823 001cdc 00c6e693  ori a3, a3, 12                 | ori a3, a3, 12
+  824 001ce0 00ca9313  slli t1, s5, 12                | slli t1, s5, 12
+  825 001ce4 0066e6b3  or a3, a3, t1                  | or a3, a3, t1
+  826 001ce8 014d9313  slli t1, s11, 20               | slli t1, s11, 20
+  827 001cec 0066e6b3  or a3, a3, t1                  | or a3, a3, t1
+  828 001cf0 01729313  slli t1, t0, 23                | slli t1, t0, 23
+  829 001cf4 0066e6b3  or a3, a3, t1                  | or a3, a3, t1
+  830 001cf8 000a0713  addi a4, s4, 0                 | mv a4, s4
+  831 001cfc 01c00793  addi a5, zero, 28              | li a5, 28
+  832 001d00 ca0ff0ef  jal ra, -2912                  | jal -2912  -> run_chain_c
+  833 001d04 01ab52b3  srl t0, s6, s10                | srl t0, s6, s10
+  834 001d08 0012f313  andi t1, t0, 1                 | andi t1, t0, 1
+  835 001d0c 02031063  bne t1, zero, +32              | bnez t1, 32  -> bv_sib_left
+  836 001d10 00050793  addi a5, a0, 0                 | mv a5, a0
+  837 001d14 00058813  addi a6, a1, 0                 | mv a6, a1
+  838 001d18 00060893  addi a7, a2, 0                 | mv a7, a2
+  839 001d1c 00048613  addi a2, s1, 0                 | mv a2, s1
+  840 001d20 00090693  addi a3, s2, 0                 | mv a3, s2
+  841 001d24 00098713  addi a4, s3, 0                 | mv a4, s3
+  842 001d28 01c0006f  jal zero, +28                  | j 28  -> bv_do_merge
+bv_sib_left:
+  843 001d2c 00060713  addi a4, a2, 0                 | mv a4, a2
+  844 001d30 00058693  addi a3, a1, 0                 | mv a3, a1
+  845 001d34 00050613  addi a2, a0, 0                 | mv a2, a0
+  846 001d38 00048793  addi a5, s1, 0                 | mv a5, s1
+  847 001d3c 00090813  addi a6, s2, 0                 | mv a6, s2
+  848 001d40 00098893  addi a7, s3, 0                 | mv a7, s3
+bv_do_merge:
+  849 001d44 0012d293  srli t0, t0, 1                 | srli t0, t0, 1
+  850 001d48 00841513  slli a0, s0, 8                 | slli a0, s0, 8
+  851 001d4c 01056513  ori a0, a0, 16                 | ori a0, a0, 16
+  852 001d50 00ca9313  slli t1, s5, 12                | slli t1, s5, 12
+  853 001d54 00656533  or a0, a0, t1                  | or a0, a0, t1
+  854 001d58 014d9313  slli t1, s11, 20               | slli t1, s11, 20
+  855 001d5c 00656533  or a0, a0, t1                  | or a0, a0, t1
+  856 001d60 01729313  slli t1, t0, 23                | slli t1, t0, 23
+  857 001d64 00656533  or a0, a0, t1                  | or a0, a0, t1
+  858 001d68 000a0593  addi a1, s4, 0                 | mv a1, s4
+  859 001d6c ba4ff0ef  jal ra, -3164                  | jal -3164  -> hash_merge_c
+  860 001d70 b30ff0ef  jal ra, -3280                  | jal -3280  -> hout_nodec
+  861 001d74 00050493  addi s1, a0, 0                 | mv s1, a0
+  862 001d78 00058913  addi s2, a1, 0                 | mv s2, a1
+  863 001d7c 00060993  addi s3, a2, 0                 | mv s3, a2
+  864 001d80 001d0d13  addi s10, s10, 1               | addi s10, s10, 1
+  865 001d84 e97d66e3  bltu s10, s7, -372             | bltu s10, s7, -372  -> bv_climb_loop
+  866 001d88 fff40413  addi s0, s0, -1                | addi s0, s0, -1
+  867 001d8c d20454e3  bge s0, zero, -728             | bgez s0, -728  -> bv_round_loop
+  868 001d90 000012b7  lui t0, 0x1                    | lui t0, 1
+  869 001d94 10828293  addi t0, t0, 264               | addi t0, t0, 264
+  870 001d98 0002ba83  ld s5, 0(t0)                   | ld s5, 0(t0)
+  871 001d9c 00003337  lui t1, 0x3                    | lui t1, 3
+  872 001da0 0e030313  addi t1, t1, 224               | addi t1, t1, 224
+  873 001da4 00033383  ld t2, 0(t1)                   | ld t2, 0(t1)
+  874 001da8 00833e03  ld t3, 8(t1)                   | ld t3, 8(t1)
+  875 001dac 01033e83  ld t4, 16(t1)                  | ld t4, 16(t1)
+  876 001db0 001aff13  andi t5, s5, 1                 | andi t5, s5, 1
+  877 001db4 020f1063  bne t5, zero, +32              | bnez t5, 32  -> bv_top5_swap
+  878 001db8 00048613  addi a2, s1, 0                 | mv a2, s1
+  879 001dbc 00090693  addi a3, s2, 0                 | mv a3, s2
+  880 001dc0 00098713  addi a4, s3, 0                 | mv a4, s3
+  881 001dc4 00038793  addi a5, t2, 0                 | mv a5, t2
+  882 001dc8 000e0813  addi a6, t3, 0                 | mv a6, t3
+  883 001dcc 000e8893  addi a7, t4, 0                 | mv a7, t4
+  884 001dd0 01c0006f  jal zero, +28                  | j 28  -> bv_top5_hash
+bv_top5_swap:
+  885 001dd4 00038613  addi a2, t2, 0                 | mv a2, t2
+  886 001dd8 000e0693  addi a3, t3, 0                 | mv a3, t3
+  887 001ddc 000e8713  addi a4, t4, 0                 | mv a4, t4
+  888 001de0 00048793  addi a5, s1, 0                 | mv a5, s1
+  889 001de4 00090813  addi a6, s2, 0                 | mv a6, s2
+  890 001de8 00098893  addi a7, s3, 0                 | mv a7, s3
+bv_top5_hash:
+  891 001dec 001ada93  srli s5, s5, 1                 | srli s5, s5, 1
+  892 001df0 00ca9513  slli a0, s5, 12                | slli a0, s5, 12
+  893 001df4 51456513  ori a0, a0, 1300               | ori a0, a0, 1300
+  894 001df8 000a0593  addi a1, s4, 0                 | mv a1, s4
+  895 001dfc b14ff0ef  jal ra, -3308                  | jal -3308  -> hash_merge_c
+  896 001e00 ad8ff0ef  jal ra, -3368                  | jal -3368  -> hout_nodem
+  897 001e04 00050493  addi s1, a0, 0                 | mv s1, a0
+  898 001e08 00058913  addi s2, a1, 0                 | mv s2, a1
+  899 001e0c 00060993  addi s3, a2, 0                 | mv s3, a2
+  900 001e10 00000413  addi s0, zero, 0               | li s0, 0
+  901 001e14 00500b13  addi s6, zero, 5               | li s6, 5
+bv_top_loop:
+  902 001e18 08840293  addi t0, s0, 136               | addi t0, s0, 136
+  903 001e1c 00529293  slli t0, t0, 5                 | slli t0, t0, 5
+  904 001e20 00002337  lui t1, 0x2                    | lui t1, 2
+  905 001e24 00530333  add t1, t1, t0                 | add t1, t1, t0
+  906 001e28 00033383  ld t2, 0(t1)                   | ld t2, 0(t1)
+  907 001e2c 00833e03  ld t3, 8(t1)                   | ld t3, 8(t1)
+  908 001e30 01033e83  ld t4, 16(t1)                  | ld t4, 16(t1)
+  909 001e34 001aff13  andi t5, s5, 1                 | andi t5, s5, 1
+  910 001e38 020f1063  bne t5, zero, +32              | bnez t5, 32  -> bv_top_swap
+  911 001e3c 00048613  addi a2, s1, 0                 | mv a2, s1
+  912 001e40 00090693  addi a3, s2, 0                 | mv a3, s2
+  913 001e44 00098713  addi a4, s3, 0                 | mv a4, s3
+  914 001e48 00038793  addi a5, t2, 0                 | mv a5, t2
+  915 001e4c 000e0813  addi a6, t3, 0                 | mv a6, t3
+  916 001e50 000e8893  addi a7, t4, 0                 | mv a7, t4
+  917 001e54 01c0006f  jal zero, +28                  | j 28  -> bv_top_hash
+bv_top_swap:
+  918 001e58 00038613  addi a2, t2, 0                 | mv a2, t2
+  919 001e5c 000e0693  addi a3, t3, 0                 | mv a3, t3
+  920 001e60 000e8713  addi a4, t4, 0                 | mv a4, t4
+  921 001e64 00048793  addi a5, s1, 0                 | mv a5, s1
+  922 001e68 00090813  addi a6, s2, 0                 | mv a6, s2
+  923 001e6c 00098893  addi a7, s3, 0                 | mv a7, s3
+bv_top_hash:
+  924 001e70 001ada93  srli s5, s5, 1                 | srli s5, s5, 1
+  925 001e74 00400293  addi t0, zero, 4               | li t0, 4
+  926 001e78 408282b3  sub t0, t0, s0                 | sub t0, t0, s0
+  927 001e7c 00829513  slli a0, t0, 8                 | slli a0, t0, 8
+  928 001e80 01456513  ori a0, a0, 20                 | ori a0, a0, 20
+  929 001e84 00ca9313  slli t1, s5, 12                | slli t1, s5, 12
+  930 001e88 00656533  or a0, a0, t1                  | or a0, a0, t1
+  931 001e8c 000a0593  addi a1, s4, 0                 | mv a1, s4
+  932 001e90 ac0ff0ef  jal ra, -3392                  | jal -3392  -> hash_merge_m
+  933 001e94 00400293  addi t0, zero, 4               | li t0, 4
+  934 001e98 00540e63  beq s0, t0, +28                | beq s0, t0, 28  -> bv_top_done
+  935 001e9c a3cff0ef  jal ra, -3524                  | jal -3524  -> hout_nodem
+  936 001ea0 00050493  addi s1, a0, 0                 | mv s1, a0
+  937 001ea4 00058913  addi s2, a1, 0                 | mv s2, a1
+  938 001ea8 00060993  addi s3, a2, 0                 | mv s3, a2
+  939 001eac 00140413  addi s0, s0, 1                 | addi s0, s0, 1
+  940 001eb0 f76464e3  bltu s0, s6, -152              | bltu s0, s6, -152  -> bv_top_loop
+bv_top_done:
+  941 001eb4 000012b7  lui t0, 0x1                    | lui t0, 1
+  942 001eb8 04028293  addi t0, t0, 64                | addi t0, t0, 64
+  943 001ebc 00001337  lui t1, 0x1                    | lui t1, 1
+  944 001ec0 08030313  addi t1, t1, 128               | addi t1, t1, 128
+  945 001ec4 0002b383  ld t2, 0(t0)                   | ld t2, 0(t0)
+  946 001ec8 00733023  sd t2, 0(t1)                   | sd t2, 0(t1)
+  947 001ecc 0082b383  ld t2, 8(t0)                   | ld t2, 8(t0)
+  948 001ed0 00733423  sd t2, 8(t1)                   | sd t2, 8(t1)
+  949 001ed4 0102b383  ld t2, 16(t0)                  | ld t2, 16(t0)
+  950 001ed8 00733823  sd t2, 16(t1)                  | sd t2, 16(t1)
+  951 001edc 0182b383  ld t2, 24(t0)                  | ld t2, 24(t0)
+  952 001ee0 00733c23  sd t2, 24(t1)                  | sd t2, 24(t1)
+  953 001ee4 00013083  ld ra, 0(sp)                   | ld ra, 0(sp)
+  954 001ee8 00813403  ld s0, 8(sp)                   | ld s0, 8(sp)
+  955 001eec 01013483  ld s1, 16(sp)                  | ld s1, 16(sp)
+  956 001ef0 01813903  ld s2, 24(sp)                  | ld s2, 24(sp)
+  957 001ef4 02013983  ld s3, 32(sp)                  | ld s3, 32(sp)
+  958 001ef8 02813a03  ld s4, 40(sp)                  | ld s4, 40(sp)
+  959 001efc 03013a83  ld s5, 48(sp)                  | ld s5, 48(sp)
+  960 001f00 03813b03  ld s6, 56(sp)                  | ld s6, 56(sp)
+  961 001f04 04013b83  ld s7, 64(sp)                  | ld s7, 64(sp)
+  962 001f08 04813c03  ld s8, 72(sp)                  | ld s8, 72(sp)
+  963 001f0c 05013c83  ld s9, 80(sp)                  | ld s9, 80(sp)
+  964 001f10 05813d03  ld s10, 88(sp)                 | ld s10, 88(sp)
+  965 001f14 06013d83  ld s11, 96(sp)                 | ld s11, 96(sp)
+  966 001f18 07010113  addi sp, sp, 112               | addi sp, sp, 112
+  967 001f1c 00008067  jalr zero, 0(ra)               | ret
+ht_verify:
+  968 001f20 f9010113  addi sp, sp, -112              | addi sp, sp, -112
+  969 001f24 00113023  sd ra, 0(sp)                   | sd ra, 0(sp)
+  970 001f28 00813423  sd s0, 8(sp)                   | sd s0, 8(sp)
+  971 001f2c 00913823  sd s1, 16(sp)                  | sd s1, 16(sp)
+  972 001f30 01213c23  sd s2, 24(sp)                  | sd s2, 24(sp)
+  973 001f34 03313023  sd s3, 32(sp)                  | sd s3, 32(sp)
+  974 001f38 03413423  sd s4, 40(sp)                  | sd s4, 40(sp)
+  975 001f3c 03513823  sd s5, 48(sp)                  | sd s5, 48(sp)
+  976 001f40 03613c23  sd s6, 56(sp)                  | sd s6, 56(sp)
+  977 001f44 05713023  sd s7, 64(sp)                  | sd s7, 64(sp)
+  978 001f48 05813423  sd s8, 72(sp)                  | sd s8, 72(sp)
+  979 001f4c 05913823  sd s9, 80(sp)                  | sd s9, 80(sp)
+  980 001f50 05a13c23  sd s10, 88(sp)                 | sd s10, 88(sp)
+  981 001f54 00000413  addi s0, zero, 0               | li s0, 0
+hv_layer_loop:
+  982 001f58 010004b7  lui s1, 0x1000                 | lui s1, 4096
+  983 001f5c cb048493  addi s1, s1, -848              | addi s1, s1, -848
+  984 001f60 00741293  slli t0, s0, 7                 | slli t0, s0, 7
+  985 001f64 005484b3  add s1, s1, t0                 | add s1, s1, t0
+  986 001f68 0604b283  ld t0, 96(s1)                  | ld t0, 96(s1)
+  987 001f6c 0004b303  ld t1, 0(s1)                   | ld t1, 0(s1)
+  988 001f70 000013b7  lui t2, 0x1                    | lui t2, 1
+  989 001f74 10038393  addi t2, t2, 256               | addi t2, t2, 256
+  990 001f78 0003be03  ld t3, 0(t2)                   | ld t3, 0(t2)
+  991 001f7c 005e5eb3  srl t4, t3, t0                 | srl t4, t3, t0
+  992 001f80 00100f13  addi t5, zero, 1               | li t5, 1
+  993 001f84 006f1f33  sll t5, t5, t1                 | sll t5, t5, t1
+  994 001f88 ffff0f13  addi t5, t5, -1                | addi t5, t5, -1
+  995 001f8c 01eef933  and s2, t4, t5                 | and s2, t4, t5
+  996 001f90 006282b3  add t0, t0, t1                 | add t0, t0, t1
+  997 001f94 005e59b3  srl s3, t3, t0                 | srl s3, t3, t0
+  998 001f98 000012b7  lui t0, 0x1                    | lui t0, 1
+  999 001f9c 0c028293  addi t0, t0, 192               | addi t0, t0, 192
+ 1000 001fa0 00341313  slli t1, s0, 3                 | slli t1, s0, 3
+ 1001 001fa4 006282b3  add t0, t0, t1                 | add t0, t0, t1
+ 1002 001fa8 0002b383  ld t2, 0(t0)                   | ld t2, 0(t0)
+ 1003 001fac 00841e13  slli t3, s0, 8                 | slli t3, s0, 8
+ 1004 001fb0 024e6e13  ori t3, t3, 36                 | ori t3, t3, 36
+ 1005 001fb4 00c91e93  slli t4, s2, 12                | slli t4, s2, 12
+ 1006 001fb8 01de6e33  or t3, t3, t4                  | or t3, t3, t4
+ 1007 001fbc 01839e93  slli t4, t2, 24                | slli t4, t2, 24
+ 1008 001fc0 01de6e33  or t3, t3, t4                  | or t3, t3, t4
+ 1009 001fc4 000012b7  lui t0, 0x1                    | lui t0, 1
+ 1010 001fc8 01c2b023  sd t3, 0(t0)                   | sd t3, 0(t0)
+ 1011 001fcc 0132b423  sd s3, 8(t0)                   | sd s3, 8(t0)
+ 1012 001fd0 00001337  lui t1, 0x1                    | lui t1, 1
+ 1013 001fd4 08030313  addi t1, t1, 128               | addi t1, t1, 128
+ 1014 001fd8 00033383  ld t2, 0(t1)                   | ld t2, 0(t1)
+ 1015 001fdc 0072b823  sd t2, 16(t0)                  | sd t2, 16(t0)
+ 1016 001fe0 00833383  ld t2, 8(t1)                   | ld t2, 8(t1)
+ 1017 001fe4 0072bc23  sd t2, 24(t0)                  | sd t2, 24(t0)
+ 1018 001fe8 01033383  ld t2, 16(t1)                  | ld t2, 16(t1)
+ 1019 001fec 0272b023  sd t2, 32(t0)                  | sd t2, 32(t0)
+ 1020 001ff0 01833383  ld t2, 24(t1)                  | ld t2, 24(t1)
+ 1021 001ff4 0272b423  sd t2, 40(t0)                  | sd t2, 40(t0)
+ 1022 001ff8 0202b823  sd zero, 48(t0)                | sd zero, 48(t0)
+ 1023 001ffc 0202bc23  sd zero, 56(t0)                | sd zero, 56(t0)
+ 1024 002000 00000293  addi t0, zero, 0               | li t0, 0
+ 1025 002004 00001537  lui a0, 0x1                    | lui a0, 1
+ 1026 002008 04000593  addi a1, zero, 64              | li a1, 64
+ 1027 00200c 00001637  lui a2, 0x1                    | lui a2, 1
+ 1028 002010 04060613  addi a2, a2, 64                | addi a2, a2, 64
+ 1029 002014 00000073  ecall                          | ecall
+ 1030 002018 00040513  addi a0, s0, 0                 | mv a0, s0
+ 1031 00201c 00000593  addi a1, zero, 0               | li a1, 0
+ 1032 002020 00000613  addi a2, zero, 0               | li a2, 0
+ 1033 002024 cc0ff0ef  jal ra, -2880                  | jal -2880  -> wots_eval_digest
+ 1034 002028 24050063  beq a0, zero, +576             | beqz a0, 576  -> hv_fail
+ 1035 00202c 00058a13  addi s4, a1, 0                 | mv s4, a1
+ 1036 002030 000012b7  lui t0, 0x1                    | lui t0, 1
+ 1037 002034 60028293  addi t0, t0, 1536              | addi t0, t0, 1536
+ 1038 002038 00001337  lui t1, 0x1                    | lui t1, 1
+ 1039 00203c 78030313  addi t1, t1, 1920              | addi t1, t1, 1920
+hv_wbuf_zero:
+ 1040 002040 0002b023  sd zero, 0(t0)                 | sd zero, 0(t0)
+ 1041 002044 00828293  addi t0, t0, 8                 | addi t0, t0, 8
+ 1042 002048 fe62ece3  bltu t0, t1, -8                | bltu t0, t1, -8  -> hv_wbuf_zero
+ 1043 00204c 00841293  slli t0, s0, 8                 | slli t0, s0, 8
+ 1044 002050 01c2e293  ori t0, t0, 28                 | ori t0, t0, 28
+ 1045 002054 00c91313  slli t1, s2, 12                | slli t1, s2, 12
+ 1046 002058 0062e2b3  or t0, t0, t1                  | or t0, t0, t1
+ 1047 00205c 01899313  slli t1, s3, 24                | slli t1, s3, 24
+ 1048 002060 0062e2b3  or t0, t0, t1                  | or t0, t0, t1
+ 1049 002064 00001337  lui t1, 0x1                    | lui t1, 1
+ 1050 002068 60030313  addi t1, t1, 1536              | addi t1, t1, 1536
+ 1051 00206c 00533023  sd t0, 0(t1)                   | sd t0, 0(t1)
+ 1052 002070 0104bb03  ld s6, 16(s1)                  | ld s6, 16(s1)
+ 1053 002074 0184bb83  ld s7, 24(s1)                  | ld s7, 24(s1)
+ 1054 002078 0704bc83  ld s9, 112(s1)                 | ld s9, 112(s1)
+ 1055 00207c 0784bd03  ld s10, 120(s1)                | ld s10, 120(s1)
+ 1056 002080 00000c13  addi s8, zero, 0               | li s8, 0
+ 1057 002084 00000a93  addi s5, zero, 0               | li s5, 0
+hv_wots_loop:
+ 1058 002088 015c82b3  add t0, s9, s5                 | add t0, s9, s5
+ 1059 00208c 00529293  slli t0, t0, 5                 | slli t0, t0, 5
+ 1060 002090 00002337  lui t1, 0x2                    | lui t1, 2
+ 1061 002094 00530333  add t1, t1, t0                 | add t1, t1, t0
+ 1062 002098 00033503  ld a0, 0(t1)                   | ld a0, 0(t1)
+ 1063 00209c 00833583  ld a1, 8(t1)                   | ld a1, 8(t1)
+ 1064 0020a0 01033603  ld a2, 16(t1)                  | ld a2, 16(t1)
+ 1065 0020a4 003a9293  slli t0, s5, 3                 | slli t0, s5, 3
+ 1066 0020a8 00001337  lui t1, 0x1                    | lui t1, 1
+ 1067 0020ac 50030313  addi t1, t1, 1280              | addi t1, t1, 1280
+ 1068 0020b0 00530333  add t1, t1, t0                 | add t1, t1, t0
+ 1069 0020b4 00033803  ld a6, 0(t1)                   | ld a6, 0(t1)
+ 1070 0020b8 fffb8393  addi t2, s7, -1                | addi t2, s7, -1
+ 1071 0020bc 410388b3  sub a7, t2, a6                 | sub a7, t2, a6
+ 1072 0020c0 00841693  slli a3, s0, 8                 | slli a3, s0, 8
+ 1073 0020c4 0186e693  ori a3, a3, 24                 | ori a3, a3, 24
+ 1074 0020c8 00c91293  slli t0, s2, 12                | slli t0, s2, 12
+ 1075 0020cc 0056e6b3  or a3, a3, t0                  | or a3, a3, t0
+ 1076 0020d0 018a9293  slli t0, s5, 24                | slli t0, s5, 24
+ 1077 0020d4 0056e6b3  or a3, a3, t0                  | or a3, a3, t0
+ 1078 0020d8 00098713  addi a4, s3, 0                 | mv a4, s3
+ 1079 0020dc 02000793  addi a5, zero, 32              | li a5, 32
+ 1080 0020e0 8c0ff0ef  jal ra, -3904                  | jal -3904  -> run_chain_c
+ 1081 0020e4 004a9293  slli t0, s5, 4                 | slli t0, s5, 4
+ 1082 0020e8 00001337  lui t1, 0x1                    | lui t1, 1
+ 1083 0020ec 60830313  addi t1, t1, 1544              | addi t1, t1, 1544
+ 1084 0020f0 00530333  add t1, t1, t0                 | add t1, t1, t0
+ 1085 0020f4 00a33023  sd a0, 0(t1)                   | sd a0, 0(t1)
+ 1086 0020f8 00367393  andi t2, a2, 3                 | andi t2, a2, 3
+ 1087 0020fc 03e39393  slli t2, t2, 62                | slli t2, t2, 62
+ 1088 002100 0075e3b3  or t2, a1, t2                  | or t2, a1, t2
+ 1089 002104 00733423  sd t2, 8(t1)                   | sd t2, 8(t1)
+ 1090 002108 00265393  srli t2, a2, 2                 | srli t2, a2, 2
+ 1091 00210c 015393b3  sll t2, t2, s5                 | sll t2, t2, s5
+ 1092 002110 007c6c33  or s8, s8, t2                  | or s8, s8, t2
+ 1093 002114 001a8a93  addi s5, s5, 1                 | addi s5, s5, 1
+ 1094 002118 f76ae8e3  bltu s5, s6, -144              | bltu s5, s6, -144  -> hv_wots_loop
+ 1095 00211c 000012b7  lui t0, 0x1                    | lui t0, 1
+ 1096 002120 60028293  addi t0, t0, 1536              | addi t0, t0, 1536
+ 1097 002124 1782bc23  sd s8, 376(t0)                 | sd s8, 376(t0)
+ 1098 002128 00000293  addi t0, zero, 0               | li t0, 0
+ 1099 00212c 00001537  lui a0, 0x1                    | lui a0, 1
+ 1100 002130 60050513  addi a0, a0, 1536              | addi a0, a0, 1536
+ 1101 002134 18000593  addi a1, zero, 384             | li a1, 384
+ 1102 002138 00001637  lui a2, 0x1                    | lui a2, 1
+ 1103 00213c 04060613  addi a2, a2, 64                | addi a2, a2, 64
+ 1104 002140 00000073  ecall                          | ecall
+ 1105 002144 f95fe0ef  jal ra, -4204                  | jal -4204  -> hout_nodem
+ 1106 002148 00050b93  addi s7, a0, 0                 | mv s7, a0
+ 1107 00214c 00058c13  addi s8, a1, 0                 | mv s8, a1
+ 1108 002150 00060c93  addi s9, a2, 0                 | mv s9, a2
+ 1109 002154 0004bb03  ld s6, 0(s1)                   | ld s6, 0(s1)
+ 1110 002158 00000a93  addi s5, zero, 0               | li s5, 0
+hv_xmss_loop:
+ 1111 00215c 015d02b3  add t0, s10, s5                | add t0, s10, s5
+ 1112 002160 00529293  slli t0, t0, 5                 | slli t0, t0, 5
+ 1113 002164 00002337  lui t1, 0x2                    | lui t1, 2
+ 1114 002168 00530333  add t1, t1, t0                 | add t1, t1, t0
+ 1115 00216c 00033383  ld t2, 0(t1)                   | ld t2, 0(t1)
+ 1116 002170 00833e03  ld t3, 8(t1)                   | ld t3, 8(t1)
+ 1117 002174 01033e83  ld t4, 16(t1)                  | ld t4, 16(t1)
+ 1118 002178 000a9463  bne s5, zero, +8               | bnez s5, 8  -> hv_no_splice
+ 1119 00217c 0143e3b3  or t2, t2, s4                  | or t2, t2, s4
+hv_no_splice:
+ 1120 002180 01595f33  srl t5, s2, s5                 | srl t5, s2, s5
+ 1121 002184 001f7f93  andi t6, t5, 1                 | andi t6, t5, 1
+ 1122 002188 020f9063  bne t6, zero, +32              | bnez t6, 32  -> hv_xmss_swap
+ 1123 00218c 000b8613  addi a2, s7, 0                 | mv a2, s7
+ 1124 002190 000c0693  addi a3, s8, 0                 | mv a3, s8
+ 1125 002194 000c8713  addi a4, s9, 0                 | mv a4, s9
+ 1126 002198 00038793  addi a5, t2, 0                 | mv a5, t2
+ 1127 00219c 000e0813  addi a6, t3, 0                 | mv a6, t3
+ 1128 0021a0 000e8893  addi a7, t4, 0                 | mv a7, t4
+ 1129 0021a4 01c0006f  jal zero, +28                  | j 28  -> hv_xmss_hash
+hv_xmss_swap:
+ 1130 0021a8 00038613  addi a2, t2, 0                 | mv a2, t2
+ 1131 0021ac 000e0693  addi a3, t3, 0                 | mv a3, t3
+ 1132 0021b0 000e8713  addi a4, t4, 0                 | mv a4, t4
+ 1133 0021b4 000b8793  addi a5, s7, 0                 | mv a5, s7
+ 1134 0021b8 000c0813  addi a6, s8, 0                 | mv a6, s8
+ 1135 0021bc 000c8893  addi a7, s9, 0                 | mv a7, s9
+hv_xmss_hash:
+ 1136 0021c0 001a8293  addi t0, s5, 1                 | addi t0, s5, 1
+ 1137 0021c4 001f5313  srli t1, t5, 1                 | srli t1, t5, 1
+ 1138 0021c8 00841513  slli a0, s0, 8                 | slli a0, s0, 8
+ 1139 0021cc 02056513  ori a0, a0, 32                 | ori a0, a0, 32
+ 1140 0021d0 00c29393  slli t2, t0, 12                | slli t2, t0, 12
+ 1141 0021d4 00756533  or a0, a0, t2                  | or a0, a0, t2
+ 1142 0021d8 01031393  slli t2, t1, 16                | slli t2, t1, 16
+ 1143 0021dc 00756533  or a0, a0, t2                  | or a0, a0, t2
+ 1144 0021e0 00098593  addi a1, s3, 0                 | mv a1, s3
+ 1145 0021e4 f6dfe0ef  jal ra, -4244                  | jal -4244  -> hash_merge_m
+ 1146 0021e8 001a8a93  addi s5, s5, 1                 | addi s5, s5, 1
+ 1147 0021ec 016a8c63  beq s5, s6, +24                | beq s5, s6, 24  -> hv_xmss_done
+ 1148 0021f0 ee9fe0ef  jal ra, -4376                  | jal -4376  -> hout_nodem
+ 1149 0021f4 00050b93  addi s7, a0, 0                 | mv s7, a0
+ 1150 0021f8 00058c13  addi s8, a1, 0                 | mv s8, a1
+ 1151 0021fc 00060c93  addi s9, a2, 0                 | mv s9, a2
+ 1152 002200 f5dff06f  jal zero, -164                 | j -164  -> hv_xmss_loop
+hv_xmss_done:
+ 1153 002204 00300293  addi t0, zero, 3               | li t0, 3
+ 1154 002208 02540e63  beq s0, t0, +60                | beq s0, t0, 60  -> hv_check_pk
+ 1155 00220c 000012b7  lui t0, 0x1                    | lui t0, 1
+ 1156 002210 04028293  addi t0, t0, 64                | addi t0, t0, 64
+ 1157 002214 00001337  lui t1, 0x1                    | lui t1, 1
+ 1158 002218 08030313  addi t1, t1, 128               | addi t1, t1, 128
+ 1159 00221c 0002b383  ld t2, 0(t0)                   | ld t2, 0(t0)
+ 1160 002220 00733023  sd t2, 0(t1)                   | sd t2, 0(t1)
+ 1161 002224 0082b383  ld t2, 8(t0)                   | ld t2, 8(t0)
+ 1162 002228 00733423  sd t2, 8(t1)                   | sd t2, 8(t1)
+ 1163 00222c 0102b383  ld t2, 16(t0)                  | ld t2, 16(t0)
+ 1164 002230 00733823  sd t2, 16(t1)                  | sd t2, 16(t1)
+ 1165 002234 0182b383  ld t2, 24(t0)                  | ld t2, 24(t0)
+ 1166 002238 00733c23  sd t2, 24(t1)                  | sd t2, 24(t1)
+ 1167 00223c 00140413  addi s0, s0, 1                 | addi s0, s0, 1
+ 1168 002240 d19ff06f  jal zero, -744                 | j -744  -> hv_layer_loop
+hv_check_pk:
+ 1169 002244 e95fe0ef  jal ra, -4460                  | jal -4460  -> hout_nodem
+ 1170 002248 03d61293  slli t0, a2, 61                | slli t0, a2, 61
+ 1171 00224c 0055e5b3  or a1, a1, t0                  | or a1, a1, t0
+ 1172 002250 02003303  ld t1, 32(zero)                | ld t1, 32(zero)
+ 1173 002254 02803383  ld t2, 40(zero)                | ld t2, 40(zero)
+ 1174 002258 00651863  bne a0, t1, +16                | bne a0, t1, 16  -> hv_fail
+ 1175 00225c 00759663  bne a1, t2, +12                | bne a1, t2, 12  -> hv_fail
+ 1176 002260 00000513  addi a0, zero, 0               | li a0, 0
+ 1177 002264 0080006f  jal zero, +8                   | j 8  -> hv_exit
+hv_fail:
+ 1178 002268 00100513  addi a0, zero, 1               | li a0, 1
+hv_exit:
+ 1179 00226c 00013083  ld ra, 0(sp)                   | ld ra, 0(sp)
+ 1180 002270 00813403  ld s0, 8(sp)                   | ld s0, 8(sp)
+ 1181 002274 01013483  ld s1, 16(sp)                  | ld s1, 16(sp)
+ 1182 002278 01813903  ld s2, 24(sp)                  | ld s2, 24(sp)
+ 1183 00227c 02013983  ld s3, 32(sp)                  | ld s3, 32(sp)
+ 1184 002280 02813a03  ld s4, 40(sp)                  | ld s4, 40(sp)
+ 1185 002284 03013a83  ld s5, 48(sp)                  | ld s5, 48(sp)
+ 1186 002288 03813b03  ld s6, 56(sp)                  | ld s6, 56(sp)
+ 1187 00228c 04013b83  ld s7, 64(sp)                  | ld s7, 64(sp)
+ 1188 002290 04813c03  ld s8, 72(sp)                  | ld s8, 72(sp)
+ 1189 002294 05013c83  ld s9, 80(sp)                  | ld s9, 80(sp)
+ 1190 002298 05813d03  ld s10, 88(sp)                 | ld s10, 88(sp)
+ 1191 00229c 07010113  addi sp, sp, 112               | addi sp, sp, 112
+ 1192 0022a0 00008067  jalr zero, 0(ra)               | ret
+dense_eval:
+ 1193 0022a4 000012b7  lui t0, 0x1                    | lui t0, 1
+ 1194 0022a8 0402be03  ld t3, 64(t0)                  | ld t3, 64(t0)
+ 1195 0022ac 0482be83  ld t4, 72(t0)                  | ld t4, 72(t0)
+ 1196 0022b0 003e9e93  slli t4, t4, 3                 | slli t4, t4, 3
+ 1197 0022b4 003ede93  srli t4, t4, 3                 | srli t4, t4, 3
+ 1198 0022b8 0502b303  ld t1, 80(t0)                  | ld t1, 80(t0)
+ 1199 0022bc 0582b383  ld t2, 88(t0)                  | ld t2, 88(t0)
+ 1200 0022c0 00500f13  addi t5, zero, 5               | li t5, 5
+ 1201 0022c4 03e37333  remu t1, t1, t5                | remu t1, t1, t5
+ 1202 0022c8 03e3f3b3  remu t2, t2, t5                | remu t2, t2, t5
+ 1203 0022cc 00730333  add t1, t1, t2                 | add t1, t1, t2
+ 1204 0022d0 03e37333  remu t1, t1, t5                | remu t1, t1, t5
+ 1205 0022d4 03d31313  slli t1, t1, 61                | slli t1, t1, 61
+ 1206 0022d8 006eeeb3  or t4, t4, t1                  | or t4, t4, t1
+ 1207 0022dc 001e3313  sltiu t1, t3, 1                | seqz t1, t3
+ 1208 0022e0 fffe0e13  addi t3, t3, -1                | addi t3, t3, -1
+ 1209 0022e4 406e8eb3  sub t4, t4, t1                 | sub t4, t4, t1
+ 1210 0022e8 010002b7  lui t0, 0x1000                 | lui t0, 4096
+ 1211 0022ec cb028293  addi t0, t0, -848              | addi t0, t0, -848
+ 1212 0022f0 00751313  slli t1, a0, 7                 | slli t1, a0, 7
+ 1213 0022f4 006282b3  add t0, t0, t1                 | add t0, t0, t1
+ 1214 0022f8 0282b303  ld t1, 40(t0)                  | ld t1, 40(t0)
+ 1215 0022fc 006ee863  bltu t4, t1, +16               | bltu t4, t1, 16  -> dn_inrange
+ 1216 002300 146e9463  bne t4, t1, +328               | bne t4, t1, 328  -> dn_fail
+ 1217 002304 0202b383  ld t2, 32(t0)                  | ld t2, 32(t0)
+ 1218 002308 147e7063  bgeu t3, t2, +320              | bgeu t3, t2, 320  -> dn_fail
+dn_inrange:
+ 1219 00230c 0582bf03  ld t5, 88(t0)                  | ld t5, 88(t0)
+ 1220 002310 00100f93  addi t6, zero, 1               | li t6, 1
+ 1221 002314 01ef9fb3  sll t6, t6, t5                 | sll t6, t6, t5
+ 1222 002318 ffff8f93  addi t6, t6, -1                | addi t6, t6, -1
+ 1223 00231c 01fe7fb3  and t6, t3, t6                 | and t6, t3, t6
+ 1224 002320 00058463  beq a1, zero, +8               | beqz a1, 8  -> dn_rank
+ 1225 002324 12cf9263  bne t6, a2, +292               | bne t6, a2, 292  -> dn_fail
+dn_rank:
+ 1226 002328 000f8593  addi a1, t6, 0                 | mv a1, t6
+ 1227 00232c 01ee5e33  srl t3, t3, t5                 | srl t3, t3, t5
+ 1228 002330 04000313  addi t1, zero, 64              | li t1, 64
+ 1229 002334 41e30333  sub t1, t1, t5                 | sub t1, t1, t5
+ 1230 002338 006e93b3  sll t2, t4, t1                 | sll t2, t4, t1
+ 1231 00233c 007e6e33  or t3, t3, t2                  | or t3, t3, t2
+ 1232 002340 01eedeb3  srl t4, t4, t5                 | srl t4, t4, t5
+ 1233 002344 0382b683  ld a3, 56(t0)                  | ld a3, 56(t0)
+ 1234 002348 04c2e783  lwu a5, 76(t0)                 | lwu a5, 76(t0)
+ 1235 00234c 00000713  addi a4, zero, 0               | li a4, 0
+ 1236 002350 fff78793  addi a5, a5, -1                | addi a5, a5, -1
+dn_bs:
+ 1237 002354 02f77c63  bgeu a4, a5, +56               | bgeu a4, a5, 56  -> dn_bs_done
+ 1238 002358 00f70333  add t1, a4, a5                 | add t1, a4, a5
+ 1239 00235c 00135313  srli t1, t1, 1                 | srli t1, t1, 1
+ 1240 002360 00431393  slli t2, t1, 4                 | slli t2, t1, 4
+ 1241 002364 007683b3  add t2, a3, t2                 | add t2, a3, t2
+ 1242 002368 0083bf03  ld t5, 8(t2)                   | ld t5, 8(t2)
+ 1243 00236c 01eeec63  bltu t4, t5, +24               | bltu t4, t5, 24  -> dn_bs_lt
+ 1244 002370 01ee9663  bne t4, t5, +12                | bne t4, t5, 12  -> dn_bs_ge
+ 1245 002374 0003bf03  ld t5, 0(t2)                   | ld t5, 0(t2)
+ 1246 002378 01ee6663  bltu t3, t5, +12               | bltu t3, t5, 12  -> dn_bs_lt
+dn_bs_ge:
+ 1247 00237c 00130713  addi a4, t1, 1                 | addi a4, t1, 1
+ 1248 002380 fd5ff06f  jal zero, -44                  | j -44  -> dn_bs
+dn_bs_lt:
+ 1249 002384 00030793  addi a5, t1, 0                 | mv a5, t1
+ 1250 002388 fcdff06f  jal zero, -52                  | j -52  -> dn_bs
+dn_bs_done:
+ 1251 00238c 02070263  beq a4, zero, +36              | beqz a4, 36  -> dn_split
+ 1252 002390 00471393  slli t2, a4, 4                 | slli t2, a4, 4
+ 1253 002394 007683b3  add t2, a3, t2                 | add t2, a3, t2
+ 1254 002398 ff03bf03  ld t5, -16(t2)                 | ld t5, -16(t2)
+ 1255 00239c ff83bf83  ld t6, -8(t2)                  | ld t6, -8(t2)
+ 1256 0023a0 01ee3333  sltu t1, t3, t5                | sltu t1, t3, t5
+ 1257 0023a4 41ee0e33  sub t3, t3, t5                 | sub t3, t3, t5
+ 1258 0023a8 41fe8eb3  sub t4, t4, t6                 | sub t4, t4, t6
+ 1259 0023ac 406e8eb3  sub t4, t4, t1                 | sub t4, t4, t1
+dn_split:
+ 1260 0023b0 0482e303  lwu t1, 72(t0)                 | lwu t1, 72(t0)
+ 1261 0023b4 00670733  add a4, a4, t1                 | add a4, a4, t1
+ 1262 0023b8 0502b803  ld a6, 80(t0)                  | ld a6, 80(t0)
+ 1263 0023bc 40e80833  sub a6, a6, a4                 | sub a6, a6, a4
+ 1264 0023c0 0102b883  ld a7, 16(t0)                  | ld a7, 16(t0)
+ 1265 0023c4 0018d793  srli a5, a7, 1                 | srli a5, a7, 1
+ 1266 0023c8 40f888b3  sub a7, a7, a5                 | sub a7, a7, a5
+ 1267 0023cc 0402b383  ld t2, 64(t0)                  | ld t2, 64(t0)
+ 1268 0023d0 0302b283  ld t0, 48(t0)                  | ld t0, 48(t0)
+ 1269 0023d4 02788333  mul t1, a7, t2                 | mul t1, a7, t2
+ 1270 0023d8 00628333  add t1, t0, t1                 | add t1, t0, t1
+ 1271 0023dc 00381f13  slli t5, a6, 3                 | slli t5, a6, 3
+ 1272 0023e0 01e30333  add t1, t1, t5                 | add t1, t1, t5
+ 1273 0023e4 00033f03  ld t5, 0(t1)                   | ld t5, 0(t1)
+ 1274 0023e8 04000313  addi t1, zero, 64              | li t1, 64
+dn_div:
+ 1275 0023ec 03fe5f93  srli t6, t3, 63                | srli t6, t3, 63
+ 1276 0023f0 001e1e13  slli t3, t3, 1                 | slli t3, t3, 1
+ 1277 0023f4 001e9e93  slli t4, t4, 1                 | slli t4, t4, 1
+ 1278 0023f8 01feeeb3  or t4, t4, t6                  | or t4, t4, t6
+ 1279 0023fc 01eee663  bltu t4, t5, +12               | bltu t4, t5, 12  -> dn_div_next
+ 1280 002400 41ee8eb3  sub t4, t4, t5                 | sub t4, t4, t5
+ 1281 002404 001e6e13  ori t3, t3, 1                  | ori t3, t3, 1
+dn_div_next:
+ 1282 002408 fff30313  addi t1, t1, -1                | addi t1, t1, -1
+ 1283 00240c fe0310e3  bne t1, zero, -32              | bnez t1, -32  -> dn_div
+ 1284 002410 02089513  slli a0, a7, 32                | slli a0, a7, 32
+ 1285 002414 01056533  or a0, a0, a6                  | or a0, a0, a6
+ 1286 002418 000e8813  addi a6, t4, 0                 | mv a6, t4
+ 1287 00241c 000e0693  addi a3, t3, 0                 | mv a3, t3
+ 1288 002420 000018b7  lui a7, 0x1                    | lui a7, 1
+ 1289 002424 50088893  addi a7, a7, 1280              | addi a7, a7, 1280
+ 1290 002428 02c00e6f  jal t3, +44                    | jal t3, 44  -> dn_half
+ 1291 00242c 00080693  addi a3, a6, 0                 | mv a3, a6
+ 1292 002430 02051713  slli a4, a0, 32                | slli a4, a0, 32
+ 1293 002434 02075713  srli a4, a4, 32                | srli a4, a4, 32
+ 1294 002438 02055793  srli a5, a0, 32                | srli a5, a0, 32
+ 1295 00243c 01800e6f  jal t3, +24                    | jal t3, 24  -> dn_half
+ 1296 002440 00100513  addi a0, zero, 1               | li a0, 1
+ 1297 002444 00008067  jalr zero, 0(ra)               | ret
+dn_fail:
+ 1298 002448 00000513  addi a0, zero, 0               | li a0, 0
+ 1299 00244c 00000593  addi a1, zero, 0               | li a1, 0
+ 1300 002450 00008067  jalr zero, 0(ra)               | ret
+dn_half:
+ 1301 002454 fff78793  addi a5, a5, -1                | addi a5, a5, -1
+ 1302 002458 02778333  mul t1, a5, t2                 | mul t1, a5, t2
+ 1303 00245c 00628333  add t1, t0, t1                 | add t1, t0, t1
+dn_pos:
+ 1304 002460 04078063  beq a5, zero, +64              | beqz a5, 64  -> dn_last
+ 1305 002464 00371e93  slli t4, a4, 3                 | slli t4, a4, 3
+ 1306 002468 01d30eb3  add t4, t1, t4                 | add t4, t1, t4
+ 1307 00246c 00000f13  addi t5, zero, 0               | li t5, 0
+dn_probe:
+ 1308 002470 000ebf83  ld t6, 0(t4)                   | ld t6, 0(t4)
+ 1309 002474 01f6ea63  bltu a3, t6, +20               | bltu a3, t6, 20  -> dn_take
+ 1310 002478 41f686b3  sub a3, a3, t6                 | sub a3, a3, t6
+ 1311 00247c 001f0f13  addi t5, t5, 1                 | addi t5, t5, 1
+ 1312 002480 ff8e8e93  addi t4, t4, -8                | addi t4, t4, -8
+ 1313 002484 fedff06f  jal zero, -20                  | j -20  -> dn_probe
+dn_take:
+ 1314 002488 01e8b023  sd t5, 0(a7)                   | sd t5, 0(a7)
+ 1315 00248c 00888893  addi a7, a7, 8                 | addi a7, a7, 8
+ 1316 002490 41e70733  sub a4, a4, t5                 | sub a4, a4, t5
+ 1317 002494 40730333  sub t1, t1, t2                 | sub t1, t1, t2
+ 1318 002498 fff78793  addi a5, a5, -1                | addi a5, a5, -1
+ 1319 00249c fc5ff06f  jal zero, -60                  | j -60  -> dn_pos
+dn_last:
+ 1320 0024a0 00e8b023  sd a4, 0(a7)                   | sd a4, 0(a7)
+ 1321 0024a4 00888893  addi a7, a7, 8                 | addi a7, a7, 8
+ 1322 0024a8 000e0067  jalr zero, 0(t3)               | jr t3

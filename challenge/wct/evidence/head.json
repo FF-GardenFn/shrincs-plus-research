@@ -1,0 +1,8 @@
+{
+  "as_of": "2026-12-04T00:30:00-05:00",
+  "url": "https://api.github.com/repos/Layr-Labs/shrincs.golf/commits?per_page=1",
+  "default_head": "15a012a61b44310584e650c10585b4470f0c2621",
+  "head_message": "Accept submission 1e313cd5-a9cb-4522-9639-1e4a977ce1f4",
+  "head_commit_time": "2026-12-04T04:12:44Z",
+  "compare_score_to": "sources/PROMOTION-3599.json"
+}

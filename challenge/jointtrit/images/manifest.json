@@ -1,0 +1,26 @@
+{
+  "parent_revision": "8efbd58e76e2d5c47880f94a3271dc74b247cc40",
+  "signature_bytes": 2934,
+  "official_score": null,
+  "images": {
+    "keygen": {
+      "code_bytes": 364,
+      "data_bytes": 0,
+      "code_sha256": "ff98b6b9abb0b6317a31570161d389c8883a0ef6143906297f47106638bfea79",
+      "data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sign": {
+      "code_bytes": 6596,
+      "data_bytes": 40,
+      "code_sha256": "956e21e9428a991c5ebd3698a27e9a859fb4eac4a820dd584aebbddda8c783ef",
+      "data_sha256": "1c649e00fb30ae3847d7c10163af665ced0c08c4ccf79028c7e77076558ae7b2"
+    },
+    "verify": {
+      "code_bytes": 6252,
+      "data_bytes": 32,
+      "code_sha256": "0a75d508160d0fe76536643df5b4def40256bde3af5344d7f3daa96ea6888045",
+      "data_sha256": "2cdffa1be0e76cc3df9078162de6a7a5344fec92044714b8e15ff1ab7b5928bf"
+    }
+  },
+  "algorithm_bytes": 13284
+}

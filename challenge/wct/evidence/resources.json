@@ -1,0 +1,88 @@
+{
+  "official_checker": false,
+  "proof_dependencies": "Original WCT5 bounds; exact compact adapter and full-program handoff required. Cycles are theoretical upper bounds, not sampled maxima or official claims.",
+  "source": {
+    "Wct5/Machine/VerifyProof.lean": {
+      "sha256": "22d55c711c9f571e61624724846186aec5172f957cfa2cc2b922e21f9e34289d",
+      "first_lines": {
+        "private theorem verify_simRun_aux": 2393,
+        "(verifyIdeal (msg, pk, sig)) 80345": 2408,
+        "theorem verify_compressions": 2695,
+        "cost.cycles \u2264 458000": 2268,
+        "hPreHM : Steps verifyImage s\u2080 30 30 s6": 2585,
+        "SimRun.steps_then hPreHM (SimRun.of_hash": 2587
+      }
+    },
+    "Wct5/Machine/SignProof.lean": {
+      "sha256": "488fd43526aa1d029f6dab4f4925f1057a6871eb53e9361113135bd3b6931173",
+      "first_lines": {
+        "private theorem sign_simRun_aux": 2817,
+        "1 + kBwc <= 12601": 2847,
+        "Steps signImage s2 21 21": 2866,
+        "c.cycles \u2264 26000000000": 2941
+      }
+    },
+    "Wct5/Machine/Helpers.lean": {
+      "sha256": "9eb04899bf1bb792e635a257ce69a0292de356b65cf52e4536a79ee84958ad9f",
+      "first_lines": {
+        "def SimRun": 214,
+        "c.steps \u2264 maxSteps": 218,
+        "theorem SimRun.halt": 348
+      }
+    },
+    "Wct5/Scheme.lean": {
+      "sha256": "8fbe6fbf29637b5ab3636c6e9effb8fd09693cb5f3f130f83f0fcfff6e9c40c0",
+      "first_lines": {
+        "theorem compBlocks_verifyIdeal_le": 539,
+        "theorem evalWithAnswerFn_searchLoop_some": 781
+      }
+    },
+    "Wct5/Params.lean": {
+      "sha256": "0a6b4071c62bf8c5559ca5bd84b5945b7295360f747bbe82d17f25b3faa1aa60",
+      "first_lines": {
+        "M_FTS  : Nat := 20000000": 72,
+        "M_WOTS : Nat := 16000000": 59,
+        "VERIFY_MAX_BLOCKS  : Nat := 2924": 117
+      }
+    },
+    "ShrincsGolf/Riscv.lean": {
+      "sha256": "f9e9058359898cbe07de6a32a4ddc65d1708e1535347d4d3e913efb4f55d69c2",
+      "first_lines": {
+        "def instructionCycles": 149,
+        "ORACLE_QUERY_RISCV_CYCLES * input.blocks": 213,
+        "cycles := 1, compressions := 0": 216
+      }
+    }
+  },
+  "signature_bytes": 3598,
+  "algorithm_bytes": 5472,
+  "arithmetic_score": 241457698144,
+  "verify": {
+    "blocks": 2924,
+    "allowed_floor_blocks": 2951,
+    "steps_before_HALT_original": 80345,
+    "adapter_extra": 14,
+    "derived_cycle_max": 460480,
+    "source_tail_cycle_ceiling": 458000,
+    "independent_cycle_ceiling": 458175,
+    "allowed_cycles": 719600,
+    "compression_cross_product_left": 14690176,
+    "compression_cross_product_right": 14827358
+  },
+  "sign": {
+    "extra_success_cycles": 11,
+    "derived_cycle_upper_bound": 26000012764,
+    "strict_ceiling": 68719476736
+  },
+  "keygen": {
+    "compression_count": 326911,
+    "image_identical": true
+  },
+  "field_only_limit": {
+    "assumptions": "independent arbitrary nonce, 221 nodes and six counters over entire honest cutoff ranges; does not claim every tuple occurs for the actual signer",
+    "binary_bits_needed": 28781,
+    "bytes_needed": 3598,
+    "min_single_field_multiplicity_at_3597": 31,
+    "extra_blocks_at_3597": 26
+  }
+}

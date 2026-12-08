@@ -1,0 +1,41 @@
+{
+  "keygen": {
+    "base_instructions": 168,
+    "image_bytes": 672,
+    "sha256": "05ee18ba93a751ab8d21db8d2aa04437ee0522eb49c361b678f13b4153352635",
+    "adapter": {
+      "instructions": 0,
+      "non_hash_cycle_bound": 0,
+      "hash_compression_bound": 0,
+      "cycle_bound": 0,
+      "loop_count": 0
+    }
+  },
+  "sign": {
+    "base_instructions": 623,
+    "image_bytes": 3508,
+    "sha256": "f52341040a1a53961d99b2b79a5a45476e09dd3eb235d60595713c3e60a34fc1",
+    "adapter": {
+      "instructions": 254,
+      "non_hash_cycle_bound": 55291,
+      "hash_compression_bound": 0,
+      "cycle_bound": 55291,
+      "loop_count": 15
+    }
+  },
+  "verify": {
+    "base_instructions": 402,
+    "image_bytes": 3724,
+    "sha256": "2a9bf2d3ae693d81beba422436d12380f9e578a0137c5f7a3006354759a085a6",
+    "adapter": {
+      "instructions": 529,
+      "non_hash_cycle_bound": 92703,
+      "hash_compression_bound": 219,
+      "cycle_bound": 121173,
+      "loop_count": 34
+    }
+  },
+  "algorithm_bytes": 7904,
+  "signature_bytes": 4241,
+  "official_checker": false
+}

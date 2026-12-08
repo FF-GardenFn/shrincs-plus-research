@@ -1,0 +1,104 @@
+{
+  "official_checker": false,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "modules_sha256": {
+    "Rank": "27645406e1322a376960c375d8c1c9a4d8bc1adc630decdd5b93c80860be4dba",
+    "Tail": "ec71dcddd592d21023b850d1cce04ef0f4885968ddd37eb49f2d16c393e4e97d",
+    "TailNumbers": "07f4231edec5d4b51d3f4cb5bc24222d10568f97a43df03b63be03775763eaeb"
+  },
+  "theorems": {
+    "rank_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rank_unrank": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unrank_fits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unrank_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "expand_pack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pack_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "packed_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "no_alias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "filtered_never_verifies_as": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "upper_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "half_of_upper": [
+      "propext",
+      "Quot.sound"
+    ],
+    "repeat_halves": [
+      "propext",
+      "Quot.sound"
+    ],
+    "power_claim": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fts_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ht_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "family0_tail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "family1_tail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "family2_tail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "family3_tail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "family4_tail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "family5_tail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_six_families": []
+  },
+  "scope": "Actual 27,624-bit and 27,616-bit full signatures; partial inverses, unrepresentable responses, injectivity. Exact success proportions, six rational power bounds and dyadic union inequality; does not instantiate the official shared-oracle completeness event or prove execution of the images."
+}

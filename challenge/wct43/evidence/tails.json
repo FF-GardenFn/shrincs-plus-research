@@ -1,0 +1,79 @@
+{
+  "official_checker": false,
+  "hash_model": "independent values on the distinct counter frames, conditional on the promoted lower-tag data; union over messages and positions needs no independence across families",
+  "rank_space": 3818880,
+  "rank_bits": 22,
+  "compacted_bytes": 3549,
+  "unrestricted_independent_tuples_bits": 28394,
+  "wire_components_bits": [
+    128,
+    28122,
+    22,
+    120
+  ],
+  "restricted_signing_only": true,
+  "rows": [
+    {
+      "family": "message",
+      "log2_positions": 256,
+      "trials": 17825792,
+      "one_half_block": 45500,
+      "dyadic_128_upper_numerator": "169948519478603382725590675383006724643",
+      "whole_half_blocks": 391,
+      "family_failure_at_most_2_to_minus": 135
+    },
+    {
+      "family": "HT0",
+      "log2_positions": 43,
+      "trials": 13631488,
+      "one_half_block": 73700,
+      "dyadic_128_upper_numerator": "170014481822672815741827255027922096997",
+      "whole_half_blocks": 184,
+      "family_failure_at_most_2_to_minus": 141
+    },
+    {
+      "family": "HT1",
+      "log2_positions": 34,
+      "trials": 12582912,
+      "one_half_block": 73700,
+      "dyadic_128_upper_numerator": "170014481822672815741827255027922096997",
+      "whole_half_blocks": 170,
+      "family_failure_at_most_2_to_minus": 136
+    },
+    {
+      "family": "HT2",
+      "log2_positions": 25,
+      "trials": 12582912,
+      "one_half_block": 73700,
+      "dyadic_128_upper_numerator": "170014481822672815741827255027922096997",
+      "whole_half_blocks": 170,
+      "family_failure_at_most_2_to_minus": 145
+    },
+    {
+      "family": "HT3",
+      "log2_positions": 16,
+      "trials": 12582912,
+      "one_half_block": 73700,
+      "dyadic_128_upper_numerator": "170014481822672815741827255027922096997",
+      "whole_half_blocks": 170,
+      "family_failure_at_most_2_to_minus": 154
+    },
+    {
+      "family": "HT4",
+      "log2_positions": 8,
+      "trials": 10485760,
+      "one_half_block": 73700,
+      "dyadic_128_upper_numerator": "170014481822672815741827255027922096997",
+      "whole_half_blocks": 142,
+      "family_failure_at_most_2_to_minus": 134
+    }
+  ],
+  "union_numerator": 506795970445443072,
+  "union_denominator_power": 192,
+  "union_below_2_to_minus": 131,
+  "required_2_to_minus": 128,
+  "verification_blocks": 2910,
+  "allowed_blocks": 2911,
+  "allowed_cycles": 709800,
+  "original_sign_and_keygen_hash_unchanged": true
+}

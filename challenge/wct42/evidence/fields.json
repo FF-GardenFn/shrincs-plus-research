@@ -1,0 +1,65 @@
+{
+  "official_checker": false,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "source_sha256": "63e06b5882f29a32aac712bd17987b22e42dfa135a2837c10474732581ac1aa3",
+  "original_declarations_sha256": {
+    "Byte": "0c641a8e6ac81ea7e1efaf144bd823ad0d0fd058ef8ef359e06be458ecd3dab5",
+    "Bytes": "dabf928cd03622fe92c90cfd084aa2c1755c6c754be5531795dfd6952c951951",
+    "S_BYTES": "201fb6d828f0f3470cac89bd28fd0eb13bbd0047b57d23772eba3b36f6513e3e",
+    "TOTAL_NODES": "d5f16353b70c61f18d1ae93ca1a8ba7904e2ca69e76705cce3739bbf0512af24",
+    "OFF_NODES": "e49e5e8f0beadcb1bdc2c00ee4e28669438747612248bdc9d3bfb726d4fd5f2e",
+    "OFF_HI": "edf48887e1b37ff2066e8e11eac0f5e140bae29af5e610b558f740e9d6b1818d",
+    "OFF_CTR_FTS_BIT": "60191c47601bfa742b04a126764c8d7f8ef8ccb4f2dcc22a3360b4b466433738",
+    "OFF_CTR_HT": "edcdd3850d9e4c36af742226e5cbeb4ae04dcce831360cdfd6314ad7b16c250b",
+    "D_LAYERS": "021d183c86334189a686b2f43b79fe7006fc204e82cd96ed349cc243cdeb5187",
+    "M_FTS": "5ae925fd849a92221f148cfbd4a5ea06a7cffc9b4a1ff70e116d7e28fd0476b6",
+    "M_WOTS": "cea42776b9c601e3cb4c61d450c5a197fd49ffd0b49c7b5e196ea9a85ccfb40c",
+    "Node": "e0696bb37e16fd0fe817088639456a3b4790d84e1eabd615aef9baa1ee5f5e57",
+    "nodeLo": "8aa643aa68e0f8998c20b3291554f56ec030f6278cb0f0dd01f4c1fbdbdde625",
+    "nodeHi": "94a9b78715a8ecb3f2aa8b60add639050455b25cc16a24b53439203c7105a76f",
+    "bitVecOfFn": "a12cafc688b41155bd6132576eaabe0e83ea4599c168ae136cea90031c8332cd",
+    "getLsbD_bitVecOfFn": "4e587692b2d8f90d58f192ea154a420b0ebd2da41fd420127cbf82836fd65b44",
+    "ParsedSig": "40616ba73801614e8ad6bd920b8cdd1b1ed1d068d5f9b7ae5ad57da7438cae20",
+    "sigBit": "9436fccc0b535925b6dcd0b854477fa77c195ed255fd9a81dc12a3006d01a7ee",
+    "encodeSig": "c4afaaf022bfb15a7c04728841a882b929ef5404be7b7c46b3079d0bdcbd7883",
+    "getLsbD_encodeSig": "2c8563a85a6b5adacfb6d6cc8d124f89c9bc60a91d8abfe0f13cea53ee5fe202",
+    "two original field proof fragments": "746191b0ec9eaa8311b84220c4f49bee5ccea5a764c30e0caedf1d9a414b4895"
+  },
+  "modules_sha256": {
+    "NativeRankFields": "70be5adc59e12cd5d25518f187b33fd4e0ff6a9df5b7191dae2f530f93067708",
+    "ShrincsGolfCandidate.CounterRank.Fields": "729edf2cb5558f8553166e36b2ba9eebf7b5dabd011aa9a24c21e6dc449a4c23"
+  },
+  "theorems": {
+    "native_original_fields": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cap_ranges": [
+      "propext"
+    ],
+    "full_view": [
+      "propext",
+      "Quot.sound"
+    ],
+    "high_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "original_counter_slices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "raw_fits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "encoded_fits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Actual 3,453-byte promoted encoding. Each original FTS and HT counter slice, every independent 20-bit split, and positive eligibility for packing whenever the six counters are below their shorter limits. Uses the original bit-by-bit field proof fragments without taking a decoder correctness axiom."
+}

@@ -1,0 +1,419 @@
+{
+  "parent": "4696508b6dd813c157c38dd97a28d62d9fdc7551",
+  "source_sha256": "742e33b425fd57f2d8da2b8bc27eadc379471dda83938e78c97416933c5fc182",
+  "images": {
+    "parent": "4696508b6dd813c157c38dd97a28d62d9fdc7551",
+    "source_sha256": "742e33b425fd57f2d8da2b8bc27eadc379471dda83938e78c97416933c5fc182",
+    "signature_bytes": 2942,
+    "regions": {
+      "sign_tail": [
+        1219,
+        309
+      ],
+      "verify_tail": [
+        987,
+        357
+      ],
+      "fts_probe": [
+        1344,
+        77
+      ],
+      "wots_probe": [
+        1421,
+        169
+      ]
+    },
+    "images": {
+      "keygen": {
+        "words": 168,
+        "sha256": "71314241ab9264664aaa6fb2eb78f70669083e087578cdd7b1ba192d91e51614"
+      },
+      "sign": {
+        "words": 1528,
+        "sha256": "75c9656e7a7d0a0100abaedbcbac0364e280316b078fdb9a41da8a2df3ec6e2c"
+      },
+      "verify": {
+        "words": 1590,
+        "sha256": "779ae92825de068044c7bdbf177b1e8d5623d4bd1451f5eadd90cd0359ebd66e"
+      }
+    },
+    "algorithm_bytes": 13144,
+    "official_checker": false
+  },
+  "runner_sha256": "4ed8acdc3588a01f5be03bbd744ff2108019fd3dbeba741045a213bb50a0898c",
+  "local_sources": {
+    "assemble.py": "6dc308178c112ceae5d1c1f3ebcdcbc89991f1545da426dea8b2e2358236f3ae",
+    "codec.py": "8389b6708ca48b4bf1bbd9f60de0babdfecef98ed9756ae6b83f22dc4d22602f",
+    "reference.py": "f0e89f393156b15f19c0b42b6f261235cb1f45addea01ab4063785f701394d55",
+    "harness.py": "1cf6b5f5b8bcf9d6c2fc6bf61b0e6a6dbbd92a41189a8e4db5debb256033e63c",
+    "main.cinc": "289d05ab9866432d168bece4bca2fb9afcdabd022189f0225cc7d6a7df78f214",
+    "oracle.cinc": "cafc6d569b50663b0ec17a597fb5bfd94a38e3929df9991c75874275ec7599a1",
+    "replay.py": "98bacaa199bd6502bb27741e7f8bbb70d37feacd55791326daa9a4793e8318f4"
+  },
+  "command": "python3 -B v3window/replay.py",
+  "oracle": "SHA-256, deterministic diagnostics labeled separately",
+  "vectors": {
+    "ascending": {
+      "synthetic_seed": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "message": "1f1e1d1c1b1a191817161514131211100f0e0d0c0b0a09080706050403020100",
+      "public_key": "9548e2a5a79d3f040996d08ebcb0e252",
+      "signature_sha256": "0b8b556019ed74f58b836a2ae0badc3080708302e78f551552fe91f10f516301",
+      "core_signature_sha256": "2a72d14a88b487afa1d9d3cd4ab36c765bd3423983ab87f70814ed9da3fcca13",
+      "recovered_counters": [
+        107860,
+        7775,
+        15782,
+        76460,
+        76004
+      ],
+      "keygen": {
+        "exit": 0,
+        "cycles": 61189984,
+        "blocks": 391295,
+        "calls": 389375,
+        "steps": 10711009,
+        "mul": 0,
+        "divrem": 0,
+        "ordered_sha256": "3c5bd9ce8d7a0dff88b7ec02492b37c6cd321caf8c757e54056efcb658b3460e"
+      },
+      "sign": {
+        "exit": 0,
+        "cycles": 593455522,
+        "blocks": 3696746,
+        "calls": 3684586,
+        "steps": 116373354,
+        "mul": 77,
+        "divrem": 63181,
+        "ordered_sha256": "216ce3fcb9197d32b095ce2cd36d9327b9db89366984f49d3d0593ca530389c8"
+      },
+      "verify": {
+        "exit": 0,
+        "cycles": 410342,
+        "blocks": 2403,
+        "calls": 2383,
+        "steps": 98730,
+        "mul": 137,
+        "divrem": 398,
+        "ordered_sha256": "7efd523137c00336cb10557aeb27a20f128a3d23731e53e77acd36db20487a9c"
+      },
+      "expanded_core_verify": {
+        "exit": 0,
+        "cycles": 406454,
+        "blocks": 2390,
+        "calls": 2370,
+        "steps": 97335,
+        "mul": 63,
+        "divrem": 200,
+        "ordered_sha256": "edefe057e411ac0dc68f81ff8d49fb8dabacece1b1eff5e6c78422db4b912db8"
+      }
+    },
+    "tagged": {
+      "synthetic_seed": "ae2972bb289c4670888f3ab3bc62524f4893bbe3dc902fe206e859ba339ed0b4",
+      "message": "c2a2ac7b36d73dcb994b732820e4d604406a498772db47cdaabaccc3b25c37c3",
+      "public_key": "3ee897a717c13cb9c762c66037b6aeb3",
+      "signature_sha256": "98069c271f3b68d3954d062a64f8eea8413cca7c4bc3b891e061e2068b6e3db7",
+      "core_signature_sha256": "0de04cb8638888c0d092d16f9d9900d42e080a0ea46c2001e3e6af611e87ddd9",
+      "recovered_counters": [
+        94236,
+        7647,
+        7564,
+        53050,
+        9224
+      ],
+      "keygen": {
+        "exit": 0,
+        "cycles": 61189984,
+        "blocks": 391295,
+        "calls": 389375,
+        "steps": 10711009,
+        "mul": 0,
+        "divrem": 0,
+        "ordered_sha256": "5ef0960f5042b6783979aca717a61f0b972b868aaab84dad84527508bbbdca2b"
+      },
+      "sign": {
+        "exit": 0,
+        "cycles": 575051108,
+        "blocks": 3584586,
+        "calls": 3572426,
+        "steps": 112553104,
+        "mul": 77,
+        "divrem": 24673,
+        "ordered_sha256": "fa9d8fc8ae3c399fc87b2d40f9b7877fccaec87032e6e77ea2a016355892bfe2"
+      },
+      "verify": {
+        "exit": 0,
+        "cycles": 409288,
+        "blocks": 2403,
+        "calls": 2383,
+        "steps": 97676,
+        "mul": 137,
+        "divrem": 398,
+        "ordered_sha256": "78b362811f5037e16c9443f8c92fd906bfde8f25b1d049a6105ac4df26e3ce39"
+      },
+      "expanded_core_verify": {
+        "exit": 0,
+        "cycles": 405400,
+        "blocks": 2390,
+        "calls": 2370,
+        "steps": 96281,
+        "mul": 63,
+        "divrem": 200,
+        "ordered_sha256": "a5eeea915ed8537df0a18d8b9cf099a09e51796c45cefc36b813114f59623bb4"
+      }
+    }
+  },
+  "boundary_cases": {
+    "ascending_pk": {
+      "exit": 1,
+      "cycles": 410339,
+      "blocks": 2403,
+      "calls": 2383,
+      "steps": 98727,
+      "mul": 137,
+      "divrem": 398,
+      "ordered_sha256": "7efd523137c00336cb10557aeb27a20f128a3d23731e53e77acd36db20487a9c"
+    },
+    "ascending_msg": {
+      "exit": 1,
+      "cycles": 2114,
+      "blocks": 8,
+      "calls": 8,
+      "steps": 782,
+      "mul": 74,
+      "divrem": 26,
+      "ordered_sha256": "8bbc650ee538077d0ea982caf6e8244679497adfa5b4d05430a374ea009e0198"
+    },
+    "ascending_node": {
+      "exit": 1,
+      "cycles": 174178,
+      "blocks": 996,
+      "calls": 991,
+      "steps": 44852,
+      "mul": 137,
+      "divrem": 142,
+      "ordered_sha256": "51ef836a911ccefd3312fc4e0119c5334f29383cc5cebf2fae4aba8f39c0b731"
+    },
+    "ascending_randomizer": {
+      "exit": 1,
+      "cycles": 2114,
+      "blocks": 8,
+      "calls": 8,
+      "steps": 782,
+      "mul": 74,
+      "divrem": 26,
+      "ordered_sha256": "c155840ba6a011021e67538abe36901b39aa6017a3aee2c96cc495d8f0bacdb1"
+    },
+    "ascending_nodeflag": {
+      "exit": 1,
+      "cycles": 174180,
+      "blocks": 996,
+      "calls": 991,
+      "steps": 44854,
+      "mul": 137,
+      "divrem": 142,
+      "ordered_sha256": "1c7bf4e700a29e955e367a33cf4ab99f0a0dc1b5c9d95a661f4147f5a34da54f"
+    },
+    "ascending_counter": {
+      "exit": 1,
+      "cycles": 246696,
+      "blocks": 1427,
+      "calls": 1417,
+      "steps": 61502,
+      "mul": 137,
+      "divrem": 230,
+      "ordered_sha256": "fa51e1381ad31763974314844bf421dfa5cfee3c148d2c94c4e3d2ca617b362e"
+    },
+    "tagged_pk": {
+      "exit": 1,
+      "cycles": 409285,
+      "blocks": 2403,
+      "calls": 2383,
+      "steps": 97673,
+      "mul": 137,
+      "divrem": 398,
+      "ordered_sha256": "78b362811f5037e16c9443f8c92fd906bfde8f25b1d049a6105ac4df26e3ce39"
+    },
+    "tagged_msg": {
+      "exit": 1,
+      "cycles": 2114,
+      "blocks": 8,
+      "calls": 8,
+      "steps": 782,
+      "mul": 74,
+      "divrem": 26,
+      "ordered_sha256": "014af632f038b496f6fc16723db57164f7bfae479057026e4159dd5bd1c96beb"
+    },
+    "tagged_node": {
+      "exit": 1,
+      "cycles": 173120,
+      "blocks": 996,
+      "calls": 991,
+      "steps": 43794,
+      "mul": 137,
+      "divrem": 142,
+      "ordered_sha256": "3c624288610cd16c19254dddf07c14b3d32f49f26c418c3ae78489168819c71d"
+    },
+    "tagged_randomizer": {
+      "exit": 1,
+      "cycles": 2114,
+      "blocks": 8,
+      "calls": 8,
+      "steps": 782,
+      "mul": 74,
+      "divrem": 26,
+      "ordered_sha256": "e2c853dfc2cf3b201dae42beb14790313ba3d692a954b7478b09e87823588c58"
+    },
+    "tagged_nodeflag": {
+      "exit": 1,
+      "cycles": 173119,
+      "blocks": 996,
+      "calls": 991,
+      "steps": 43793,
+      "mul": 137,
+      "divrem": 142,
+      "ordered_sha256": "66ea4f0714168640b220f84f61c87eb9be83b99a4c40841739090cbd348fa565"
+    },
+    "tagged_counter": {
+      "exit": 1,
+      "cycles": 245358,
+      "blocks": 1425,
+      "calls": 1415,
+      "steps": 60422,
+      "mul": 137,
+      "divrem": 230,
+      "ordered_sha256": "6a9c6f517902dc4090b13d384ec75b1cc614281ebd37657b269429e8c9654acb"
+    },
+    "v3last": {
+      "exit": 0,
+      "cycles": 408023,
+      "blocks": 2413,
+      "calls": 2393,
+      "steps": 95121,
+      "mul": 137,
+      "divrem": 398,
+      "ordered_sha256": "f4a4f8d15000e954d6282dc3aae63b24c2a21816f53d4b4f5fd5f8cafa0cb1ec"
+    },
+    "v3many": {
+      "exit": 0,
+      "cycles": 405515,
+      "blocks": 2395,
+      "calls": 2375,
+      "steps": 94935,
+      "mul": 137,
+      "divrem": 398,
+      "ordered_sha256": "f7e06ef5860684e4550b5bcfe2cbb798f1c4d4921cfd9596662dbdfd94cfa505"
+    },
+    "v3miss0": {
+      "exit": 1,
+      "cycles": 2114,
+      "blocks": 8,
+      "calls": 8,
+      "steps": 782,
+      "mul": 74,
+      "divrem": 26,
+      "ordered_sha256": "e1aff85239422ddb229c85b8e703e564193bfb757061ad0a5d5a9a1e0b024a21"
+    },
+    "v3miss1": {
+      "exit": 1,
+      "cycles": 88281,
+      "blocks": 506,
+      "calls": 506,
+      "steps": 22428,
+      "mul": 137,
+      "divrem": 56,
+      "ordered_sha256": "e1f699e97041e3abc6b1926896449494b4897fa5094e414d29e983a9624c1fd9"
+    },
+    "v3miss2": {
+      "exit": 1,
+      "cycles": 170869,
+      "blocks": 999,
+      "calls": 994,
+      "steps": 41156,
+      "mul": 137,
+      "divrem": 142,
+      "ordered_sha256": "b1bc013672e2a8c852e131fbd098d5c1a6fffb29fcdad7eddfc02f1caa5b9a02"
+    },
+    "v3miss3": {
+      "exit": 1,
+      "cycles": 243530,
+      "blocks": 1431,
+      "calls": 1421,
+      "steps": 57820,
+      "mul": 137,
+      "divrem": 230,
+      "ordered_sha256": "2f724282dcc62a9ea7c65045d81a81a5f0079519754af9fe4d214f26a8a46130"
+    },
+    "v3miss4": {
+      "exit": 1,
+      "cycles": 336538,
+      "blocks": 1988,
+      "calls": 1973,
+      "steps": 78730,
+      "mul": 137,
+      "divrem": 310,
+      "ordered_sha256": "bf7626fc9b70e882cf6058055fa2599313b88ba144e7b67aa0b62b278e9c19b9"
+    },
+    "first_unused_mixed": {
+      "exit": 1,
+      "cycles": 132,
+      "blocks": 0,
+      "calls": 0,
+      "steps": 132,
+      "mul": 0,
+      "divrem": 0,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "last_unused_mixed": {
+      "exit": 1,
+      "cycles": 132,
+      "blocks": 0,
+      "calls": 0,
+      "steps": 132,
+      "mul": 0,
+      "divrem": 0,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "exceeds_counter_width": {
+      "exit": 1,
+      "cycles": 304,
+      "blocks": 0,
+      "calls": 0,
+      "steps": 229,
+      "mul": 14,
+      "divrem": 11,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sign_zero": {
+      "exit": 0,
+      "cycles": 382,
+      "blocks": 0,
+      "calls": 0,
+      "steps": 307,
+      "mul": 14,
+      "divrem": 11,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sign_lastfits": {
+      "exit": 0,
+      "cycles": 382,
+      "blocks": 0,
+      "calls": 0,
+      "steps": 307,
+      "mul": 14,
+      "divrem": 11,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sign_overflow": {
+      "exit": 1,
+      "cycles": 175,
+      "blocks": 0,
+      "calls": 0,
+      "steps": 151,
+      "mul": 0,
+      "divrem": 8,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "official_score": null,
+  "scope": "Exact ordered verifier query stream and output agree with independent public verification on every listed case. No all-oracle cycle proof or official checker receipt."
+}

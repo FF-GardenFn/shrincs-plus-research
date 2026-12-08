@@ -1,0 +1,57 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "full_organizer_build": false,
+  "native_words_checked": 1368,
+  "original_code_archive": "7f9fcf90a91c9a5ebf8bc075bdbbaca10c33296a9b35c837e039ccea8289745c",
+  "riscv_archive": "6f717244e7d67bef46e0424664e37520a3c03c627308d897c06eebaa81cd9e06",
+  "modules_sha256": {
+    "RiscvZkvm.Rv64.Word": "548da82615fafd40cfe25c24f5825d8a41e7640ee8b1d66054b544a011904283",
+    "RiscvZkvm.Rv64.Basic": "60288b835a8f8376240e642d273422e7e0ca7e72251487c8b96aceb98b3a24b9",
+    "RiscvZkvm.Interpreter.Decode": "f0da10aced876faf09cf6f3ace0a647ddb4938dd01346e45df919585e724dd77",
+    "ShrincsGolf.Parameters": "b8c8d66ffa3228c8bc822382cc6c53da0f1ea45bbfaeece57f4bbba5dbc6c894",
+    "ShrincsGolf.Riscv": "e215d5f82c40f272a92ecd07aff7df82d19afcd693514da03df7e7aea21478f2",
+    "ShrincsGolfCandidate.Wct5.Machine.Images": "fa9cdf73fdc97529f2ee7b8534adba27273ff38883ff8f2c58fcde413cb389d8",
+    "ShrincsGolfCandidate.WctCompact.Keygen": "66c247a68fe6e1348781ff3b5578341ad75d0f190fe4220e9394ae0788a16534",
+    "ShrincsGolfCandidate.WctCompact.Sign": "319c53ce76b2875e4110661aeb9048517177a474f8831dfdd1f531dc52aabfbf",
+    "ShrincsGolfCandidate.WctCompact.Verify": "3afd30be0e4aadc074dc943d0b7124387045aa5dd622f3887a66b4bf91a168b7"
+  },
+  "extracted_declarations_sha256": {
+    "Byte": "0c641a8e6ac81ea7e1efaf144bd823ad0d0fd058ef8ef359e06be458ecd3dab5",
+    "Bytes": "dabf928cd03622fe92c90cfd084aa2c1755c6c754be5531795dfd6952c951951",
+    "MEMORY_BYTES": "e659ca130a371752b43e09ce99e71455cef8c29b1daa73cd00652cc21832e366",
+    "Image": "4efa5f5291da0be92b8ca75debdc48afef2bebc8d7a6244e8abb1b4352e197fe",
+    "Image.byteSize": "0461b411aa0c4db4f06b96bbf74f75368492767e75f8e91c735b89e44bd11ef9",
+    "WordOp": "4922d96cc82c12deb279f151a86cae6db2610ea861fd1f5826f3b7a9cb496db2",
+    "Instruction": "77e2f6a1e6b824aad83145a38bc86fe0369296e0ddafa1c809d83b71fa5b2511",
+    "decodeInstruction": "b73268362019bcdb071499484d040a218886695493c48d1547a45f11d5a818cf",
+    "instructionCycles": "d7b0ebf0c6a1c90e40e4b22111f6d9f1fe9a20a89fb85a4b06d55b16d192f6a0",
+    "keygenCode": "ef6eb6cbbcaf3143b6e706d7e2c2c313eb8c790846382fba4449483d14d55187",
+    "signCode": "a474ca6df15ac62ce810659430888982ba7d9547d98b86a54d69b7cb15a333f1",
+    "verifyCode": "c27a3ebcbfefe77b9dec5ef52ad601e9f85f3607ae489bcc3b11226ac300a008",
+    "keygenImage": "0993bc3d9c1ed74941623d4f44c565f24dd0a0d4b29a8ea0d576fe0229574c40",
+    "signImage": "26bea8efe3a6f347814f352c6141ad4a1a60e25f4387e0e2525304bd71577312",
+    "verifyImage": "7eed55c1f4b39824d40b0dd09fa968ad4bdcfea8723c579b1af82aeca2d842a1"
+  },
+  "theorems": {
+    "keygen_raw": [],
+    "keygen_bytes": [],
+    "keygen_unit_dispatch": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_raw": [],
+    "sign_bytes": [],
+    "sign_unit_dispatch": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verify_raw": [],
+    "verify_bytes": [],
+    "verify_unit_dispatch": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Exact compact words, image lengths, and every decoded instruction has unit basic dispatch cost, on unmodified RiscvZkvm decoder modules and original organizer decoder/pricing declarations. ECALL is handled and charged separately."
+}

@@ -1,0 +1,130 @@
+{
+  "official_checker": false,
+  "cycles_bound": 513413,
+  "cycle_ceiling": 845200,
+  "compressions_bound": 3233,
+  "compressions_ceiling": 3466,
+  "signer_extra_calls": 0,
+  "signer_extra_cycles": 57,
+  "original_image_bytes": 4804,
+  "images": {
+    "sign": {
+      "image_sha256": "c3e51473707fe5fd6c62d0cad2a3ff12937775e280b0ee08a16bec8b7c25cf22",
+      "region": [
+        627,
+        684
+      ],
+      "loops": [],
+      "hash_sites": {},
+      "base_handoff": [],
+      "extra_calls": 0,
+      "extra_compressions": 0,
+      "non_hash_cycles": 57,
+      "cycles": 57
+    },
+    "verify": {
+      "image_sha256": "0270d568c1afb16a244a74f7dddfc1ebb5e1622133eb1a98e1de06850a56dde3",
+      "region": [
+        406,
+        514
+      ],
+      "loops": [
+        {
+          "lo": 465,
+          "hi": 479,
+          "register": 20,
+          "start": 0,
+          "stop": 32,
+          "step": 1,
+          "max": 32
+        }
+      ],
+      "hash_sites": {
+        "471": 1
+      },
+      "base_handoff": [
+        [
+          513,
+          197
+        ]
+      ],
+      "extra_calls": 32,
+      "extra_compressions": 32,
+      "non_hash_cycles": 541,
+      "cycles": 4701
+    }
+  },
+  "signer_fuel_projection": {
+    "archive_sha256": "382e6d9047fdd607c3c1beb8e3b19605150f28d1c2491384c0d65be185394e3b",
+    "non_M_sign_words": 627,
+    "block_fuel_upper_bounds": {
+      "blkSignPowOk1": 10,
+      "blkSignPowOk2": 25,
+      "blkSignForsRoots1": 15,
+      "blkSignForsRoots2": 20,
+      "blkSignHtInit": 15,
+      "blkSignEntry": 40,
+      "blkSignPostR": 20,
+      "blkSignPowSetup": 30,
+      "blkSignPowPreHash": 15,
+      "blkSignPowCheck": 10,
+      "blkSignPowNext": 10,
+      "blkSignForsCall": 20,
+      "blkSignForsPostTree": 15,
+      "blkSignForsNext": 10,
+      "blkForsBasePrf": 30,
+      "blkForsBaseL0": 35,
+      "blkForsBaseL1": 25,
+      "blkForsBaseChk": 10,
+      "blkForsBaseHarvL": 15,
+      "blkForsBaseHash": 30,
+      "blkForsBaseExit": 10,
+      "blkForsRecEnter": 15,
+      "blkForsRecMid": 15,
+      "blkForsRecChk": 10,
+      "blkForsRecDir": 10,
+      "blkForsRecPickL": 10,
+      "blkForsRecPreHash": 30,
+      "blkForsRecPostHash": 15,
+      "blkSignHaltFail": 10,
+      "blkSignHtPreGrind": 20,
+      "blkSignHtCallXmss": 10,
+      "blkGrindSetup": 20,
+      "blkGrindPreHash": 10,
+      "blkGrindChk0": 10,
+      "blkGrindChk1": 10,
+      "blkGrindUnpackInit": 10,
+      "blkGrindOk": 10,
+      "blkGrindFail": 10,
+      "blkLeafSEnter": 15,
+      "blkLeafSHarvInit": 10,
+      "blkLeafSPkSetup": 15,
+      "blkLeafSPkTail": 20,
+      "blkLeafSPkPostHash": 15,
+      "blkLeafSPairPreHash": 25,
+      "blkLeafSPairMid0": 15,
+      "blkLeafSPairMid1": 15,
+      "blkLeafSPairEnd": 15,
+      "blkChainSSetup": 25,
+      "blkChainSLoadDig": 10,
+      "blkChainSStart": 10,
+      "blkChainSHarv": 10,
+      "blkChainSPreHash": 15,
+      "blkChainSPostHash": 15,
+      "blkChainSExit": 10,
+      "blkXmssSEnter": 15,
+      "blkXmssSMid": 15,
+      "blkXmssSChk": 10,
+      "blkXmssSDir": 10,
+      "blkXmssSPickL": 10,
+      "blkXmssSPreHash": 25,
+      "blkXmssSPostHash": 15,
+      "blkSignHtCopy1": 10,
+      "blkSignHtCopy2": 10,
+      "blkSignHtCopy3": 10,
+      "blkSignHtNext": 10
+    },
+    "source_formulas": 31,
+    "projected_sha256": "0f55e9732341c83f416b14d14e90106af8c66a0e74aa2d69b8355e5cc80ce04c"
+  }
+}

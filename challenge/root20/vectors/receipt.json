@@ -1,0 +1,1074 @@
+{
+  "command": "python3 -B root20/replay.py",
+  "parent_revision": "1dd11c4f7cc45772b12d2c726e4c3ba47309a5c0",
+  "parent_archive_sha256": "3288044a3f3051b7f89efc1500b7b9622464400b95d0422a4c5decb99e44ac5f",
+  "control_images_revision": "334eef7a430eefcc8ee875b48a5c6cdd01e98e90",
+  "control_receipt_sha256": "c95858791239826fa6b5bc793c6c30e4fc5e8166fb8a8466ee31b8e6cd3794b7",
+  "images": {
+    "signature_bytes": 2888,
+    "algorithm_bytes": 1275520,
+    "parent_revision": "1dd11c4f7cc45772b12d2c726e4c3ba47309a5c0",
+    "parent_archive_sha256": "3288044a3f3051b7f89efc1500b7b9622464400b95d0422a4c5decb99e44ac5f",
+    "images": {
+      "keygen": {
+        "code_bytes": 1452,
+        "data_bytes": 0,
+        "code_sha256": "0c89565dfed5df0f6cadb674842ef5ebe1ccbb97c1a47289c01e20d2f7674e24",
+        "data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "parent_code_sha256": "0c89565dfed5df0f6cadb674842ef5ebe1ccbb97c1a47289c01e20d2f7674e24",
+        "parent_data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "changed_words": {},
+        "symbols": {}
+      },
+      "sign": {
+        "code_bytes": 10668,
+        "data_bytes": 627568,
+        "code_sha256": "7b35b04044bba605c37ad28824171c1198eeee6ea2b9221069dc367562022b9c",
+        "data_sha256": "b273feda8d8b72747e9d5b1f87f480ebbeba77fe033da087dd437daf7279953e",
+        "parent_code_sha256": "b3b0f9d4104b2e9577d6f5bfec73684eef76a16188531b899b5602ed7e7cc55c",
+        "parent_data_sha256": "0524c4f80144ef5ceb4f8f60ba4194699ed1abfe70a00261157fea4aac7790a4",
+        "changed_words": {
+          "0x2634": [
+            "ff010113",
+            "5790006f"
+          ],
+          "0x1b44": [
+            "00751293",
+            "2780106f"
+          ],
+          "0x1524": [
+            "20c00313",
+            "20900313"
+          ],
+          "0x1564": [
+            "00110337",
+            "0011e337"
+          ],
+          "0x1568": [
+            "30230313",
+            "e9330313"
+          ],
+          "0x1608": [
+            "20c00313",
+            "20900313"
+          ],
+          "0x1648": [
+            "00110337",
+            "0011e337"
+          ],
+          "0x164c": [
+            "30230313",
+            "e9330313"
+          ],
+          "0x16ec": [
+            "19200313",
+            "19000313"
+          ],
+          "0x1724": [
+            "0010d337",
+            "00116337"
+          ],
+          "0x1728": [
+            "03b30313",
+            "65030313"
+          ],
+          "0x17d0": [
+            "19200313",
+            "18f00313"
+          ],
+          "0x1808": [
+            "0010d337",
+            "0011b337"
+          ],
+          "0x180c": [
+            "03b30313",
+            "55b30313"
+          ],
+          "0x13a0": [
+            "00719293",
+            "5f8020ef"
+          ],
+          "0x13a4": [
+            "00003337",
+            "00050b13"
+          ],
+          "0x13a8": [
+            "c0030313",
+            "0180006f"
+          ],
+          "0x14bc": [
+            "00000513",
+            "00000013"
+          ]
+        },
+        "symbols": {
+          "full_decode": 11756,
+          "target_carry": 13108,
+          "full_wire": 13228,
+          "decode_stub": 11708,
+          "target_stub": 14744
+        }
+      },
+      "verify": {
+        "code_bytes": 8168,
+        "data_bytes": 627664,
+        "code_sha256": "99f4c336857f7ba4d4d9797f25fb923455c188c241578478b722ee8de1e86dbc",
+        "data_sha256": "0e832db4c0dc5f13f8e5ece3bb63b3382d84f1c69afb3e37bcef0d18d8430e1f",
+        "parent_code_sha256": "16dc4d088b2f80fb150c103d59cb4f1bcfb17455c660fdf8a42b2130cddd589f",
+        "parent_data_sha256": "0524c4f80144ef5ceb4f8f60ba4194699ed1abfe70a00261157fea4aac7790a4",
+        "changed_words": {
+          "0x2140": [
+            "ff010113",
+            "0810006f"
+          ],
+          "0x1be8": [
+            "00751293",
+            "0610006f"
+          ],
+          "0x15c8": [
+            "20c00313",
+            "20900313"
+          ],
+          "0x1608": [
+            "00110337",
+            "0011e337"
+          ],
+          "0x160c": [
+            "30230313",
+            "e9330313"
+          ],
+          "0x16ac": [
+            "20c00313",
+            "20900313"
+          ],
+          "0x16ec": [
+            "00110337",
+            "0011e337"
+          ],
+          "0x16f0": [
+            "30230313",
+            "e9330313"
+          ],
+          "0x1790": [
+            "19200313",
+            "19000313"
+          ],
+          "0x17c8": [
+            "0010d337",
+            "00116337"
+          ],
+          "0x17cc": [
+            "03b30313",
+            "65030313"
+          ],
+          "0x1874": [
+            "19200313",
+            "18f00313"
+          ],
+          "0x18ac": [
+            "0010d337",
+            "0011b337"
+          ],
+          "0x18b0": [
+            "03b30313",
+            "55b30313"
+          ],
+          "0x14cc": [
+            "00060f13",
+            "00060593"
+          ],
+          "0x14d0": [
+            "00040513",
+            "00018513"
+          ],
+          "0x14d4": [
+            "189000ef",
+            "21d010ef"
+          ],
+          "0x14d8": [
+            "070d3e03",
+            "08051263"
+          ],
+          "0x14dc": [
+            "030e0e33",
+            "0340006f"
+          ],
+          "0x1534": [
+            "00001337",
+            "21d010ef"
+          ],
+          "0x1538": [
+            "20033283",
+            "02051263"
+          ],
+          "0x153c": [
+            "02003383",
+            "0140006f"
+          ]
+        },
+        "symbols": {
+          "full_decode": 9336,
+          "full_wire": 10688,
+          "splice_carry": 12016,
+          "full_root": 12112,
+          "decode_stub": 9288
+        }
+      }
+    },
+    "table_sha256": "29d46ccf6d15c7455999830d3a290977b621536abdad9cc50ae0504e5f47b6b1",
+    "parameters_header_sha256": "98161214b968bd6581a0ee8fafd971d83e9eee4a7c6af516eb8b52b90b30c00b",
+    "source_sha256": {
+      "root.c": "acc03241d6b6a81368b828135715216c2e22cd16a9f9c733fd4ba580627f5b3a",
+      "buildroot.py": "1b5b40b22be65d209120ed4b31a89c132935f82911a22db39e84bd28e2c20191",
+      "model.py": "cd7ba26d04e75d3e6cff178c99eebacbbc9325f57c7bf4140c2579809e5b5411"
+    },
+    "official_score": null
+  },
+  "source_sha256": {
+    "model.py": "cd7ba26d04e75d3e6cff178c99eebacbbc9325f57c7bf4140c2579809e5b5411",
+    "rootref.py": "39213f67115a08c439b8a12a249ab089c70a8c2f29e2404401a0b98cb92204ef",
+    "root.c": "acc03241d6b6a81368b828135715216c2e22cd16a9f9c733fd4ba580627f5b3a",
+    "buildroot.py": "1b5b40b22be65d209120ed4b31a89c132935f82911a22db39e84bd28e2c20191",
+    "rootlab.py": "b3fc2af135567184c72211deeec7b30b91c0005f48dd32ab2ea12c1ea355f7d3",
+    "replay.py": "b47610b9d3ed90980e7c50d7836c70c78e241565c3b968ad0c5dd43e425204eb"
+  },
+  "imported_sources_sha256": {
+    "enum15/codec.py": "a436daed8cb9d93f2aff3397db7abbe6665fac49dac9409ee392045f48ffd119",
+    "enum15/full/reference.py": "772acb8517ba114a7467fa60ece07242e4a180b226c938f26116c6f4416afa63",
+    "enum15/gate16/gateparent.py": "3a52f9550acbecd8d63d0d78d199b133886c66f15550d6f20f749cf35aa462f9",
+    "enum15/gate16/gatebuild.py": "f62216cdecb3ffc18584b15fee6eebd3d6c5e41a119f3673994deba0d09a3754",
+    "rv/runner.c": "d908d1e491e8664996c5950788c8f6ae644a2e7b95b78a324cf19d8ab2fa63ea",
+    "rv/build.py": "347b269b63859cbd90b56f6c2be27c728503279f31b587f90d42395a08fd5177",
+    "rv/emit.py": "8695ef9e3a47d3171330ea86411884aa34a6ac1694621819110c0b6a2c845f1d",
+    "rv/listing.py": "e3c680c7ebfb746b9aafcd5e045c47e7e57fd549b0e33a40b042632bbc011216",
+    "seedstream/main.cinc": "374540bfc5a7d0b6aa1db8f687607e119f23cae963430111fc35c502a4415f10"
+  },
+  "diagnostic_runner_sha256": "5660b166ee704076a43b34de5681209f737d5b2300f09a22a833f3c7f5a14c7d",
+  "vectors": {
+    "ascending": {
+      "synthetic_seed": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "public_key": "f46df939f22359f8d0fee774b333098f",
+      "message": "1f1e1d1c1b1a191817161514131211100f0e0d0c0b0a09080706050403020100",
+      "bytes": 2888,
+      "signature_sha256": "db7eb47c8bc459da3c8b8d277aac7a44243935842afb3f0ea7068687c74e47ef",
+      "keygen": {
+        "exit": 0,
+        "cycles": 62169783,
+        "blocks": 392639,
+        "calls": 390079,
+        "steps": 10360571,
+        "mul": 0,
+        "divrem": 385407,
+        "ordered_sha256": "30bd4c68a1abe9a73002928e71e4a6ab9859888ac7d5649864548b25aaa1aa0b"
+      },
+      "sign": {
+        "exit": 0,
+        "cycles": 591430402,
+        "blocks": 3578142,
+        "calls": 3565327,
+        "steps": 115211759,
+        "mul": 780562,
+        "divrem": 4094608,
+        "ordered_sha256": "4f92acc07bf329defce3463c08ac45ec5269fbddb5ac74d09e89bf0bf9bb5e48"
+      },
+      "verify": {
+        "exit": 0,
+        "cycles": 448031,
+        "blocks": 2350,
+        "calls": 2330,
+        "steps": 124884,
+        "mul": 2247,
+        "divrem": 4412,
+        "ordered_sha256": "6f0da35e22a0e6430594c58bd2f257bc111891a174eb566d5f1df249bf034752"
+      },
+      "counters": [
+        57548,
+        5895,
+        102190,
+        28953
+      ],
+      "decoded_stages": [
+        {
+          "layer": 0,
+          "counter": 57548,
+          "carry": 47936,
+          "digits": [
+            2,
+            13,
+            59,
+            11,
+            2,
+            60,
+            45,
+            52,
+            8,
+            36,
+            22,
+            1,
+            14,
+            50,
+            11,
+            47,
+            40,
+            13,
+            26,
+            9
+          ]
+        },
+        {
+          "layer": 1,
+          "counter": 5895,
+          "carry": 43588,
+          "digits": [
+            7,
+            61,
+            27,
+            21,
+            12,
+            36,
+            10,
+            15,
+            5,
+            39,
+            19,
+            46,
+            22,
+            2,
+            15,
+            11,
+            16,
+            63,
+            64,
+            30
+          ]
+        },
+        {
+          "layer": 2,
+          "counter": 102190,
+          "carry": 32620,
+          "digits": [
+            18,
+            17,
+            2,
+            33,
+            41,
+            11,
+            17,
+            13,
+            40,
+            9,
+            18,
+            14,
+            31,
+            23,
+            17,
+            0,
+            27,
+            20,
+            10,
+            10,
+            21,
+            8
+          ]
+        },
+        {
+          "layer": 3,
+          "counter": 28953,
+          "carry": 16667,
+          "digits": [
+            8,
+            27,
+            11,
+            3,
+            33,
+            34,
+            24,
+            4,
+            12,
+            20,
+            35,
+            31,
+            1,
+            13,
+            13,
+            6,
+            15,
+            32,
+            24,
+            31,
+            7,
+            15
+          ]
+        }
+      ],
+      "gate": {
+        "position": 34225097349,
+        "fragment": 31146,
+        "low24": 2503733
+      },
+      "final_root": {
+        "trials": 6,
+        "side": 1,
+        "candidate": 59007254920705657119931595439057500586
+      },
+      "matching_keygen_top_frame_sha256": "f46df939f22359f8d0fee774b333098fe759085c0e9fcd844cd845ab27288d2c",
+      "full_node_reference_sha256": "068a7e57719dbd16655e6b10b24246ecc76a9eacf812dfda8294136a9cf89274",
+      "base_fixture_sha256": "7c3112247471cfccbd0779657e7180740141981cd45a767a0a12fe3bedfd6452"
+    },
+    "tagged": {
+      "synthetic_seed": "6f330f1a1fbd71fac710832dc2df50c331f21111cc06f93c7e586c1696000728",
+      "public_key": "bdced7931c2d18a0210a8c28cd1e88ee",
+      "message": "2736c18fdc876f61e7865ba49389f4e702c66f73a017be97bdabc31e3cc70a95",
+      "bytes": 2888,
+      "signature_sha256": "3aa7aa951f2f953554b7e2eb0d6dde61061ba06284ac97571b05fe1ba60e0fe8",
+      "keygen": {
+        "exit": 0,
+        "cycles": 62169783,
+        "blocks": 392639,
+        "calls": 390079,
+        "steps": 10360571,
+        "mul": 0,
+        "divrem": 385407,
+        "ordered_sha256": "41afd21f5a8bf374f66609303cd6c19c8c7ca77d7e81f0b65b9431e77ad60fb6"
+      },
+      "sign": {
+        "exit": 0,
+        "cycles": 567907575,
+        "blocks": 3487295,
+        "calls": 3474480,
+        "steps": 105586507,
+        "mul": 417510,
+        "divrem": 3731556,
+        "ordered_sha256": "33ac029d79463cffa0d7b87a18ebed5d0c89ad02ed7dd2c9e0b8165480bc9c65"
+      },
+      "verify": {
+        "exit": 0,
+        "cycles": 449090,
+        "blocks": 2355,
+        "calls": 2335,
+        "steps": 125298,
+        "mul": 2247,
+        "divrem": 4412,
+        "ordered_sha256": "46b378864db83e6ed60489fdbe501ad79ce29cb330282075aff89de29e36a19e"
+      },
+      "counters": [
+        54394,
+        17680,
+        8192,
+        23557
+      ],
+      "decoded_stages": [
+        {
+          "layer": 0,
+          "counter": 54394,
+          "carry": 12421,
+          "digits": [
+            15,
+            1,
+            12,
+            17,
+            47,
+            29,
+            9,
+            47,
+            9,
+            29,
+            40,
+            42,
+            26,
+            11,
+            58,
+            21,
+            16,
+            20,
+            9,
+            63
+          ]
+        },
+        {
+          "layer": 1,
+          "counter": 17680,
+          "carry": 35205,
+          "digits": [
+            18,
+            22,
+            40,
+            4,
+            60,
+            10,
+            11,
+            48,
+            47,
+            25,
+            0,
+            42,
+            10,
+            35,
+            57,
+            32,
+            17,
+            19,
+            5,
+            19
+          ]
+        },
+        {
+          "layer": 2,
+          "counter": 8192,
+          "carry": 13936,
+          "digits": [
+            2,
+            24,
+            29,
+            20,
+            16,
+            17,
+            4,
+            22,
+            22,
+            16,
+            32,
+            7,
+            30,
+            34,
+            15,
+            23,
+            12,
+            10,
+            14,
+            6,
+            12,
+            33
+          ]
+        },
+        {
+          "layer": 3,
+          "counter": 23557,
+          "carry": 23332,
+          "digits": [
+            8,
+            23,
+            20,
+            0,
+            21,
+            19,
+            6,
+            16,
+            31,
+            23,
+            20,
+            7,
+            27,
+            19,
+            41,
+            3,
+            17,
+            26,
+            28,
+            1,
+            32,
+            11
+          ]
+        }
+      ],
+      "gate": {
+        "position": 64538107964,
+        "fragment": 58954,
+        "low24": 8758173
+      },
+      "final_root": {
+        "trials": 11,
+        "side": 1,
+        "candidate": 121210448450370923033062096402540848714
+      },
+      "matching_keygen_top_frame_sha256": "bdced7931c2d18a0210a8c28cd1e88ee6e92da51533dd888f08bbed40c893615",
+      "full_node_reference_sha256": "131023ca284cde7048fc8791f0c7e1c1b35cf4b9e28cabdf960301f2666d432a",
+      "base_fixture_sha256": "2334b1a4efa193767ae990d854fed36e1c56c280aab713f0c76ae86e02801340"
+    },
+    "opposite": {
+      "synthetic_seed": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "public_key": "f46df939f22359f8d0fee774b333098f",
+      "message": "621572c4cc8f354ad2411295d9c812e2f2e601dc4d6469ab50e0ccb02b412bd9",
+      "bytes": 2888,
+      "signature_sha256": "dd48b1e80403cc456b5629560911fa4870a16ecbf6a3ee9f200e046b187aa380",
+      "keygen": {
+        "exit": 0,
+        "cycles": 62169783,
+        "blocks": 392639,
+        "calls": 390079,
+        "steps": 10360571,
+        "mul": 0,
+        "divrem": 385407,
+        "ordered_sha256": "30bd4c68a1abe9a73002928e71e4a6ab9859888ac7d5649864548b25aaa1aa0b"
+      },
+      "sign": {
+        "exit": 0,
+        "cycles": 587900678,
+        "blocks": 3566363,
+        "calls": 3553548,
+        "steps": 113639622,
+        "mul": 707546,
+        "divrem": 4021592,
+        "ordered_sha256": "f3ec0a85124053cdfd922ea00140c727976e047df7dec5216a15ecdf61e22584"
+      },
+      "verify": {
+        "exit": 0,
+        "cycles": 449580,
+        "blocks": 2359,
+        "calls": 2339,
+        "steps": 125272,
+        "mul": 2247,
+        "divrem": 4412,
+        "ordered_sha256": "77f586bb2f587f23a0bb30bdf565900b70574eb1b716dec4bbfa6c1112036fd2"
+      },
+      "counters": [
+        51050,
+        19833,
+        28401,
+        77048
+      ],
+      "decoded_stages": [
+        {
+          "layer": 0,
+          "counter": 51050,
+          "carry": 7860,
+          "digits": [
+            19,
+            28,
+            19,
+            19,
+            17,
+            61,
+            48,
+            10,
+            9,
+            54,
+            7,
+            13,
+            34,
+            39,
+            20,
+            0,
+            3,
+            49,
+            14,
+            58
+          ]
+        },
+        {
+          "layer": 1,
+          "counter": 19833,
+          "carry": 51228,
+          "digits": [
+            14,
+            20,
+            61,
+            23,
+            54,
+            21,
+            30,
+            29,
+            27,
+            28,
+            26,
+            55,
+            9,
+            7,
+            30,
+            37,
+            16,
+            12,
+            22,
+            0
+          ]
+        },
+        {
+          "layer": 2,
+          "counter": 28401,
+          "carry": 33843,
+          "digits": [
+            22,
+            14,
+            23,
+            39,
+            31,
+            20,
+            0,
+            12,
+            13,
+            27,
+            13,
+            29,
+            23,
+            30,
+            23,
+            29,
+            8,
+            3,
+            15,
+            10,
+            7,
+            9
+          ]
+        },
+        {
+          "layer": 3,
+          "counter": 77048,
+          "carry": 39701,
+          "digits": [
+            4,
+            14,
+            1,
+            25,
+            32,
+            2,
+            8,
+            29,
+            4,
+            37,
+            30,
+            10,
+            20,
+            21,
+            25,
+            11,
+            41,
+            16,
+            4,
+            37,
+            12,
+            16
+          ]
+        }
+      ],
+      "gate": {
+        "position": 107841660491,
+        "fragment": 46567,
+        "low24": 1907784
+      },
+      "final_root": {
+        "trials": 15,
+        "side": 0,
+        "candidate": 44372879959657340049616245413883065831
+      },
+      "matching_keygen_top_frame_sha256": "f46df939f22359f8d0fee774b333098fe759085c0e9fcd844cd845ab27288d2c",
+      "full_node_reference_sha256": "d4cc7f9bc4d530eff4e9d330c92740b549746f28d549fbed40d45f3818aae672",
+      "base_fixture_sha256": "6733fd2892c138f7a8e4da4d62b721d0dc65fbe542f053313d23f84c6cb20aec"
+    },
+    "fresh": {
+      "synthetic_seed": "6d60a78260c70bac75db3db950531bcbac705bf6affd263dd6910ed162e6b15d",
+      "public_key": "1363b289446696ced4f0d3623dea29eb",
+      "message": "38787fbd50e164178265ee90c7e60e2fb0b45069da14fed6941c18d16ade95d7",
+      "bytes": 2888,
+      "signature_sha256": "288089d23c0dfe1a011231f7199ba243c7e7b29b00c85f658a89f09991686d36",
+      "keygen": {
+        "exit": 0,
+        "cycles": 62169783,
+        "blocks": 392639,
+        "calls": 390079,
+        "steps": 10360571,
+        "mul": 0,
+        "divrem": 385407,
+        "ordered_sha256": "031bcbe49e2c2d52ddc4ebe7aafb268763e0e1fc0400f65ea54d433f8ef9c77b"
+      },
+      "sign": {
+        "exit": 0,
+        "cycles": 564791187,
+        "blocks": 3481319,
+        "calls": 3468504,
+        "steps": 103893127,
+        "mul": 308826,
+        "divrem": 3622872,
+        "ordered_sha256": "341681fd8878b27ec9278e93f22a512d546710a12adadf061c1f2ebf651474d9"
+      },
+      "verify": {
+        "exit": 0,
+        "cycles": 450134,
+        "blocks": 2363,
+        "calls": 2343,
+        "steps": 125310,
+        "mul": 2247,
+        "divrem": 4412,
+        "ordered_sha256": "7ff4867b21c3c84213dd7a4254b4d83015c496e6aa563e26a196273056f9c885"
+      },
+      "counters": [
+        4509,
+        29402,
+        25145,
+        17596
+      ],
+      "decoded_stages": [
+        {
+          "layer": 0,
+          "counter": 4509,
+          "carry": 42321,
+          "digits": [
+            55,
+            3,
+            18,
+            2,
+            24,
+            20,
+            6,
+            31,
+            4,
+            61,
+            45,
+            32,
+            18,
+            15,
+            27,
+            57,
+            59,
+            33,
+            0,
+            11
+          ]
+        },
+        {
+          "layer": 1,
+          "counter": 29402,
+          "carry": 11823,
+          "digits": [
+            23,
+            48,
+            42,
+            11,
+            21,
+            0,
+            5,
+            47,
+            54,
+            34,
+            31,
+            43,
+            34,
+            19,
+            11,
+            27,
+            5,
+            22,
+            16,
+            28
+          ]
+        },
+        {
+          "layer": 2,
+          "counter": 25145,
+          "carry": 6688,
+          "digits": [
+            12,
+            9,
+            19,
+            2,
+            30,
+            15,
+            20,
+            0,
+            35,
+            28,
+            0,
+            36,
+            30,
+            19,
+            28,
+            5,
+            9,
+            35,
+            21,
+            7,
+            20,
+            20
+          ]
+        },
+        {
+          "layer": 3,
+          "counter": 17596,
+          "carry": 20045,
+          "digits": [
+            32,
+            26,
+            6,
+            36,
+            6,
+            4,
+            3,
+            11,
+            25,
+            25,
+            28,
+            29,
+            28,
+            17,
+            0,
+            10,
+            37,
+            0,
+            8,
+            29,
+            17,
+            22
+          ]
+        }
+      ],
+      "gate": {
+        "position": 15681076608,
+        "fragment": 17675,
+        "low24": 265785
+      },
+      "final_root": {
+        "trials": 19,
+        "side": 1,
+        "candidate": 145138302941706715824222990874574734603
+      },
+      "matching_keygen_top_frame_sha256": "1363b289446696ced4f0d3623dea29ebd5d4be1fdbc4f9bb7aaf44397caf4e72",
+      "full_node_reference_sha256": "82a15a89ac53fcccc20e746bcd736b95baaa81101e53149acba52497c693a5fe",
+      "base_fixture_sha256": null
+    }
+  },
+  "negative_cases": {
+    "ascending/changed-key": {
+      "blocks": 2364,
+      "cycles": 450128,
+      "calls": 2344,
+      "root_trials": 20,
+      "ordered_sha256": "7a20051da9974c925d64d85b625c3c66e82d03561427311d2931e30a46377589"
+    },
+    "ascending/changed-message": {
+      "blocks": 1,
+      "cycles": 52534,
+      "calls": 1,
+      "root_trials": 0,
+      "ordered_sha256": "a92e07bd1ee26ccc385db6bbef5011e955380575de669d21f50d0dc93ae9fedc"
+    },
+    "ascending/changed-salt": {
+      "blocks": 1,
+      "cycles": 52534,
+      "calls": 1,
+      "root_trials": 0,
+      "ordered_sha256": "1a424c41584131a43786d621cd7b27dee27c33d095a14ae42e84ec79eaddf556"
+    },
+    "ascending/last-partial-root": {
+      "blocks": 2348,
+      "cycles": 447736,
+      "calls": 2328,
+      "root_trials": 4,
+      "ordered_sha256": "9f3926cf3703912e62780b7d30c9ec9fe293999301a89a1c004e1d70c7af2123"
+    },
+    "ascending/first-reserved-mixed": {
+      "blocks": 0,
+      "cycles": 42797,
+      "calls": 0,
+      "root_trials": 0,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tagged/changed-key": {
+      "blocks": 2364,
+      "cycles": 450437,
+      "calls": 2344,
+      "root_trials": 20,
+      "ordered_sha256": "741160af77eba0f6f66c64cccce6f8d51cb1efa0589165dbe4abb509ee824903"
+    },
+    "tagged/changed-message": {
+      "blocks": 2364,
+      "cycles": 450393,
+      "calls": 2344,
+      "root_trials": 20,
+      "ordered_sha256": "7f72c6a977af8e47ab2106b805cb65456b98916f19b94bb7790d05963176cb3d"
+    },
+    "tagged/changed-salt": {
+      "blocks": 2364,
+      "cycles": 450377,
+      "calls": 2344,
+      "root_trials": 20,
+      "ordered_sha256": "54feec30b94d17b5118a36548017b7e573a3062a223a973578832df136a89c5b"
+    },
+    "tagged/last-partial-root": {
+      "blocks": 2348,
+      "cycles": 448045,
+      "calls": 2328,
+      "root_trials": 4,
+      "ordered_sha256": "3ca0b8678d91b6b8fcae40fd7fa7a045a058417ba44b280f15feb673a4fe0ece"
+    },
+    "tagged/first-reserved-mixed": {
+      "blocks": 0,
+      "cycles": 42797,
+      "calls": 0,
+      "root_trials": 0,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "opposite/changed-key": {
+      "blocks": 2364,
+      "cycles": 450327,
+      "calls": 2344,
+      "root_trials": 20,
+      "ordered_sha256": "a92197e0ef0025396b60315ad821ddbb28ecfcab93887da97cd57a8d13a3885d"
+    },
+    "opposite/changed-message": {
+      "blocks": 2364,
+      "cycles": 450502,
+      "calls": 2344,
+      "root_trials": 20,
+      "ordered_sha256": "abcc9ec19be426504d381e5d8eeb78d17dd2e9ff5cc73ea630a8d5d830f24916"
+    },
+    "opposite/changed-salt": {
+      "blocks": 1,
+      "cycles": 52538,
+      "calls": 1,
+      "root_trials": 0,
+      "ordered_sha256": "0ac773b2a82980cad6b28c2b262521bc19e3fe5b6b484f3f024f0bd5b2511bdb"
+    },
+    "opposite/last-partial-root": {
+      "blocks": 2348,
+      "cycles": 447935,
+      "calls": 2328,
+      "root_trials": 4,
+      "ordered_sha256": "7d6bc3cd81bc7fe4cfaf9ef9e57a6f3a3b5d1ee9cd9f942f2a44634f7fa821fe"
+    },
+    "opposite/first-reserved-mixed": {
+      "blocks": 0,
+      "cycles": 42797,
+      "calls": 0,
+      "root_trials": 0,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fresh/changed-key": {
+      "blocks": 2364,
+      "cycles": 450281,
+      "calls": 2344,
+      "root_trials": 20,
+      "ordered_sha256": "55c711f8c2181e9161c2cced9a733f1d8c848746625a0aa84d5d3eb1cc57c3fa"
+    },
+    "fresh/changed-message": {
+      "blocks": 1,
+      "cycles": 52534,
+      "calls": 1,
+      "root_trials": 0,
+      "ordered_sha256": "923cc469845454ad385e598086ab7e6e76a55dc51aab9eda579fbe2edd388b7e"
+    },
+    "fresh/changed-salt": {
+      "blocks": 2364,
+      "cycles": 450307,
+      "calls": 2344,
+      "root_trials": 20,
+      "ordered_sha256": "6b8d8da84689513d167f9e31e8bbda71955d48609b799dea42fad69042b931a5"
+    },
+    "fresh/last-partial-root": {
+      "blocks": 2348,
+      "cycles": 447889,
+      "calls": 2328,
+      "root_trials": 4,
+      "ordered_sha256": "f1222adb624240f61db0a05c336bd5b17aeed1eab6e7e78c7a33c6f6aa6ed178"
+    },
+    "fresh/first-reserved-mixed": {
+      "blocks": 0,
+      "cycles": 42797,
+      "calls": 0,
+      "root_trials": 0,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "scope": "Full deterministic synthetic RV64IM signatures; independent public reference matches all ordered verifier frames. Finite observations, not worst-case resource or adaptive security proofs.",
+  "official_checker": false,
+  "official_score": null
+}

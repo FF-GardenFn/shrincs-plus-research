@@ -1,0 +1,7 @@
+banks/schedule 1 () shallow/recursive 219/1024 227/1024
+banks/schedule 2 (0, 1) shallow/recursive 91/1024 91/1024
+banks/schedule 2 (1, 1) shallow/recursive 115/1024 115/1024
+banks/schedule 3 (2, 1, 0) shallow/recursive 147/4096 147/4096
+banks/schedule 3 (1, 2) shallow/recursive 1375/110592 1375/110592
+banks/schedule 2 (1, 0) shallow/recursive 1745/110592 1745/110592
+baseline and g7b cost controls and signing cutoff passed

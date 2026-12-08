@@ -1,0 +1,491 @@
+{
+  "sign": {
+    "image_sha256": "f52341040a1a53961d99b2b79a5a45476e09dd3eb235d60595713c3e60a34fc1",
+    "region": [
+      623,
+      877
+    ],
+    "loops": [
+      {
+        "lo": 628,
+        "hi": 631,
+        "register": 6,
+        "start": 5,
+        "stop": 0,
+        "step": -1,
+        "max": 5
+      },
+      {
+        "lo": 637,
+        "hi": 653,
+        "register": 29,
+        "start": 134,
+        "stop": 0,
+        "step": -1,
+        "max": 134
+      },
+      {
+        "lo": 659,
+        "hi": 675,
+        "register": 29,
+        "start": 21,
+        "stop": 0,
+        "step": -1,
+        "max": 21
+      },
+      {
+        "lo": 681,
+        "hi": 697,
+        "register": 29,
+        "start": 17,
+        "stop": 0,
+        "step": -1,
+        "max": 17
+      },
+      {
+        "lo": 705,
+        "hi": 721,
+        "register": 29,
+        "start": 23,
+        "stop": 0,
+        "step": -1,
+        "max": 23
+      },
+      {
+        "lo": 729,
+        "hi": 745,
+        "register": 29,
+        "start": 23,
+        "stop": 0,
+        "step": -1,
+        "max": 23
+      },
+      {
+        "lo": 753,
+        "hi": 769,
+        "register": 29,
+        "start": 23,
+        "stop": 0,
+        "step": -1,
+        "max": 23
+      },
+      {
+        "lo": 777,
+        "hi": 793,
+        "register": 29,
+        "start": 23,
+        "stop": 0,
+        "step": -1,
+        "max": 23
+      },
+      {
+        "lo": 797,
+        "hi": 802,
+        "register": 7,
+        "start": 1920,
+        "stop": 0,
+        "step": -1,
+        "max": 1920
+      },
+      {
+        "lo": 806,
+        "hi": 811,
+        "register": 7,
+        "start": 464,
+        "stop": 0,
+        "step": -1,
+        "max": 464
+      },
+      {
+        "lo": 819,
+        "hi": 824,
+        "register": 7,
+        "start": 464,
+        "stop": 0,
+        "step": -1,
+        "max": 464
+      },
+      {
+        "lo": 832,
+        "hi": 837,
+        "register": 7,
+        "start": 464,
+        "stop": 0,
+        "step": -1,
+        "max": 464
+      },
+      {
+        "lo": 845,
+        "hi": 850,
+        "register": 7,
+        "start": 448,
+        "stop": 0,
+        "step": -1,
+        "max": 448
+      },
+      {
+        "lo": 858,
+        "hi": 863,
+        "register": 7,
+        "start": 448,
+        "stop": 0,
+        "step": -1,
+        "max": 448
+      },
+      {
+        "lo": 868,
+        "hi": 873,
+        "register": 7,
+        "start": 4241,
+        "stop": 0,
+        "step": -1,
+        "max": 4241
+      }
+    ],
+    "hash_sites": {},
+    "base_handoff": [],
+    "extra_calls": 0,
+    "extra_compressions": 0,
+    "non_hash_cycles": 55291,
+    "cycles": 55291
+  },
+  "verify": {
+    "image_sha256": "2a9bf2d3ae693d81beba422436d12380f9e578a0137c5f7a3006354759a085a6",
+    "region": [
+      402,
+      931
+    ],
+    "loops": [
+      {
+        "lo": 410,
+        "hi": 426,
+        "register": 29,
+        "start": 134,
+        "stop": 0,
+        "step": -1,
+        "max": 134
+      },
+      {
+        "lo": 432,
+        "hi": 448,
+        "register": 29,
+        "start": 21,
+        "stop": 0,
+        "step": -1,
+        "max": 21
+      },
+      {
+        "lo": 454,
+        "hi": 470,
+        "register": 29,
+        "start": 17,
+        "stop": 0,
+        "step": -1,
+        "max": 17
+      },
+      {
+        "lo": 478,
+        "hi": 494,
+        "register": 29,
+        "start": 23,
+        "stop": 0,
+        "step": -1,
+        "max": 23
+      },
+      {
+        "lo": 502,
+        "hi": 518,
+        "register": 29,
+        "start": 23,
+        "stop": 0,
+        "step": -1,
+        "max": 23
+      },
+      {
+        "lo": 526,
+        "hi": 542,
+        "register": 29,
+        "start": 23,
+        "stop": 0,
+        "step": -1,
+        "max": 23
+      },
+      {
+        "lo": 550,
+        "hi": 566,
+        "register": 29,
+        "start": 23,
+        "stop": 0,
+        "step": -1,
+        "max": 23
+      },
+      {
+        "lo": 570,
+        "hi": 575,
+        "register": 7,
+        "start": 1920,
+        "stop": 0,
+        "step": -1,
+        "max": 1920
+      },
+      {
+        "lo": 579,
+        "hi": 584,
+        "register": 7,
+        "start": 464,
+        "stop": 0,
+        "step": -1,
+        "max": 464
+      },
+      {
+        "lo": 592,
+        "hi": 597,
+        "register": 7,
+        "start": 464,
+        "stop": 0,
+        "step": -1,
+        "max": 464
+      },
+      {
+        "lo": 605,
+        "hi": 610,
+        "register": 7,
+        "start": 464,
+        "stop": 0,
+        "step": -1,
+        "max": 464
+      },
+      {
+        "lo": 618,
+        "hi": 623,
+        "register": 7,
+        "start": 448,
+        "stop": 0,
+        "step": -1,
+        "max": 448
+      },
+      {
+        "lo": 631,
+        "hi": 636,
+        "register": 7,
+        "start": 448,
+        "stop": 0,
+        "step": -1,
+        "max": 448
+      },
+      {
+        "lo": 645,
+        "hi": 650,
+        "register": 7,
+        "start": 20,
+        "stop": 0,
+        "step": -1,
+        "max": 20
+      },
+      {
+        "lo": 654,
+        "hi": 659,
+        "register": 7,
+        "start": 32,
+        "stop": 0,
+        "step": -1,
+        "max": 32
+      },
+      {
+        "lo": 661,
+        "hi": 677,
+        "register": 19,
+        "start": 0,
+        "stop": 32,
+        "step": 1,
+        "max": 32
+      },
+      {
+        "lo": 684,
+        "hi": 689,
+        "register": 7,
+        "start": 32,
+        "stop": 0,
+        "step": -1,
+        "max": 32
+      },
+      {
+        "lo": 695,
+        "hi": 698,
+        "register": 6,
+        "start": 24,
+        "stop": 0,
+        "step": -1,
+        "max": 24
+      },
+      {
+        "lo": 721,
+        "hi": 726,
+        "register": 7,
+        "start": 16,
+        "stop": 0,
+        "step": -1,
+        "max": 16
+      },
+      {
+        "lo": 729,
+        "hi": 732,
+        "register": 6,
+        "start": 4,
+        "stop": 0,
+        "step": -1,
+        "max": 4
+      },
+      {
+        "lo": 756,
+        "hi": 761,
+        "register": 7,
+        "start": 16,
+        "stop": 0,
+        "step": -1,
+        "max": 16
+      },
+      {
+        "lo": 765,
+        "hi": 770,
+        "register": 7,
+        "start": 16,
+        "stop": 0,
+        "step": -1,
+        "max": 16
+      },
+      {
+        "lo": 740,
+        "hi": 780,
+        "register": 23,
+        "start": 1,
+        "stop": 15,
+        "step": 1,
+        "max": 14
+      },
+      {
+        "lo": 786,
+        "hi": 791,
+        "register": 7,
+        "start": 16,
+        "stop": 0,
+        "step": -1,
+        "max": 16
+      },
+      {
+        "lo": 701,
+        "hi": 794,
+        "register": 21,
+        "start": 0,
+        "stop": 8,
+        "step": 1,
+        "max": 8
+      },
+      {
+        "lo": 801,
+        "hi": 806,
+        "register": 7,
+        "start": 128,
+        "stop": 0,
+        "step": -1,
+        "max": 128
+      },
+      {
+        "lo": 814,
+        "hi": 817,
+        "register": 6,
+        "start": 8,
+        "stop": 0,
+        "step": -1,
+        "max": 8
+      },
+      {
+        "lo": 827,
+        "hi": 832,
+        "register": 7,
+        "start": 16,
+        "stop": 0,
+        "step": -1,
+        "max": 16
+      },
+      {
+        "lo": 836,
+        "hi": 841,
+        "register": 7,
+        "start": 3,
+        "stop": 0,
+        "step": -1,
+        "max": 3
+      },
+      {
+        "lo": 859,
+        "hi": 866,
+        "register": 7,
+        "start": 10,
+        "stop": 0,
+        "step": -1,
+        "max": 10
+      },
+      {
+        "lo": 843,
+        "hi": 871,
+        "register": 19,
+        "start": 0,
+        "stop": 64,
+        "step": 1,
+        "max": 64
+      },
+      {
+        "lo": 879,
+        "hi": 884,
+        "register": 7,
+        "start": 4243,
+        "stop": 0,
+        "step": -1,
+        "max": 4243
+      },
+      {
+        "lo": 887,
+        "hi": 890,
+        "register": 6,
+        "start": 531,
+        "stop": 0,
+        "step": -1,
+        "max": 531
+      },
+      {
+        "lo": 893,
+        "hi": 896,
+        "register": 6,
+        "start": 48,
+        "stop": 0,
+        "step": -1,
+        "max": 48
+      }
+    ],
+    "hash_sites": {
+      "669": 1,
+      "737": 1,
+      "775": 1,
+      "811": 3,
+      "851": 1
+    },
+    "base_handoff": [
+      [
+        927,
+        197
+      ]
+    ],
+    "extra_calls": 217,
+    "extra_compressions": 219,
+    "non_hash_cycles": 92703,
+    "cycles": 121173
+  },
+  "official_checker": false,
+  "base_verification_cycles": 508712,
+  "base_max_compressions": 3202,
+  "combined_verify_cycle_bound": 629885,
+  "combined_verify_compressions": 3421,
+  "cycle_margin": 218315,
+  "compression_margin": 57
+}

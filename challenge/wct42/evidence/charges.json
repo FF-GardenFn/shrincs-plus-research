@@ -1,0 +1,32 @@
+{
+  "official_checker": false,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorems": {
+    "before_verify42": [
+      "propext"
+    ],
+    "budget_coordinates42": [
+      "propext"
+    ],
+    "honest_success42": [
+      "propext"
+    ],
+    "all_fixed42": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "original_declarations_sha256": {
+    "Layout": "1c596d77f539d2a9e151d60c76230cca8764ce9a6a4c08a573056a789315a8bf",
+    "Image": "4efa5f5291da0be92b8ca75debdc48afef2bebc8d7a6244e8abb1b4352e197fe",
+    "Submission": "277b6caa3283f8ef378d1a90484465d0d5fd82cdf9b64714d6d68554e4ead7b0",
+    "RunResult": "2abf1566cb0142a186f660ba593d26ff3c52190fc0a99ab23e68e40d867f0e28",
+    "HonestResult": "a8dd0f63592d7f293c04f7eb01326bca22652bc8cf47c0c6a31106411bd66491",
+    "Submission.honest": "99bf82f21e38ab9dd2e2b97c5d016b3083ab30e5a1964f376486b15d35bbd021"
+  },
+  "module_source_sha256": {
+    "NativeChargeDefs": "b521ed8ad4d517e1764899f1161b9848f6f75e9e08ad7c9bc1073b82f6ae2ae5",
+    "ShrincsGolfCandidate.CounterRank.Charges": "00fd8ec5c418ccc2f3d339bc5efdeb2b022095eb20ca47aeaccc8ac31cbca699"
+  },
+  "scope": "Exact official honest and charge updates for arbitrary machine-run effects. For each fixed H, equals keygen and sign charges assuming equal keygen outcome and equal two run charges, whether sign succeeds or is filtered. Positive outcomes plus verification imply honest success; every message in a single OracleComp list then succeeds. Full random-oracle moment, finite table and raw image linkage are separate."
+}

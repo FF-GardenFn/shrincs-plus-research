@@ -1,0 +1,377 @@
+{
+  "parent": "c1107e648b06941a11b4986cf957f65ae206fa66",
+  "official_checker": false,
+  "official_score": null,
+  "S": 3307,
+  "A": 9616,
+  "test_interpreter_sha256": "d9b0a1e0e2bc2d72028e4952faeeac43d7d957deb70b46d56f4a2871eb6e1134",
+  "extension_sha256": "6322a06e6929cfe28287b3c412eb14bfb20aba120c458dff677b5e5c46fc83a7",
+  "vectors": {
+    "ascending": {
+      "synthetic_seed_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "message_hex": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+      "public_key_hex": "d902f14d8940ea9699c5f8e596a23cf3",
+      "signature_sha256": "5af54cec96e65fe0daa00ace50137c9afc6f18909548fc47658e502b024be2a5",
+      "parent_signature_sha256": "cfaf7d6a6d9a7ce5cdef3b6a01d55b609fd6cbe39315783a0fa12d2bfc7516ff",
+      "keygen": {
+        "divrem_instructions": 0,
+        "mode": "keygen",
+        "exit": 0,
+        "cycles": 55988695,
+        "compressions": 385023,
+        "calls": 381951,
+        "instructions_including_ecalls": 6317656,
+        "mul_instructions": 0,
+        "ordered_query_sha256": "3cc4ba6a150d594743da6577eb4ecee0de3df63f696ec6e6b18a1f2400a4e633",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "sign": {
+        "divrem_instructions": 2838272,
+        "mode": "sign",
+        "exit": 0,
+        "cycles": 547810975,
+        "compressions": 3609797,
+        "calls": 3590851,
+        "instructions_including_ecalls": 73613361,
+        "mul_instructions": 13,
+        "ordered_query_sha256": "acfd250a0807fd51463e82a4de1d376d75cdb4bec6d51661fe161e8d00c4cfc2",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "grouped_sign": {
+        "divrem_instructions": 2838272,
+        "mode": "sign",
+        "exit": 0,
+        "cycles": 547810929,
+        "compressions": 3609797,
+        "calls": 3590851,
+        "instructions_including_ecalls": 73613318,
+        "mul_instructions": 12,
+        "ordered_query_sha256": "acfd250a0807fd51463e82a4de1d376d75cdb4bec6d51661fe161e8d00c4cfc2",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "verify": {
+        "divrem_instructions": 4516,
+        "mode": "verify",
+        "exit": 0,
+        "cycles": 424089,
+        "compressions": 2573,
+        "calls": 2547,
+        "instructions_including_ecalls": 78559,
+        "mul_instructions": 13,
+        "ordered_query_sha256": "617619c0c9e0c30811efd1693fc9b6ac6216be3531f59753dff8d7ed0daa6ffa",
+        "handoff_ram_sha256": "9c972ac385147151ca88ffbca331212e88ab8c17dff2d6c5483532878861a984",
+        "handoff_regs_sha256": "e0d85653805dde519e4ee54d6a24703288c5905d56718fac5f02d904c56753ef"
+      },
+      "grouped_verify": {
+        "divrem_instructions": 4516,
+        "mode": "verify",
+        "exit": 0,
+        "cycles": 387744,
+        "compressions": 2381,
+        "calls": 2355,
+        "instructions_including_ecalls": 66985,
+        "mul_instructions": 12,
+        "ordered_query_sha256": "0a5cf81ed89ad1ec4f7c5588c764089ba799a53fab6d4db041c66eba2bd63367",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "trial_counts": [
+        242,
+        50,
+        36,
+        49,
+        16
+      ]
+    },
+    "tagged": {
+      "synthetic_seed_hex": "0a1a83b0d37598f815fab41b214f64d1cacf13c4b420e9a271794a0dc034259c",
+      "message_hex": "a8d6aa8f4f63359af6b61333fbeb2da1eb8cde65d80037525f650a2041072579",
+      "public_key_hex": "913187b0c7b0ee598bf566ce8fc5edde",
+      "signature_sha256": "d7a342c52b29a88970853f523039ae7b31170b94090b6a2bceddd5da656aec7a",
+      "parent_signature_sha256": "fe5fd5f5eac9787cac1ac7118e5e80c94a11b2b97f5a87a97e7617866ceb618c",
+      "keygen": {
+        "divrem_instructions": 0,
+        "mode": "keygen",
+        "exit": 0,
+        "cycles": 55988695,
+        "compressions": 385023,
+        "calls": 381951,
+        "instructions_including_ecalls": 6317656,
+        "mul_instructions": 0,
+        "ordered_query_sha256": "49f8cb2edda9074cad88aa5c6ea6321e50f175fe1ea0d7098d8f5a3d03001473",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "sign": {
+        "divrem_instructions": 12042120,
+        "mode": "sign",
+        "exit": 0,
+        "cycles": 664881692,
+        "compressions": 3976091,
+        "calls": 3957145,
+        "instructions_including_ecalls": 115820608,
+        "mul_instructions": 13,
+        "ordered_query_sha256": "30287dba7a948a7f691ad7cf93f68f4b3a38f16d60d02bba89199d7355b4f7d0",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "grouped_sign": {
+        "divrem_instructions": 12042120,
+        "mode": "sign",
+        "exit": 0,
+        "cycles": 664881646,
+        "compressions": 3976091,
+        "calls": 3957145,
+        "instructions_including_ecalls": 115820565,
+        "mul_instructions": 12,
+        "ordered_query_sha256": "30287dba7a948a7f691ad7cf93f68f4b3a38f16d60d02bba89199d7355b4f7d0",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "verify": {
+        "divrem_instructions": 3890,
+        "mode": "verify",
+        "exit": 0,
+        "cycles": 412996,
+        "compressions": 2531,
+        "calls": 2505,
+        "instructions_including_ecalls": 74762,
+        "mul_instructions": 13,
+        "ordered_query_sha256": "07aaefa65409419d4d9fbd6710acb6592086e58f6efe98879aabc24ead564f78",
+        "handoff_ram_sha256": "8b7dc01ba94648d5b3be316b6a928896c25fe7398331c527204aeb316f87d6c1",
+        "handoff_regs_sha256": "e0d85653805dde519e4ee54d6a24703288c5905d56718fac5f02d904c56753ef"
+      },
+      "grouped_verify": {
+        "divrem_instructions": 3890,
+        "mode": "verify",
+        "exit": 0,
+        "cycles": 376651,
+        "compressions": 2339,
+        "calls": 2313,
+        "instructions_including_ecalls": 63188,
+        "mul_instructions": 12,
+        "ordered_query_sha256": "72d66c1984b311bfcc1c19b993f0d0c01d42a3f9c22d95f3cc8186ca2f56ea41",
+        "handoff_ram_sha256": "",
+        "handoff_regs_sha256": ""
+      },
+      "trial_counts": [
+        228,
+        46,
+        31,
+        37,
+        9
+      ]
+    }
+  },
+  "edges": {
+    "ascending_wrong_key": {
+      "exit": 1,
+      "calls": 2547,
+      "trial_counts": [
+        242,
+        50,
+        36,
+        49,
+        16
+      ]
+    },
+    "ascending_wrong_msg": {
+      "exit": 1,
+      "calls": 256,
+      "trial_counts": [
+        256,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "ascending_forest_bit": {
+      "exit": 1,
+      "calls": 815,
+      "trial_counts": [
+        242,
+        64,
+        0,
+        0,
+        0
+      ]
+    },
+    "ascending_high_bit": {
+      "exit": 1,
+      "calls": 2547,
+      "trial_counts": [
+        242,
+        50,
+        36,
+        49,
+        16
+      ]
+    },
+    "tagged_wrong_key": {
+      "exit": 1,
+      "calls": 2505,
+      "trial_counts": [
+        228,
+        46,
+        31,
+        37,
+        9
+      ]
+    },
+    "tagged_wrong_msg": {
+      "exit": 1,
+      "calls": 256,
+      "trial_counts": [
+        256,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "tagged_forest_bit": {
+      "exit": 1,
+      "calls": 801,
+      "trial_counts": [
+        228,
+        64,
+        0,
+        0,
+        0
+      ]
+    },
+    "tagged_high_bit": {
+      "exit": 1,
+      "calls": 2505,
+      "trial_counts": [
+        228,
+        46,
+        31,
+        37,
+        9
+      ]
+    },
+    "g39-last": {
+      "exit": 0,
+      "trial_counts": [
+        256,
+        64,
+        64,
+        64,
+        64
+      ],
+      "calls": 2666,
+      "compressions": 2692,
+      "cycles": 454168,
+      "transcript_sha256": "aa28f79586a6529fe3f7b2bc4ef68a86c6aea0afcebe3c596af9aee8b16a78b2"
+    },
+    "g39-multiple": {
+      "exit": 0,
+      "trial_counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "calls": 2174,
+      "compressions": 2200,
+      "cycles": 331660,
+      "transcript_sha256": "ea45791e91c06212b6bbc6d3ec9f1776e49540360259b767855c0ce294af66dd"
+    },
+    "g39-no-message": {
+      "exit": 1,
+      "trial_counts": [
+        256,
+        0,
+        0,
+        0,
+        0
+      ],
+      "calls": 256,
+      "compressions": 256,
+      "cycles": 48539,
+      "transcript_sha256": "6de0f59d3bedd0f4e5e03077115ea8810b8ae5da9abcf317307002c2ed70cb7a"
+    },
+    "g39-no-layer0": {
+      "exit": 1,
+      "trial_counts": [
+        256,
+        64,
+        0,
+        0,
+        0
+      ],
+      "calls": 829,
+      "compressions": 834,
+      "cycles": 149336,
+      "transcript_sha256": "9388ee06f7b6ce84f8b3d3d36de1c17d562d9de04a39afe06554021a5b64a533"
+    },
+    "g39-no-layer1": {
+      "exit": 1,
+      "trial_counts": [
+        256,
+        64,
+        64,
+        0,
+        0
+      ],
+      "calls": 1318,
+      "compressions": 1328,
+      "cycles": 232480,
+      "transcript_sha256": "d73ed77379dc0e10369ccfa5ef1fca462a1ab5dee3e8544bc55f6e71fb504c5e"
+    },
+    "g39-no-layer2": {
+      "exit": 1,
+      "trial_counts": [
+        256,
+        64,
+        64,
+        64,
+        0
+      ],
+      "calls": 1807,
+      "compressions": 1822,
+      "cycles": 315624,
+      "transcript_sha256": "41895ceb6429d3f08f968e790369e260af7c44fe1a813d9132497f372395ca17"
+    },
+    "g39-no-layer3": {
+      "exit": 1,
+      "trial_counts": [
+        256,
+        64,
+        64,
+        64,
+        64
+      ],
+      "calls": 2296,
+      "compressions": 2316,
+      "cycles": 398768,
+      "transcript_sha256": "a3b98c0ef339add8e3e23c04117a723f7ccf21f4b2fe0e1221cc5c23bbf000d5"
+    },
+    "rank_978": {
+      "exit": 0,
+      "cycles": 454241,
+      "calls": 2666
+    },
+    "rank_979": {
+      "exit": 1,
+      "cycles": 14,
+      "calls": 0
+    },
+    "rank_1023": {
+      "exit": 1,
+      "cycles": 14,
+      "calls": 0
+    },
+    "unrepresentable_parent_success": {
+      "exit": 1,
+      "calls": 0
+    }
+  },
+  "reference": "Python wire + independent message-gate oracle + pinned public #156 verifier for the selected 64-block. The concatenated ordered queries match the actual candidate verifier byte for byte."
+}

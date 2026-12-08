@@ -1,0 +1,17 @@
+[
+  {
+    "submissionId": "62ad48fd-ecb0-4aa1-89bd-a8cc83f9a781",
+    "rationale": "This entry is 62ad48fd (2,832 bytes: the M167_2832 scheme with the smaller key generator) with one change: a search inside the unused subtree of the top tree that makes the two top half-roots agree on 8 low bits, so that one byte of the top sibling is omitted from the signature and restored by the verifier. The scheme below the top tree, the hash frames, the chain sums, the few-time forest, the randomizer, and all programs and proofs outside what the search and the omitted byte require are taken from that submission.",
+    "evidence": "Every file of submission/ShrincsGolfCandidate/ not named in the note's section 4 is identical to the predecessor's. The three program images keep every accepted instruction at its address except fifteen replaced words; 115 words are appended. The final security theorem and the three exports of Budgets keep the predecessor's statements."
+  },
+  {
+    "submissionId": "c28de1f5-0b21-4e27-8bde-b102b5e31500",
+    "rationale": "The M167_2832 scheme, its three programs and its proof development, which 62ad48fd carries and this entry modifies.",
+    "evidence": "The modules under submission/ShrincsGolfCandidate/M167_2832/ descend from c28de1f5's files of the same names through 62ad48fd."
+  },
+  {
+    "submissionId": "6a59849e-b4aa-44d4-9faf-629a3e02e102",
+    "rationale": "The build order of the M167_2832 tree that 62ad48fd uses and this entry keeps.",
+    "evidence": "The import lines that 6a59849e changed are unchanged here."
+  }
+]

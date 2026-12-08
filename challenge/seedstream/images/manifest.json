@@ -1,0 +1,98 @@
+{
+  "parent": "4696508b6dd813c157c38dd97a28d62d9fdc7551",
+  "source_sha256": "742e33b425fd57f2d8da2b8bc27eadc379471dda83938e78c97416933c5fc182",
+  "signature_bytes": 2941,
+  "regions": {
+    "sign_params0": {
+      "site": 733,
+      "start": 1219,
+      "words": 24
+    },
+    "sign_params1": {
+      "site": 760,
+      "start": 1243,
+      "words": 32
+    },
+    "sign_params2": {
+      "site": 785,
+      "start": 1275,
+      "words": 28
+    },
+    "sign_params3": {
+      "site": 813,
+      "start": 1303,
+      "words": 30
+    },
+    "verify_params0": {
+      "site": 632,
+      "start": 987,
+      "words": 24
+    },
+    "verify_params1": {
+      "site": 659,
+      "start": 1011,
+      "words": 32
+    },
+    "verify_params2": {
+      "site": 684,
+      "start": 1043,
+      "words": 28
+    },
+    "verify_params3": {
+      "site": 712,
+      "start": 1071,
+      "words": 30
+    },
+    "keygen_pool_wots": {
+      "site": 31,
+      "start": 168,
+      "words": 117
+    },
+    "sign_pool_bgs": {
+      "site": 351,
+      "start": 1333,
+      "words": 117
+    },
+    "sign_pool_wots": {
+      "site": 966,
+      "start": 1450,
+      "words": 117
+    },
+    "sign_tail": {
+      "site": 1215,
+      "start": 1567,
+      "words": 303
+    },
+    "verify_tail": {
+      "site": 0,
+      "start": 1101,
+      "words": 360
+    },
+    "verify_fts_probe": {
+      "site": 76,
+      "start": 1461,
+      "words": 77
+    },
+    "verify_wots_probe": {
+      "site": 773,
+      "start": 1538,
+      "words": 167
+    }
+  },
+  "images": {
+    "keygen": {
+      "words": 285,
+      "sha256": "384faa9dde4b08d7e3948cbd24aa1cb7748dff60d5494ae82db034fc1fd0f38f"
+    },
+    "sign": {
+      "words": 1870,
+      "sha256": "2fd2185a7dc36c1822748603726e3da5810c45624c5ff090b488921b0092f8fe"
+    },
+    "verify": {
+      "words": 1705,
+      "sha256": "ffd58df476248b484cc79692f04256d28df445b62be4a67af6419d699145bca3"
+    }
+  },
+  "algorithm_bytes": 15440,
+  "official_checker": false
+}

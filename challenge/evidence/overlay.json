@@ -1,0 +1,22 @@
+{
+  "official_checker": false,
+  "exports_missing": [
+    "certificate"
+  ],
+  "claim": {
+    "S": 5232,
+    "C": 1046400,
+    "A": 319240,
+    "layout": {
+      "message": 512,
+      "secret_key": 544,
+      "public_key": 576,
+      "signature": 640
+    }
+  },
+  "files": {
+    "claim.json": "a425352acda7e0d61138f7bb4d39ce2226dc82960f4c4537f022d12ccf1ad4ce",
+    "Solution.lean": "3e93383f655dd6020cc54222a7f630df0ff3cfb1bfb53f040d2d2a4faccd0b93",
+    "ShrincsGolfCandidate/FixedSumImages.lean": "393b7abbdcce5e875f0bce4e028fe6d134d1cb9e33175b93c3b434b53bc47b14"
+  }
+}

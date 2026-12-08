@@ -1,0 +1,41 @@
+{
+  "official_checker": false,
+  "S": 3450,
+  "A": 7040,
+  "C_declared": 690000,
+  "arithmetic_score": 231525587840,
+  "image_bytes": [
+    1164,
+    3104,
+    2772
+  ],
+  "wire_sign": {
+    "success": 175,
+    "reject": 103
+  },
+  "wire_verify": {
+    "handoff": 193,
+    "reject": 137
+  },
+  "message_retry": {
+    "helper_worst_cycles": 27,
+    "setup": 5,
+    "failed_extra_cycle_ceiling": 176,
+    "success_or_terminal_surcharge": 12,
+    "window": 8
+  },
+  "wots_retry": {
+    "helper_worst_cycles": 251,
+    "setup": 5,
+    "failed_extra_cycle_ceiling": 400,
+    "success_or_terminal_surcharge": 12,
+    "window": 8
+  },
+  "max_verifier_blocks": 2827,
+  "allowed_blocks": 2829,
+  "core_cycle_anchor": 510158,
+  "derived_verification_cycle_upper": 525654,
+  "sign_cycle_upper": 46000052827,
+  "keygen_image_identical": true,
+  "scope": "Local resource derivation: exact sizes, acyclic wire paths and prices, bounded hash gates including ten digit iterations and eight probes, based on literal retry targets and headers. The source parent budgets its valid WOTS tree loop by total chain steps (495\u2264504). Core bounds, early failures, calls and continuation transfer at the new code addresses still require a full official Lean proof."
+}

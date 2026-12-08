@@ -1,0 +1,269 @@
+{
+  "command": "python3 -B jointtrit/replay.py",
+  "source_sha256": {
+    "core.py": "6c7fdc39fcc0b50871eeeafacca1692770eed7e1f585fe92ec2ccdcf57da9e06",
+    "adapter.c": "c1630a2f49008a22ca6e4e6a98ad18a9d8f02ba14e8d67a73e76745b7f31731d",
+    "build.py": "75ef2df75ebd528db4fe06a34dc65dc3185e255c40a1bf6680e78a754bcfafa8",
+    "wire.py": "76a1b02ea7715ce88729e1bd550615dd46b18e1ddf77f978c90e1078c73f0753",
+    "reference.py": "c02114cb7e3547f70a0e6fe250ab5acf8e2483f5d37ef71e5f92a08b79fb3683",
+    "lab.py": "9e6dfd85cce9845710e6e675a744d635b0d68f9f85647f8738d5d6f8e79c8b3c",
+    "last.cinc": "8cd0917a6851cb6b31f306ea84efed2fb04d1844f1b70a329c08659a51c033e7",
+    "replay.py": "af9315076a66965300e7c09331e9cdbe9e599fe7009ebfeda899390775dd53cc"
+  },
+  "images": {
+    "parent_revision": "8efbd58e76e2d5c47880f94a3271dc74b247cc40",
+    "signature_bytes": 2934,
+    "official_score": null,
+    "images": {
+      "keygen": {
+        "code_bytes": 364,
+        "data_bytes": 0,
+        "code_sha256": "ff98b6b9abb0b6317a31570161d389c8883a0ef6143906297f47106638bfea79",
+        "data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sign": {
+        "code_bytes": 6596,
+        "data_bytes": 40,
+        "code_sha256": "956e21e9428a991c5ebd3698a27e9a859fb4eac4a820dd584aebbddda8c783ef",
+        "data_sha256": "1c649e00fb30ae3847d7c10163af665ced0c08c4ccf79028c7e77076558ae7b2"
+      },
+      "verify": {
+        "code_bytes": 6252,
+        "data_bytes": 32,
+        "code_sha256": "0a75d508160d0fe76536643df5b4def40256bde3af5344d7f3daa96ea6888045",
+        "data_sha256": "2cdffa1be0e76cc3df9078162de6a7a5344fec92044714b8e15ff1ab7b5928bf"
+      }
+    },
+    "algorithm_bytes": 13284
+  },
+  "interpreter_source_sha256": "2a543d378b71b5509df314b3f8e6521d71127fb9ceeb47e28cd7bc493f4c1a71",
+  "organizer_comparator": "sources/PROMOTION-2935-271.json",
+  "official_score": null,
+  "vectors": {
+    "ascending": {
+      "synthetic_seed": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "message": "1f1e1d1c1b1a191817161514131211100f0e0d0c0b0a09080706050403020100",
+      "public_key": "7e5b9b4a026ed1a4bd6412fef8cd1b37",
+      "signature_bytes": 2934,
+      "signature_sha256": "0ded51953b78eecf42af9502d588211d260408dd0ac4194207e237c615146ebd",
+      "search_start_counters": [
+        107856,
+        4808,
+        2824,
+        31360,
+        24840
+      ],
+      "keygen": {
+        "exit": 0,
+        "cycles": 61913825,
+        "blocks": 391295,
+        "calls": 389375,
+        "steps": 7937378,
+        "mul": 0,
+        "divrem": 1165824,
+        "ordered_sha256": "90a6a01ea1309ca927b142a9a2a1b11c3d64ce4303cca5a679ce41dd6bb038d8"
+      },
+      "sign": {
+        "exit": 0,
+        "cycles": 632596698,
+        "blocks": 3605569,
+        "calls": 3593409,
+        "steps": 136575122,
+        "mul": 207,
+        "divrem": 10296798,
+        "ordered_sha256": "6bfc484bed2d684e6bb762f4da9b98f7adb9d01b31d2d53fa056afcfc540a328"
+      },
+      "verify": {
+        "exit": 0,
+        "cycles": 448372,
+        "blocks": 2395,
+        "calls": 2375,
+        "steps": 116759,
+        "mul": 22,
+        "divrem": 7524,
+        "ordered_sha256": "162a58bbec398b0ec229eb22c5889412c815fe047fdd60db836f27ccc7c5063a"
+      },
+      "expanded_core_sign_cycles": 632585497,
+      "expanded_core_verify_cycles": 436761
+    },
+    "tagged": {
+      "synthetic_seed": "9f1481b3326c2a38d242d9d142c6e886f1648fe2a2357a00948db4d6e3e05e35",
+      "message": "bfdb743f29a0f5c1048c610f8770d4e8d4d9fceb999c7f4f6c2e02e681a9543a",
+      "public_key": "57f2dbe7956fef5cb9183db7b0c5d0ae",
+      "signature_bytes": 2934,
+      "signature_sha256": "f0c25b4d92104137ed8eac27da6450ad6a460aa8cd0e693820cd730be831d989",
+      "search_start_counters": [
+        314872,
+        60672,
+        52336,
+        67792,
+        3752
+      ],
+      "keygen": {
+        "exit": 0,
+        "cycles": 61913825,
+        "blocks": 391295,
+        "calls": 389375,
+        "steps": 7937378,
+        "mul": 0,
+        "divrem": 1165824,
+        "ordered_sha256": "cccae462873320298c403cc5a51491db259193c9717e7d12720359aafa6a2a50"
+      },
+      "sign": {
+        "exit": 0,
+        "cycles": 684739481,
+        "blocks": 3933291,
+        "calls": 3921131,
+        "steps": 146256562,
+        "mul": 207,
+        "divrem": 10358533,
+        "ordered_sha256": "f75e799c84b448fc9aca2776d41e63cfaca5d799554a44f15ae2cec98b3fe79d"
+      },
+      "verify": {
+        "exit": 0,
+        "cycles": 445087,
+        "blocks": 2381,
+        "calls": 2361,
+        "steps": 115280,
+        "mul": 22,
+        "divrem": 7524,
+        "ordered_sha256": "1954fa1f924b066d1fb354317d70eb85d358a23dce052bbd902297667845464f"
+      },
+      "expanded_core_sign_cycles": 684728280,
+      "expanded_core_verify_cycles": 433476
+    }
+  },
+  "cases": {
+    "ascending_wrong_key": {
+      "exit": 1,
+      "cycles": 448369,
+      "blocks": 2395,
+      "calls": 2375,
+      "steps": 116756,
+      "mul": 22,
+      "divrem": 7524,
+      "ordered_sha256": "162a58bbec398b0ec229eb22c5889412c815fe047fdd60db836f27ccc7c5063a"
+    },
+    "ascending_wrong_message": {
+      "exit": 1,
+      "cycles": 16135,
+      "blocks": 8,
+      "calls": 8,
+      "steps": 13843,
+      "mul": 14,
+      "divrem": 406,
+      "ordered_sha256": "8bbc650ee538077d0ea982caf6e8244679497adfa5b4d05430a374ea009e0198"
+    },
+    "ascending_auth_node": {
+      "exit": 1,
+      "cycles": 110678,
+      "blocks": 503,
+      "calls": 503,
+      "steps": 40037,
+      "mul": 22,
+      "divrem": 1896,
+      "ordered_sha256": "1ff497bc678f2fd9ab60af0daa5230a1c0a93c0257dba40e21975b3078b4d01a"
+    },
+    "ascending_wots_node": {
+      "exit": 1,
+      "cycles": 197327,
+      "blocks": 989,
+      "calls": 984,
+      "steps": 59682,
+      "mul": 22,
+      "divrem": 3331,
+      "ordered_sha256": "fa14e27b9049df129cc210587f31ff996c06ec09e267167a414345328c94a67a"
+    },
+    "tagged_wrong_key": {
+      "exit": 1,
+      "cycles": 445084,
+      "blocks": 2381,
+      "calls": 2361,
+      "steps": 115277,
+      "mul": 22,
+      "divrem": 7524,
+      "ordered_sha256": "1954fa1f924b066d1fb354317d70eb85d358a23dce052bbd902297667845464f"
+    },
+    "tagged_wrong_message": {
+      "exit": 1,
+      "cycles": 16135,
+      "blocks": 8,
+      "calls": 8,
+      "steps": 13843,
+      "mul": 14,
+      "divrem": 406,
+      "ordered_sha256": "571b047dd20e60f48ee1f34b421829960c53d65d35bad37f43751832c6ca0c21"
+    },
+    "tagged_auth_node": {
+      "exit": 1,
+      "cycles": 108982,
+      "blocks": 499,
+      "calls": 499,
+      "steps": 38866,
+      "mul": 22,
+      "divrem": 1893,
+      "ordered_sha256": "63eb6946232d45cc95561e2e8bf27b5b7653971f72c4ce2ec19938b2359b46c8"
+    },
+    "tagged_wots_node": {
+      "exit": 1,
+      "cycles": 195167,
+      "blocks": 982,
+      "calls": 977,
+      "steps": 58425,
+      "mul": 22,
+      "divrem": 3331,
+      "ordered_sha256": "5c7e21fb29d9b5d2ac9f71a2055f7bca45b720a30b630812ace6455eff8acaad"
+    },
+    "sha_zero_wire": {
+      "exit": 1,
+      "cycles": 16135,
+      "blocks": 8,
+      "calls": 8,
+      "steps": 13843,
+      "mul": 14,
+      "divrem": 406,
+      "ordered_sha256": "e1aff85239422ddb229c85b8e703e564193bfb757061ad0a5d5a9a1e0b024a21"
+    },
+    "out_of_range_trits": {
+      "exit": 1,
+      "cycles": 4545,
+      "blocks": 0,
+      "calls": 0,
+      "steps": 4242,
+      "mul": 3,
+      "divrem": 98,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "out_of_range_rank": {
+      "exit": 1,
+      "cycles": 7724,
+      "blocks": 0,
+      "calls": 0,
+      "steps": 6434,
+      "mul": 247,
+      "divrem": 183,
+      "ordered_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "all_last_zero": {
+      "exit": 0,
+      "cycles": 446410,
+      "blocks": 2406,
+      "calls": 2386,
+      "steps": 113378,
+      "mul": 22,
+      "divrem": 7524,
+      "ordered_sha256": "71944df103a33c9009178acc6baa4bc73f65c6948630bf42a0557df50e412a0d"
+    },
+    "all_last_high_sum_60": {
+      "exit": 0,
+      "cycles": 449159,
+      "blocks": 2406,
+      "calls": 2386,
+      "steps": 114777,
+      "mul": 362,
+      "divrem": 7634,
+      "ordered_sha256": "6bc1320ef735144dd0d043b31fc3b70a11198fac1465920431c2b2f6a4cefdcd"
+    }
+  },
+  "scope": "Local RV64IM run. Positive SHA-256 signatures were produced from public synthetic seeds. Independent direct wire verifier agrees on each ordered query. The two jt-last fixtures use a diagnostic oracle and are not SHA-256 signatures. No universal resource or security certificate."
+}

@@ -1,0 +1,10 @@
+{
+  "scope": "Isolated WOTS counter recovery with four synthetic public child-root pairs; no complete signature verifier.",
+  "isa": "RV64IM",
+  "table_sha256": "9a3acfb02d9ba94323e689ffcc78f2331183ea240ac75022dfc3ff0bd90f4e1c",
+  "source_sha256": "7f86b2391683262eaa6e79b417b9ca0e6a16b689bc8025c68acf7317e165cf71",
+  "code_bytes": 1108,
+  "data_bytes": 1496,
+  "code_sha256": "ea81152ca711d97b86e9c56dffa49bc170ce1069683eed1fdf939e640a7ff401",
+  "data_sha256": "40fd9359ee704b466d57d8412469a4d98e9f3849dc0056bf5b3d6f9dff5fac28"
+}

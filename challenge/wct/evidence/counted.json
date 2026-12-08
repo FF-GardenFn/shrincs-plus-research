@@ -1,0 +1,37 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "full_vcvio_build": false,
+  "original_items_sha256": {
+    "Obj": "be99ffe6c2ff8da2a5c07b0470dae2429f556225276e110c067ed284111cda47",
+    "PFunctor.CoeFun": "70200f8b78e3dc9a344cd4a15ab82ab07e15fef1e60e8503dbf6d4737cc4c7d4",
+    "liftObj": "b612a990ad2618e49c2fae751b1817f4a86a05d511ec03436f39dc8effc1bcba",
+    "liftObjInstance": "506641233317ea6c4414f0095e01afa11a1864d454c8460286e1e60640697ce2",
+    "OracleQuery": "85b655e814efafd1c1102dceac8d060ea05d6305cfeb7e340c24cdd6e0a09e54",
+    "OracleQuery.mk": "02741f0f47c96fd739f405faa50c09ead9a672e0a75345973f13fad83cea9c46",
+    "OracleSpec.query": "75568297bedd21fded1f29972e482181aed8b828fe1f56d137bec4f30f647ba6",
+    "unifSpec": "2bdb1b34675dd51dd5cf46f92d437be4f228dbd120a5fbebcc3f8565f99d4672",
+    "queryBind": "857126b39b94e6ca7f8846300cef0621868ac68e25bfa0637babdfc0e1e8f3ca",
+    "recOn": "e99911e7c872515aeb1cc077d0287acaa8628625948ef9c6672908d3b87879d1",
+    "construct": "012440ec3a27f3c7730b8517149d71797a95dedaf7599046c3f4450cc48902e3",
+    "Query": "99f4c3448f3e5a31f0a00ab680a72b34485753efb3766d2d2fc98e12a9f62d9e",
+    "HashSpec": "ba9f35c2bcc37ac91ec67c53a87b25656c8d00dbff2178d03f9239436ab4d933",
+    "World": "6cd3d70fbfb982556065f56e59a80d3a3327e1b42e0a27e1f034bfe307a4d61a",
+    "hashCost": "830ad6534df81891bc07392e1b0f13f12ef300ed9c1399c7909c612fbe84b628",
+    "count": "867f4c07559086224478d89b98a51eb04d02d1627d2602626c2afc3e3c1fab6b"
+  },
+  "modules_sha256": {
+    "ShrincsGolfCandidate.Wct5.Security.FiniteTable": "797ac85fcfa08addd4ea09313f070422c1de35980f27b127dd987d22690aea01",
+    "ShrincsGolfCandidate.WctCompact.Counted": "20dfa82e9e2408230d6a6042ddd07caa140ead73591418a67de3b3f4de217b27"
+  },
+  "theorems": {
+    "counted_relabel": [
+      "Quot.sound"
+    ],
+    "counted_games": [
+      "Quot.sound"
+    ],
+    "within_budget": []
+  },
+  "scope": "Exact original organizer Query, HashSpec, unifSpec, World, hashCost, WCT5 FiniteTable.count, genuine primitive query lift and VCVio recursion. On every oracle branch both paired games have exactly the same natural-number charge. The original shared_count_eq_counted bridges this explicit counter to countedOracle; local checking does not rebuild that probability library."
+}

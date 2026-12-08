@@ -1,0 +1,574 @@
+{
+  "official_checker": false,
+  "scope": "algebraic all-message correctness and size, physical decoder, binding, finite oracle bijections and conditional charge arithmetic; no official machine refinement or SUF",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "memory_limit_mb_per_module": 500,
+  "generated_stage_source": "proofs/stages.py",
+  "stage_generator_sha256": "fd0e2a262e56b9aa94e7f17ae42bf6eb65a719359fc0924f1d62a6a113005a11",
+  "physical_data_sha256": "2806062b1123634e9ccf810c0eb08da1fd8b860c18620c5f5d118e6248ccda7d",
+  "physical_words_checked": 9802,
+  "table_generator_sha256": "84c47c8d0affc2552cfbf1418f88558ccf1701546111c298f9fc75d460833b20",
+  "module_count": 75,
+  "reported_theorems": 63,
+  "modules": [
+    {
+      "module": "Encoding",
+      "source_sha256": "8692f76b53142f4f4a269813d2784442e39162fc62bc4ae63eb805e4c0fe9718",
+      "exit": 0,
+      "axioms": {
+        "FixedSum29.antichain": [
+          "propext"
+        ],
+        "FixedSum29.partition": [
+          "propext"
+        ],
+        "FixedSum29.no_carries_needed": [],
+        "FixedSum29.capacity": [],
+        "FixedSum29.prior_weight": [],
+        "FixedSum29.capacity_bracket": [],
+        "FixedSum29.byte_saving": [],
+        "FixedSum29.resource_arithmetic": []
+      }
+    },
+    {
+      "module": "Codec",
+      "source_sha256": "b13ffbac0283306cba90998bf8c008c07fc52477ce701906e870da621bab35ae",
+      "exit": 0,
+      "axioms": {
+        "FixedSum29.decode_total": [
+          "propext"
+        ],
+        "FixedSum29.decode_injective": [
+          "propext"
+        ],
+        "FixedSum29.fits_weight": []
+      }
+    },
+    {
+      "module": "Paths",
+      "source_sha256": "ade87e03ff853cb47a49a6455ff95b5a3db879d2ea007cedd882511955723cfd",
+      "exit": 0,
+      "axioms": {
+        "FixedSumPaths.honest_chain": [
+          "propext"
+        ],
+        "FixedSumPaths.honest_path": [],
+        "FixedSumPaths.potential": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Counts",
+      "source_sha256": "7f230d3ea6f118effe38fc4a62899a4be85a36da5c901008f8b77be869c9b399",
+      "exit": 0,
+      "axioms": {
+        "FixedSum29.row_coeff": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "FixedSumStage1",
+      "source_sha256": "ac9ad312e86644fca154229fe2b702caddd812bb6878c846ee2e0ccfe0b1ffdf",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage2",
+      "source_sha256": "81b7eb9ad56d6f41829e18c67c1bee3d858e7e44bbe31dcbe899552d6ce4c380",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage3",
+      "source_sha256": "777806cb67947661977d6bdcbe40203d9b1bf54e4714eb6eb9fbeabd08ef80d2",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage4",
+      "source_sha256": "737b941027f7eeb6253992332e591f0165660d8cd2959295425df5371bf6fd4c",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage5",
+      "source_sha256": "e6763e9db92b0cc5e0b716963890ed635fca07e57d0bae81ef9617e61b704751",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage6",
+      "source_sha256": "aef609e00d1b07a5614b4ab480f176b21cf637e0cbc7e1127f08a9d5f972aa0b",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage7",
+      "source_sha256": "6569a01a97d6fb5474cb8723978306ce724ab4747e0146d930404c2e9c415bd9",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage8",
+      "source_sha256": "476bd7f9aacd2939d6b945afc4fde166229d77a08eec11c0a73b6de015861cb3",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage9",
+      "source_sha256": "82b12832630dc13f001695d06977c52b714520e02826083ba9e8e7402c958830",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage10",
+      "source_sha256": "26b14c60737f47a88cd4ade5af970fe348a8c456d15bb46464b58c694ac142f9",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage11",
+      "source_sha256": "409d2354ff837f0ca1567e48bd6afd97a8ece10d5d77000b037202bb2f25c1e8",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage12",
+      "source_sha256": "a2520e5a3b72e006ae21b841b7be98cb4969cd4ec4be86eccd0427fb29c95592",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage13",
+      "source_sha256": "27857fabf62e04eab2aca6f30f5aa25af57e407f15bb5ea623fa49d0330e95a2",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage14",
+      "source_sha256": "0b5b62373b55daa6debd5983e6423d6f7061882635dcb784d0ba354870f8d5ae",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage15",
+      "source_sha256": "f639d71ad8e128ca3217724624cc8ab1d553a973522552e550bafa76ea0b4dfd",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage16",
+      "source_sha256": "8266de4b19fc327f43b2096fad7b6ca036640eabe5a4487c48ab85e7b26c10a4",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage17",
+      "source_sha256": "c29dfadf9c9c16104209579fded68161a10bbc41e878a76bfd8a112a0a8eff03",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage18",
+      "source_sha256": "10b8477ac14af797882c97df25d78595fbde9f315739813a2cc6686c7307e3ce",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage19",
+      "source_sha256": "25bc40114ae213780b8a9177bebc34e890d7f25afe914b57949a597ce3859e54",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage20",
+      "source_sha256": "d263d334708d5b68f7c3103c35c7e0533395a668f690c1d0c823d33c0b054f83",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage21",
+      "source_sha256": "6e1737390a0ef374541549956d727ba406eebe2b1e03b87f06dfd25d6456dbc1",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage22",
+      "source_sha256": "17b3ba2477a0d88b192e409e6fc16a32e5dd75774517667435fba67be5b32c6f",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage23",
+      "source_sha256": "f003f9be29747bf77490d9c5093b58821f5a84d88294993a31e7ddd774a9ee90",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage24",
+      "source_sha256": "a60ef58beb4768881600347aa6e6caac25f51bf785c7fb497d0ffa40de727fd2",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage25",
+      "source_sha256": "2cebb26eb9396889918eb4d89a6f2af88ada7d12e34e747d125c8beb7cab7da5",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage26",
+      "source_sha256": "e097e0b733cb6ced2bee38938de93a810cbdce12b16798d789fdf6af58369d26",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage27",
+      "source_sha256": "5f81f2117e9b9153b7efbaae69a30c6c146aa8ac137f11ef3e38d7f79a5a9744",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage28",
+      "source_sha256": "0e7253c7f9b28f09edc15c54e3c7bf05bf71a79d55b8c4f8d067d802656195fb",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumStage29",
+      "source_sha256": "bdf0a2cc54a622392e151671cd753bea31bb9d1e6ec7f88c8324a40bc87ff76f",
+      "exit": 0
+    },
+    {
+      "module": "Instance",
+      "source_sha256": "e29f048c33ec44922d95120c8ca9db081c232adf33aa7fe496be71e19e36fee2",
+      "exit": 0,
+      "axioms": {
+        "FixedSum29.concrete_count": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FixedSum29.all_roots_fit": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FixedSum29.full_codec": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FixedSum29.root_antichain": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "TableSpec",
+      "source_sha256": "3d0605619b0e78b7bd92f58900cf7c127f45ad5ea48b9eff2642959aa88fad8e",
+      "exit": 0,
+      "axioms": {
+        "FixedSum29.takePad_width": [],
+        "FixedSum29.split_width": []
+      }
+    },
+    {
+      "module": "FixedSumRawRows",
+      "source_sha256": "93b4bb1fb0961afd2bf157212f71583531703a3732ffc4bfdc76693506463bd8",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow0",
+      "source_sha256": "42a1988b935de96a661dfb049f98c92c1d211677f438703672263e4852a1fa0e",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow1",
+      "source_sha256": "5f9a7e62f4bfadfa68e4a0bbef54702a501761653c79bdfbdec79fbf5c35a07f",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow2",
+      "source_sha256": "8eb394664e56fd5bdd4737c272cd37b426ce2eb1ac9e8e29b4fc5e08733eb0fa",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow3",
+      "source_sha256": "6b61f355ddcb28666f2ca0b19aacdd63f5c5fb3b7c891da13019bfdd32a2d937",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow4",
+      "source_sha256": "72ca9df959f56cea44f5bcc1967e45d1e2972ec4a9e5e008305466dd22efc082",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow5",
+      "source_sha256": "41b2c20c4ba0b7d214bff8f88e94bb880abc62d56277212bd5ea9f031f7e230e",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow6",
+      "source_sha256": "f366a84d16ecf669e1e15e32b8ab6ad305b25b254754415aa1720ab88e22dc95",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow7",
+      "source_sha256": "adf6dc7cf9e025e061dbbd88e48daf498aa5a6a776ab53ab8f570b5a3bcba0d6",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow8",
+      "source_sha256": "937b66beec9069e7a323cfc89f0d1431d7e4a410e34172cf9445953a9923e135",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow9",
+      "source_sha256": "7560ba49a85088e89f3a3103861b5a8f3ee0d274b4cbbf3e799665082bcd7d8c",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow10",
+      "source_sha256": "2b98725f2ffdb4a629db5dd0a8103557b8908210e643206d24edd7109d06320d",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow11",
+      "source_sha256": "e516021ee4a4dff95c81303128446bf85b8f456a4199258a83b0fcceee151a57",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow12",
+      "source_sha256": "4276972ba1a48962ecc4aa2d1008d1dcf4c859c242434f0d11ca5971c5381c85",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow13",
+      "source_sha256": "efc502f0be6421649b6a1c403f91bc05f516f26783da377e5023897a38a98e8b",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow14",
+      "source_sha256": "ca0a7c5ac8f49e15a3c99e9bd0b545e6a9f61683ddcb26ea7ce1e1fffa305e9c",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow15",
+      "source_sha256": "7d8fc8890752aa677bc5dd8f130e0de00cf0af5f56af59b00a08cf286d3e6e31",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow16",
+      "source_sha256": "38b82398cc99182faa302f06a9e091ecaeddb0447cfa6d5a1c5156cd86bcccd0",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow17",
+      "source_sha256": "51a94785c61175fde465bcb79964b3cdb2a70317533ba7b7c87b6c0ae62f5ad1",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow18",
+      "source_sha256": "1643b8d3d3e6995146957c4fc84187d5cbb5292107da646ad62e3ef523487177",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow19",
+      "source_sha256": "d938993e43f7c9c4882050302813efa3c7628837b01d0daa95711702f8515064",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow20",
+      "source_sha256": "e0c690647e972cc4dd4e0b0dcae3443f1fe750211208bc35c12ba15886adb79f",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow21",
+      "source_sha256": "4773eaf3b7efc1038257c49bebbb8ace14e9a07d031d7ff34d713c2f8d8c2dd6",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow22",
+      "source_sha256": "faa292079edb0b06515c51cffc473f352f53d472128294c0d02ef31a594ef317",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow23",
+      "source_sha256": "bdb61ca09d000679d3ba7b22a597eba5fbd6dbb68a9f1afe885709ae474c7ef4",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow24",
+      "source_sha256": "7ec7ff442718b47883070fac4325b1a73678b081f8c1243242a9e4c14e41de2a",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow25",
+      "source_sha256": "39c966031f703e1f099df16a69728ff01d538676c1fd6338804384c1f88c2582",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow26",
+      "source_sha256": "31006dac8bf74b718e0a99b86fdc86f92f1459dd9a62e552c8a539e0953e8852",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow27",
+      "source_sha256": "848f1da5d381bbf34975efc002fbec3706bddbfa6ccbe703a7eb83b423b84cea",
+      "exit": 0
+    },
+    {
+      "module": "FixedSumDataRow28",
+      "source_sha256": "01f97985f7cc97e712974eb2867c1b84c62f133eb9ee4ffd814b15e51dbe6aea",
+      "exit": 0
+    },
+    {
+      "module": "Table",
+      "source_sha256": "9787ff1889fad26acdd3b38af674d2ad18ceb5cc31c447a98dccffe0141d9166",
+      "exit": 0,
+      "axioms": {
+        "FixedSum29.physical_cell_correct": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "TableCodec",
+      "source_sha256": "3eea4deec2104d2ea3740bd9014b4c508fdb5bb87266df5663576f487947708c",
+      "exit": 0,
+      "axioms": {
+        "FixedSum29.scan_spec": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FixedSum29.table_scan": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FixedSum29.image_decode_refines": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FixedSum29.physical_codec": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Binding",
+      "source_sha256": "5a17edb99338b93ce0d53d11426e1ec6a699386cfaa33954e4597ae32e2619dc",
+      "exit": 0,
+      "axioms": {
+        "FixedSum29.earlier_coordinate": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FixedSumPaths.chain_binding": [],
+        "FixedSumPaths.path_binding": [],
+        "FixedSumPaths.honest_forest": []
+      }
+    },
+    {
+      "module": "FieldBits",
+      "source_sha256": "f2026f82166a4268423dba883626e52d4aaf3da2d0597ae8c38671e03e8972d8",
+      "exit": 0,
+      "axioms": {
+        "FixedSumFields.parse_assemble": [
+          "propext"
+        ],
+        "FixedSumFields.assemble_parse": [],
+        "FixedSumFields.fixed_field_fiber": [
+          "propext"
+        ],
+        "FixedSumFields.fiber_parameter_unique": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Concentration",
+      "source_sha256": "c17c2067065222e69a23147a69881e5b90d707cb6c01f72a73bccf216f7d6bcd",
+      "exit": 0,
+      "axioms": {
+        "FixedSumCoverage.threshold_cost": [],
+        "FixedSumCoverage.large_bins": [],
+        "FixedSumCoverage.small_bins": [],
+        "FixedSumCoverage.tail_start": [],
+        "FixedSumCoverage.tail_ratio": [],
+        "FixedSumCoverage.clipped_mean_arithmetic": [],
+        "FixedSumCoverage.density_exponents": []
+      }
+    },
+    {
+      "module": "Charges",
+      "source_sha256": "ebb5c1fc9e731971d146888c3a2eb4aae55d2df2c8b645e8a6b351d4305bc3d2",
+      "exit": 0,
+      "axioms": {
+        "FixedSumCoverage.dose_mean": [],
+        "FixedSumCoverage.dose_log_two": [],
+        "FixedSumCoverage.dose_differences": [],
+        "FixedSumCoverage.dose_bins": [],
+        "FixedSumCoverage.dose_volume": [],
+        "FixedSumCoverage.dose_union": [],
+        "FixedSumCoverage.combined_charge": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Components",
+      "source_sha256": "9da21e8dfcd35b04be43fcc3db46ade1ce039dcff198fcf375114e56452b6127",
+      "exit": 0,
+      "axioms": {
+        "FixedSumComponents.whole_wots": [
+          "propext"
+        ],
+        "FixedSumComponents.address_path_correct": [
+          "propext"
+        ],
+        "FixedSumComponents.xmss_complete": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FixedSumComponents.fors_complete": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Scheme",
+      "source_sha256": "820d4a5e03623a6aa089581e5f10b2c11470f6768934bac2cd9d68d4ca67ee2d",
+      "exit": 0,
+      "axioms": {
+        "FixedSumScheme.xmss_public": [],
+        "FixedSumScheme.layers_complete": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FixedSumScheme.forest_complete": [
+          "propext"
+        ],
+        "FixedSumScheme.all_messages": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Shape",
+      "source_sha256": "18c19b97336631abcdea9387fdc7ed414e03821823be6baeaaff58b5a5d45960",
+      "exit": 0,
+      "axioms": {
+        "FixedSumScheme.xmss_size": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FixedSumScheme.layers_size": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FixedSumScheme.exact_signed_bytes": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Planted",
+      "source_sha256": "71a78290f2019b4b0ebc26018c55dbe154a852382a395f120e5aefec921b2312",
+      "exit": 0,
+      "axioms": {
+        "FixedSumPlanted.plant_extract": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FixedSumPlanted.extract_plant": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FixedSumPlanted.planted_answers": [
+          "propext"
+        ],
+        "FixedSumPlanted.identical_until": [
+          "propext"
+        ]
+      }
+    }
+  ]
+}

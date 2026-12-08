@@ -1,0 +1,253 @@
+{
+  "parent": "33e3093a7a0d1170ab0ef13d2229dd42e39ca647",
+  "rv_archive_sha256": "6f717244e7d67bef46e0424664e37520a3c03c627308d897c06eebaa81cd9e06",
+  "official_checker": false,
+  "certificate_export": false,
+  "driver_attempted": false,
+  "command": "python3 -B joint39/image_check.py --receipt joint39/admission.json",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorems": {
+    "common_length": [],
+    "keygenPart0_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygenPart1_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygenPart2_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygenPart3_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygen_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygen_raw_length": [],
+    "keygen_bytes": [],
+    "signPart0_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart1_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart2_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart3_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart4_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart5_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart6_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart7_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart8_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart9_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart10_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart11_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart12_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_raw_length": [],
+    "sign_bytes": [],
+    "verifyPart0_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart1_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart2_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart3_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart4_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart5_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart6_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart7_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart8_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart9_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart10_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verify_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verify_raw_length": [],
+    "verify_bytes": [],
+    "signature_bytes": [],
+    "layout_offsets": [],
+    "algorithm_bytes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "admission": [],
+    "cycle_limit": []
+  },
+  "modules_sha256": {
+    "RiscvZkvm.Rv64.Word": "548da82615fafd40cfe25c24f5825d8a41e7640ee8b1d66054b544a011904283",
+    "RiscvZkvm.Rv64.Basic": "60288b835a8f8376240e642d273422e7e0ca7e72251487c8b96aceb98b3a24b9",
+    "RiscvZkvm.Interpreter.Decode": "f0da10aced876faf09cf6f3ace0a647ddb4938dd01346e45df919585e724dd77",
+    "ShrincsGolf.Parameters": "d3a89de109ec815c376b8b931254f32c9db3cab691f6558cce24efb14eb60b13",
+    "ShrincsGolf.Riscv": "5c186c04ad329147addb8481063705dc25f1f979323c79a7732b4ebfb64f12a9",
+    "ShrincsGolf.Statements": "fbaffdf08db5bb457010c8c5639efd1f15765c4f49bc083c4b93747887b80298",
+    "ShrincsGolfCandidate.Joint39.Price": "55f9cc38f921410f20a8d80e1e971f865aba68a477407aa0d22d720224cd45f0",
+    "ShrincsGolfCandidate.Joint39.DataPart0": "700dff96a3ed95779d445994e4f022fadf6590c82a573701684b2b7a4e21a17a",
+    "ShrincsGolfCandidate.Joint39.DataPart1": "355376615f9644db1f20b22da60589e0a65aabcd0dd81f400cb116dd6d6dda96",
+    "ShrincsGolfCandidate.Joint39.DataPart2": "0e4ffca02cbaa650fa680dc297c6440b1c268236d1f3ec7197c02ba8f94d55e6",
+    "ShrincsGolfCandidate.Joint39.DataPart3": "a522bd105207000963fe43ba3fd60f2d418e481d1a297fca5f0ab3f1f406bb45",
+    "ShrincsGolfCandidate.Joint39.DataPart4": "45ace6ace4fd7adf03db655cae7f6c67b03d5bc0b7cec410b02c4a8f20213faf",
+    "ShrincsGolfCandidate.Joint39.DataPart5": "c7e564b2bd7356578422f2a9dd44b9da2166169c3e6712b9817e124c1fb84246",
+    "ShrincsGolfCandidate.Joint39.DataPart6": "34b43dc132848c18b256ff4033852cffff85f48d6f706a5cddee02f053731a5d",
+    "ShrincsGolfCandidate.Joint39.DataPart7": "f6ded7e7ec56fb1caa70975f73b2d6eba3ee8cf8d6774e329ddced73f67f55fd",
+    "ShrincsGolfCandidate.Joint39.DataPart8": "2ac07db0c259c6cb50a7d28eea4ac982655bf9965092ce7a5c48c84611b79020",
+    "ShrincsGolfCandidate.Joint39.DataPart9": "531006ae9e272db292b42aae6683084a6650bce09209d3e9a8a7f9f4d712511c",
+    "ShrincsGolfCandidate.Joint39.DataPart10": "6ed0620c721c80ddf32aafe0b9d11f77cf041955bf0c812f6fd8b44ab4909c71",
+    "ShrincsGolfCandidate.Joint39.DataPart11": "40f02c6db48881c1c7a77ee04fe7ff8f3a3f2e56208dc3e951dfb7bbcdebc173",
+    "ShrincsGolfCandidate.Joint39.DataPart12": "8f70e1b0483c62298d4d0d21f90398720ef7b3749f92761246e291cabf63947e",
+    "ShrincsGolfCandidate.Joint39.DataPart13": "2b4ff07f54825c614da3bab06d471c851f780afd2b4b4a9ee4d31e95e01aded5",
+    "ShrincsGolfCandidate.Joint39.DataPart14": "300a9a8b3cce4726410448d9391613e8e94e8832dfffccf6722efcceaea9c366",
+    "ShrincsGolfCandidate.Joint39.Data": "66ad14de955bc118bc0a2e5388f72237575321328f53926b105bfbe793f96120",
+    "ShrincsGolfCandidate.Joint39.KeygenPart0": "d4e9c136db1ad0ad2e0c113df1d8ec6300fb1663c7f6f4517e1a24d16966fb16",
+    "ShrincsGolfCandidate.Joint39.KeygenPart1": "5d3a7719e4765dec5635ef124324c11b9ad83fc6cd60c0a5be6426f53aacd286",
+    "ShrincsGolfCandidate.Joint39.KeygenPart2": "da902cb98fa36067840e28f534efd4af08baa59981fcfb91868f2875882c26d6",
+    "ShrincsGolfCandidate.Joint39.KeygenPart3": "9320ca227db8d583edaafb29bf6dc8d006bdf905b241f04df4b082e7f85342e5",
+    "ShrincsGolfCandidate.Joint39.Keygen": "808c1945f9f0e29f05eb74ad45c36c7a9471c10825ef4e62ef91e9d377a63380",
+    "ShrincsGolfCandidate.Joint39.SignPart0": "3843a9195702a9ad316f4e1defd21f3c21b4b44363d246a8017dcfe1b725d286",
+    "ShrincsGolfCandidate.Joint39.SignPart1": "32062e235ce2299da199d9414a687b1496a26a2d246f79cb8b938f036395800d",
+    "ShrincsGolfCandidate.Joint39.SignPart2": "ceef6f41a1abba93d38b7130a702ef10ae61f4c11c72bb62c7e27cf3dc93dc48",
+    "ShrincsGolfCandidate.Joint39.SignPart3": "b2a8fe63963178a894e7ac7904c6c9e23f0c12db3888f3a5ca964d7023b657b6",
+    "ShrincsGolfCandidate.Joint39.SignPart4": "612771b8214ec97a69192a8de8cafad6a7e5f4c21e5fce3f60e9498809ecb6c2",
+    "ShrincsGolfCandidate.Joint39.SignPart5": "ad97d34c38459f1b27aaf66f6622bf67e074b8b3a7f6ad8d479759659edbbf28",
+    "ShrincsGolfCandidate.Joint39.SignPart6": "dff24876faf9abdf7f1cf629f4d8c40c3b568db5f996a74905c120331fc359fe",
+    "ShrincsGolfCandidate.Joint39.SignPart7": "b12221f7d2278129e48f370ade9da488ed0d2714b332085d7caae2f77628226d",
+    "ShrincsGolfCandidate.Joint39.SignPart8": "51f1b21eb3a6556c5b552dbe2326fe40f718bfc9b42dec2d0b585ef5eeacf429",
+    "ShrincsGolfCandidate.Joint39.SignPart9": "e13a7c53bd6bb7922dfe6a1641ff7d1d3ca5e2831401212df0848da505e02291",
+    "ShrincsGolfCandidate.Joint39.SignPart10": "58ccac905d73675a190f38644014eea9204f2bc59fc4fb06bcd818617bc7107f",
+    "ShrincsGolfCandidate.Joint39.SignPart11": "8a09a00b4f54867edd22f5ffd3253f6d33f565c960aa5e12199f2bc17720c8b3",
+    "ShrincsGolfCandidate.Joint39.SignPart12": "4633cc1f6cee7c134e5092ec4a977d0dbc3ef3374488d568ed1b473633d0841f",
+    "ShrincsGolfCandidate.Joint39.Sign": "122b56ebf089f122ccdfb9f6ee88e1c8f95c3101ef6c04d6c441f0cf08256372",
+    "ShrincsGolfCandidate.Joint39.VerifyPart0": "b4a349420590a5e9fe7f91ad53289c4a2ade4eef4078ceef31a0359b869aef1c",
+    "ShrincsGolfCandidate.Joint39.VerifyPart1": "94c6dcde8881ab6850c1ba0fd9026091e54e21959b73fb4050fc7aa1ff4d6614",
+    "ShrincsGolfCandidate.Joint39.VerifyPart2": "83742740ef93998939f1f33656c4b8cf0db6bcb0a49e51d4b40d59b724c7db00",
+    "ShrincsGolfCandidate.Joint39.VerifyPart3": "9b96e8e334de1daee777d00f3154f04f4b4ec59bb5ecdce74bf58852f2cb0c98",
+    "ShrincsGolfCandidate.Joint39.VerifyPart4": "65be6a2eee9315eb9039be7e7c1eea2eb89f655eccc7393b481715ec9c71324a",
+    "ShrincsGolfCandidate.Joint39.VerifyPart5": "19a3b861e91be8b52ae05a1458755adf198374793cd08d696612de8202d77de3",
+    "ShrincsGolfCandidate.Joint39.VerifyPart6": "b82c5cba0baccfcf4fda845572daee3bc196a31804378bcfc12733093d48ba21",
+    "ShrincsGolfCandidate.Joint39.VerifyPart7": "6c3d75956da776a6c34860731861a24ba07e341c68fcfed175a6bd3d22181d8c",
+    "ShrincsGolfCandidate.Joint39.VerifyPart8": "c9d3137bb16ed5bae30627bff5e79fd9cd9e8988797909073d5290f751499df7",
+    "ShrincsGolfCandidate.Joint39.VerifyPart9": "d721643c97b1426da4f5f3fb281bca51574e0af0e11e3e078aa6642ac8f8fc31",
+    "ShrincsGolfCandidate.Joint39.VerifyPart10": "92a9c0f110c82fe2cb9e1bbb1ee79037cc742b5ca161c668cae48b992d0fcb42",
+    "ShrincsGolfCandidate.Joint39.Verify": "37b450411b49e6b8066327c0d7168ab6d6be3dfab6d20f8f7417671663d9c90d",
+    "ShrincsGolfCandidate.Joint39.Images": "62325e4690d82adc2a1d5597afd47710640988731f129c0298fdd9980a53e993",
+    "ShrincsGolfCandidate.Joint39.Submission": "ca3cb05f5a4cf3430b3a98f07b69eb448aa49ebc8fbf1b2dee428cf71ad0d458"
+  },
+  "unchanged_declarations_sha256": {
+    "Parameters:Byte": "0c641a8e6ac81ea7e1efaf144bd823ad0d0fd058ef8ef359e06be458ecd3dab5",
+    "Parameters:Bytes": "dabf928cd03622fe92c90cfd084aa2c1755c6c754be5531795dfd6952c951951",
+    "Parameters:MEMORY_BYTES": "e659ca130a371752b43e09ce99e71455cef8c29b1daa73cd00652cc21832e366",
+    "Parameters:MAX_PROGRAM_BYTES": "84a224250bb210d538b13f313fcc100e4b0791ed200e48400edf150d467de105",
+    "Parameters:MAX_SIGNATURE_BYTES": "37218f88b27b280fbb6958dbccd1fa9ace22e2dfa503cf6d7336fae54f461c3e",
+    "Parameters:VERIFICATION_CYCLES_PER_BYTE": "7fe3041ffe5267eafc5e25c8b19b82c95617a669e554f527020852f62969b7b5",
+    "Parameters:Program": "5c1970f49a3cc99ca856f12e1369907e27cdf6f5b29525467a4831b7c1bf9739",
+    "Parameters:Sizes": "ef295ad90dc3cf47fbfe9727e01e3f67551c55112e7e2a35fb33e0abf778d02c",
+    "Parameters:Layout": "1c596d77f539d2a9e151d60c76230cca8764ce9a6a4c08a573056a789315a8bf",
+    "Parameters:Sizes.Valid": "bd465c3e695a57190ac430567a720887a7dd8399beebaa9e4b41ece405d570cb",
+    "Riscv:Image": "4efa5f5291da0be92b8ca75debdc48afef2bebc8d7a6244e8abb1b4352e197fe",
+    "Riscv:Image.byteSize": "0461b411aa0c4db4f06b96bbf74f75368492767e75f8e91c735b89e44bd11ef9",
+    "Riscv:WordOp": "4922d96cc82c12deb279f151a86cae6db2610ea861fd1f5826f3b7a9cb496db2",
+    "Riscv:Instruction": "77e2f6a1e6b824aad83145a38bc86fe0369296e0ddafa1c809d83b71fa5b2511",
+    "Riscv:decodeInstruction": "b73268362019bcdb071499484d040a218886695493c48d1547a45f11d5a818cf",
+    "Riscv:instructionCycles": "d7b0ebf0c6a1c90e40e4b22111f6d9f1fe9a20a89fb85a4b06d55b16d192f6a0",
+    "Riscv:dataBase": "4e545e34b7783458f2bbc19720e3dc428ac6e9a118c9e37110b127018e166c6e",
+    "Riscv:layoutBuffers": "5602ade8c78ad296571873dc9fd9878ad25a75f9abc63a637d6d86008230893a",
+    "Riscv:DisjointBuffers": "119aa3932556a97493c03f1022aab47f84c3c356c91b38b432187f4faf991623",
+    "Riscv:LayoutValid": "a50af555024d6621473d84d0fd40220a611fcc057a305a8c4e76afd46d49752e",
+    "Riscv:Image.Valid": "c3e8b9904fc88e1eef615c2b537a88b97cbcf85c8c73e5b14abee10604cfd866",
+    "Programs:Submission": "277b6caa3283f8ef378d1a90484465d0d5fd82cdf9b64714d6d68554e4ead7b0",
+    "Statements:Submission.Admission": "5c18a7edf820cbc89676b22fbf5bc15c3efc2d700e24fe7886364a978ca25606"
+  },
+  "admitted_image_words": 1633,
+  "source_policy": {
+    "bytes": 81936,
+    "claim": {
+      "A": 9316,
+      "C": 662200,
+      "S": 3311,
+      "layout": {
+        "message": 0,
+        "public_key": 64,
+        "secret_key": 32,
+        "signature": 2048
+      }
+    },
+    "errors": [],
+    "files": 59,
+    "ok": true
+  },
+  "source_policy_exit": 0,
+  "scope": "Actual admission, fixed sizes/layout and ordinary instruction prices, including every code and data byte. cycle_limit is an inequality on the declared bound; it does not prove execution meets it."
+}

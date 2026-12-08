@@ -1,0 +1,209 @@
+{
+  "command": "python3 -B enum15/replay.py",
+  "manifest_sha256": "a033c9c02d20316cbd1e83ec0770440bbc2ca466641048458e35d71e9e7e8a61",
+  "fixture_source_sha256": "814a1f9e7a0faa33dee34321b9dc1a18319cf17ccfecfd4f47cf89815179d280",
+  "replay_sha256": "492ce484a0d24d8594bc55fd9721f761bda69c10fe479cf1e908d11edd9b7374",
+  "interpreter_sha256": "d908d1e491e8664996c5950788c8f6ae644a2e7b95b78a324cf19d8ab2fa63ea",
+  "host_driver_sha256": "db7c76f05132b2282ff322bfc29a4280e8b91852cd63ce9feed053a197905a4e",
+  "inputs_sha256": "b6bae46b47a56871e21022a97b967c48864ddbabfadd31b0065701172e36298f",
+  "outputs_sha256": "d427603b19eb1d448a6b90e70749414c3672107a303b04fe3e88aa8ce9e702a1",
+  "exhaustive_toy_vectors": 111,
+  "synthetic_fixed_target_sha256_trials": [
+    906,
+    61634,
+    20211,
+    18960
+  ],
+  "cases": {
+    "first": {
+      "accepted_mask": 15,
+      "cycles": 10269,
+      "instructions": 10161,
+      "mul": 20,
+      "div": 16
+    },
+    "last": {
+      "accepted_mask": 15,
+      "cycles": 6061,
+      "instructions": 5953,
+      "mul": 20,
+      "div": 16
+    },
+    "middle": {
+      "accepted_mask": 15,
+      "cycles": 11755,
+      "instructions": 11647,
+      "mul": 20,
+      "div": 16
+    },
+    "zero-and-zero-slice": {
+      "accepted_mask": 0,
+      "cycles": 185,
+      "instructions": 185,
+      "mul": 0,
+      "div": 0
+    },
+    "out-of-range": {
+      "accepted_mask": 0,
+      "cycles": 183,
+      "instructions": 183,
+      "mul": 0,
+      "div": 0
+    },
+    "wrong-target": {
+      "accepted_mask": 0,
+      "cycles": 201,
+      "instructions": 201,
+      "mul": 0,
+      "div": 0
+    },
+    "480-search-probes": {
+      "accepted_mask": 15,
+      "cycles": 12527,
+      "instructions": 12419,
+      "mul": 20,
+      "div": 16
+    },
+    "special-first": {
+      "accepted_mask": 15,
+      "cycles": 11857,
+      "instructions": 11749,
+      "mul": 20,
+      "div": 16
+    },
+    "special-middle": {
+      "accepted_mask": 15,
+      "cycles": 11841,
+      "instructions": 11733,
+      "mul": 20,
+      "div": 16
+    },
+    "special-last": {
+      "accepted_mask": 15,
+      "cycles": 12181,
+      "instructions": 12073,
+      "mul": 20,
+      "div": 16
+    },
+    "sample-00": {
+      "accepted_mask": 8,
+      "cycles": 3173,
+      "instructions": 3146,
+      "mul": 5,
+      "div": 4
+    },
+    "sample-01": {
+      "accepted_mask": 7,
+      "cycles": 9232,
+      "instructions": 9151,
+      "mul": 15,
+      "div": 12
+    },
+    "sample-02": {
+      "accepted_mask": 5,
+      "cycles": 6235,
+      "instructions": 6181,
+      "mul": 10,
+      "div": 8
+    },
+    "sample-03": {
+      "accepted_mask": 9,
+      "cycles": 6189,
+      "instructions": 6135,
+      "mul": 10,
+      "div": 8
+    },
+    "sample-04": {
+      "accepted_mask": 15,
+      "cycles": 12136,
+      "instructions": 12028,
+      "mul": 20,
+      "div": 16
+    },
+    "sample-05": {
+      "accepted_mask": 7,
+      "cycles": 9070,
+      "instructions": 8989,
+      "mul": 15,
+      "div": 12
+    },
+    "sample-06": {
+      "accepted_mask": 2,
+      "cycles": 3117,
+      "instructions": 3090,
+      "mul": 5,
+      "div": 4
+    },
+    "sample-07": {
+      "accepted_mask": 10,
+      "cycles": 6166,
+      "instructions": 6112,
+      "mul": 10,
+      "div": 8
+    },
+    "sample-08": {
+      "accepted_mask": 15,
+      "cycles": 12168,
+      "instructions": 12060,
+      "mul": 20,
+      "div": 16
+    },
+    "sample-09": {
+      "accepted_mask": 15,
+      "cycles": 12320,
+      "instructions": 12212,
+      "mul": 20,
+      "div": 16
+    },
+    "sample-10": {
+      "accepted_mask": 15,
+      "cycles": 12185,
+      "instructions": 12077,
+      "mul": 20,
+      "div": 16
+    },
+    "sample-11": {
+      "accepted_mask": 15,
+      "cycles": 12327,
+      "instructions": 12219,
+      "mul": 20,
+      "div": 16
+    },
+    "sample-12": {
+      "accepted_mask": 15,
+      "cycles": 12224,
+      "instructions": 12116,
+      "mul": 20,
+      "div": 16
+    },
+    "sample-13": {
+      "accepted_mask": 15,
+      "cycles": 12302,
+      "instructions": 12194,
+      "mul": 20,
+      "div": 16
+    },
+    "sample-14": {
+      "accepted_mask": 15,
+      "cycles": 12204,
+      "instructions": 12096,
+      "mul": 20,
+      "div": 16
+    },
+    "sample-15": {
+      "accepted_mask": 15,
+      "cycles": 11917,
+      "instructions": 11809,
+      "mul": 20,
+      "div": 16
+    },
+    "sha-fixed-target-first": {
+      "accepted_mask": 15,
+      "cycles": 12390,
+      "instructions": 12282,
+      "mul": 20,
+      "div": 16
+    }
+  },
+  "scope": "Four public digest decoders per case. Real and diagnostic digest values; no full signature, universal machine cost bound, or official score."
+}

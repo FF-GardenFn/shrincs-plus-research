@@ -1,0 +1,117 @@
+{
+  "official_checker": false,
+  "source_revision": "33e3093a7a0d1170ab0ef13d2229dd42e39ca647",
+  "archive_sha256": "7b89c4f1258c9b3d18ccacf472d5bebc46537f0b1da5c2b80a904c0eb5f06f06",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "command": "python3 -B joint39/prove.py --receipt joint39/kernel.json",
+  "source_sha256": {
+    "ShrincsGolfCandidate.CounterRank.Tail": "ec71dcddd592d21023b850d1cce04ef0f4885968ddd37eb49f2d16c393e4e97d",
+    "ShrincsGolfCandidate.Joint39.Wire": "1e77b6ceb243839a53e2022a195bdd64c09ca77b384f8d0a2f060faf1993b4cb",
+    "ShrincsGolfCandidate.Joint39.Bounds": "66a81a249f9ac1c59963bf547e041b3c55a321568023e08e2af9a4a37cf8835d",
+    "ShrincsGolfCandidate.Joint39.Numbers": "29133b29dd64fb57ced8491cfd024caeb29ec97b18e7b9fef25f87fad5b32047"
+  },
+  "upstream_source_sha256": {
+    "Spec/Params": "c4f615ea05f1f82ce69bf319011e812f972fba3a406ecb3817ff52910f7395bb",
+    "Spec/Searches": "73564d95d1bca65e8d7f0ab089cef01582febe8fff4a8d0c87c5b59c0f659ed7",
+    "Spec/Signature": "2ea790e1c180129cff7630a45fa80b90dff88c7298d46adf140083b0a5c71cb0",
+    "Num/LayerCount": "34ef35ffe0ed37ff5fde69b9f899e1eeb1088b1bb7d5f2bb2fb9556dc9a025ad",
+    "Num/CompletenessNumeric": "420dbcdd7f3c5e509df5ab4ae8cd8cc0cd167810da2df51c0341effab8ad7129",
+    "Grind/MomentTable": "a65f08c3c4b57765b3f09b2276ba4bb30b899d188f0782c6b900037f831b73ac",
+    "Skeleton/Moment": "a106ff97ff897de492f58fe0a61113553a07e1ebf2c0717c015c45b4bfa7127a",
+    "M/Main/VerifyCore": "7727905d29e573e75dcfd779f90e41fe498e5e10916e97d4d7810055d82f064a"
+  },
+  "theorems": {
+    "eligible_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_eligible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "alphabet_size": [],
+    "alphabet_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decode_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "rank_decode": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rejected_rank": [
+      "propext"
+    ],
+    "sizes": [],
+    "excluded_exponent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scaled_of_upper": [
+      "propext",
+      "Quot.sound"
+    ],
+    "combined_prefix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "global_union": [],
+    "lower_block": [
+      "propext",
+      "Quot.sound"
+    ],
+    "top_block": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "bounds": {
+    "parent": "33e3093a7a0d1170ab0ef13d2229dd42e39ca647",
+    "official_checker": false,
+    "rank_count": 979,
+    "ranks_rejected": [
+      979,
+      1023
+    ],
+    "layer_index_paths": 549755813888,
+    "bin_vectors_per_path": 65536,
+    "excluded_bin_min_exponent": 184,
+    "new_failure_at_most": "2^-129",
+    "parent_terms_inverse_powers": [
+      250,
+      190,
+      200,
+      210,
+      150
+    ],
+    "combined_over_target": "2658457259220431975191064121289211905/5316911983139663491615228241121378304",
+    "rates": [
+      {
+        "accepted_128bit_words": 9065220417530417572237510271445097,
+        "block_rejections": 524288,
+        "upper_numerator": 1380535515261532120476744538813142713398995885263889520,
+        "upper_denominator": 1606938044258990275541962092341162602522202993782792835301376,
+        "at_most_inverse_power": 20
+      },
+      {
+        "accepted_128bit_words": 5613104279714112414828576903980431,
+        "block_rejections": 524288,
+        "upper_numerator": 281860782434187384260849805873898170532526970006688529072,
+        "upper_denominator": 1606938044258990275541962092341162602522202993782792835301376,
+        "at_most_inverse_power": 12
+      }
+    ],
+    "dependency": "for each fixed bottom key, condition on the table outside all ODIG queries; the four disjoint counter prefixes then have product rejection probabilities",
+    "signature_bytes": 3311,
+    "unchanged_parent_compression_bound": 2185,
+    "compression_limit": 2715,
+    "parent_cycle_bound": 660779,
+    "verifier_cycle_limit": 662200,
+    "room_above_parent_bound": 1421
+  },
+  "scope": "Exact rank inverse on its alphabet, alphabet/cardinality/exclusion, two 524288-trial rejection-rate enclosures over the pinned counts and the conditional joint-prefix and global numerical bounds. The VCVio probability instantiation and concrete RV refinement are not proved by this receipt."
+}

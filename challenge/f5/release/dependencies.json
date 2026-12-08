@@ -1,0 +1,7 @@
+[
+  {
+    "submissionId": "89d567f1-5c44-4fe3-a19c-5264bdf6a347",
+    "rationale": "This entry is F5_2871 with a different layer digest decoder. The whole scheme (hash frames, forest, salt walk, hypertree, counters, key generation), its security and completeness proofs, its occupancy files and its three programs are taken from that submission. This entry replaces the two-rectangle one-pass digest carry by a ranking of the fixed-sum digit tuples (labels of 15, 16, 15, 14 bits instead of 13, 14, 13, 11), adjusts the wire by nine bits, adds one decoder routine with its tables to the sign and verify images, and re-proves the statements that depend on those.",
+    "evidence": "Every file of submission/ShrincsGolfCandidate/F5_2871/ not named in the note's section 4 is identical to the predecessor's. Compare F5_2871/DigitsCarry.lean (wotsValidC, payloadC, extractDigitC re-defined on F5d/DenseRank.lean and F5d/DenseFiber.lean) with the predecessor's file of the same name; Spec.lean differs only in SIG_BYTES, MID_BYTES, REM_MID_BITS, TOP_BITS and the tail-limit proof; Machine/Images.lean keeps the predecessor's code words except 23 sign and 28 verify words and appends the 130-word routine."
+  }
+]

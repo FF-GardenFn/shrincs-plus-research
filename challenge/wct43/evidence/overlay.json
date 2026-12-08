@@ -1,0 +1,32 @@
+{
+  "official_checker": false,
+  "certificate_export": false,
+  "source_files": 40,
+  "claim": {
+    "S": 3549,
+    "A": 6648,
+    "C": 458397,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "candidate_sha256": {
+    "ShrincsGolfCandidate/CounterRank/Rank.lean": "d4951f25baaad5b0f2698fe65cfd2545fd4bd78b6a529fdf73f9042407af7aa2",
+    "ShrincsGolfCandidate/CounterRank/Tail.lean": "ec71dcddd592d21023b850d1cce04ef0f4885968ddd37eb49f2d16c393e4e97d",
+    "ShrincsGolfCandidate/CounterRank/Game.lean": "6b7e7a01bdcc1b4a04dac5f396a8579b90408999d722110dc5637a91ebd97a75",
+    "ShrincsGolfCandidate/CounterRank/Authority.lean": "3db55c6845cf9a31993b771b807a1b04c8acbfb3c1a8fe4a11d2a6361855ef41",
+    "ShrincsGolfCandidate/CounterRank/PublicGame.lean": "b6ca8295071af0c18316c35b7105d9b38924dfd6b9fb336e41f3d2a1a976a5bf",
+    "ShrincsGolfCandidate/CounterRank/Secure.lean": "47529562dc559bbbff7c880c93efe23ca69705142ee19b3153b03e8603aa6dd6",
+    "ShrincsGolfCandidate/CounterRank/Fields.lean": "df0a5ec1b621e99fe03fc1de262f4c9ac928648fcaf6bdc39202173eaa02ddff",
+    "ShrincsGolfCandidate/CounterRank/Search.lean": "56a6df7559e59fced526e90ac8a12975477864551075dcac402fbaa58ad2da7d",
+    "ShrincsGolfCandidate/CounterRank/SignGood.lean": "5648a5125c81860178499ff11515783016eb21334b14f45b1bf3b2f48f6387b6",
+    "ShrincsGolfCandidate/CounterRank/Submission.lean": "96353fbaef5763d252be0b294d046e0ae2df0c1d699f5cca2c4cfd9723f579bb",
+    "ShrincsGolfCandidate/CounterRank/TailNumbers.lean": "9e1e082b0191973704a10eedd8bf94c9731c5b4032ca31aaf3efa190bd07f06e",
+    "ShrincsGolfCandidate/CounterRank/Images.lean": "552672da1f7d29a0d740557ff10ea8df62607537f968a1119ad8fd622ec1d99d",
+    "Solution.lean": "1d578f025fa7db547fabac0a4ff6f93c90f3509c6d20becebf31ee23a699c60b",
+    "claim.json": "76621172c845f14a48d35cede7167e8f9029dfc403d346ca88ed95cc48f7e1f3"
+  }
+}

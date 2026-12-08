@@ -1,0 +1,20 @@
+else if(!strcmp(oracle,"jt-last")){
+                 /* Synthetic oracle: every public search succeeds on its eighth query.
+                    All tree outputs are zero so their projected public root is known. */
+                 U header=get(src,8), tag=header&255;memset(digest,0,32);
+                 if(tag==3 && ((header>>8)&7)!=7)memset(digest,255,32);
+                 if(tag==36){
+                     if(((header>>24)&7)!=7)memset(digest,255,32);
+                     else{
+                         const U w[]={55,44,67,46},n[]={21,22,20,22},sum[]={670,534,784,587};
+                         U l=(header>>8)&15;if(l>=4)stop("fixture layer");
+                         U value[4]={0,0,1,0},remaining=sum[l],power=1;
+                         for(U i=0;i<n[l];i++){
+                             if(i==n[l]/2)power=1;
+                             U d=remaining<w[l]-1?remaining:w[l]-1;remaining-=d;
+                             value[i>=n[l]/2]+=power*d;power*=w[l];
+                         }
+                         if(remaining)stop("fixture sum");memcpy(digest,value,32);
+                     }
+                 }
+             }

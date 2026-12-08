@@ -1,0 +1,1396 @@
+{
+  "command": "python3 -B enum15/gate16/langproof.py",
+  "signed_image_revision": "334eef7a430eefcc8ee875b48a5c6cdd01e98e90",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "native_arguments": [
+    "-j1",
+    "-M540",
+    "-R",
+    "<fresh-dir>",
+    "-o",
+    "<module>.olean",
+    "<module>.lean"
+  ],
+  "public_parent_revision": "1dd11c4f7cc45772b12d2c726e4c3ba47309a5c0",
+  "parent_archive_sha256": "3288044a3f3051b7f89efc1500b7b9622464400b95d0422a4c5decb99e44ac5f",
+  "parent_sources_sha256": {
+    "Params.lean": "d655f1796c943d33d048ee74bb846f9aad4a0b202056e34ea6de6c27af8708e9",
+    "Codebook.lean": "09ada885a0edbee8142cafada0c5e14767d104db81020c4a385963e479cf2b62",
+    "Ext2899/BlindProjO2SiteCost.lean": "a7e3336ed126dae44a62983c306a38795b938722f57a6a6c5b6a9852c4e6e50d"
+  },
+  "images": {
+    "sign": {
+      "code_sha256": "0fae02422726746683a1343ccd29bb7fa3ac9d864dad03a531e28f3e589489fa",
+      "data_sha256": "e92b5ac6e05dc71481f22b281c8665c0c1292e186fdc9186ddc190a88015d5f0",
+      "data_base": 16146768
+    },
+    "verify": {
+      "code_sha256": "15e038a1d4768ff51e32fdde9dc196e038b0caeeedd3f78544878462716cf230",
+      "data_sha256": "e92b5ac6e05dc71481f22b281c8665c0c1292e186fdc9186ddc190a88015d5f0",
+      "data_base": 16146768
+    }
+  },
+  "source_sha256": {
+    "Fiber": "49cfdaed5578de9ac2d9fd8ac95a72bac705e5aea29e0a120128de8db2bf568b",
+    "Language": "cd0f1444870fee438764f3826ab6e93ca231308c3e22e2b030f754913d02e2f1",
+    "AlphabetCount": "a330254e620ee989dbd16a798af6789877a1563326b184a9a16f5e2336b37973",
+    "TableCertificate": "e1d25ba101010b2f791ef7f309bd68711d7d276146d5bfa583c162f2c7ef65f1",
+    "VectorFiber": "6cb05003563361bcd1bc12cc33564f8992720ee60936481a79dbb5042ed5a8b2",
+    "Profiles": "93fb878f00787905876e77a3dfb7e4b8808505b6fa35e8cbad35c90f3835a3fc",
+    "Search": "947b590bfe00c1739f738b896899a4bba7ea9b60c3ea823af154fb3626359d6c"
+  },
+  "driver_sha256": "a24d005fd2573eac320017efc6e00ef30f7958cb8f64c111f518e789341d1eca",
+  "physical_table_sha256": "d6a94ee78fd45d05d446f00f6f94f1a40237fccea8f31ee42d607e01661710f4",
+  "physical_table_entries": 38732,
+  "physical_rows": [
+    {
+      "offset": 0,
+      "bytes": 8400,
+      "sha256": "f43b2082c9fd3bb0ec80f5560b5891166660ce5a93d3f8bf0c7033eaf0443410",
+      "symbol": "row_0_0_0"
+    },
+    {
+      "offset": 8400,
+      "bytes": 8400,
+      "sha256": "f43b2082c9fd3bb0ec80f5560b5891166660ce5a93d3f8bf0c7033eaf0443410",
+      "symbol": "row_0_0_1"
+    },
+    {
+      "offset": 16800,
+      "bytes": 8400,
+      "sha256": "600a58613c9be5c415ff683575835c578889d8159230cf1ae39e2986ad215bac",
+      "symbol": "row_0_1_0"
+    },
+    {
+      "offset": 25200,
+      "bytes": 8400,
+      "sha256": "7f7d469485db91134da36a2e6b597b34b2a93786bb19020e40b11dc66a23c4b2",
+      "symbol": "row_0_1_1"
+    },
+    {
+      "offset": 33600,
+      "bytes": 8400,
+      "sha256": "1dd4e20907c6472b01dac7be68b43325e181f9e5f52e94d3d93056c120eba8fb",
+      "symbol": "row_0_2_0"
+    },
+    {
+      "offset": 42000,
+      "bytes": 8400,
+      "sha256": "784dced45b5822355f803675b9ac63707b844da563fbf95c35273b8525700bdd",
+      "symbol": "row_0_2_1"
+    },
+    {
+      "offset": 50400,
+      "bytes": 8400,
+      "sha256": "5ef0c45a68dc6f1087d7b3c06af15f0608553a6c2dc7901e6bb7f9ef1396012e",
+      "symbol": "row_0_3_0"
+    },
+    {
+      "offset": 58800,
+      "bytes": 8400,
+      "sha256": "5d91da5962e5cca1309bd2c247f5225ea654b08ba6d368f4d2d7d7f6fb76e669",
+      "symbol": "row_0_3_1"
+    },
+    {
+      "offset": 67200,
+      "bytes": 8400,
+      "sha256": "0c2a04fae78980715a7a9dcd731a72cced9f7776b7ba25eaf89f2343f96d5942",
+      "symbol": "row_0_4_0"
+    },
+    {
+      "offset": 75600,
+      "bytes": 8400,
+      "sha256": "e493a697a8e0af3935e6457ebd6c9a86c24937a1d7776b010825a979ee619d57",
+      "symbol": "row_0_4_1"
+    },
+    {
+      "offset": 84000,
+      "bytes": 8400,
+      "sha256": "0e157fb8962f5362ea3c22b0a5a44203c19e20fd6f6d359e29a7ae755995babe",
+      "symbol": "row_0_5_0"
+    },
+    {
+      "offset": 92400,
+      "bytes": 8400,
+      "sha256": "b8ca084e2e1ae0b2fc95d6a7b516e633d3d1c63a3f707e9873933f55c65a363e",
+      "symbol": "row_0_5_1"
+    },
+    {
+      "offset": 100800,
+      "bytes": 8400,
+      "sha256": "ddb7d707f7e6411df8df427c2f7a83c96bd8b8a6ff267e3fa27655e43b27d64c",
+      "symbol": "row_0_6_0"
+    },
+    {
+      "offset": 109200,
+      "bytes": 8400,
+      "sha256": "ca314d09c875b0eec35bd907d0ede20ffd42aa605ec659ae0743ad5c521a93b8",
+      "symbol": "row_0_6_1"
+    },
+    {
+      "offset": 117600,
+      "bytes": 8400,
+      "sha256": "f378c23f2db1291a97611a6f55eafe9a7d7fa2d6f12e914dd3b498a8f02c0ec0",
+      "symbol": "row_0_7_0"
+    },
+    {
+      "offset": 126000,
+      "bytes": 8400,
+      "sha256": "c5ba3ce3b9c530b7ffc0d4a8a564e4cba8bd1324ebfc7ec1e3ed68187fb11e97",
+      "symbol": "row_0_7_1"
+    },
+    {
+      "offset": 134400,
+      "bytes": 8400,
+      "sha256": "6c9a94383582fdcfbc9d64005efa6c38e77533d1110f5a209c2c2b4e59eb8567",
+      "symbol": "row_0_8_0"
+    },
+    {
+      "offset": 142800,
+      "bytes": 8400,
+      "sha256": "98d84a510c14a0f58c6d3fb12b4eb8ae44359a429441e25e3c7d56f5ea2e3a77",
+      "symbol": "row_0_8_1"
+    },
+    {
+      "offset": 151200,
+      "bytes": 8400,
+      "sha256": "f5684a1ac86fe26165a30c26d7df20f363fde3df6186e040de7f438564ce9d36",
+      "symbol": "row_0_9_0"
+    },
+    {
+      "offset": 159600,
+      "bytes": 8400,
+      "sha256": "a08db662594d74084759eae93d44fbf699b3948d45e4977e84ee98c58a538590",
+      "symbol": "row_0_9_1"
+    },
+    {
+      "offset": 168000,
+      "bytes": 8400,
+      "sha256": "69bfaaf85804ddbebf40865aa508b535cb3d55e1f60dfb0da6085b16d586e780",
+      "symbol": "row_0_10_0"
+    },
+    {
+      "offset": 176400,
+      "bytes": 8400,
+      "sha256": "3a98a0d47c644ac1c7fd9431961809e3740c66fcdaf2f5def3c07fee3b12f3b5",
+      "symbol": "row_0_10_1"
+    },
+    {
+      "offset": 184800,
+      "bytes": 8400,
+      "sha256": "f8f8db2e114ceb534c311bef615801c0599181bbf2a0d353773911d97ef0b7da",
+      "symbol": "row_0_11_0"
+    },
+    {
+      "offset": 193200,
+      "bytes": 8400,
+      "sha256": "e556df28f061ed4c8a129be504b0e2f834c9245667fd8d7b8b9313ec1ec219cc",
+      "symbol": "row_0_11_1"
+    },
+    {
+      "offset": 201600,
+      "bytes": 8400,
+      "sha256": "96741fe28a23111bc45f3d5d7f41fd34f74b4631abd322e37ff2a031d6629b00",
+      "symbol": "row_0_12_0"
+    },
+    {
+      "offset": 210000,
+      "bytes": 8400,
+      "sha256": "1f1af6681f0bba913222242e6bc09faa7b5a50a17bd04ae91ade4b22a0333622",
+      "symbol": "row_0_12_1"
+    },
+    {
+      "offset": 218400,
+      "bytes": 8400,
+      "sha256": "d0f63436eecd9f5fc3470b69f8fdd62ea0d5462e54aaded9dd9ab574c8ff8b27",
+      "symbol": "row_0_13_0"
+    },
+    {
+      "offset": 226800,
+      "bytes": 8400,
+      "sha256": "6508c8f8d5251b0d360cecf5ee800cd49bd79aa851f02ac6c7d811fd971b1fa7",
+      "symbol": "row_0_13_1"
+    },
+    {
+      "offset": 235200,
+      "bytes": 8400,
+      "sha256": "8025bb2f1a93a0efbff707dc278d1ee792e7ecd63a974ccfeeaa3cc3f3d03b69",
+      "symbol": "row_0_14_0"
+    },
+    {
+      "offset": 243600,
+      "bytes": 8400,
+      "sha256": "16e3d28c96cdd965f06ae3ab26f9246c6ab9ec25b48b67e7ab7dc1869af93766",
+      "symbol": "row_0_14_1"
+    },
+    {
+      "offset": 252000,
+      "bytes": 8400,
+      "sha256": "ee0df0108d76d9871d9cb9144715a7559431f1cff01f730a8bfe3291bd8d5130",
+      "symbol": "row_0_15_0"
+    },
+    {
+      "offset": 260400,
+      "bytes": 8400,
+      "sha256": "0c81272965cd1d805c3a44eda80e364f48945f3c67e480c2132091729364a3f7",
+      "symbol": "row_0_15_1"
+    },
+    {
+      "offset": 268800,
+      "bytes": 8400,
+      "sha256": "e2525843566bf0558f7cb670aad6c64280f3a1413dd1e1d05c84777896b8b175",
+      "symbol": "row_0_16_0"
+    },
+    {
+      "offset": 277200,
+      "bytes": 8400,
+      "sha256": "09c3191dcb39f36fa2d2621fbb9e0f2857c37bbd62fa44bb7e54173937c4d3be",
+      "symbol": "row_0_16_1"
+    },
+    {
+      "offset": 285600,
+      "bytes": 8400,
+      "sha256": "2e02218cc5837f9e479dc31dcdc518ead6a16a6feeb839750b0c749ced89d557",
+      "symbol": "row_0_17_0"
+    },
+    {
+      "offset": 294000,
+      "bytes": 8400,
+      "sha256": "cfe8c7652015b81336777f6f4c930412affbd6f1f219369547743afbc24ba7b7",
+      "symbol": "row_0_17_1"
+    },
+    {
+      "offset": 302400,
+      "bytes": 8400,
+      "sha256": "17aef9dc073599935e81f4346897b096fa43399e8b9e0e2cfd9c36eb23539a8e",
+      "symbol": "row_0_18_0"
+    },
+    {
+      "offset": 310800,
+      "bytes": 8400,
+      "sha256": "175a99e468b308334b6820bb120ef6aadb90e283a907f920a91f2ef72b3d0013",
+      "symbol": "row_0_18_1"
+    },
+    {
+      "offset": 319200,
+      "bytes": 8400,
+      "sha256": "a6658bef320645578c7a0312e84d990de20c010d41acc77bc10e8b63d4ceb4e0",
+      "symbol": "row_0_19_0"
+    },
+    {
+      "offset": 327600,
+      "bytes": 8400,
+      "sha256": "e1b39dfd1446a28b0bc6b66d7be0cc403ac8afb09ab5930b5e1a01bb95db8288",
+      "symbol": "row_0_19_1"
+    },
+    {
+      "offset": 336000,
+      "bytes": 6448,
+      "sha256": "f25efceb9dad1007a5c3bb90b2daf58a16e4af4946f56371412971d443c9d970",
+      "symbol": "row_1_0_0"
+    },
+    {
+      "offset": 342448,
+      "bytes": 6448,
+      "sha256": "f25efceb9dad1007a5c3bb90b2daf58a16e4af4946f56371412971d443c9d970",
+      "symbol": "row_1_0_1"
+    },
+    {
+      "offset": 348896,
+      "bytes": 6448,
+      "sha256": "d4aa7ed8912561ae7f36e061880775d51f2bd8046e031c1f23fb9bdb13afc220",
+      "symbol": "row_1_1_0"
+    },
+    {
+      "offset": 355344,
+      "bytes": 6448,
+      "sha256": "309d58ba9524549747b462de11524f7c4d63fce3b2308fda22512a7b6a4510ac",
+      "symbol": "row_1_1_1"
+    },
+    {
+      "offset": 361792,
+      "bytes": 6448,
+      "sha256": "563f5402a239556b72291e18eb2d489c93930cae854cb15a2b510f7f4abc1151",
+      "symbol": "row_1_2_0"
+    },
+    {
+      "offset": 368240,
+      "bytes": 6448,
+      "sha256": "e88324cb85679840aa60119fded0ddede66746bda53d13302995b6d587d754ba",
+      "symbol": "row_1_2_1"
+    },
+    {
+      "offset": 374688,
+      "bytes": 6448,
+      "sha256": "964b4e27abac5bf3ef7c3e13dae4b2386f5a5f69a909d45d94176c15041b0ce9",
+      "symbol": "row_1_3_0"
+    },
+    {
+      "offset": 381136,
+      "bytes": 6448,
+      "sha256": "51dfc949eb2097479efd5dbba316a03e19cc8ec9374f925c8641c44e2ad49326",
+      "symbol": "row_1_3_1"
+    },
+    {
+      "offset": 387584,
+      "bytes": 6448,
+      "sha256": "b20e5f02d63202e15dc9faeb0eddaa719aa4801546f5c95654de3a5857dad534",
+      "symbol": "row_1_4_0"
+    },
+    {
+      "offset": 394032,
+      "bytes": 6448,
+      "sha256": "90857d1f115285979e3c07d417650fb354f37da602046442985462a42406e0ba",
+      "symbol": "row_1_4_1"
+    },
+    {
+      "offset": 400480,
+      "bytes": 6448,
+      "sha256": "5dcac01e93c12124e84b509b57321d3156ac1d0664b194c173c2f39180e8b1de",
+      "symbol": "row_1_5_0"
+    },
+    {
+      "offset": 406928,
+      "bytes": 6448,
+      "sha256": "7e8bc87609711c2ef1d9c6e20a5ab02a865add78a9fc6065545848fcb7a0565e",
+      "symbol": "row_1_5_1"
+    },
+    {
+      "offset": 413376,
+      "bytes": 6448,
+      "sha256": "6fb7843ea540326505f6317be32ff038aaad413bb44a6bea43b5e8bf336c5e1a",
+      "symbol": "row_1_6_0"
+    },
+    {
+      "offset": 419824,
+      "bytes": 6448,
+      "sha256": "4706bed00586a1ad4f42a219e3be54a012ab89c649e1fa7b3b1eb23924ce42f4",
+      "symbol": "row_1_6_1"
+    },
+    {
+      "offset": 426272,
+      "bytes": 6448,
+      "sha256": "af573a7f5afbb19d7f9d1c9ff9d593005841a0fe2bfc244d71b859581cefd52f",
+      "symbol": "row_1_7_0"
+    },
+    {
+      "offset": 432720,
+      "bytes": 6448,
+      "sha256": "0e283257fc2518f76a24df4a6f3677579d60d559a38d5671b2a5cc8e8379494a",
+      "symbol": "row_1_7_1"
+    },
+    {
+      "offset": 439168,
+      "bytes": 6448,
+      "sha256": "2f672c815426674b21708e1be6885a295ea1ab788434d3d96c8764e181e5e469",
+      "symbol": "row_1_8_0"
+    },
+    {
+      "offset": 445616,
+      "bytes": 6448,
+      "sha256": "bbfe3b3fbf699fca395fdf6b74990877e34e329b7a97f371030bbe8d5b84a5e4",
+      "symbol": "row_1_8_1"
+    },
+    {
+      "offset": 452064,
+      "bytes": 6448,
+      "sha256": "71ad5824eaee6166abac4196768032e92b0d526b9403bfd01c45d3d9a4b44b11",
+      "symbol": "row_1_9_0"
+    },
+    {
+      "offset": 458512,
+      "bytes": 6448,
+      "sha256": "08f2bb1b7aef460e4c06f92847cf544f13d6bb2304d85d865aec318e9838f27d",
+      "symbol": "row_1_9_1"
+    },
+    {
+      "offset": 464960,
+      "bytes": 6448,
+      "sha256": "3624800b80372d45841d976b851b76f7dd66077ab253090c7370ec4c18be7e93",
+      "symbol": "row_1_10_0"
+    },
+    {
+      "offset": 471408,
+      "bytes": 6448,
+      "sha256": "1edca725a985d9f7551f102e77dc14d1a4bbe434eb4d34edb942f73bd40585d0",
+      "symbol": "row_1_10_1"
+    },
+    {
+      "offset": 477856,
+      "bytes": 6448,
+      "sha256": "6d9f6f72bc230e225d3a7c3689904bf0ecd922dca34d5cd893bd1674bf070ada",
+      "symbol": "row_1_11_0"
+    },
+    {
+      "offset": 484304,
+      "bytes": 6448,
+      "sha256": "ec0fbd3c53861113760f7b088c26adafb1803cd3fc16248644bdd3f51672d4d1",
+      "symbol": "row_1_11_1"
+    },
+    {
+      "offset": 490752,
+      "bytes": 6448,
+      "sha256": "c1c73d425fde356fa461e882cc43644ecca62197bb9d9c62dc54471bffa8621c",
+      "symbol": "row_1_12_0"
+    },
+    {
+      "offset": 497200,
+      "bytes": 6448,
+      "sha256": "e923d9377eb91ed9eb7f828c5afc5d518449619a555ebe6d20c5946952eac6a1",
+      "symbol": "row_1_12_1"
+    },
+    {
+      "offset": 503648,
+      "bytes": 6448,
+      "sha256": "a03820adebaa6873f6a99ccf1d63508b0ee7f28ed173f769c3976dd54c4229e3",
+      "symbol": "row_1_13_0"
+    },
+    {
+      "offset": 510096,
+      "bytes": 6448,
+      "sha256": "6bd486f1a3d83b4084d1b616c53c24b785a40477cbb8315253b1f57774a29db0",
+      "symbol": "row_1_13_1"
+    },
+    {
+      "offset": 516544,
+      "bytes": 6448,
+      "sha256": "4b570fc032b11aa81a32cb20ed38377920edc8643051fbc68e7519e25c890b7a",
+      "symbol": "row_1_14_0"
+    },
+    {
+      "offset": 522992,
+      "bytes": 6448,
+      "sha256": "a4264bf999dd630a26e8d119851e1bba7cc78ab9f3840ceab531608829730e15",
+      "symbol": "row_1_14_1"
+    },
+    {
+      "offset": 529440,
+      "bytes": 6448,
+      "sha256": "3994b1094830b3e74eec0fdc42b413cee8245e5223d1c988a368dff1b8400983",
+      "symbol": "row_1_15_0"
+    },
+    {
+      "offset": 535888,
+      "bytes": 6448,
+      "sha256": "b3fa2a1287e94fd1bc3da1be647751355c20644b7dcf0759439e7d38d0774859",
+      "symbol": "row_1_15_1"
+    },
+    {
+      "offset": 542336,
+      "bytes": 6448,
+      "sha256": "b073e59601ff277949a7ef708fea09d7d156ce16f28061899bea8e595d8d2628",
+      "symbol": "row_1_16_0"
+    },
+    {
+      "offset": 548784,
+      "bytes": 6448,
+      "sha256": "393d14888d0773ed3301d3ddd0a42921a7577158a1278dcc9e72cff0e8557888",
+      "symbol": "row_1_16_1"
+    },
+    {
+      "offset": 555232,
+      "bytes": 6448,
+      "sha256": "bb7b65afb483689c1ad3dfa4ebbc799c8a6d96eb550147febceb8ec229c87e69",
+      "symbol": "row_1_17_0"
+    },
+    {
+      "offset": 561680,
+      "bytes": 6448,
+      "sha256": "f64035fc806d40d786734d72c479247fc52807a5cf2436c23c624ba0ce0796a2",
+      "symbol": "row_1_17_1"
+    },
+    {
+      "offset": 568128,
+      "bytes": 6448,
+      "sha256": "b74a027b602037a5afdbda7c14a94094dc9be37191c124cfc9925a9c2358fb5e",
+      "symbol": "row_1_18_0"
+    },
+    {
+      "offset": 574576,
+      "bytes": 6448,
+      "sha256": "2645cb2da249bcb901198c650e86a9d9131b5918cc7198119e7e355e27df2b91",
+      "symbol": "row_1_18_1"
+    },
+    {
+      "offset": 581024,
+      "bytes": 6448,
+      "sha256": "b2219d8ed361d33bcaf71936b7225459295b4331ccfb1ce5ac9276ed21f51ffe",
+      "symbol": "row_1_19_0"
+    },
+    {
+      "offset": 587472,
+      "bytes": 6448,
+      "sha256": "7d7ab643133826f7b6d98af43375e2451b7d581e9afb53672100b7f1f2617dba",
+      "symbol": "row_1_19_1"
+    },
+    {
+      "offset": 593920,
+      "bytes": 6448,
+      "sha256": "11d2d57d25e8c90e8fc4fa741ad2e4289c23341150599e948ff239e872fce240",
+      "symbol": "row_1_20_0"
+    },
+    {
+      "offset": 600368,
+      "bytes": 6448,
+      "sha256": "c495b5974f0dd0dc676abae9c6341e4c7477c7a69e18001b2db6a5bbf6c564c6",
+      "symbol": "row_1_20_1"
+    },
+    {
+      "offset": 606816,
+      "bytes": 6448,
+      "sha256": "f2b717349c47142db90903514994eec098bdf0349e3fd1a32d5561452936bf65",
+      "symbol": "row_1_21_0"
+    },
+    {
+      "offset": 613264,
+      "bytes": 6448,
+      "sha256": "86f9221f37f3611f9a0fe7da58de3b735942ca801ec888c151f9a29a1af87d3d",
+      "symbol": "row_1_21_1"
+    }
+  ],
+  "table_format": "Each row literal is reconstructed from the actual contiguous 16-byte little-endian cells. The two complete images have identical table bytes at offset zero of their respective data sections.",
+  "module_sha256": {
+    "Fiber": "c32bbd77f2339a569635f25c1436ca470655a4550e50f67cfbce773607325ae2",
+    "Language": "d48ec12f43cc6f543fe485efa22ea7bb5df88fdf3e7aa4d022634e4ceaacd823",
+    "AlphabetCount": "1fbeb3a1998e12ee13c528bcc9903855b7c46d3e036385a1e910840ec65374f7",
+    "TableCertificate": "ee06b5e62b0e464bc624d5b0391257160a55e0febffcf6a2e8391a517c8d2230",
+    "VectorFiber": "cb5c1a5d20e99393fcf2eee7c2d7be24654cceede04714a65773ec929d5b37ae",
+    "Profiles": "7fce0721fbaeeb988131faa2b95724defc2efdd6ceafbba7dc259023ef663100",
+    "Search": "789e539c1f73938480d259373d554bb66351dfb041ea5162058b850de4b807ac",
+    "Table0At0": "faac5149f1d435f8fd1a4b041f6f02486d1300a8d3d92fbbcac6dab556bb0dda",
+    "Table0At1": "a351b91c84b8d87a6dbcffc5d33b6dcf1d506d447bc5783fa076e207565d9476",
+    "Table0At2": "cd981b6c33c5327b665ae63ddf9e4f8dde975baaaa156db40b81313e81ed86a7",
+    "Table0At3": "8f383c57a3e5d29b8886a2f048346f697f6f05b0a0bc94d1f1fffe0d63a69437",
+    "Table0At4": "8312521059fd24430b4e301fcde5d19249dd7a57a5f07326ed2db00459d9d9a3",
+    "Table0At5": "c1529e62ea0fc31bb62f50ba9fd1acd1c9340f1ac9541cd00b12daed5adc051c",
+    "Table0At6": "01b336d566011a62f6fb23ff0386830fa66d9d676f1f3da7cc1da73e0a8d8d77",
+    "Table0At7": "04db8d5ebf61443540bb4275b3895f67e5c013514f09a1996a91e308f57ef47d",
+    "Table0At8": "2fbe30473ee7a3091d0dfbe420b2076ea69ccb05c2ee123387b2f92383f600e7",
+    "Table0At9": "daead4a07d57569820300a4f972d07e6321db17790caf19231e739bf83c5ff43",
+    "Table0At10": "c3e5e7368baa51fc90576b0d58dcdb44489baf7ec951db6b4595cf60b14f7207",
+    "Table0At11": "663fb8748b31fc6dd2a69351332982391bad7e26eda5030a331970398f294b7b",
+    "Table0At12": "2335530ff77d913ab183ff56dd10e8133f9145bf08a2a5b1a6ff093c0bde5eab",
+    "Table0At13": "ad9f951fc73ce7ad1450a0e23aca230ca8ad3a1d4b607f9ae3048119523cd1d1",
+    "Table0At14": "2b8e24a56c406c0beba8327fa1509a20a31e40de546692e3bbae543875537432",
+    "Table0At15": "706a9c37bbba77a05b0b73346d989d9e9151f429e7c9c17a02dd861bdb3e80d2",
+    "Table0At16": "d95c31fa898ac2f2af7b1fc264baf174bdfafef2a94eccea68c8dbc0117f4698",
+    "Table0At17": "cb3e45bc3a0d9d318c2def44518ec285225f2736826fa43dabb3c780e34a9716",
+    "Table0At18": "f6751523a41123a313daab4b83d3b1d7768b652a96176bb7fd04c2a7ca12f322",
+    "Table0At19": "04a792053c6843a46a3bd96082117a045c461fe47d5ee32bc1cd1b2b15ace82b",
+    "Table1At0": "be5c8501767572fccfe621c2c1cc1cc3c4b1ef37393bd5fbdd15cf9250a28405",
+    "Table1At1": "13cc76eae2a3c03e57703780e80752407bd1d483726584d789ce1ea2e920e233",
+    "Table1At2": "babc54f45f17f6b14c84f10d9d65d412bf77b6dc505dd832ad56b3745a09a78b",
+    "Table1At3": "477f560d54b87f6b46c05eacd63b0a1a3554d99cd05e690b3083f6856f5973d1",
+    "Table1At4": "73f1c38ecb6ff03077b845e77238fe7f22203e775a119bc9af0721abc84f1856",
+    "Table1At5": "aaf26eff1fbf616ae2aa424a3fe3a778821b58a9d4f86a6e9f5763db2f1eed85",
+    "Table1At6": "d18137d744b3fc82ae3807c46df20fcab27d7ac9e671286a4dea9a9a98004c03",
+    "Table1At7": "d458ac163f5d6521f74eb5d13cf43cb8ca33161ca0626d18b4bf4792f1785073",
+    "Table1At8": "4bb2d011918d7db858f4f6a8d61e06d499359e2e96a2e0bce25089b26a6e387f",
+    "Table1At9": "c908f467f018c41cdbc502bae769aec4b853919f6500237f0ee64894d302817a",
+    "Table1At10": "f91ea8c2003d3b2eff941da02864b8060186b3e851cd65cdcb32d37ec319c078",
+    "Table1At11": "2835e49120f7cdd4b8afcc1d2ad3607ef56f905bfe094509caac3f947938453d",
+    "Table1At12": "63d7ffc7e0209a7192cb0720a30c529c38a034967f3d6c7f07a86fe564d9dd84",
+    "Table1At13": "d0c54eefa3d554af1f2df1d50800b2f70abcc355c68d333db030e46f3f0a4183",
+    "Table1At14": "b267700c61f43d2ec5361a3a67a9346f8eb0adecee86f792ecd461ceaa415c2a",
+    "Table1At15": "d73110e31d08d8ba2b92b3d575b4a3b6a5e2c117b907a6f1ac4333b939897603",
+    "Table1At16": "d039d0444f476ed50a1e0d9f3b78971dc9bee06645ede74d06a373e78558a6a3",
+    "Table1At17": "3069bdfa58bf7395862808d626cb92cd570911c18521ea2f221dbb5952ab680b",
+    "Table1At18": "258a719bfb216faa81cce5e838ea1b792567c366e007031bb0da53629e103df4",
+    "Table1At19": "8eaab26aa45d6357759fbda84856d7476c4093eb8e44b902d5299d614dd39539",
+    "Table1At20": "8dbcfcdec51b258f828a0c73783ef8db6529118cef870022567d3a154b9c76a0",
+    "Table1At21": "e20052e528a56409f7e1447d8da2025af343a9bee3e054b9df9337b81af70e34"
+  },
+  "checked_declarations": {
+    "ShrincsGolfCandidate.Enum15.split_join": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.join_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.zero_rejected": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.word_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.fields_word": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.word_fields": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.select_emit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.read_select": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.accepted_fields": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.shift_reject": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.shift_involution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.shifted_target": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.patch_involution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.first_hit_patch": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.profile_bounds": [],
+    "ShrincsGolfCandidate.Enum15.Language.pref_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.locate_at": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.locate_exists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.legal_shape": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.unrank_in_range": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.rank_in_range": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.equal_rank_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.pref_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.pref_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.pref_times": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.pref_delta": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.pref_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.count_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.digit_zero": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.digit_shift": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.pref_div_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.digit_pref": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.mass_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.digit_one": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.count_eq_digit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.pref_shift": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.reverse_prefix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.pad_reverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.digit_truncate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.geom_formula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.stored_cell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.vector_iff_rank": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.vector_shifted_target": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.vectorFiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.early_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.late_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.earlyVectorFiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.lateVectorFiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Search.lower_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Search.ordinary_choice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_0_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_0_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_0_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_0_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_1_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_1_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_1_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_1_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_2_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_2_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_2_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_2_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_3_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_3_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_3_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_3_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_4_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_4_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_4_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_4_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_5_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_5_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_5_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_5_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_6_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_6_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_6_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_6_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_7_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_7_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_7_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_7_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_8_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_8_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_8_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_8_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_9_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_9_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_9_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_9_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_10_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_10_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_10_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_10_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_11_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_11_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_11_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_11_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_12_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_12_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_12_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_12_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_13_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_13_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_13_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_13_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_14_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_14_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_14_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_14_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_15_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_15_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_15_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_15_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_16_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_16_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_16_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_16_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_17_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_17_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_17_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_17_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_18_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_18_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_18_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_18_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_19_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_19_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_19_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_0_19_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_0_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_0_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_0_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_0_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_1_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_1_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_1_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_1_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_2_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_2_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_2_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_2_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_3_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_3_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_3_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_3_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_4_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_4_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_4_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_4_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_5_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_5_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_5_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_5_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_6_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_6_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_6_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_6_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_7_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_7_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_7_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_7_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_8_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_8_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_8_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_8_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_9_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_9_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_9_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_9_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_10_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_10_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_10_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_10_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_11_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_11_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_11_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_11_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_12_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_12_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_12_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_12_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_13_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_13_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_13_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_13_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_14_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_14_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_14_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_14_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_15_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_15_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_15_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_15_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_16_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_16_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_16_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_16_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_17_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_17_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_17_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_17_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_18_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_18_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_18_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_18_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_19_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_19_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_19_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_19_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_20_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_20_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_20_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_20_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_21_0_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_21_0_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_21_1_word": [],
+    "ShrincsGolfCandidate.Enum15.Language.Tables.row_1_21_1_every": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "numeric_profile_sizes": [
+    "3322680921384263066808867597085975",
+    "3361878186677697584292042842708536"
+  ],
+  "signed_vector_checks": {
+    "ascending": {
+      "signature_sha256": "7c3112247471cfccbd0779657e7180740141981cd45a767a0a12fe3bedfd6452",
+      "trace_sha256": "7b9039499121d15a3e49501e38ac46e1303c47491032ae664837fc8e315b4e93",
+      "layers": [
+        {
+          "layer": 0,
+          "rank": "521926038073144353239200205760512",
+          "carry": 30455
+        },
+        {
+          "layer": 1,
+          "rank": "1823598153439782906076845175912568",
+          "carry": 20499
+        },
+        {
+          "layer": 2,
+          "rank": "37213566768996976000821394904775",
+          "carry": 16702
+        },
+        {
+          "layer": 3,
+          "rank": "897246642286724144597746401670752",
+          "carry": 5896
+        }
+      ]
+    },
+    "tagged": {
+      "signature_sha256": "2334b1a4efa193767ae990d854fed36e1c56c280aab713f0c76ae86e02801340",
+      "trace_sha256": "114a383398d1edd44eb163fa44a582740095546acbe819923445c40dbf4e8846",
+      "layers": [
+        {
+          "layer": 0,
+          "rank": "1505252326863342734341771540773374",
+          "carry": 32529
+        },
+        {
+          "layer": 1,
+          "rank": "47996396736739600527192924384106",
+          "carry": 8280
+        },
+        {
+          "layer": 2,
+          "rank": "1535527865059144083294231739475649",
+          "carry": 4346
+        },
+        {
+          "layer": 3,
+          "rank": "2762882848850834376248260671928353",
+          "carry": 10399
+        }
+      ]
+    },
+    "opposite": {
+      "signature_sha256": "6733fd2892c138f7a8e4da4d62b721d0dc65fbe542f053313d23f84c6cb20aec",
+      "trace_sha256": "6745b0157f01b618c3ad9248399191978ba1b10fa24a6bc2c583498de880b7ea",
+      "layers": [
+        {
+          "layer": 0,
+          "rank": "17831037353877273394751344418164",
+          "carry": 14851
+        },
+        {
+          "layer": 1,
+          "rank": "565780110921510460233950957022400",
+          "carry": 13749
+        },
+        {
+          "layer": 2,
+          "rank": "723875809370898311245367613685119",
+          "carry": 5169
+        },
+        {
+          "layer": 3,
+          "rank": "2741312786288198446403909926913562",
+          "carry": 15507
+        }
+      ]
+    }
+  },
+  "official_checker": false,
+  "official_score": null,
+  "scope": "Exact legal-language counts and two-sided ranks; fixed-target per-vector 256-bit fibers; six-probe lower-bound search on monotone cumulative counts; every cumulative cell of all 84 physical rows. Does not establish the entire emitted unranking loop, caller contracts, whole-program bounds, adaptive game or an official result."
+}

@@ -1,0 +1,18 @@
+{
+  "official_checker": false,
+  "role": "finite word algebra; no semantic lifting or security claim",
+  "solver": "Z3 version 4.13.4 - 64 bit",
+  "anchors": 17,
+  "smt_sha256": "97deb6baa329e046af76747ae83fff01a8aec31875d2bb1b889d50d35ff52058",
+  "results": [
+    "unsat",
+    "unsat",
+    "unsat",
+    "unsat",
+    "unsat",
+    "unsat",
+    "unsat",
+    "sat",
+    "sat"
+  ]
+}

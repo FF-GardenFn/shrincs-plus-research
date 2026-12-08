@@ -1,0 +1,46 @@
+{
+  "parent": "0b078b8fc17720bbfe9fdd05404c56e846449110",
+  "archive_sha256": "b809c187411ad073be6484c85938d6023f83648390d902a50b08522ab544b096",
+  "source_sections_sha256": {
+    "Params": "8409bcca89162a60ea7e7844f673003bab876046fb6f4c8ae8287c1cbd1c56bf",
+    "Wire": "709f458b00f0b36938d92f618bb03b916c473c89f6df788942a07731a63860f9",
+    "CompactWire": "fa49432e251169ea7462a07e76164c5b62002d5c1bb23a901ff0d3a8782a5f4c",
+    "Certificate": "c9e4d4e00c56ad7d6c3bf66fb6aac7058c451a2f645a15d1bb250bf166928411"
+  },
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "command": "python3 -B bgs37/screen.py --receipt bgs37/receipt.json",
+  "lean_source_sha256": "09db6343df3ebd3cfccda69e8a9daab3b905dd2f59ff11d7b2c6f2c10caf79fe",
+  "theorems": {
+    "retained_prefix_cannot_win": [
+      "propext",
+      "Quot.sound"
+    ],
+    "small_width": [
+      "propext",
+      "Quot.sound"
+    ],
+    "window_limits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "screen": []
+  },
+  "official_checker": false,
+  "new_image_built": false,
+  "new_signature_measured": false,
+  "current_bytes": 2997,
+  "proposed_bytes": 2996,
+  "parent_blocks": 2441,
+  "window_widths": [
+    4,
+    4,
+    4,
+    2,
+    2
+  ],
+  "maximum_extra_probes": 11,
+  "proposed_block_ceiling": 2452,
+  "block_limit": 2457,
+  "scope": "Arithmetic only under retention of the 2,983-byte BGS prefix and reuse of each winning probe. No signing/completeness, game transfer, execution bound, RV images or qualifying result for 2996."
+}

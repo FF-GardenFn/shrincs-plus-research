@@ -1,0 +1,19 @@
+/* Synthetic component ABI; uses only the RV interpreter's actual HASH and HALT instructions. */
+int main(int argc,char **argv){
+    if(argc!=7)return 2;
+    U dn,n;code=readfile(argv[1],&code_n);unsigned char *data=readfile(argv[2],&dn),*in=readfile(argv[3],&n);
+    if(!code_n || (code_n&3) || n!=264)stop("image or fixture shape");
+    mem=calloc(1,memsz);if(!mem)stop("allocation");
+    memcpy(mem+256,in,n);memcpy(mem+((memsz-dn)&~15ULL),data,dn);
+    oracle=argv[4];if(!strcmp(oracle,"known")) {
+        U kn;unsigned char *k=readfile(argv[5],&kn);if(kn!=160)stop("oracle fixture");
+        memcpy(fixctr,k,32);memcpy(fixans,k+32,128);free(k);
+    }
+    transcript=EVP_MD_CTX_new();if(!transcript||!EVP_DigestInit_ex(transcript,EVP_sha256(),NULL))stop("trace");
+    U result=execute();FILE *f=fopen(argv[6],"wb");if(!f || fwrite(mem+1024,1,136,f)!=136 || fclose(f))stop("output");
+    unsigned char digest[32];unsigned int length=0;
+    if(!EVP_DigestFinal_ex(transcript,digest,&length)||length!=32)stop("digest");hex32(digest,query_hash);
+    printf("{\"exit\":%llu,\"cycles\":%llu,\"blocks\":%llu,\"calls\":%llu,\"trace\":\"%s\"}\n",
+       (unsigned long long)result,(unsigned long long)budget,(unsigned long long)blocks,(unsigned long long)calls,query_hash);
+    return 0;
+}

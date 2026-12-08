@@ -1,0 +1,395 @@
+{
+  "official_checker": false,
+  "solver": "Z3 version 4.13.4 - 64 bit",
+  "exact_words_covered": {
+    "sign": 57,
+    "verify": 108
+  },
+  "input_bytes_and_HASH_answers": "arbitrary bit-vectors; unaffected RAM preserved by finite store footprint",
+  "all_success_final_states": "same RAM and all 32 registers as an expanded fresh original verifier after its entry jump",
+  "results": "34 reachable paths; 34 unsatisfiable disagreement queries",
+  "smt_sha256": "0b6705a67dec628ec6fb1d8684be8c6e8a97057188fd6d4f5785ceeff88655c9",
+  "sha256_images": {
+    "sign": "c3e51473707fe5fd6c62d0cad2a3ff12937775e280b0ee08a16bec8b7c25cf22",
+    "verify": "0270d568c1afb16a244a74f7dddfc1ebb5e1622133eb1a98e1de06850a56dde3"
+  },
+  "checks": [
+    {
+      "case": "sign",
+      "disagreement_comparisons": 9,
+      "reachability_constraints": 0
+    },
+    {
+      "case": "verify-success-0",
+      "disagreement_comparisons": 65,
+      "reachability_constraints": 1
+    },
+    {
+      "case": "verify-success-1",
+      "disagreement_comparisons": 119,
+      "reachability_constraints": 2
+    },
+    {
+      "case": "verify-success-2",
+      "disagreement_comparisons": 173,
+      "reachability_constraints": 3
+    },
+    {
+      "case": "verify-success-3",
+      "disagreement_comparisons": 227,
+      "reachability_constraints": 4
+    },
+    {
+      "case": "verify-success-4",
+      "disagreement_comparisons": 281,
+      "reachability_constraints": 5
+    },
+    {
+      "case": "verify-success-5",
+      "disagreement_comparisons": 335,
+      "reachability_constraints": 6
+    },
+    {
+      "case": "verify-success-6",
+      "disagreement_comparisons": 389,
+      "reachability_constraints": 7
+    },
+    {
+      "case": "verify-success-7",
+      "disagreement_comparisons": 443,
+      "reachability_constraints": 8
+    },
+    {
+      "case": "verify-success-8",
+      "disagreement_comparisons": 497,
+      "reachability_constraints": 9
+    },
+    {
+      "case": "verify-success-9",
+      "disagreement_comparisons": 551,
+      "reachability_constraints": 10
+    },
+    {
+      "case": "verify-success-10",
+      "disagreement_comparisons": 605,
+      "reachability_constraints": 11
+    },
+    {
+      "case": "verify-success-11",
+      "disagreement_comparisons": 659,
+      "reachability_constraints": 12
+    },
+    {
+      "case": "verify-success-12",
+      "disagreement_comparisons": 713,
+      "reachability_constraints": 13
+    },
+    {
+      "case": "verify-success-13",
+      "disagreement_comparisons": 767,
+      "reachability_constraints": 14
+    },
+    {
+      "case": "verify-success-14",
+      "disagreement_comparisons": 821,
+      "reachability_constraints": 15
+    },
+    {
+      "case": "verify-success-15",
+      "disagreement_comparisons": 875,
+      "reachability_constraints": 16
+    },
+    {
+      "case": "verify-success-16",
+      "disagreement_comparisons": 929,
+      "reachability_constraints": 17
+    },
+    {
+      "case": "verify-success-17",
+      "disagreement_comparisons": 983,
+      "reachability_constraints": 18
+    },
+    {
+      "case": "verify-success-18",
+      "disagreement_comparisons": 1037,
+      "reachability_constraints": 19
+    },
+    {
+      "case": "verify-success-19",
+      "disagreement_comparisons": 1091,
+      "reachability_constraints": 20
+    },
+    {
+      "case": "verify-success-20",
+      "disagreement_comparisons": 1145,
+      "reachability_constraints": 21
+    },
+    {
+      "case": "verify-success-21",
+      "disagreement_comparisons": 1199,
+      "reachability_constraints": 22
+    },
+    {
+      "case": "verify-success-22",
+      "disagreement_comparisons": 1253,
+      "reachability_constraints": 23
+    },
+    {
+      "case": "verify-success-23",
+      "disagreement_comparisons": 1307,
+      "reachability_constraints": 24
+    },
+    {
+      "case": "verify-success-24",
+      "disagreement_comparisons": 1361,
+      "reachability_constraints": 25
+    },
+    {
+      "case": "verify-success-25",
+      "disagreement_comparisons": 1415,
+      "reachability_constraints": 26
+    },
+    {
+      "case": "verify-success-26",
+      "disagreement_comparisons": 1469,
+      "reachability_constraints": 27
+    },
+    {
+      "case": "verify-success-27",
+      "disagreement_comparisons": 1523,
+      "reachability_constraints": 28
+    },
+    {
+      "case": "verify-success-28",
+      "disagreement_comparisons": 1577,
+      "reachability_constraints": 29
+    },
+    {
+      "case": "verify-success-29",
+      "disagreement_comparisons": 1631,
+      "reachability_constraints": 30
+    },
+    {
+      "case": "verify-success-30",
+      "disagreement_comparisons": 1685,
+      "reachability_constraints": 31
+    },
+    {
+      "case": "verify-success-31",
+      "disagreement_comparisons": 1739,
+      "reachability_constraints": 32
+    },
+    {
+      "case": "verify-exhausted",
+      "disagreement_comparisons": 1728,
+      "reachability_constraints": 32
+    }
+  ],
+  "path_costs": [
+    {
+      "path": "sign",
+      "instructions_including_ecalls": 57,
+      "calls": 0,
+      "cycles": 57
+    },
+    {
+      "path": "verify-success-0",
+      "instructions_including_ecalls": 102,
+      "calls": 1,
+      "cycles": 231
+    },
+    {
+      "path": "verify-success-1",
+      "instructions_including_ecalls": 117,
+      "calls": 2,
+      "cycles": 375
+    },
+    {
+      "path": "verify-success-2",
+      "instructions_including_ecalls": 132,
+      "calls": 3,
+      "cycles": 519
+    },
+    {
+      "path": "verify-success-3",
+      "instructions_including_ecalls": 147,
+      "calls": 4,
+      "cycles": 663
+    },
+    {
+      "path": "verify-success-4",
+      "instructions_including_ecalls": 162,
+      "calls": 5,
+      "cycles": 807
+    },
+    {
+      "path": "verify-success-5",
+      "instructions_including_ecalls": 177,
+      "calls": 6,
+      "cycles": 951
+    },
+    {
+      "path": "verify-success-6",
+      "instructions_including_ecalls": 192,
+      "calls": 7,
+      "cycles": 1095
+    },
+    {
+      "path": "verify-success-7",
+      "instructions_including_ecalls": 207,
+      "calls": 8,
+      "cycles": 1239
+    },
+    {
+      "path": "verify-success-8",
+      "instructions_including_ecalls": 222,
+      "calls": 9,
+      "cycles": 1383
+    },
+    {
+      "path": "verify-success-9",
+      "instructions_including_ecalls": 237,
+      "calls": 10,
+      "cycles": 1527
+    },
+    {
+      "path": "verify-success-10",
+      "instructions_including_ecalls": 252,
+      "calls": 11,
+      "cycles": 1671
+    },
+    {
+      "path": "verify-success-11",
+      "instructions_including_ecalls": 267,
+      "calls": 12,
+      "cycles": 1815
+    },
+    {
+      "path": "verify-success-12",
+      "instructions_including_ecalls": 282,
+      "calls": 13,
+      "cycles": 1959
+    },
+    {
+      "path": "verify-success-13",
+      "instructions_including_ecalls": 297,
+      "calls": 14,
+      "cycles": 2103
+    },
+    {
+      "path": "verify-success-14",
+      "instructions_including_ecalls": 312,
+      "calls": 15,
+      "cycles": 2247
+    },
+    {
+      "path": "verify-success-15",
+      "instructions_including_ecalls": 327,
+      "calls": 16,
+      "cycles": 2391
+    },
+    {
+      "path": "verify-success-16",
+      "instructions_including_ecalls": 342,
+      "calls": 17,
+      "cycles": 2535
+    },
+    {
+      "path": "verify-success-17",
+      "instructions_including_ecalls": 357,
+      "calls": 18,
+      "cycles": 2679
+    },
+    {
+      "path": "verify-success-18",
+      "instructions_including_ecalls": 372,
+      "calls": 19,
+      "cycles": 2823
+    },
+    {
+      "path": "verify-success-19",
+      "instructions_including_ecalls": 387,
+      "calls": 20,
+      "cycles": 2967
+    },
+    {
+      "path": "verify-success-20",
+      "instructions_including_ecalls": 402,
+      "calls": 21,
+      "cycles": 3111
+    },
+    {
+      "path": "verify-success-21",
+      "instructions_including_ecalls": 417,
+      "calls": 22,
+      "cycles": 3255
+    },
+    {
+      "path": "verify-success-22",
+      "instructions_including_ecalls": 432,
+      "calls": 23,
+      "cycles": 3399
+    },
+    {
+      "path": "verify-success-23",
+      "instructions_including_ecalls": 447,
+      "calls": 24,
+      "cycles": 3543
+    },
+    {
+      "path": "verify-success-24",
+      "instructions_including_ecalls": 462,
+      "calls": 25,
+      "cycles": 3687
+    },
+    {
+      "path": "verify-success-25",
+      "instructions_including_ecalls": 477,
+      "calls": 26,
+      "cycles": 3831
+    },
+    {
+      "path": "verify-success-26",
+      "instructions_including_ecalls": 492,
+      "calls": 27,
+      "cycles": 3975
+    },
+    {
+      "path": "verify-success-27",
+      "instructions_including_ecalls": 507,
+      "calls": 28,
+      "cycles": 4119
+    },
+    {
+      "path": "verify-success-28",
+      "instructions_including_ecalls": 522,
+      "calls": 29,
+      "cycles": 4263
+    },
+    {
+      "path": "verify-success-29",
+      "instructions_including_ecalls": 537,
+      "calls": 30,
+      "cycles": 4407
+    },
+    {
+      "path": "verify-success-30",
+      "instructions_including_ecalls": 552,
+      "calls": 31,
+      "cycles": 4551
+    },
+    {
+      "path": "verify-success-31",
+      "instructions_including_ecalls": 567,
+      "calls": 32,
+      "cycles": 4695
+    },
+    {
+      "path": "verify-exhausted",
+      "instructions_including_ecalls": 542,
+      "calls": 32,
+      "cycles": 4670
+    }
+  ],
+  "exact_longest_adapter_path_cycles": 4695
+}

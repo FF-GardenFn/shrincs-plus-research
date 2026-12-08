@@ -1,0 +1,17 @@
+sources base, extra high-width, scheduled, optimized, unique 18176 2476 812 35196 56027
+before route DP 28645
+family (1, 1) cases 156 physically eliminated 156 open 0
+family (1, 2) cases 367 physically eliminated 367 open 0
+family (1, 3) cases 367 physically eliminated 367 open 0
+family (2, 1) cases 1075 physically eliminated 1075 open 0
+family (2, 2) cases 1747 physically eliminated 1747 open 0
+family (2, 3) cases 2272 physically eliminated 2272 open 0
+family (3, 1) cases 2248 physically eliminated 2248 open 0
+family (3, 2) cases 4445 physically eliminated 4445 open 0
+family (3, 3) cases 32580 physically eliminated 32580 open 0
+family (4, 1) cases 631 physically eliminated 631 open 0
+family (4, 2) cases 8738 physically eliminated 8738 open 0
+family (4, 3) cases 408 physically eliminated 408 open 0
+family (5, 1) cases 386 physically eliminated 386 open 0
+family (5, 2) cases 477 physically eliminated 477 open 0
+family (5, 3) cases 130 physically eliminated 130 open 0

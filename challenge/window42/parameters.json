@@ -1,0 +1,69 @@
+{
+  "official_checker": false,
+  "V": 495,
+  "node_and_nonce_bits": 27476,
+  "high_radices": [
+    702,
+    153,
+    153,
+    153,
+    153,
+    153
+  ],
+  "capacity": 58856477467086,
+  "packing_bits": 124,
+  "omitted_counter_bits": 18,
+  "S": 3450,
+  "HT_accepted_128bit_words": 4148608954800507325077107327474560,
+  "check_inclusion_exclusion_equals_dp": true,
+  "FTS_trials_covered": 46006272,
+  "HT_trials_covered": 10000000,
+  "dyadic_precision": 640,
+  "tail_upper_numerators": [
+    "1765204726016479096287884924099760363864835168986415815768815083898453701327",
+    "51421161089225220995047036389347925847918197185467852829829275478818718218135191620764185685334154988105372425912371519167709401620251247261"
+  ],
+  "all_message_family_counts": [
+    "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+    "4406653288704"
+  ],
+  "union_exponent": 132,
+  "oracle_completeness_caveat": "Condition on all lower tag data as in #117: fixed nonces, fixed roots and distinct frames. Changing the fixed WOTS sum changes the success count, not the number of addressed sites. Full source proof still required.",
+  "keygen_blocks": 367871,
+  "sign_fixed_blocks": 2987257,
+  "mgf_trial_factors": [
+    "3637326278573157759772635797/1780416219645087347423949461",
+    "32411104692401341614055332490597987685/24435736717691846376632490128915920229"
+  ],
+  "mgf_product_fifth_le_2pow16": true,
+  "fixed_fifth_exponent_le": 64,
+  "official_mgf_exponent": 16,
+  "verification_base_blocks": 2785,
+  "max_extra_blocks": 42,
+  "max_blocks": 2827,
+  "allowed_blocks": 2829,
+  "coverage_falling_coefficients": [
+    0,
+    9400607173323356462515224576,
+    107820044698276177209951526925424,
+    4495492781530018078112961546205584,
+    26278191200964486457357044808787640,
+    46916228438107082076803299225487640,
+    35028470884845985190302094154627516,
+    12820928997937965333980917532294412,
+    2511581050629925912160794927492740,
+    276522084532414467976577081170320,
+    17569999474529938284942216601227,
+    654661807781523350126623591617,
+    14453312470525907724596832210,
+    185534687941467131420001795,
+    1276969973836355084329305,
+    3637315366627057878599
+  ],
+  "coverage_fraction_of_2neg129": "252139047625298994108285323106027231120731/330754460647152186486400118423678701535232",
+  "coverage_le_four_fifths": true,
+  "security_prepass_extra_calls_at_most": 2785,
+  "minimum_Q_payback": 52915,
+  "keygen_lower_bound_calls_via_at_most_6_blocks": 61312,
+  "security_caveat": "Conditional on instantiating the V495 legacy blind-game proof with sharp occupancy \u2264(4/5)\u00b72^-129 and keygen count. A successful compact forgery lifts with at most 2785 repeated full-verifier calls; weaker (Q+2785) bound alone is insufficient. Since 19*2785\u2264Q on any winning execution, (Q+2785)*(3+4/5)\u22644Q. This is not a certificate."
+}

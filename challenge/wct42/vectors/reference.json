@@ -1,0 +1,10 @@
+{
+  "official_checker": false,
+  "source_sha256": "3af178b1adfbc110790bfeb5ca2b120d32a9e1efada0dd5e4d11eef2c295f63f",
+  "wire_sha256": "13791fa3611b65ed28b94074e93f6e0e549ee581f4940c47795e5e9bf4c9cebc",
+  "full_keygen_sign_verify_checked": [
+    "ascending",
+    "tagged"
+  ],
+  "ordered_hash_transcripts_match": true
+}

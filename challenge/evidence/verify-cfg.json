@@ -1,0 +1,110 @@
+{
+  "scope": "decoded image CFG; conditional on documented semantic call/edge/HASH bounds and intact returns",
+  "visits_bound": 189220,
+  "compressions_bound": 3706,
+  "cycles_bound": 671000,
+  "included_HALT_and_rejection": true,
+  "official_checker": false,
+  "routines": {
+    "entry": {
+      "entries": 1,
+      "entry_potential": 4,
+      "visits_bound": 4,
+      "charged_backedges": {}
+    },
+    "run": {
+      "entries": 1,
+      "entry_potential": 267,
+      "visits_bound": 568,
+      "charged_backedges": {
+        "0x11b0": [
+          7,
+          43
+        ]
+      }
+    },
+    "climb": {
+      "entries": 13,
+      "entry_potential": 45,
+      "visits_bound": 6723,
+      "charged_backedges": {
+        "0x1510": [
+          45,
+          34
+        ],
+        "0x1550": [
+          128,
+          36
+        ]
+      }
+    },
+    "digits": {
+      "entries": 5,
+      "entry_potential": 33,
+      "visits_bound": 106595,
+      "charged_backedges": {
+        "0x160c": [
+          145,
+          15
+        ],
+        "0x1614": [
+          145,
+          20
+        ],
+        "0x161c": [
+          3625,
+          13
+        ],
+        "0x1620": [
+          3625,
+          14
+        ],
+        "0x1624": [
+          145,
+          24
+        ]
+      }
+    },
+    "wleaf": {
+      "entries": 5,
+      "entry_potential": 60,
+      "visits_bound": 67870,
+      "charged_backedges": {
+        "0x16e8": [
+          145,
+          15
+        ],
+        "0x173c": [
+          3335,
+          18
+        ],
+        "0x1740": [
+          145,
+          37
+        ]
+      }
+    },
+    "memset": {
+      "entries": 5,
+      "entry_potential": 7,
+      "visits_bound": 7460,
+      "charged_backedges": {
+        "0x1790": [
+          2475,
+          3
+        ]
+      }
+    },
+    "memcpy": {
+      "entries": 0,
+      "entry_potential": 9,
+      "visits_bound": 0,
+      "charged_backedges": {
+        "0x17b4": [
+          0,
+          5
+        ]
+      }
+    }
+  }
+}

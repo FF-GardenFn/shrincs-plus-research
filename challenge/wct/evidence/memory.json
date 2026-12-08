@@ -1,0 +1,94 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "steps_receipt_sha256": "0e096768e878c2dde7ff9994c4d5d18f295212029bec98a4fc68d8371f9eaa8b",
+  "modules_sha256": {
+    "ShrincsGolfCandidate.Wct5.Machine.Helpers": "a70138a4643d9d15fbec4bca14bf170cc0d8789290bb7f2faca73dd568e455b0",
+    "ShrincsGolfCandidate.WctCompact.Wire": "cc34fb2dcd2b183f9bda1994b423c5bca4f5729de9f24d2aef67de10d2529cfe",
+    "ShrincsGolfCandidate.WctCompact.Bytes": "df67425f49a2a3ea8dd9e3679e406b7965f2e8cc6c9a6c2fc5a8296cee06f446",
+    "ShrincsGolfCandidate.WctCompact.Memory": "b53c9d1269648bbb11731c3aa330d54bdac6691f32b71e46b29baefd2e8695e1"
+  },
+  "verbatim_memory_lemmas_sha256": {
+    "byteOffset_eq": "42d8f51b1414747379c84fe1a19f250e9288e2aee9941589e56af61b5a5e7db7",
+    "alignToDword_toNat": "27f80d988ce31d51a3b98f47042c2022628de282405c802d66335a277f556e8a",
+    "extractByte_getLsbD": "e38e7c30d29bd7b5ad144337180e1ae056919713495f35654c0d0137bb247b16",
+    "getLsbD_mask8": "db222a6a909db62aff79e00307d95fecb4ffa0fd62e3fc56ac47175d82a5c032",
+    "replaceByte_getLsbD": "2525e7ee1011f2438fd60a0ad0aa7b7a3e144d3ad363091a5f420fe189470e48",
+    "extractByte_replaceByte_eq": "460fad113b149ee10f133694e03e108fc73ebbc1dbb2c1e5a7c93ddff9c16e62",
+    "extractByte_replaceByte_ne": "a00c4ac136d54ffae85fdd5ce4353078134231fe729a1d2c70a41cce450eb0ad",
+    "byteOffset_lt_8": "b4615e10cd47d8fe79847d63db0c894c7feb0b921bf1520caf65c6e4e7e5d653",
+    "alignToDword_add_byteOffset": "02246e8d138cffdfd8b9267d105c336bd856143981d9070fc685b43d5023a9ff",
+    "getByte_setByte_eq": "fe88b1d3a8c7297ad4f968b1f0788a46b1cca387c9f5e9d5d885b82443f30ed5",
+    "getByte_setByte_ne": "229e3c60b766c65a3f78f4c64f9906ecbbe533117095e63cab47f1bad333ee8f"
+  },
+  "theorems": {
+    "keep_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "byte_bit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "packedPad_bit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cleared_bit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "highCounter_bit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pack_byte": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "expand_byte": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sg_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vr_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "byte_store": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sg_all_memory": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "vr_all_memory": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "addr_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sig_sg_bytes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sig_vr_bytes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "All input byte vectors and machine memories: both raw adapter final memories match the encoded or expanded bit vector in every signature byte; exact frame over all addresses. Uses the pinned machine-state word/byte definitions and original WCT5 byte-store lemmas. Does not establish the preceding/following original core computation."
+}

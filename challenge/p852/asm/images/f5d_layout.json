@@ -1,0 +1,1026 @@
+{
+ "pad": 8,
+ "data_base": 16539120,
+ "data_bytes": 238096,
+ "tables_lo": 16539120,
+ "tables_hi": 16772264,
+ "tables_bytes": 233144,
+ "pad_lo": 16772264,
+ "stack_lo": 16772272,
+ "stack_hi": 16776368,
+ "stack_room": 4096,
+ "legacy_base": 16776368,
+ "legacy_bytes": 848,
+ "layers": [
+  {
+   "layer": 0,
+   "count_off": 0,
+   "count_bytes": 44448,
+   "split_off": 44448,
+   "split_bytes": 6672,
+   "rows": 12,
+   "cols": 463,
+   "stride": 3704,
+   "u0": 46,
+   "u1": 462,
+   "m": 417,
+   "a": 11,
+   "b": 11,
+   "L": 22,
+   "w": 43,
+   "s": 508,
+   "P": 15,
+   "TC": 142035592033681007010538329329891147776,
+   "count_base": 16539120,
+   "split_base": 16583568
+  },
+  {
+   "layer": 1,
+   "count_off": 51120,
+   "count_bytes": 44448,
+   "split_off": 95568,
+   "split_bytes": 6672,
+   "rows": 12,
+   "cols": 463,
+   "stride": 3704,
+   "u0": 46,
+   "u1": 462,
+   "m": 417,
+   "a": 11,
+   "b": 11,
+   "L": 22,
+   "w": 43,
+   "s": 508,
+   "P": 15,
+   "TC": 142035592033681007010538329329891147776,
+   "count_base": 16590240,
+   "split_base": 16634688
+  },
+  {
+   "layer": 2,
+   "count_off": 102240,
+   "count_bytes": 55008,
+   "split_off": 157248,
+   "split_bytes": 7536,
+   "rows": 12,
+   "cols": 573,
+   "stride": 4584,
+   "u0": 50,
+   "u1": 520,
+   "m": 471,
+   "a": 10,
+   "b": 11,
+   "L": 21,
+   "w": 53,
+   "s": 622,
+   "P": 15,
+   "TC": 169025218261699242779187536112705994752,
+   "count_base": 16641360,
+   "split_base": 16696368
+  },
+  {
+   "layer": 3,
+   "count_off": 164784,
+   "count_bytes": 59928,
+   "split_off": 224712,
+   "split_bytes": 8432,
+   "rows": 11,
+   "cols": 681,
+   "stride": 5448,
+   "u0": 154,
+   "u1": 680,
+   "m": 527,
+   "a": 10,
+   "b": 10,
+   "L": 20,
+   "w": 69,
+   "s": 834,
+   "P": 15,
+   "TC": 200054930610380592565095717738128670720,
+   "count_base": 16703904,
+   "split_base": 16763832
+  }
+ ],
+ "legacy_changes": [
+  {
+   "offset": 32,
+   "layer": 0,
+   "field": "T*C low word",
+   "old": "0xb",
+   "new": "0xc28af207319e0000"
+  },
+  {
+   "offset": 40,
+   "layer": 0,
+   "field": "T*C high word",
+   "old": "0xa",
+   "new": "0x6adb0f5b48e03175"
+  },
+  {
+   "offset": 48,
+   "layer": 0,
+   "field": "count table base address",
+   "old": "0xce583bb812d37b3",
+   "new": "0xfc5df0"
+  },
+  {
+   "offset": 56,
+   "layer": 0,
+   "field": "split table base address",
+   "old": "0x4cc787565a5a99",
+   "new": "0xfd0b90"
+  },
+  {
+   "offset": 64,
+   "layer": 0,
+   "field": "count row stride (bytes)",
+   "old": "0x10",
+   "new": "0xe78"
+  },
+  {
+   "offset": 72,
+   "layer": 0,
+   "field": "u0 (low 32 bits) | m << 32",
+   "old": "0x200",
+   "new": "0x1a10000002e"
+  },
+  {
+   "offset": 80,
+   "layer": 0,
+   "field": "S (target sum)",
+   "old": "0x1fb",
+   "new": "0x1fc"
+  },
+  {
+   "offset": 88,
+   "layer": 0,
+   "field": "P (dense label width)",
+   "old": "0xd",
+   "new": "0xf"
+  },
+  {
+   "offset": 160,
+   "layer": 1,
+   "field": "T*C low word",
+   "old": "0xb",
+   "new": "0xc28af207319e0000"
+  },
+  {
+   "offset": 168,
+   "layer": 1,
+   "field": "T*C high word",
+   "old": "0xa",
+   "new": "0x6adb0f5b48e03175"
+  },
+  {
+   "offset": 176,
+   "layer": 1,
+   "field": "count table base address",
+   "old": "0xce583bb812d37b3",
+   "new": "0xfd25a0"
+  },
+  {
+   "offset": 184,
+   "layer": 1,
+   "field": "split table base address",
+   "old": "0x4cc787565a5a99",
+   "new": "0xfdd340"
+  },
+  {
+   "offset": 192,
+   "layer": 1,
+   "field": "count row stride (bytes)",
+   "old": "0x10",
+   "new": "0xe78"
+  },
+  {
+   "offset": 200,
+   "layer": 1,
+   "field": "u0 (low 32 bits) | m << 32",
+   "old": "0x200",
+   "new": "0x1a10000002e"
+  },
+  {
+   "offset": 208,
+   "layer": 1,
+   "field": "S (target sum)",
+   "old": "0x1fb",
+   "new": "0x1fc"
+  },
+  {
+   "offset": 216,
+   "layer": 1,
+   "field": "P (dense label width)",
+   "old": "0xd",
+   "new": "0xf"
+  },
+  {
+   "offset": 288,
+   "layer": 2,
+   "field": "T*C low word",
+   "old": "0xa",
+   "new": "0xdaa946c847f20000"
+  },
+  {
+   "offset": 296,
+   "layer": 2,
+   "field": "T*C high word",
+   "old": "0xa",
+   "new": "0x7f2912aaedfd9449"
+  },
+  {
+   "offset": 304,
+   "layer": 2,
+   "field": "count table base address",
+   "old": "0x26d533a4acd9559",
+   "new": "0xfded50"
+  },
+  {
+   "offset": 312,
+   "layer": 2,
+   "field": "split table base address",
+   "old": "0x26d533a4acd9559",
+   "new": "0xfec430"
+  },
+  {
+   "offset": 320,
+   "layer": 2,
+   "field": "count row stride (bytes)",
+   "old": "0x40",
+   "new": "0x11e8"
+  },
+  {
+   "offset": 328,
+   "layer": 2,
+   "field": "u0 (low 32 bits) | m << 32",
+   "old": "0x40",
+   "new": "0x1d700000032"
+  },
+  {
+   "offset": 344,
+   "layer": 2,
+   "field": "P (dense label width)",
+   "old": "0xc",
+   "new": "0xf"
+  },
+  {
+   "offset": 416,
+   "layer": 3,
+   "field": "T*C low word",
+   "old": "0x9",
+   "new": "0x1b18aa4e21910000"
+  },
+  {
+   "offset": 424,
+   "layer": 3,
+   "field": "T*C high word",
+   "old": "0xa",
+   "new": "0x96812d9a7bd410b3"
+  },
+  {
+   "offset": 432,
+   "layer": 3,
+   "field": "count table base address",
+   "old": "0x7df37c6dfc47a5",
+   "new": "0xfee1a0"
+  },
+  {
+   "offset": 440,
+   "layer": 3,
+   "field": "split table base address",
+   "old": "0x21f2a089a4ff4f79",
+   "new": "0xffcbb8"
+  },
+  {
+   "offset": 448,
+   "layer": 3,
+   "field": "count row stride (bytes)",
+   "old": "0x200",
+   "new": "0x1548"
+  },
+  {
+   "offset": 456,
+   "layer": 3,
+   "field": "u0 (low 32 bits) | m << 32",
+   "old": "0x4",
+   "new": "0x20f0000009a"
+  },
+  {
+   "offset": 472,
+   "layer": 3,
+   "field": "P (dense label width)",
+   "old": "0xb",
+   "new": "0xf"
+  }
+ ],
+ "code": {
+  "keygen": {
+   "words": 208,
+   "bytes": 832
+  },
+  "sign": {
+   "words": 1784,
+   "bytes": 245232
+  },
+  "verify": {
+   "words": 1338,
+   "bytes": 243448
+  }
+ },
+ "dense_eval": {
+  "sign": {
+   "addr": 10712,
+   "word": 1654,
+   "words": 130
+  },
+  "verify": {
+   "addr": 8928,
+   "word": 1208,
+   "words": 130
+  }
+ },
+ "new_labels": {
+  "sign": {
+   "start__1": 4100,
+   "sg_entry_shim": 5460,
+   "ps_top_shim": 5472,
+   "gc_tb__4": 10004,
+   "gc_tb__19": 10064,
+   "gc_tb__20": 10068,
+   "gc_l3__56": 10464,
+   "gc_l3__75": 10540,
+   "gc_l3__88": 10592,
+   "gc_l3__101": 10644,
+   "gc_l3__105": 10660,
+   "dense_eval": 10712,
+   "dn_inrange": 10816,
+   "dn_rank": 10844,
+   "dn_bs": 10888,
+   "dn_bs_ge": 10928,
+   "dn_bs_lt": 10936,
+   "dn_bs_done": 10944,
+   "dn_split": 10980,
+   "dn_div": 11040,
+   "dn_div_next": 11068,
+   "dn_fail": 11132,
+   "dn_half": 11144,
+   "dn_pos": 11156,
+   "dn_probe": 11172,
+   "dn_take": 11196,
+   "dn_last": 11220
+  },
+  "verify": {
+   "vf_entry_shim": 5352,
+   "us_c3_shim": 5364,
+   "dense_eval": 8928,
+   "dn_inrange": 9032,
+   "dn_rank": 9060,
+   "dn_bs": 9104,
+   "dn_bs_ge": 9144,
+   "dn_bs_lt": 9152,
+   "dn_bs_done": 9160,
+   "dn_split": 9196,
+   "dn_div": 9256,
+   "dn_div_next": 9284,
+   "dn_fail": 9348,
+   "dn_half": 9360,
+   "dn_pos": 9372,
+   "dn_probe": 9388,
+   "dn_take": 9412,
+   "dn_last": 9436
+  }
+ },
+ "A": 489512,
+ "patches": [
+  {
+   "image": "sign",
+   "word": 0,
+   "pc": "0x1000",
+   "old": "jal ra, +5892",
+   "new": "jal ra, +1364",
+   "old_hex": "704010ef",
+   "new_hex": "554000ef",
+   "why": "entry: through the sp shim, which tail-jumps to N's gc_tb (ra = 0x1004 as in N) (was `jal ra, gc_tb`)"
+  },
+  {
+   "image": "sign",
+   "word": 340,
+   "pc": "0x1550",
+   "old": "lui t0, 0x1",
+   "new": "jal zero, +5256",
+   "old_hex": "000012b7",
+   "new_hex": "4880106f",
+   "why": "wots_eval_digest -> the dense decoder (appended); the old body is dead or shims (was `lui t0, 0x1`)"
+  },
+  {
+   "image": "sign",
+   "word": 341,
+   "pc": "0x1554",
+   "old": "addi t0, t0, 64",
+   "new": "lui sp, 0x1000",
+   "old_hex": "04028293",
+   "new_hex": "01000137",
+   "why": "entry shim: the data now starts below 0xfffcb0 (LAYOUT.md); set sp = 0xfffcb0 (N's initial sp) first (was `addi t0, t0, 64`)"
+  },
+  {
+   "image": "sign",
+   "word": 342,
+   "pc": "0x1558",
+   "old": "ld t3, 0(t0)",
+   "new": "addi sp, sp, -848",
+   "old_hex": "0002be03",
+   "new_hex": "cb010113",
+   "why": "entry shim: the data now starts below 0xfffcb0 (LAYOUT.md); set sp = 0xfffcb0 (N's initial sp) first (was `ld t3, 0(t0)`)"
+  },
+  {
+   "image": "sign",
+   "word": 343,
+   "pc": "0x155c",
+   "old": "ld t4, 8(t0)",
+   "new": "jal zero, +4520",
+   "old_hex": "0082be83",
+   "new_hex": "1a80106f",
+   "why": "entry shim: N's word 0 called gc_tb; gc_tb ends by jumping to word 1 (was `ld t4, 8(t0)`)"
+  },
+  {
+   "image": "sign",
+   "word": 344,
+   "pc": "0x1560",
+   "old": "slli t4, t4, 3",
+   "new": "slli t1, a5, 32",
+   "old_hex": "003e9e93",
+   "new_hex": "02079313",
+   "why": "pack top shim: limb 6 = the low 32 bits of the top's last word (was `slli t4, t4, 3`)"
+  },
+  {
+   "image": "sign",
+   "word": 345,
+   "pc": "0x1564",
+   "old": "srli t4, t4, 3",
+   "new": "srli t1, t1, 32",
+   "old_hex": "003ede93",
+   "new_hex": "02035313",
+   "why": "pack top shim (was `srli t4, t4, 3`)"
+  },
+  {
+   "image": "sign",
+   "word": 346,
+   "pc": "0x1568",
+   "old": "ld t1, 16(t0)",
+   "new": "sd t1, 48(t0)",
+   "old_hex": "0102b303",
+   "new_hex": "0262b823",
+   "why": "pack top shim: limb 6 (was `ld t1, 16(t0)`)"
+  },
+  {
+   "image": "sign",
+   "word": 347,
+   "pc": "0x156c",
+   "old": "ld t2, 24(t0)",
+   "new": "srli t1, a5, 32",
+   "old_hex": "0182b383",
+   "new_hex": "0207d313",
+   "why": "pack top shim: limb 7 = top bits 224..224 (was `ld t2, 24(t0)`)"
+  },
+  {
+   "image": "sign",
+   "word": 348,
+   "pc": "0x1570",
+   "old": "addi t5, zero, 5",
+   "new": "sd t1, 56(t0)",
+   "old_hex": "00500f13",
+   "new_hex": "0262bc23",
+   "why": "pack top shim: limb 7 (was `addi t5, zero, 5`)"
+  },
+  {
+   "image": "sign",
+   "word": 349,
+   "pc": "0x1574",
+   "old": "remu t1, t1, t5",
+   "new": "jal zero, +1048",
+   "old_hex": "03e37333",
+   "new_hex": "4180006f",
+   "why": "pack top shim: back to the tail-zero loop (was `remu t1, t1, t5`)"
+  },
+  {
+   "image": "sign",
+   "word": 490,
+   "pc": "0x17a8",
+   "old": "addi s5, zero, 13",
+   "new": "addi s5, zero, 15",
+   "old_hex": "00d00a93",
+   "new_hex": "00f00a93",
+   "why": "carried slot 5: P (was `addi s5, zero, 13`)"
+  },
+  {
+   "image": "sign",
+   "word": 493,
+   "pc": "0x17b4",
+   "old": "addi s5, zero, 13",
+   "new": "addi s5, zero, 15",
+   "old_hex": "00d00a93",
+   "new_hex": "00f00a93",
+   "why": "carried slot 15: P (was `addi s5, zero, 13`)"
+  },
+  {
+   "image": "sign",
+   "word": 496,
+   "pc": "0x17c0",
+   "old": "addi s5, zero, 12",
+   "new": "addi s5, zero, 15",
+   "old_hex": "00c00a93",
+   "new_hex": "00f00a93",
+   "why": "carried slot 25: P (was `addi s5, zero, 12`)"
+  },
+  {
+   "image": "sign",
+   "word": 499,
+   "pc": "0x17cc",
+   "old": "addi s5, zero, 11",
+   "new": "addi s5, zero, 15",
+   "old_hex": "00b00a93",
+   "new_hex": "00f00a93",
+   "why": "carried slot 34: P (was `addi s5, zero, 11`)"
+  },
+  {
+   "image": "sign",
+   "word": 554,
+   "pc": "0x18a8",
+   "old": "addi t3, zero, 171",
+   "new": "addi t3, zero, 169",
+   "old_hex": "0ab00e13",
+   "new_hex": "0a900e13",
+   "why": "169 middle bytes (was `addi t3, zero, 171`)"
+  },
+  {
+   "image": "sign",
+   "word": 561,
+   "pc": "0x18c4",
+   "old": "lbu t0, 171(t0)",
+   "new": "lbu t0, 169(t0)",
+   "old_hex": "0ab2c283",
+   "new_hex": "0a92c283",
+   "why": "remMid = MIDBUF byte 169 (was `lbu t0, 171(t0)`)"
+  },
+  {
+   "image": "sign",
+   "word": 576,
+   "pc": "0x1900",
+   "old": "slli t5, t2, 3",
+   "new": "slli t5, t2, 8",
+   "old_hex": "00339f13",
+   "new_hex": "00839f13",
+   "why": "salt at top bit 8 (was `slli t5, t2, 3`)"
+  },
+  {
+   "image": "sign",
+   "word": 578,
+   "pc": "0x1908",
+   "old": "srli t6, t2, 61",
+   "new": "srli t6, t2, 56",
+   "old_hex": "03d3df93",
+   "new_hex": "0383df93",
+   "why": "salt at top bit 8 (was `srli t6, t2, 61`)"
+  },
+  {
+   "image": "sign",
+   "word": 579,
+   "pc": "0x190c",
+   "old": "slli a4, t3, 3",
+   "new": "slli a4, t3, 8",
+   "old_hex": "003e1713",
+   "new_hex": "008e1713",
+   "why": "salt at top bit 8 (was `slli a4, t3, 3`)"
+  },
+  {
+   "image": "sign",
+   "word": 581,
+   "pc": "0x1914",
+   "old": "srli a4, t3, 61",
+   "new": "srli a4, t3, 56",
+   "old_hex": "03de5713",
+   "new_hex": "038e5713",
+   "why": "salt at top bit 8 (was `srli a4, t3, 61`)"
+  },
+  {
+   "image": "sign",
+   "word": 582,
+   "pc": "0x1918",
+   "old": "slli a5, t4, 3",
+   "new": "slli a5, t4, 8",
+   "old_hex": "003e9793",
+   "new_hex": "008e9793",
+   "why": "salt bit 128 at top bit 136 (was `slli a5, t4, 3`)"
+  },
+  {
+   "image": "sign",
+   "word": 584,
+   "pc": "0x1920",
+   "old": "slli a5, a0, 4",
+   "new": "slli a5, a0, 9",
+   "old_hex": "00451793",
+   "new_hex": "00951793",
+   "why": "ctr0 at top bit 137 (was `slli a5, a0, 4`)"
+  },
+  {
+   "image": "sign",
+   "word": 586,
+   "pc": "0x1928",
+   "old": "slli a5, a1, 27",
+   "new": "slli a5, a1, 32",
+   "old_hex": "01b59793",
+   "new_hex": "02059793",
+   "why": "ctr1 at top bit 160 (was `slli a5, a1, 27`)"
+  },
+  {
+   "image": "sign",
+   "word": 588,
+   "pc": "0x1930",
+   "old": "slli a5, a2, 50",
+   "new": "slli a5, a2, 55",
+   "old_hex": "03261793",
+   "new_hex": "03761793",
+   "why": "ctr2Lo at top bit 183 (was `slli a5, a2, 50`)"
+  },
+  {
+   "image": "sign",
+   "word": 590,
+   "pc": "0x1938",
+   "old": "srli a5, a2, 14",
+   "new": "srli a5, a2, 9",
+   "old_hex": "00e65793",
+   "new_hex": "00965793",
+   "why": "ctr2Lo: its bits above top bit 191 (was `srli a5, a2, 14`)"
+  },
+  {
+   "image": "sign",
+   "word": 591,
+   "pc": "0x193c",
+   "old": "slli a6, a3, 6",
+   "new": "slli a6, a3, 11",
+   "old_hex": "00669813",
+   "new_hex": "00b69813",
+   "why": "ctr3 at top bit 203 (was `slli a6, a3, 6`)"
+  },
+  {
+   "image": "sign",
+   "word": 610,
+   "pc": "0x1988",
+   "old": "sd a5, 48(t0)",
+   "new": "jal zero, -1064",
+   "old_hex": "02f2b823",
+   "new_hex": "bd9ff06f",
+   "why": "the top's last word has 33 bits: limbs 6 and 7 stored by the shim (was `sd a5, 48(t0)`)"
+  },
+  {
+   "image": "sign",
+   "word": 612,
+   "pc": "0x1990",
+   "old": "addi t1, t1, -1736",
+   "new": "addi t1, t1, -1728",
+   "old_hex": "93830313",
+   "new_hex": "94030313",
+   "why": "tail-zero loop from limb 8 (limb 7 written by the shim) (was `addi t1, t1, -1736`)"
+  },
+  {
+   "image": "sign",
+   "word": 652,
+   "pc": "0x1a30",
+   "old": "addi s0, s0, -1242",
+   "new": "addi s0, s0, -1244",
+   "old_hex": "b2640413",
+   "new_hex": "b2440413",
+   "why": "tail at wire byte 2772 (was `addi s0, s0, -1242`)"
+  },
+  {
+   "image": "verify",
+   "word": 0,
+   "pc": "0x1000",
+   "old": "jal ra, +1708",
+   "new": "jal ra, +1256",
+   "old_hex": "6ac000ef",
+   "new_hex": "4e8000ef",
+   "why": "entry: through the sp shim (ra = 0x1004; unpack_sig returns to word 1) (was `jal ra, unpack_sig`)"
+  },
+  {
+   "image": "verify",
+   "word": 313,
+   "pc": "0x14e4",
+   "old": "lui t0, 0x1",
+   "new": "jal zero, +3580",
+   "old_hex": "000012b7",
+   "new_hex": "5fd0006f",
+   "why": "wots_eval_digest -> the dense decoder (appended); the old body is dead or shims (was `lui t0, 0x1`)"
+  },
+  {
+   "image": "verify",
+   "word": 314,
+   "pc": "0x14e8",
+   "old": "addi t0, t0, 64",
+   "new": "lui sp, 0x1000",
+   "old_hex": "04028293",
+   "new_hex": "01000137",
+   "why": "entry shim: the data now starts below 0xfffcb0 (LAYOUT.md); set sp = 0xfffcb0 (N's initial sp) first (was `addi t0, t0, 64`)"
+  },
+  {
+   "image": "verify",
+   "word": 315,
+   "pc": "0x14ec",
+   "old": "ld t3, 0(t0)",
+   "new": "addi sp, sp, -848",
+   "old_hex": "0002be03",
+   "new_hex": "cb010113",
+   "why": "entry shim: the data now starts below 0xfffcb0 (LAYOUT.md); set sp = 0xfffcb0 (N's initial sp) first (was `ld t3, 0(t0)`)"
+  },
+  {
+   "image": "verify",
+   "word": 316,
+   "pc": "0x14f0",
+   "old": "ld t4, 8(t0)",
+   "new": "jal zero, +444",
+   "old_hex": "0082be83",
+   "new_hex": "1bc0006f",
+   "why": "entry shim: tail-jump to unpack_sig (returns to 0x1004) (was `ld t4, 8(t0)`)"
+  },
+  {
+   "image": "verify",
+   "word": 317,
+   "pc": "0x14f4",
+   "old": "slli t4, t4, 3",
+   "new": "lui t6, 0x2",
+   "old_hex": "003e9e93",
+   "new_hex": "00002fb7",
+   "why": "unpack ctr3 shim: limb 7 holds top bit 224 (was `slli t4, t4, 3`)"
+  },
+  {
+   "image": "verify",
+   "word": 318,
+   "pc": "0x14f8",
+   "old": "srli t4, t4, 3",
+   "new": "ld t6, -1736(t6)",
+   "old_hex": "003ede93",
+   "new_hex": "938fbf83",
+   "why": "unpack ctr3 shim: limb 7 (0 or 1 after the range check) (was `srli t4, t4, 3`)"
+  },
+  {
+   "image": "verify",
+   "word": 319,
+   "pc": "0x14fc",
+   "old": "ld t1, 16(t0)",
+   "new": "slli t6, t6, 21",
+   "old_hex": "0102b303",
+   "new_hex": "015f9f93",
+   "why": "unpack ctr3 shim (was `ld t1, 16(t0)`)"
+  },
+  {
+   "image": "verify",
+   "word": 320,
+   "pc": "0x1500",
+   "old": "ld t2, 24(t0)",
+   "new": "or t5, t5, t6",
+   "old_hex": "0182b383",
+   "new_hex": "01ff6f33",
+   "why": "unpack ctr3 shim (was `ld t2, 24(t0)`)"
+  },
+  {
+   "image": "verify",
+   "word": 321,
+   "pc": "0x1504",
+   "old": "addi t5, zero, 5",
+   "new": "jal zero, +868",
+   "old_hex": "00500f13",
+   "new_hex": "3640006f",
+   "why": "unpack ctr3 shim: back to the store of ctr3 (was `addi t5, zero, 5`)"
+  },
+  {
+   "image": "verify",
+   "word": 436,
+   "pc": "0x16d0",
+   "old": "addi s0, s0, -1242",
+   "new": "addi s0, s0, -1244",
+   "old_hex": "b2640413",
+   "new_hex": "b2440413",
+   "why": "tail at wire byte 2772 (was `addi s0, s0, -1242`)"
+  },
+  {
+   "image": "verify",
+   "word": 480,
+   "pc": "0x1780",
+   "old": "addi t0, t0, -1736",
+   "new": "addi t0, t0, -1728",
+   "old_hex": "93828293",
+   "new_hex": "94028293",
+   "why": "range check: the OR loop from limb 8 (was `addi t0, t0, -1736`)"
+  },
+  {
+   "image": "verify",
+   "word": 481,
+   "pc": "0x1784",
+   "old": "addi t1, t0, 104",
+   "new": "addi t1, t0, 96",
+   "old_hex": "06828313",
+   "new_hex": "06028313",
+   "why": "range check: to limb 19 (was `addi t1, t0, 104`)"
+  },
+  {
+   "image": "verify",
+   "word": 483,
+   "pc": "0x178c",
+   "old": "srli t2, t2, 28",
+   "new": "srli t2, t2, 1",
+   "old_hex": "01c3d393",
+   "new_hex": "0013d393",
+   "why": "range check: top < 2^225 (limb 7 above bit 0) (was `srli t2, t2, 28`)"
+  },
+  {
+   "image": "verify",
+   "word": 504,
+   "pc": "0x17e0",
+   "old": "andi s5, t1, 7",
+   "new": "andi s5, t1, 255",
+   "old_hex": "00737a93",
+   "new_hex": "0ff37a93",
+   "why": "remMid 8 bits (was `andi s5, t1, 7`)"
+  },
+  {
+   "image": "verify",
+   "word": 505,
+   "pc": "0x17e4",
+   "old": "srli t5, t1, 3",
+   "new": "srli t5, t1, 8",
+   "old_hex": "00335f13",
+   "new_hex": "00835f13",
+   "why": "salt at top bit 8 (was `srli t5, t1, 3`)"
+  },
+  {
+   "image": "verify",
+   "word": 506,
+   "pc": "0x17e8",
+   "old": "slli t6, t2, 61",
+   "new": "slli t6, t2, 56",
+   "old_hex": "03d39f93",
+   "new_hex": "03839f93",
+   "why": "salt at top bit 8 (was `slli t6, t2, 61`)"
+  },
+  {
+   "image": "verify",
+   "word": 511,
+   "pc": "0x17fc",
+   "old": "srli t5, t2, 3",
+   "new": "srli t5, t2, 8",
+   "old_hex": "0033df13",
+   "new_hex": "0083df13",
+   "why": "salt at top bit 8 (was `srli t5, t2, 3`)"
+  },
+  {
+   "image": "verify",
+   "word": 512,
+   "pc": "0x1800",
+   "old": "slli t6, t3, 61",
+   "new": "slli t6, t3, 56",
+   "old_hex": "03de1f93",
+   "new_hex": "038e1f93",
+   "why": "salt at top bit 8 (was `slli t6, t3, 61`)"
+  },
+  {
+   "image": "verify",
+   "word": 515,
+   "pc": "0x180c",
+   "old": "srli t5, t3, 3",
+   "new": "srli t5, t3, 8",
+   "old_hex": "003e5f13",
+   "new_hex": "008e5f13",
+   "why": "salt bit 128 at top bit 136 (was `srli t5, t3, 3`)"
+  },
+  {
+   "image": "verify",
+   "word": 520,
+   "pc": "0x1820",
+   "old": "srli t5, t3, 4",
+   "new": "srli t5, t3, 9",
+   "old_hex": "004e5f13",
+   "new_hex": "009e5f13",
+   "why": "ctr0 at top bit 137 (was `srli t5, t3, 4`)"
+  },
+  {
+   "image": "verify",
+   "word": 524,
+   "pc": "0x1830",
+   "old": "srli t5, t3, 27",
+   "new": "srli t5, t3, 32",
+   "old_hex": "01be5f13",
+   "new_hex": "020e5f13",
+   "why": "ctr1 at top bit 160 (was `srli t5, t3, 27`)"
+  },
+  {
+   "image": "verify",
+   "word": 528,
+   "pc": "0x1840",
+   "old": "srli t5, t3, 50",
+   "new": "srli t5, t3, 55",
+   "old_hex": "032e5f13",
+   "new_hex": "037e5f13",
+   "why": "ctr2Lo at top bit 183 (was `srli t5, t3, 50`)"
+  },
+  {
+   "image": "verify",
+   "word": 529,
+   "pc": "0x1844",
+   "old": "andi t6, t4, 63",
+   "new": "andi t6, t4, 2047",
+   "old_hex": "03feff93",
+   "new_hex": "7ffeff93",
+   "why": "ctr2Lo: its bits in limb 6 (was `andi t6, t4, 63`)"
+  },
+  {
+   "image": "verify",
+   "word": 530,
+   "pc": "0x1848",
+   "old": "slli t6, t6, 14",
+   "new": "slli t6, t6, 9",
+   "old_hex": "00ef9f93",
+   "new_hex": "009f9f93",
+   "why": "ctr2Lo: after its bits in the third word (was `slli t6, t6, 14`)"
+  },
+  {
+   "image": "verify",
+   "word": 535,
+   "pc": "0x185c",
+   "old": "srli t5, t4, 6",
+   "new": "srli t5, t4, 11",
+   "old_hex": "006edf13",
+   "new_hex": "00bedf13",
+   "why": "ctr3 at top bit 203: 21 bits from limb 6 (was `srli t5, t4, 6`)"
+  },
+  {
+   "image": "verify",
+   "word": 536,
+   "pc": "0x1860",
+   "old": "slli t5, t5, 42",
+   "new": "jal zero, -876",
+   "old_hex": "02af1f13",
+   "new_hex": "c95ff06f",
+   "why": "ctr3: its last bit from limb 7 (shim) (was `slli t5, t5, 42`)"
+  },
+  {
+   "image": "verify",
+   "word": 551,
+   "pc": "0x189c",
+   "old": "addi t3, zero, 171",
+   "new": "addi t3, zero, 169",
+   "old_hex": "0ab00e13",
+   "new_hex": "0a900e13",
+   "why": "169 middle bytes (was `addi t3, zero, 171`)"
+  },
+  {
+   "image": "verify",
+   "word": 558,
+   "pc": "0x18b8",
+   "old": "sb s5, 171(t1)",
+   "new": "sb s5, 169(t1)",
+   "old_hex": "0b5305a3",
+   "new_hex": "0b5304a3",
+   "why": "remMid = MIDBUF byte 169 (was `sb s5, 171(t1)`)"
+  },
+  {
+   "image": "verify",
+   "word": 588,
+   "pc": "0x1930",
+   "old": "addi s5, zero, 13",
+   "new": "addi s5, zero, 15",
+   "old_hex": "00d00a93",
+   "new_hex": "00f00a93",
+   "why": "carried slot 5: P (was `addi s5, zero, 13`)"
+  },
+  {
+   "image": "verify",
+   "word": 592,
+   "pc": "0x1940",
+   "old": "addi s5, zero, 13",
+   "new": "addi s5, zero, 15",
+   "old_hex": "00d00a93",
+   "new_hex": "00f00a93",
+   "why": "carried slot 15: P (was `addi s5, zero, 13`)"
+  },
+  {
+   "image": "verify",
+   "word": 596,
+   "pc": "0x1950",
+   "old": "addi s5, zero, 12",
+   "new": "addi s5, zero, 15",
+   "old_hex": "00c00a93",
+   "new_hex": "00f00a93",
+   "why": "carried slot 25: P (was `addi s5, zero, 12`)"
+  },
+  {
+   "image": "verify",
+   "word": 600,
+   "pc": "0x1960",
+   "old": "addi s5, zero, 11",
+   "new": "addi s5, zero, 15",
+   "old_hex": "00b00a93",
+   "new_hex": "00f00a93",
+   "why": "carried slot 34: P (was `addi s5, zero, 11`)"
+  }
+ ]
+}

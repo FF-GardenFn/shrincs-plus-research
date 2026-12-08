@@ -1,0 +1,87 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "full_vcvio_build": false,
+  "source_sha256": {
+    "Wire": "598b227e706d54f75bfbb59d00c50ccc2dbda55e44f861b414ac88f3fee8244f",
+    "Fields": "aa5c228f291c5cb3b91f2ddcf6ac08266745c696ce1f2c8f8b79b662c01dbe16"
+  },
+  "routing_sha256": "31412578c6a3caac781d86f55fb23eac85c407b024d92e7517966b4f110d03b6",
+  "scope": "Native Lean BitVec at the exact official input/output widths and actual overlay pack/fill, nonce and counter extraction. All input bits arbitrary. Only the default import header differs for the small installation.",
+  "theorems": {
+    "bits_word": [
+      "propext",
+      "Quot.sound"
+    ],
+    "word_bits": [
+      "propext",
+      "Quot.sound"
+    ],
+    "at_bits": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pack_fill": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fill_pack": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fill_pack_original_low": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pack_bit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fill_bit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonce_source": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pack_nonce": [
+      "propext",
+      "Quot.sound"
+    ],
+    "low_selector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "low_slot": [
+      "propext"
+    ],
+    "fill_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fill_high": [
+      "propext",
+      "Quot.sound"
+    ],
+    "low_of_field": [
+      "propext",
+      "Quot.sound"
+    ],
+    "high_of_field": [
+      "propext",
+      "Quot.sound"
+    ],
+    "honest_block_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "original_low_of_nat": [
+      "propext",
+      "Quot.sound"
+    ]
+  }
+}

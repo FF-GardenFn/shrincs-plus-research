@@ -1,0 +1,619 @@
+{
+  "command": "python3 -B enum15/gate16/callerproof.py",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "native_arguments": [
+    "-j1",
+    "-M540",
+    "38s per module"
+  ],
+  "signed_image_revision": "334eef7a430eefcc8ee875b48a5c6cdd01e98e90",
+  "parent_revision": "1dd11c4f7cc45772b12d2c726e4c3ba47309a5c0",
+  "prior_machine_receipt_sha256": "5b739d51f2cdb9f99ccdf5f618ae1391edd666f4635a739d34677834aea3d60c",
+  "code_sha256": "15e038a1d4768ff51e32fdde9dc196e038b0caeeedd3f78544878462716cf230",
+  "data_sha256": "e92b5ac6e05dc71481f22b281c8665c0c1292e186fdc9186ddc190a88015d5f0",
+  "arithmetic_receipt_sha256": "935c10277b9e882681ecbd78b61b9a7ad3f9ed12f2c3798bb6b73f09c9ea895c",
+  "source_sha256": {
+    "LimbMath.lean": "9c80cd7f461a8063a329fb42119edbf5062fc01cf5737df856c91615adacc0e8",
+    "RowSetup.lean": "62aba76e1b6d71c4282d89b6f9070caba291d0c77bb9c683c26421f0cb2f1c89",
+    "ReadMass.lean": "e0815a2783b429b0b4a10dd9a0cc4ee186ca78adde3ad7a02ee3babf501f73a3",
+    "GateRank.lean": "0be4b4dfbd305b57e1948e808da0f792bc2bc552152ff6267b04ccff6eef91aa",
+    "TargetSearch.lean": "94e32bfdd9bdea53101954926ab0998dcb563eab5d10976416631e258e8d7be6",
+    "SuffixCaller.lean": "b0087b1883f4a022478d01c01b32d7b81867b33c5fd015ad33d7ad76441be22a",
+    "CallerDigit.lean": "2a8867bfcdd5a4310ea2ba6767193a302620cab6865c2d72bfd024a4eae6fe6b",
+    "callerproof.py": "70976ff052a8f5451e130795f7cbaf238f166d7a3b095fc1196e71cfb1d0d698",
+    "callerblocks.py": "1d026b7be68738c1d302502692eae4d847671d74f9bd8194feb0f218bea7acb1"
+  },
+  "caller_fetch_words": {
+    "0x270c": "004a1713",
+    "0x2710": "00e98733",
+    "0x2714": "00073983",
+    "0x2718": "00873703",
+    "0x271c": "01553bb3",
+    "0x2720": "416f8fb3",
+    "0x2724": "41550ab3",
+    "0x2728": "417f8fb3",
+    "0x272c": "013a8533",
+    "0x2730": "00ef8733",
+    "0x2734": "01553fb3",
+    "0x2738": "41478a33",
+    "0x273c": "01f70fb3",
+    "0x275c": "00163713",
+    "0x2760": "00f32933",
+    "0x2764": "fff70713",
+    "0x2768": "41078bbb",
+    "0x276c": "01177733",
+    "0x2770": "003b8a1b",
+    "0x2774": "41200933",
+    "0x2778": "00471713",
+    "0x277c": "01497a33",
+    "0x2780": "00098913",
+    "0x2784": "00ee89b3",
+    "0x2788": "000a0c63",
+    "0x278c": "004a1713",
+    "0x2790": "00e98733",
+    "0x2794": "ff073c03",
+    "0x2798": "ff873c83",
+    "0x279c": "00c0006f",
+    "0x27a0": "00000c13",
+    "0x27a4": "00000c93",
+    "0x27a8": "00479713",
+    "0x27ac": "00e98733",
+    "0x27b0": "00073a83",
+    "0x27b4": "00873b03",
+    "0x27b8": "018ab733",
+    "0x27bc": "419b0cb3",
+    "0x27c0": "40ec8cb3",
+    "0x27c4": "418a8c33",
+    "0x27c8": "059f8463",
+    "0x27cc": "019fbd33",
+    "0x27d0": "040d1463",
+    "0x2810": "01853d33",
+    "0x2814": "fc0d00e3",
+    "0x2818": "eefa5ae3",
+    "0x281c": "fff54b93",
+    "0x2820": "ffffc713",
+    "0x2824": "017a8bb3",
+    "0x2828": "015bbc33",
+    "0x282c": "00eb0733",
+    "0x2830": "01870c33",
+    "0x2834": "00078c93",
+    "0x2838": "0100006f"
+  },
+  "generated_modules_sha256": {
+    "RiscvZkvm.Rv64.Word": "ce60c89c8adca680cf838ca27fb5974af246b7c0e40711db1570b499d7ec5de0",
+    "RiscvZkvm.Rv64.Basic": "08bfde11f638e24f1d1d5a7e09a912b33aa6b2ae8e29359c3f6b5adae9df6cae",
+    "RiscvZkvm.Interpreter.Decode": "a657e6239e8d14585400aaebc7aae24a3a8d36930fdc987ba51b380a24030d78",
+    "RiscvZkvm.Rv64.ZiskAccel": "66c088141b0584255f130b8a072f64caf1024b92b3934f289be3c66e619d6e23",
+    "RiscvZkvm.Rv64.Instructions": "37f2ac807b8f22578a518e7eef17763e81a414fedf88e19c60ee45796b72fcdf",
+    "RiscvZkvm.Rv64.Execution": "bce49c8f3dc9ab062778a9be96ea059f81d9a36eee48b9a50e2257f73f3b9b61",
+    "RiscvZkvm.Rv64.StepOn": "f86a6d17d7dfeb89cee6c9af10486aadb9a2ec2f376b685396699516d2ac966f",
+    "ShrincsGolf.Parameters": "127afe36fcc05704c3e515ec4d30ccbcd7b8f2f3f80a7e42b1abd8fa447486d6",
+    "ShrincsGolf.Riscv": "014e7596825dc8b6df141574d12c56ede84ba2898c0f9b922d36aa4ea63eea73",
+    "ShrincsGolf.Statements": "d0e4e4b218c850b2ccdb2e6f03eaa46597793d22f5beff680f299f130b7ddb4a",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Steps": "89613ab9b8e914a545a3844588617c6bcf7a3482513c38eb315f800344454d7a",
+    "Search": "da117d145bc45c4d8c2db55e79db281efcf1cebf7d6fc78b03bc36368423403e",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Front0": "96c44f8faadd241892e630e6df28a8e19e03d52226281e3731be480332db1b1d",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Front240": "8ee716e3be05e74a48ed22ecc7bf0b9b510e46a6ec31a5ba3c589ca2d2b201a8",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Front480": "1b44aa4db33bc59c8cc4973a4287dc668dfab1c0cebfd5461a97d869d25411db",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Front720": "e7eab5504fa58349ced2ddf0daecc26a28914ea0fc7380dd3fb2926e8cbf8204",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Front960": "20b3f58a4a5a929b7ba66ad132396fc1af420c1d1b8c93268560a32995912ad6",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Front1200": "95fae1491ea4dac8186affa4b9c5dc555428f5083d8b0a77aa8e9d5cdedf0e4d",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Front1440": "055f5b12d1298d9bea8705bf04dfc0a638e513d71c1b84d05d625328ef50e657",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Suffixwords0": "cd694fde0755a196d23b9c3ddb004c030936285978a3fb4cae3c669fc0236031",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Suffixwords240": "491a7524b8453ec1f3bede40c2c1d896ebdb86f331d34f572caefda15ab3c438",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Words": "8f590e220094fc1a8fc2f258df457fc39da3ba66603f9c3c231c2beb0bd70df1",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Fetch": "5ed22f138f006d670e6972446cd94efdeb863a2eb686365b00814a02b2d00e52",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Paths": "938e184a92a5ee25be87a49ee2922853cb5ba9d85840bbf2a206359d4aa299df",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ProbeMachine": "e8bf7bdf50a5b87419fc78ff02122b9d9e2e9ede2a9b288e347b1a15900b7996",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ProbeIndex": "2f5d19c7af9d1818e38e2010752487a4d54d8071ce21fc0eecc20a193671fd56",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ProbeEdges": "504a2d7369e1d0d18aff90134ea57d942ba1c0c66460fcf286ec183893f947c8",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ProbeIteration": "2c5467e33b23316e0f3bcb4c701a467dfd72b7d99f96c48e2d1b7f699527c7fa",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ProbeLoop": "8a69a9c19882341126fa83aa3d4a489a2a61bac955953278cd77e00091f4f7d3",
+    "Language": "43566c8ef1f96d245b0971f25bf81ccc3f3851fa183b45fb9a3ae84ec7eb3d7d",
+    "AlphabetCount": "b2b967e4c70e9ea0015f919005934b19551591f51710ef8c95bdae0c04325dd0",
+    "Fast": "cc78f3ab4b8b7c04ec7b7c5143358c43965dce28e4f3e77c1f0b6fdf72011279",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.LimbMath": "28c9dfeab76d8ce99814bf726e38821dbbc13508d087123ebb5e051c33a83d8d",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.WordLookup": "e428be9d876ad5d0af08cb55b23cce3594613eb836ae4b86006a7bb41114b166",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.CallerFetch0": "ac5e89a8f1545e5042f9cd0692a0767a9714873402137c8043cd7c0d1786177b",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.CallerFetch8": "5200e5a48f7b10eda1150aa33abe1d7f38a638a9707d45add776f51f21e7bfe2",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.CallerFetch16": "0074f271baba0ce0b7db15531c39b267ffe079e8f8d9cee54eb69790e3f536af",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.CallerFetch24": "1ba881a6f2a800278de52c81fecd75e7a8a5cd9a6b836e61f4409e07f232f0bb",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.CallerFetch32": "9d9f132190f795c0fed037d29539b38df0a4fd426f690cf2bc98aee1243b4958",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.CallerFetch40": "391789deec57ed1cc9c437f79e573e7f9f37c9a871fb96aae24b05ce1a367100",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.CallerFetch48": "7d1c075f251d0597d684c41f845fe5ac5ccdb7aa919918761da1b8cd09703310",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.PathchooseRow": "84eba6e7add8253a2d977ca463d41456f5e72dcbe55dd36bbeb1eb04440c098b",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.PathzeroLeft": "6d64fc40e999d82b01c2138157288b09063724c41f09f29c81b1fa61fff565ca",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.PathloadLeft": "05e70b31a6fd7095940df556a86ced97dd627edd6c680592fcd7e65864312671",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Pathmass": "620feaab51af5e1fb0f8474f00c9bb4edce2a3967f601636ec53294cacab3a7a",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.PathrankBelowHi": "c513731cb4e4feb1c4f9c118b6e0e2f43269be34063e4ddf7b1af5dfff6a19b9",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.PathrankAboveHi": "bde70f680845bf56dfe5331eb1ddcf59311d8b78eb1c737bf2ecc429248b37e9",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.PathrankBelowLo": "0f65a4c631343d8b7d31b7b8b5bdc279b6c6d285d15569cf7ea6c715f462b762",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.PathrankAtLeastLo": "42d2d0479bc2380ca69cfb14b0ea98c3360c0cdc2152e1ade71ec3ab8162f75e",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.PathnoProbe": "45faa61b00070e4806f86fdf6b4d5c70ffee7416810bcb10f7f7d070d3918156",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.PathsetTarget": "12c399738f7242cf806009c6465b71c962d62da42b508f958b33aa04b724e6fe",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Pathresidual": "d0c25020b69f4935df49f59cad323985b66fd70324dcb59e911c7bcdcaf38f2d",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.RowSetup": "941606842b43ba8340e0a0da28a40077c96b194b3ee04e4f9bbd4d2c695bba0e",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ReadMass": "67424ee71eac2cfffae83a0127fc4aaad4b82a6506755ac78ea7875551f804b8",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.GateRank": "b32b0b88f3c9a6390a8b3da7258d0b488fd21cb008c9dd99863df39317e007f6",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.TargetSearch": "c66390068287ffa9f05651b76651c3e80f70f812918a64998d06ffb50f4b8df9",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.SuffixCaller": "cbf2062bd6b43c9445879e42b309cef4cc6d834062fd084ec5de2793dd8a8786",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.CallerDigit": "bc2a10457ffa9a83e28cd25c7cbd27a7e7884c3ffd5be59e92e78728eb456bf8"
+  },
+  "checked_declarations": {
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.limb_bound": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.minus_wide": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.plus_wide_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.threshold_wide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.wide_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.wordLeft": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.wordRight": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch270c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2710": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2714": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2718": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch271c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2720": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2724": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2728": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch272c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2730": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2734": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2738": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch273c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch275c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2760": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2764": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2768": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch276c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2770": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2774": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2778": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch277c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2780": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2784": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2788": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch278c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2790": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2794": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2798": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch279c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch27a0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch27a4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch27a8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch27ac": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch27b0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch27b4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch27b8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch27bc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch27c0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch27c4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch27c8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch27cc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch27d0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2810": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2814": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2818": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch281c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2820": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2824": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2828": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch282c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2830": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2834": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.callerFetch2838": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.chooseRow_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.chooseRow_reg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.chooseRow_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.chooseRow_pc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.zeroLeft_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.zeroLeft_reg": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.zeroLeft_mem": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.zeroLeft_pc": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.loadLeft_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.loadLeft_reg": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.loadLeft_mem": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.loadLeft_pc": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.mass_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.mass_reg": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.mass_mem": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.mass_pc": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankBelowHi_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankBelowHi_reg": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankBelowHi_mem": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankBelowHi_pc": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankAboveHi_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankAboveHi_reg": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankAboveHi_mem": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankAboveHi_pc": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankBelowLo_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankBelowLo_reg": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankBelowLo_mem": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankBelowLo_pc": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankAtLeastLo_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankAtLeastLo_reg": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankAtLeastLo_mem": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rankAtLeastLo_pc": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.noProbe_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.noProbe_reg": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.noProbe_mem": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.noProbe_pc": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.setTarget_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.setTarget_reg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.setTarget_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.setTarget_pc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.residual_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.residual_reg": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.residual_mem": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.residual_pc": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.unsext32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ix_slt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ix_scale16": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.plusThree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.selected_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.selected_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.choose_suffix_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.row_inside_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.previous_addresses": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.left_prefix_read": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.mass_read": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.rank_branch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.built_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.search_from_caller": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.suffix_dispatch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ordinary_caller_index": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.left_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.point_left": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ordinary_digit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Actual verifier from suffix-body PC 0x275c: selects the row and saturating interval, reads both prefix values, and branches iff rank is below the ordinary-bucket mass in at most 28 ordinary cycles. For live ordinary ranks the result at PC 0x270c is the canonical WOTS digit index within 145 cycles, including the singleton bypass; memory is unchanged. Assumes the pair pointer, profile registers, valid runtime row, and initial rank. No whole-program certificate.",
+  "official_checker": false,
+  "official_score": null
+}

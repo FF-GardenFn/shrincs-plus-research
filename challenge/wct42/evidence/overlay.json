@@ -1,0 +1,45 @@
+{
+  "official_checker": false,
+  "certificate_export": false,
+  "source_files": 50,
+  "upstream_budget_identical_prefix_sha256": "dbb75bc9258403973771bd45d9b964c7f7baa5621a5c9dc563b76b569f3d456e",
+  "appended_transparent_aliases": 8,
+  "full_probability_modules_elaborated": false,
+  "claim": {
+    "S": 3452,
+    "A": 6832,
+    "C": 510323,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "candidate_sha256": {
+    "ShrincsGolfCandidate/CounterRank/Rank.lean": "27645406e1322a376960c375d8c1c9a4d8bc1adc630decdd5b93c80860be4dba",
+    "ShrincsGolfCandidate/CounterRank/Tail.lean": "ec71dcddd592d21023b850d1cce04ef0f4885968ddd37eb49f2d16c393e4e97d",
+    "ShrincsGolfCandidate/CounterRank/Game.lean": "ca04f92713e32613928513dc286f32cb692719350c6b154aa7f3ba8ade0049db",
+    "ShrincsGolfCandidate/CounterRank/Authority.lean": "3db55c6845cf9a31993b771b807a1b04c8acbfb3c1a8fe4a11d2a6361855ef41",
+    "ShrincsGolfCandidate/CounterRank/PublicGame.lean": "a799aa0c64e031f903c766e003e5eed1f769bd25f90c790cc0a7d5e58799cea5",
+    "ShrincsGolfCandidate/CounterRank/Secure.lean": "37004a8c3f7c3503fe9ff7daac4aabdc714c144b3402e6e8e646509f930760f9",
+    "ShrincsGolfCandidate/CounterRank/Fields.lean": "63e06b5882f29a32aac712bd17987b22e42dfa135a2837c10474732581ac1aa3",
+    "ShrincsGolfCandidate/CounterRank/Search.lean": "31e5ba233aae81e15abf606949e74ba7ec259832d92668219e4997e8e7522cb3",
+    "ShrincsGolfCandidate/CounterRank/SignGood.lean": "89e1ae643431473634919c152c82ce054c811f0b200e1485caef32c60cc9290d",
+    "ShrincsGolfCandidate/CounterRank/CanonicalCore.lean": "6be5dc533074a8f63d688c6bf0d1c71f92dc1926968bffca1ad1b21f37c33527",
+    "ShrincsGolfCandidate/CounterRank/Canonical.lean": "5df0b8ad93e6c53aa0b53100c163362cee6476c4bc861b54d5d04478775e7596",
+    "ShrincsGolfCandidate/CounterRank/Charges.lean": "1fe23fc2bfaff8a53ba3104146b94829a4bae51e000c013e7880c53a1bd4007b",
+    "ShrincsGolfCandidate/CounterRank/FamilyMass.lean": "a4365c222d4415a756852bcde954af25f5c1cdc4333a4cd0cbed216c86654444",
+    "ShrincsGolfCandidate/CounterRank/Success.lean": "b14c9f0b63b1efdf385df423889d8b6fda4bf3e753c231747c6b80b3b16dce03",
+    "ShrincsGolfCandidate/CounterRank/Micro.lean": "2d527d49ac453f3963210a5539bbf4a2a9ac65cdc08de06b4e0f3be662c2d015",
+    "ShrincsGolfCandidate/CounterRank/Submission.lean": "5048c0357d7f6594561b982430bbc6793266b14686328229297452bfd9736b8d",
+    "ShrincsGolfCandidate/CounterRank/TailNumbers.lean": "07f4231edec5d4b51d3f4cb5bc24222d10568f97a43df03b63be03775763eaeb",
+    "ShrincsGolfCandidate/CounterRank/Images.lean": "2f2593729450d63c1a65c7b4530f2584a69b63b329816f7d2df1ac8ea02d9fe8",
+    "ShrincsGolfCandidate/CounterRank/ParentRoots.lean": "2a2f8ff1bad6c28d646a3d07dbffdb551145c61d93347507b10ad7c81fa999e7",
+    "ShrincsGolfCandidate/CounterRank/BudgetTransfer.lean": "91889b182d585a0d0be40c646ad6734a593036de495faa22fc3aac9a091b573d",
+    "ShrincsGolfCandidate/CounterRank/SharedTable.lean": "3714c05668b80add97b8ce733ecc7461852a97e6de413fe400b24fe230ff8a76",
+    "ShrincsGolfCandidate/CounterRank/RawRows.lean": "353112de6186b0fef81d920b5af11e65d0b046540212a874a1a73044d2ae8fae",
+    "Solution.lean": "cab0080d164e79e9510a4bfa3c7ad2825916c9aafb690896a09ba1af9b57fe70",
+    "claim.json": "f9ee7ed2bc6f46ba8c774998900a16a17c314d6df0d0aa3eb542d9043eb0c3e4"
+  }
+}

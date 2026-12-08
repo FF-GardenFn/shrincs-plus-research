@@ -1,0 +1,58 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "source_sha256": "151c956f8b4c34f5f05f1a498f0c66c38695d7416d963356ca48ed2056995497",
+  "machine_receipt_sha256": "0e096768e878c2dde7ff9994c4d5d18f295212029bec98a4fc68d8371f9eaa8b",
+  "theorems": {
+    "from_splice": [
+      "propext"
+    ],
+    "sg_common": [
+      "propext"
+    ],
+    "vr_common": [
+      "propext"
+    ],
+    "common_codeAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "vr_codeAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sg_codeAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fetch_alternative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sg_fetch": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vr_fetch": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sg_core_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vr_core_ecall": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sg_core_ecall": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "original_CodeAt_sha256": "2955facb34f670f0641645b808ef3db267eecd7b5816824eb2ca69de22041d95",
+  "scope": "Checks all original ROM words except the two splice locations; for all machine states and all original Steps witnesses, signing ordinary transitions transfer unchanged. All original verifier ECALL fetches transfer, as do all original signer ECALL fetches away from success word 206. No claim about an old invalid fetch beyond the original image or the all-program result."
+}

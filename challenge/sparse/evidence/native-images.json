@@ -1,0 +1,55 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "official_interpreter_execution": false,
+  "full_vcvio_build": false,
+  "w2a_archive_sha256": "382e6d9047fdd607c3c1beb8e3b19605150f28d1c2491384c0d65be185394e3b",
+  "riscv_archive_sha256": "6f717244e7d67bef46e0424664e37520a3c03c627308d897c06eebaa81cd9e06",
+  "unaltered_riscv_modules": {
+    "RiscvZkvm/Rv64/Word.lean": "548da82615fafd40cfe25c24f5825d8a41e7640ee8b1d66054b544a011904283",
+    "RiscvZkvm/Rv64/Basic.lean": "60288b835a8f8376240e642d273422e7e0ca7e72251487c8b96aceb98b3a24b9",
+    "RiscvZkvm/Interpreter/Decode.lean": "f0da10aced876faf09cf6f3ace0a647ddb4938dd01346e45df919585e724dd77"
+  },
+  "extracted_declarations": 218,
+  "declarations_sha256": "d021072fd3534268100d81c234c05143e46ce39ed1e733811d1ef25895ba8d8c",
+  "native_source_sha256": {
+    "AsmBase": "af90797e1df928e2b887343fa27e33d8609203cbe05bc924a496cc2c7a4f30a7",
+    "BindKeygen": "19c7e2d0a7d021003cfc91833776261037c5befb80a0c584aedcfb91b2fd1f2d",
+    "BindSign": "61db5306780dde45c5c9d8b15a422246a0726f32f9ee6bbc308e0ffad2ba0d7e",
+    "BindVerify": "7307c3edcbf68d8d83e4779ea27f598539facf75ff79f94e1f3cbc479da5c509",
+    "Measure": "fb2dae3c334a4f8e5c1d0838b9efe16dff08ab62f1968c573cd8e4c8f645a92f"
+  },
+  "overlay_images_sha256": "d1568f87fde06da101f9acbcdd625c1c5599a6e51aa789692125cd30d865cff1",
+  "code": {
+    "keygen": "05ee18ba93a751ab8d21db8d2aa04437ee0522eb49c361b678f13b4153352635",
+    "sign": "c3e51473707fe5fd6c62d0cad2a3ff12937775e280b0ee08a16bec8b7c25cf22",
+    "verify": "0270d568c1afb16a244a74f7dddfc1ebb5e1622133eb1a98e1de06850a56dde3"
+  },
+  "scope": "Native word equality by reflexivity for all three raw files and original Lean assembler definitions; original register types and the exact organizer decoder/unit ordinary-instruction costs for both appended adapter lists. HASH itself is priced separately. Does not establish path behavior or the organizer certificate.",
+  "theorems": {
+    "keygen_raw_words": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_raw_words": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verify_raw_words": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_word_sizes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_tail_decode": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verify_tail_decode": [
+      "propext",
+      "Quot.sound"
+    ]
+  }
+}

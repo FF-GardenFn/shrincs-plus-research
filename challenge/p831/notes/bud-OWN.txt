@@ -1,0 +1,14 @@
+Lane BUD (this session), files changed in leader-2832/submission/ShrincsGolfCandidate/M167_2832/:
+BudgetsInfra.lean
+BudgetsQueries.lean
+BudgetsSign.lean
+BudgetsCapCore.lean
+BudgetsCompleteness.lean
+Budgets.lean
+Owned, unchanged from the draft / accepted file:
+BudgetWitnesses.lean (draft, compiles as written)
+PRTail.lean (accepted, compiles unchanged)
+Not owned (edited by the earlier drafter, not touched or built by this lane):
+CapReduce.lean
+Lane files:
+work/NOTES.md, work/OWN.txt, work/STAGE1-DONE, work/BudAxiomCheck.lean (retired temporary module), work/builds/

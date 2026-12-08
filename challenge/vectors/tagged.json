@@ -1,0 +1,23 @@
+{
+  "fixture": "public synthetic; SHA-256 of FixedSum29/fixture/{key,message}/2",
+  "oracle": "SHA-256 on zero-padded whole query",
+  "sk": "0a1a83b0d37598f815fab41b214f64d1cacf13c4b420e9a271794a0dc034259c",
+  "message": "a8d6aa8f4f63359af6b61333fbeb2da1eb8cde65d80037525f650a2041072579",
+  "pk": "6fcdd404039c50911b5d57f973167f42",
+  "signature_file": "tagged.sig",
+  "signature_sha256": "c65b6322a2510b6eb73ec1e28bbbbbd567d2b9e6d9843b1eb4fb4c6a7831ce4c",
+  "calls_then_compressions": {
+    "keygen": [
+      372223,
+      375807
+    ],
+    "sign": [
+      3434873,
+      3452797
+    ],
+    "verify": [
+      1873,
+      1911
+    ]
+  }
+}

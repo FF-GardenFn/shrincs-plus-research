@@ -1,0 +1,80 @@
+--- a/rv/runner.c
++++ b/rv/runner.c
+@@ -14,6 +14,7 @@
+ static U regv[32], pc=4096,budget,calls,blocks,steps,muls,divrems,code_n;
+ static const char *oracle="sha256";
+ static EVP_MD_CTX *transcript;
++static FILE *public_querylog;
+ static int watch_handoff;
+ static unsigned handoff_word=197;
+ static char ram_hash[65], regs_hash[65], query_hash[65];
+@@ -105,9 +106,29 @@
+              if(!len || len>memsz || (len&63) || (src&7) || (dest&7) || src>memsz-len || dest>memsz-32)stop("HASH arguments");
+              if(transcript){
+                  unsigned char sz[4];for(unsigned j=0;j<4;j++)sz[j]=(unsigned char)(len>>(8*j));
++                 if(public_querylog && (fwrite(sz,1,4,public_querylog)!=4 || fwrite(mem+src,1,len,public_querylog)!=len))stop("public query log write");
+                  if(!EVP_DigestUpdate(transcript,sz,4)||!EVP_DigestUpdate(transcript,mem+src,len))stop("transcript");
+              }
+              if(!strcmp(oracle,"sha256")) { if(!SHA256(mem+src,(size_t)len,digest))stop("SHA256"); }
++             else if(!strncmp(oracle,"g39-",4)){
++                 /* Deterministic public verifier fixtures. Tag 14 carries the message trial;
++                    tag 5 carries the layer trial. All non-gate node hashes return zero. */
++                 memset(digest,0,32);
++                 unsigned tag=mem[src];int multi=!strcmp(oracle,"g39-multiple");
++                 if(tag==14){unsigned r=mem[src+1];
++                     if(!strcmp(oracle,"g39-no-message") || (r!=255 && !(multi && r==3)))memset(digest,255,32);
++                 }else if(tag==5){unsigned l=mem[src+1],r=mem[src+8]&63;
++                     if(l>3)stop("invalid synthetic layer");
++                     int skip=!strncmp(oracle,"g39-no-layer",12) && oracle[12]==(char)('0'+l);
++                     if(skip || (r!=63 && !(multi && r==3)))memset(digest,255,32);
++                     else{
++                         unsigned radix=l==3?31:37,digit=l==3?15:18;
++                         for(unsigned w=0;w<2;w++){U v=0;unsigned n=(!w || l==3)?12:11;
++                             for(unsigned j=0;j<n;j++)v=v*radix+digit;
++                             memcpy(digest+8*w,&v,8);}
++                     }
++                 }
++             }
+              else if(!strcmp(oracle,"zero"))memset(digest,0,32);
+              else if(!strcmp(oracle,"ones"))memset(digest,255,32);
+              else if(!strcmp(oracle,"last")||!strcmp(oracle,"multiple")){
+@@ -155,7 +176,7 @@
+     }
+ }
+ int main(int argc,char **argv){
+-    if(argc!=7 && argc!=8){fputs("runner MODE CODE DATA INPUT OUTPUT ORACLE [baseline5712|w2base|packed4241|w2abase|sparse4226|wct3599|wct3598|wct3550|rank3549|rankpack-test|wct3453|rank3452|pack42-test|window3450|win42-pack|a39|joint39|joint39-pack|joint39-fail]\n",stderr);return 2;}
++    if(argc<7 || argc>9){fputs("runner MODE CODE DATA INPUT OUTPUT ORACLE [baseline5712|w2base|packed4241|w2abase|sparse4226|wct3599|wct3598|wct3550|rank3549|rankpack-test|wct3453|rank3452|pack42-test|window3450|win42-pack|a39|joint39|joint39-pack|joint39-fail|group3308|g3307|g3307-pack] [public verifier query log]\n",stderr);return 2;}
+     U dn,n;code=readfile(argv[2],&code_n);unsigned char *data=readfile(argv[3],&dn),*in=readfile(argv[4],&n);
+     if(!code_n || code_n%4 || code_n+dn>=(1u<<20))stop("image size");
+     const U base=(memsz-dn)&~15ull;mem=calloc(1,memsz);if(!mem)stop("arena");memcpy(mem+base,data,dn);regv[2]=base;
+@@ -170,7 +191,9 @@
+     int rank43=packtest || (argc==8 && (!strcmp(argv[7],"wct3550") || !strcmp(argv[7],"rank3549")));
+     int wct=rank42 || rank43 || (argc==8 && (!strcmp(argv[7],"wct3599") || !strcmp(argv[7],"wct3598")));
+     int jointpack=argc==8 && (!strcmp(argv[7],"joint39-pack") || !strcmp(argv[7],"joint39-fail"));
+-    int big=jointpack || (argc==8 && (!strcmp(argv[7],"a39") || !strcmp(argv[7],"joint39")));
++    int group=argc>=8 && (!strcmp(argv[7],"group3308") || !strcmp(argv[7],"g3307") || !strcmp(argv[7],"g3307-pack"));
++    if(group && !strcmp(argv[7],"g3307-pack"))jointpack=1;
++    int big=group || jointpack || (argc==8 && (!strcmp(argv[7],"a39") || !strcmp(argv[7],"joint39")));
+     if(argc==8 && !old && !w2 && !modern && !wct && !big)stop("unknown ABI");
+     U sk=old?128:544,pk=old?160:576,msg=old?192:512,sig=old?224:640,sz=old?5712:5232;
+     if(w2){sk=32;pk=64;msg=0;sig=128;sz=!strcmp(argv[7],"w2base")?4243:4241;}
+@@ -180,6 +203,11 @@
+     if(rank42)sz=!strcmp(argv[7],"wct3453")?3453:3452;
+     if(win42)sz=3450;
+     if(big){sk=32;pk=64;msg=0;sig=2048;sz=!strcmp(argv[7],"a39")?3312:3311;handoff_word=1;}
++    if(group)sz=!strcmp(argv[7],"group3308")?3308:3307;
++    if(argc==9){
++        if(!group || mode!=2)stop("query log is limited to the public verifier");
++        public_querylog=fopen(argv[8],"wb");if(!public_querylog)stop("open public query log");
++    }
+     if(mode<0 || (jointpack ? (mode!=1 || n!=3312) : (packtest || pack42) ? (mode!=1 || n!=(pack42?3453:3550)) : n!=(mode==0?32:mode==1?64:16+32+sz)))stop("bad mode or input length");
+     if(jointpack){memcpy(mem+sig,in,n);pc=4096+126*4;regv[5]=1;regv[10]=!strcmp(argv[7],"joint39-fail");}
+     else if(packtest || pack42){memcpy(mem+sig,in,n);pc=4096+(pack42?208:177)*4;regv[5]=1;regv[10]=0;}
+@@ -194,6 +222,7 @@
+     if(transcript){unsigned char d[32];unsigned int length=0;
+         if(!EVP_DigestFinal_ex(transcript,d,&length)||length!=32)stop("trace finish");
+         hex32(d,query_hash);EVP_MD_CTX_free(transcript);}
++    if(public_querylog && fclose(public_querylog))stop("public query log close");
+     if(rank42 || big)printf("{\"divrem_instructions\":%" PRIu64 ",",divrems);else putchar('{');
+     printf("\"mode\":\"%s\",\"exit\":%" PRIu64 ",\"cycles\":%" PRIu64 ",\"compressions\":%" PRIu64
+            ",\"calls\":%" PRIu64 ",\"instructions_including_ecalls\":%" PRIu64 ",\"mul_instructions\":%" PRIu64 ",\"ordered_query_sha256\":\"%s\",\"handoff_ram_sha256\":\"%s\",\"handoff_regs_sha256\":\"%s\"}\n",

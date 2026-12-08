@@ -1,0 +1,57 @@
+{
+  "official_checker": false,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "original_declarations_sha256": {
+    "Hash": "d1191d9068f07619517bc4f929a1a48bd7c82baae127b2a62df1a17cccccb1b4",
+    "evalWithAnswerFn": "093d349e70c64e48483720bea6350c6ba554a5dcb985f0a7fa124a183f9909fe",
+    "evalWithAnswerFn_pure": "c6891452bb1b6021b0b7c68dd4e3b03f816b819a9f476f3019206bcfd50200ff",
+    "htHeight": "f9e51ca12b344dcdfdbcc35fddb118b2321c034dde21b91e425f43d0bc664dca",
+    "HT_L": "6d9af52b815dc7374dcc9265a29110dbc6f9bf9ffbe024be06c57ca8d5caeb4a",
+    "WCT_K": "10247e2e3f6fe68ea1336cc7d068e4310fdf2aca838e94ebe6cc00cd85cf5185",
+    "ansNode": "17fc533c597b1c31af5b769b9c58e4ad87f150c0cd5acd2224800c3e4ff0600b",
+    "WotsDigits": "e9f3dc61b005e0d92ea29badff9b95ef67cfe38907747fa5f553de86b36bdc74",
+    "GoodDigest": "f355c5c56a7c9b6e80f5b30b66a961e1424bd212189bb4fa3d5a5255d303489f",
+    "extractWctCoord": "5909f6ed6ad9a72ca5242f5d42d0551eab189e5a5431b38c53a12c135da6ae8c",
+    "decodeHMsg": "370b0bba90f5832273863c938d1869742bb9805ccab065ecb64778bcb78c5f96",
+    "hQuery": "79d3466d769441df8f8733a856dbbd5ab173cc6df9e5832b720f221c5a38454f",
+    "searchLoop": "9c3ad0b6138b52c55012b41aff596880a2ed57b1dc16e73e9667c65b417eeb81",
+    "skPrfOf": "f79fca326f227346df4cd141b8909e15eede06775cf6372ee9d5f7c43607d128",
+    "skSeedOf": "df8c2784256a6aeb207cc3776a8112c1a273266df774371bf20f1369b9d469ab",
+    "signHtLoop": "cb69a6345bd8e4bb6e4964ad921eb27c02f4a91916b0c696152879962e7fde25",
+    "signIdeal": "a21bf1291fb2731e8a441912c346f3589fda5fee698c36b3428a5a4416b3a86f"
+  },
+  "modules_sha256": {
+    "NativeRankFields": "e6ea76de94603277f3954f2ef94dd47044a4cf95c3dc4a1b4e1ee261f0e28981",
+    "ShrincsGolfCandidate.CounterRank.Fields": "59a60bf37dbd421a30dc856a858b9c3d63971ff40ed899f0a91c08a24b7ab7fe",
+    "NativeRankWalk": "fcb30199c2cad5107b3222ef91ff740c3938eeb6ce22af8dede4ff7333340b7b",
+    "ShrincsGolfCandidate.CounterRank.Search": "7ba99ad820acaec51e8ffc8671ff36786313094beb03292ee88074ea3d737b2b",
+    "ShrincsGolfCandidate.CounterRank.SignGood": "8d9cf176dc5f08c9252fdae5ba83bc55bd2bc9b934d837320e1fce03f0307e52"
+  },
+  "theorems": {
+    "first_before43": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "first_in_cap43": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "caps_append43": [],
+    "caps_index43": [
+      "propext"
+    ],
+    "ht_early43": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sign_early43": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Real VCVio free HashSpec and fixed-answer evaluator; verbatim bounded search, five-layer signHtLoop and signing control. Hash frames, WOTS predicate, forest and complete treehash effects are universally quantified. An early hit on each reachable path suffices; no claim of independent roots or of an official shared-oracle probability receipt."
+}

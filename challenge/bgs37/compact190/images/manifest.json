@@ -1,0 +1,35 @@
+{
+  "parent": "f9e8506ff2ad6f69462833372f39b66789818969",
+  "archive_sha256": "4a16a544c8df89f5d53f37d1a895e3674bf7d6e6456de99826b4d50734709485",
+  "S": 2981,
+  "top_sum": 577,
+  "high_radices": [
+    31,
+    9,
+    9,
+    8,
+    6
+  ],
+  "low_bits": 19,
+  "images": {
+    "keygen": {
+      "words": 264,
+      "code_bytes": 1056,
+      "data_bytes": 0,
+      "sha256": "14a6f5aa86682d4c928b628b6021588bd2728773506661fea5cc90c1101022ce"
+    },
+    "sign": {
+      "words": 1234,
+      "code_bytes": 4936,
+      "data_bytes": 0,
+      "sha256": "b1b8785fa8671ba17816e8519d9bd4eaac233313e7f645fe632b4b8a243d6dad"
+    },
+    "verify": {
+      "words": 967,
+      "code_bytes": 3868,
+      "data_bytes": 0,
+      "sha256": "9a2f4d619602ff0578274898772013e414a27d2d32cfddf4b217651389351717"
+    }
+  },
+  "A": 9860
+}

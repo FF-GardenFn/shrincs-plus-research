@@ -1,0 +1,26 @@
+Lane MK (key generation machine proof on the 2,822 definitions), state 2026-12-07 13:50Z.
+One tree in this lane directory:
+  leader-2825/submission   live entry c5cfe450 + the 26 compiled 2,822 files of p824/lean2822/ (other lanes',
+                           identical byte for byte, NOT edited here) + the five MK files below.
+(The previous worker's leader-2822/ tree and work/machine/ sources are not in this directory after the restart.)
+
+Owned and edited by MK (leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/):
+Z1KgFacts.lean     new: keygen-only facts on DEF's searchPadM 3 0 (l3PadInputs, trialIdeal, prefixPath, topNonzeroM,
+                   padNonzeroM_succ3/_zero3, searchPadM_eq3, searchPadM_l3, ...); possible SC duplicates in NEEDS.md 3
+SgIdealInv.lean    live sections 1-3 and 5 unchanged; section 4 rewritten for the PadResult builder (buildL3HeapOrdM,
+                   idealInv_buildL3HeapOrdM, buildL3HeapOrdM_false, buildL3HeapM_eq_ord, idealInv_buildL3HeapM);
+                   section 4b new (freeze lemmas, inMerkle_xor_small, idealInv_searchPadM3);
+                   live sections 6 and 7 CUT (signing lane's; list in NOTES.md)
+L3HeapProof.lean   live proof, simulated ideal renamed to SgIdealInv.buildL3HeapOrdM (3 lines)
+Z1TopSearch.lean   new: machine spec of the appended top search (res161_spec, callRes_spec, search_spec,
+                   SearchCode, searchCode_KG)
+KeygenProof.lean   keygen_execSim and exports (keygen_output, keygen_compressions, keygen_compBlocks, keygen_calls,
+                   keygen_ledger, keygen_cycles, keygen_cycles_le, keygen_bounded, keygen_termination,
+                   keygenIdeal_bounded, keygenIdeal_eq_ord)
+
+Not owned, present so the lane builds: everything else in the tree (live, or p824/lean2822/ for DEF, IM, RANK).
+
+Lane workspace: work/NOTES.md, work/NEEDS.md, work/OWN.txt, work/builds/b0*.log (local tails of the builds).
+Build: from CH, P824_OVERLAY=<lane tree> LANE_THREADS=6 LANE_MEM=24G p824/tools/vmbuild.sh mk
+  ShrincsGolfCandidate.M167_2832.Machine.KeygenProof ShrincsGolfCandidate.M167_2832.Machine.AutoLayout
+Last result: BUILD_EXIT=0 (mk-20261207T134803).

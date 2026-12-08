@@ -1,0 +1,7 @@
+Working notes from the build of the 2,851-byte whole-program proofs; kept for their technical detail.
+
+# Whole-program proofs for p851 (source checks)
+
+1. Changed against 483's text: VerifyProof = our 2,852 file with 483's hunks (`Unpack2Proof` import, `unpackSig2_spec` after our entry shim ending at `VF_PC_unpack_sig2`, `ADDR_LIMBS`/`U2_SP_FRAME` ranges), cycles 570,199 internal / 570,200, fuel 170,010 (pre-hash about 52,031 with unpack's 52,000, then 110,010, then 80,010 for `htVerify_spec`'s 80,000); SignProof = our 2,852 file with all 14 of 483's hunks (`Pack2Proof`, `pack_sig2` at w60, `NodesValid`, ht bind 60,010, `sign_output`'s `signStructF_wellFormed`); Certificate 570,200 and `f5_completeness Top39.loNodeC_valid Top39.loNodeM_valid …`; Solution S 2851, A 491,472, C 570,200 (`rw` form); claim.json; CommonHelpers unchanged but its header. Prepared files in `prep/` (Solution.lean and claim.json at `prep/` root).
+2. Not checked without building: that the hunks compose (none overlapped the 2,852 edits in the text merge), the shim lemma's name `VF_PC_unpack_sig2` against the regenerated AutoLayout, and A (taken from the assembled images).
+3. Possible elaboration failures: the unpack range check in `hden2` (`decide` over 483's five ranges incl. `ADDR_LIMBS + 384`) only if a range reaches the tables (it does not by the text); otherwise any rename in 483's `Pack2`/`Unpack2` namespaces that the open lines miss.

@@ -1,0 +1,9 @@
+Working notes from the build of the 2,851-byte hypertree verifier proof; kept for their technical detail.
+
+# Hypertree verification for p851: `Machine/HtVerifyProof.lean`
+
+- **Built** on 483 with the source unchanged, targets `HtVerifyProof` and `GcVerify`: `BUILD_EXIT=0`, 3,413 jobs, `f-mhtv-20261206T130059.log`; `htVerify_spec` depends on axioms [propext, Classical.choice, Quot.sound]; file sha256 e9b74fca…2f1a54. A separate check failed while copying the sources, before compilation.
+
+- **Changed against 483's text** (`prep/ShrincsGolfCandidate/F5_2871/Machine/HtVerifyProof.lean`, from the published 2,852 file): the 2,852 port's changes (`F5d.DenseAt` hypothesis, decoder via `wotsEvalCode_VF`, per-layer `2290 + denseEvalSteps l` / `5120 + denseEvalCycles l`, fuel 80000, `htVerify_denseAt`), plus for sums 507/508/624/834: `hashCalls_htVerifyIdeal` 429/428/479/536 (483: 429/429/479/536), `hvLayersBlocks_4 = 1892` and `htVerify_spec` blocks ≤ 1892 (483: 1893); cycles ≤ 365000 unchanged. Every diff hunk against 483's file is one of these. Independent sums: 75,764 steps, 339,282 cycles (+28); verifier ≈ 524,195 of 570,199 (46,004 slack). `GcVerify` stays 483's (= N's).
+- **Not checked without building:** that 483's `Base`/`SigCodecHelpers` keep the names this file uses (`SigInMem`, `NarrNodeM/C`, `houtNodeM_spec`, `hashMergeM_spec`, `runChainC_spec`), and that the literal 428 equals `Spec.verifyCallsF` layer-1 count. Checked as text: `loNodeM` still exists (483 `Requests.lean:59`, beside the new `digestNodeM`) and 483's own HtVerifyProof uses it; `VF_CODE_ht_verify`, `VF_CODE_gc_hook`, `VF_CODE_gc_cstub` in 483's AutoLayout equal N's, at the same words (968, 1193, 1204).
+- **Most sensitive proof steps:** `hashCalls_htVerifyIdeal` if `Spec.verifyCallsF`'s literals differ (one edit each side), then the decoder call if `WotsEvalProof`'s statement moves; nothing in the layer and XMSS loops (483 did not change `ht_verify`'s code).

@@ -1,0 +1,34 @@
+{
+  "official_checker": false,
+  "missing_exports": [
+    "certificate"
+  ],
+  "claim": {
+    "S": 3598,
+    "C": 460480,
+    "A": 5472,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "files": 36,
+  "overlay_sha256": {
+    "ShrincsGolfCandidate/WctCompact/Wire.lean": "cc34fb2dcd2b183f9bda1994b423c5bca4f5729de9f24d2aef67de10d2529cfe",
+    "ShrincsGolfCandidate/WctCompact/Fields.lean": "5e94afcd94fb48cfe6ae2f7a0b1fc5c99fd001af10c65c2421d9eb806cbb3877",
+    "ShrincsGolfCandidate/WctCompact/Bytes.lean": "df67425f49a2a3ea8dd9e3679e406b7965f2e8cc6c9a6c2fc5a8296cee06f446",
+    "ShrincsGolfCandidate/WctCompact/Adapters.lean": "d0963a0c283a2db0781fcccce18434f16e3ee3a96f9781f47c6af7109efb458d",
+    "ShrincsGolfCandidate/WctCompact/Memory.lean": "b53c9d1269648bbb11731c3aa330d54bdac6691f32b71e46b29baefd2e8695e1",
+    "ShrincsGolfCandidate/WctCompact/SignDomain.lean": "75a9ce77c4196943fe1f97d714339c63cf16064b43f3a62e37cbd511157dbe65",
+    "ShrincsGolfCandidate/WctCompact/Logs.lean": "0752f6af19763edd20d67e70e8777c7a74565a5dc4ad567a741cf1dd6cb0e81f",
+    "ShrincsGolfCandidate/WctCompact/Interaction.lean": "5a7be9e13e7abcd50885419081ac4cdccca04b87a12c3617b3ef1b42f3fe4d82",
+    "ShrincsGolfCandidate/WctCompact/GameCore.lean": "0fdfe7d6f6b1ee4209b078a5b061fe17d4d1d8a9602521c9f91022c86e954f5e",
+    "ShrincsGolfCandidate/WctCompact/Keygen.lean": "66c247a68fe6e1348781ff3b5578341ad75d0f190fe4220e9394ae0788a16534",
+    "ShrincsGolfCandidate/WctCompact/Sign.lean": "319c53ce76b2875e4110661aeb9048517177a474f8831dfdd1f531dc52aabfbf",
+    "ShrincsGolfCandidate/WctCompact/Verify.lean": "3afd30be0e4aadc074dc943d0b7124387045aa5dd622f3887a66b4bf91a168b7",
+    "Solution.lean": "e4255f06f06f594ca9398c5f73c500c5d18c360f4280024e42a05ce175f9b00a",
+    "claim.json": "94d8b6e390d8cbca4f57dc6f933a71556a03764620c55a200d9f4921ecef94c9"
+  }
+}

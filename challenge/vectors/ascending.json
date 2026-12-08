@@ -1,0 +1,23 @@
+{
+  "fixture": "public synthetic; incrementing bytes",
+  "oracle": "SHA-256 on zero-padded whole query",
+  "sk": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "message": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+  "pk": "e0d0f513dfa80c2ee126101dfc0b24a7",
+  "signature_file": "ascending.sig",
+  "signature_sha256": "ec01c49976a9342b03fe0ce9a1addf384ad53fcf4fd82653bc7a7237990e8f1b",
+  "calls_then_compressions": {
+    "keygen": [
+      372223,
+      375807
+    ],
+    "sign": [
+      3434873,
+      3452797
+    ],
+    "verify": [
+      1873,
+      1911
+    ]
+  }
+}

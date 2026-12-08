@@ -1,0 +1,171 @@
+{
+  "numeric_scope": "source arithmetic and synthetic executions; not a challenge certificate",
+  "work": {
+    "signature_bytes": 5232,
+    "keygen_compressions": 375807,
+    "sign_compressions": 3452797,
+    "verify_compressions": 1911,
+    "verification_compression_cap": 4291,
+    "verification_cycle_cap": 1046400,
+    "codewords": 340906752805945395722938629091414904750,
+    "previous_weight_codewords": 338368611414089530479383964102707282300
+  },
+  "table_cells_including_terminal_row": 10140,
+  "embedded_table_sha256": "2806062b1123634e9ccf810c0eb08da1fd8b860c18620c5f5d118e6248ccda7d",
+  "small_box_enumerations": 15,
+  "boundary_and_sample_ranks": 588,
+  "top_tree_constant_sum_bound_by_chain_count": [
+    {
+      "chains": 1,
+      "sum_widths": 770,
+      "max_codewords": 1
+    },
+    {
+      "chains": 2,
+      "sum_widths": 770,
+      "max_codewords": 385
+    },
+    {
+      "chains": 3,
+      "sum_widths": 770,
+      "max_codewords": 49408
+    },
+    {
+      "chains": 4,
+      "sum_widths": 769,
+      "max_codewords": 4736992
+    },
+    {
+      "chains": 5,
+      "sum_widths": 769,
+      "max_codewords": 335135724
+    },
+    {
+      "chains": 6,
+      "sum_widths": 769,
+      "max_codewords": 19020889696
+    },
+    {
+      "chains": 7,
+      "sum_widths": 769,
+      "max_codewords": 898275780578
+    },
+    {
+      "chains": 8,
+      "sum_widths": 768,
+      "max_codewords": 36023580075168
+    },
+    {
+      "chains": 9,
+      "sum_widths": 768,
+      "max_codewords": 1273278923478072
+    },
+    {
+      "chains": 10,
+      "sum_widths": 768,
+      "max_codewords": 40004598693388340
+    },
+    {
+      "chains": 11,
+      "sum_widths": 768,
+      "max_codewords": 1130934832976868738
+    },
+    {
+      "chains": 12,
+      "sum_widths": 767,
+      "max_codewords": 28651918709377468192
+    },
+    {
+      "chains": 13,
+      "sum_widths": 767,
+      "max_codewords": 674130848360523867379
+    },
+    {
+      "chains": 14,
+      "sum_widths": 767,
+      "max_codewords": 14631154082337790044711
+    },
+    {
+      "chains": 15,
+      "sum_widths": 767,
+      "max_codewords": 295021076254779485951782
+    },
+    {
+      "chains": 16,
+      "sum_widths": 766,
+      "max_codewords": 5443464607075385345305968
+    },
+    {
+      "chains": 17,
+      "sum_widths": 766,
+      "max_codewords": 95910747828767235105452811
+    },
+    {
+      "chains": 18,
+      "sum_widths": 766,
+      "max_codewords": 1588627261881004019103321390
+    },
+    {
+      "chains": 19,
+      "sum_widths": 766,
+      "max_codewords": 24874489167576640306190734535
+    },
+    {
+      "chains": 20,
+      "sum_widths": 765,
+      "max_codewords": 359950135370390354577616116990
+    },
+    {
+      "chains": 21,
+      "sum_widths": 765,
+      "max_codewords": 5062751558700088364879384237088
+    },
+    {
+      "chains": 22,
+      "sum_widths": 765,
+      "max_codewords": 67879428925369147854607605051755
+    },
+    {
+      "chains": 23,
+      "sum_widths": 765,
+      "max_codewords": 868188522454494012569441124017172
+    },
+    {
+      "chains": 24,
+      "sum_widths": 764,
+      "max_codewords": 10313490066355881066518094217490336
+    },
+    {
+      "chains": 25,
+      "sum_widths": 764,
+      "max_codewords": 120584913254096757947899744479384980
+    },
+    {
+      "chains": 26,
+      "sum_widths": 764,
+      "max_codewords": 1355619485515557421025084457370779676
+    },
+    {
+      "chains": 27,
+      "sum_widths": 764,
+      "max_codewords": 14656361018813700147891116601341589480
+    },
+    {
+      "chains": 28,
+      "sum_widths": 763,
+      "max_codewords": 147285366699324866620223224148280129676
+    },
+    {
+      "chains": 29,
+      "sum_widths": 763,
+      "max_codewords": 1475350535015469794478999737455523428616
+    }
+  ],
+  "one_fresh_iid_digest_scaled_upper_2pow128": {
+    "numerator": 24885204684756938967181853827247793739357737368097176658281925728413921413745849403188956888773,
+    "denominator": 133499189745056880149688856635597007162669032647290798121690100488888732861290034376435130433536,
+    "decimal_display": 0.18640715896688334,
+    "strictly_below": "0.186408"
+  },
+  "expected_equal_address_pairs": "1099511627775/64"
+}

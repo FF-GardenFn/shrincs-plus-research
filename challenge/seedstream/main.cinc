@@ -1,0 +1,24 @@
+/* ABI adapter for local replay only. Instruction, HASH, HALT and price semantics live in rv/runner.c. */
+int main(int argc,char **argv){
+    if(argc!=8 && argc!=9)return 2;
+    U dn,n;code=readfile(argv[2],&code_n);unsigned char *data=readfile(argv[3],&dn),*in=readfile(argv[4],&n);
+    if(dn || !code_n || (code_n&3))stop("bad image");
+    U sz=strtoul(argv[7],NULL,10);if(sz!=2941 && sz!=2944)stop("bad size");
+    int mode=!strcmp(argv[1],"keygen")?0:!strcmp(argv[1],"sign")?1:!strcmp(argv[1],"verify")?2:!strcmp(argv[1],"pack")?3:-1;
+    if(mode<0 || n!=(mode==0?32:mode==1?64:mode==3?2944:48+sz))stop("bad mode or input length");
+    mem=calloc(1,memsz);if(!mem)stop("allocation");
+    if(mode<2){memcpy(mem,in,32);if(mode==1)memcpy(mem+48,in+32,32);}
+    else if(mode==2){memcpy(mem+32,in,16);memcpy(mem+48,in+16,32);memcpy(mem+128,in+48,sz);}
+    else{memcpy(mem+128,in,2944);pc=4096+1215*4;regv[5]=1;regv[10]=0;}
+    oracle=argv[6];transcript=EVP_MD_CTX_new();if(!transcript||!EVP_DigestInit_ex(transcript,EVP_sha256(),NULL))stop("hash init");
+    if(argc==9){if(mode!=2)stop("only log verifier queries");public_log=fopen(argv[8],"wb");if(!public_log)stop("open trace");}
+    U verdict=execute();if(budget>=limit)stop("strict cycle limit");
+    FILE *f=fopen(argv[5],"wb");if(!f)stop("output");size_t wanted=mode==0?16:mode==2?0:sz;
+    if(fwrite(mem+(mode==0?32:128),1,wanted,f)!=wanted || fclose(f))stop("write");
+    unsigned char digest[32];unsigned int length=0;
+    if(!EVP_DigestFinal_ex(transcript,digest,&length)||length!=32)stop("trace finish");hex32(digest,query_hash);
+    if(public_log && fclose(public_log))stop("close trace");
+    printf("{\"exit\":%"PRIu64",\"cycles\":%"PRIu64",\"blocks\":%"PRIu64",\"calls\":%"PRIu64",\"steps\":%"PRIu64",\"mul\":%"PRIu64",\"divrem\":%"PRIu64",\"ordered_sha256\":\"%s\"}\n",
+           verdict,budget,blocks,calls,steps,muls,divrems,query_hash);
+    EVP_MD_CTX_free(transcript);free(in);free(mem);free(code);free(data);return 0;
+}

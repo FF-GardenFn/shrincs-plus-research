@@ -1,0 +1,706 @@
+# All changed routines in full. PC, hex word, assembly (jumps print target PCs).
+# Asterisk = replaced word of an accepted routine; all tail words are new.
+
+keygen.kg_start:
+1000   00100513  addi a0, zero, 1
+1004 * 6b00006f  jal zero, 0x16b4
+1008   000012b7  lui t0, 0x1
+100c   0402b303  ld t1, 64(t0)
+1010   0482b383  ld t2, 72(t0)
+1014   02603023  sd t1, 32(zero)
+1018   02703423  sd t2, 40(zero)
+101c   00100293  addi t0, zero, 1
+1020   00000513  addi a0, zero, 0
+1024   00000073  ecall
+
+keygen.tail:
+build_search:
+16b4   00000513  addi a0, zero, 0
+16b8   e91ff0ef  jal ra, 0x1548
+search:
+16bc   00050e37  lui t3, 0x50
+16c0   00000713  addi a4, zero, 0
+16c4   00000893  addi a7, zero, 0
+16c8   040e4f83  lbu t6, 64(t3)
+16cc   060e4283  lbu t0, 96(t3)
+16d0   09f28463  beq t0, t6, 0x1758
+16d4   1e0e3f03  ld t5, 480(t3)
+16d8   00100e93  addi t4, zero, 1
+trial:
+16dc   60033537  lui a0, 0x60033
+16e0   20050513  addi a0, a0, 512
+16e4   00000593  addi a1, zero, 0
+16e8   1c0e3603  ld a2, 448(t3)
+16ec   1c8e3683  ld a3, 456(t3)
+16f0   01df47b3  xor a5, t5, t4
+16f4   1e8e3803  ld a6, 488(t3)
+16f8   965ff0ef  jal ra, 0x105c
+16fc   92dff0ef  jal ra, 0x1028
+1700   00050793  addi a5, a0, 0
+1704   00058813  addi a6, a1, 0
+1708   70013537  lui a0, 0x70013
+170c   20050513  addi a0, a0, 512
+1710   00000593  addi a1, zero, 0
+1714   0c0e3603  ld a2, 192(t3)
+1718   0c8e3683  ld a3, 200(t3)
+171c   941ff0ef  jal ra, 0x105c
+1720   909ff0ef  jal ra, 0x1028
+1724   0ff57293  andi t0, a0, 255
+1728   01f28c63  beq t0, t6, 0x1740
+172c   001e8e93  addi t4, t4, 1
+1730   00fed293  srli t0, t4, 15
+1734   fa0284e3  beq t0, zero, 0x16dc
+exhausted:
+1738   00100513  addi a0, zero, 1
+173c   8e9ff06f  jal zero, 0x1024
+commit:
+1740   01df4f33  xor t5, t5, t4
+1744   1fee3023  sd t5, 480(t3)
+1748   0efe3023  sd a5, 224(t3)
+174c   0f0e3423  sd a6, 232(t3)
+1750   06ae3023  sd a0, 96(t3)
+1754   06be3423  sd a1, 104(t3)
+selected:
+1758   40002537  lui a0, 0x40002
+175c   90050513  addi a0, a0, -1792
+1760   00151513  slli a0, a0, 1
+1764   00000593  addi a1, zero, 0
+1768   040e3603  ld a2, 64(t3)
+176c   048e3683  ld a3, 72(t3)
+1770   060e3783  ld a5, 96(t3)
+1774   068e3803  ld a6, 104(t3)
+1778   8e5ff0ef  jal ra, 0x105c
+177c   88dff06f  jal zero, 0x1008
+
+sign.sg_start:
+1000   00000513  addi a0, zero, 0
+1004 * 4b40206f  jal zero, 0x34b8
+1008   00050437  lui s0, 0x50
+100c   010004b7  lui s1, 0x1000
+1010   df048493  addi s1, s1, -528
+1014   0304b903  ld s2, 48(s1)
+1018   000019b7  lui s3, 0x1
+101c   38098993  addi s3, s3, 896
+1020   04043503  ld a0, 64(s0)
+1024   04843583  ld a1, 72(s0)
+1028   00090613  addi a2, s2, 0
+102c   1cd000ef  jal ra, 0x19f8
+1030   00c9b023  sd a2, 0(s3)
+1034   00a9b823  sd a0, 16(s3)
+1038   00b9bc23  sd a1, 24(s3)
+103c   06043503  ld a0, 96(s0)
+1040   06843583  ld a1, 104(s0)
+1044   00090613  addi a2, s2, 0
+1048   1b1000ef  jal ra, 0x19f8
+104c   00c9b423  sd a2, 8(s3)
+1050   02a9b023  sd a0, 32(s3)
+1054   02b9b423  sd a1, 40(s3)
+1058   00010537  lui a0, 0x10
+105c   00b00593  addi a1, zero, 11
+1060   02b00613  addi a2, zero, 43
+1064   1a200693  addi a3, zero, 418
+1068   4ad000ef  jal ra, 0x1d14
+106c   00028537  lui a0, 0x28
+1070   00b00593  addi a1, zero, 11
+1074   03600613  addi a2, zero, 54
+1078   1cf00693  addi a3, zero, 463
+107c   499000ef  jal ra, 0x1d14
+1080   571000ef  jal ra, 0x1df0
+1084   00001537  lui a0, 0x1
+1088   00200293  addi t0, zero, 2
+108c   00553023  sd t0, 0(a0)
+1090   00003303  ld t1, 0(zero)
+1094   00803383  ld t2, 8(zero)
+1098   00653423  sd t1, 8(a0)
+109c   00753823  sd t2, 16(a0)
+10a0   03003303  ld t1, 48(zero)
+10a4   00653c23  sd t1, 24(a0)
+10a8   03803303  ld t1, 56(zero)
+10ac   02653023  sd t1, 32(a0)
+10b0   04003303  ld t1, 64(zero)
+10b4   02653423  sd t1, 40(a0)
+10b8   04803303  ld t1, 72(zero)
+10bc   02653823  sd t1, 48(a0)
+10c0   02053c23  sd zero, 56(a0)
+10c4   00000293  addi t0, zero, 0
+10c8   04000593  addi a1, zero, 64
+10cc   00001637  lui a2, 0x1
+10d0   04060613  addi a2, a2, 64
+10d4   00000073  ecall
+10d8   00063403  ld s0, 0(a2)
+10dc   00863483  ld s1, 8(a2)
+10e0   01f49493  slli s1, s1, 31
+10e4   01f4d493  srli s1, s1, 31
+10e8   00000913  addi s2, zero, 0
+10ec   040009b7  lui s3, 0x4000
+10f0   00000a13  addi s4, zero, 0
+10f4   00001ab7  lui s5, 0x1
+10f8   380a8a93  addi s5, s5, 896
+10fc   000abb03  ld s6, 0(s5)
+1100   008abb83  ld s7, 8(s5)
+1104   00001537  lui a0, 0x1
+1108   00300293  addi t0, zero, 3
+110c   00553023  sd t0, 0(a0)
+1110   03003303  ld t1, 48(zero)
+1114   00653c23  sd t1, 24(a0)
+1118   03803303  ld t1, 56(zero)
+111c   02653023  sd t1, 32(a0)
+1120   04003303  ld t1, 64(zero)
+1124   02653423  sd t1, 40(a0)
+1128   04803303  ld t1, 72(zero)
+112c   02653823  sd t1, 48(a0)
+1130   02053c23  sd zero, 56(a0)
+1134   01240333  add t1, s0, s2
+1138   008333b3  sltu t2, t1, s0
+113c   007483b3  add t2, s1, t2
+1140   01f39393  slli t2, t2, 31
+1144   01f3d393  srli t2, t2, 31
+1148   00001537  lui a0, 0x1
+114c   00653423  sd t1, 8(a0)
+1150   00753823  sd t2, 16(a0)
+1154   00000293  addi t0, zero, 0
+1158   04000593  addi a1, zero, 64
+115c   00001637  lui a2, 0x1
+1160   04060613  addi a2, a2, 64
+1164   00000073  ecall
+1168   159000ef  jal ra, 0x1ac0
+116c   14050463  beq a0, zero, 0x12b4
+1170   00865293  srli t0, a2, 8
+1174   00029663  bne t0, zero, 0x1180
+1178   13759e63  bne a1, s7, 0x12b4
+117c   0080006f  jal zero, 0x1184
+1180   13659a63  bne a1, s6, 0x12b4
+1184   00665313  srli t1, a2, 6
+1188   00331313  slli t1, t1, 3
+118c   000603b7  lui t2, 0x60
+1190   00638333  add t1, t2, t1
+1194   00033e03  ld t3, 0(t1)
+1198   00ce5e33  srl t3, t3, a2
+119c   001e7e13  andi t3, t3, 1
+11a0   100e1a63  bne t3, zero, 0x12b4
+11a4   00961e93  slli t4, a2, 9
+11a8   00deeeb3  or t4, t4, a3
+11ac   006ed313  srli t1, t4, 6
+11b0   00331313  slli t1, t1, 3
+11b4   000613b7  lui t2, 0x61
+11b8   00638333  add t1, t2, t1
+11bc   00033e03  ld t3, 0(t1)
+11c0   01de5e33  srl t3, t3, t4
+11c4   001e7e13  andi t3, t3, 1
+11c8   0e0e1663  bne t3, zero, 0x12b4
+11cc   00060c13  addi s8, a2, 0
+11d0   00068c93  addi s9, a3, 0
+11d4   01240333  add t1, s0, s2
+11d8   008333b3  sltu t2, t1, s0
+11dc   007483b3  add t2, s1, t2
+11e0   01f39393  slli t2, t2, 31
+11e4   01f3d393  srli t2, t2, 31
+11e8   000012b7  lui t0, 0x1
+11ec   06028293  addi t0, t0, 96
+11f0   0062b023  sd t1, 0(t0)
+11f4   0072b423  sd t2, 8(t0)
+11f8   008c5293  srli t0, s8, 8
+11fc   00029863  bne t0, zero, 0x120c
+1200   020ab303  ld t1, 32(s5)
+1204   028ab383  ld t2, 40(s5)
+1208   00c0006f  jal zero, 0x1214
+120c   010ab303  ld t1, 16(s5)
+1210   018ab383  ld t2, 24(s5)
+1214   000012b7  lui t0, 0x1
+1218   09028293  addi t0, t0, 144
+121c   0062b023  sd t1, 0(t0)
+1220   0072b423  sd t2, 8(t0)
+1224   00058513  addi a0, a1, 0
+1228   139000ef  jal ra, 0x1b60
+122c   51c010ef  jal ra, 0x2748
+1230   2d5010ef  jal ra, 0x2d04
+1234   08054a63  blt a0, zero, 0x12c8
+1238   00300293  addi t0, zero, 3
+123c   02551663  bne a0, t0, 0x1268
+1240   006c5313  srli t1, s8, 6
+1244   00331313  slli t1, t1, 3
+1248   000603b7  lui t2, 0x60
+124c   00638333  add t1, t2, t1
+1250   00033e03  ld t3, 0(t1)
+1254   00100e93  addi t4, zero, 1
+1258   018e9eb3  sll t4, t4, s8
+125c   01de6e33  or t3, t3, t4
+1260   01c33023  sd t3, 0(t1)
+1264   0380006f  jal zero, 0x129c
+1268   00200293  addi t0, zero, 2
+126c   02551863  bne a0, t0, 0x129c
+1270   009c1e93  slli t4, s8, 9
+1274   019eeeb3  or t4, t4, s9
+1278   006ed313  srli t1, t4, 6
+127c   00331313  slli t1, t1, 3
+1280   000613b7  lui t2, 0x61
+1284   00638333  add t1, t2, t1
+1288   00033e03  ld t3, 0(t1)
+128c   00100f13  addi t5, zero, 1
+1290   01df1f33  sll t5, t5, t4
+1294   01ee6e33  or t3, t3, t5
+1298   01c33023  sd t3, 0(t1)
+129c   001a0a13  addi s4, s4, 1
+12a0   01300293  addi t0, zero, 19
+12a4   0142ec63  bltu t0, s4, 0x12bc
+12a8   00190913  addi s2, s2, 1
+12ac   e5396ce3  bltu s2, s3, 0x1104
+12b0   00c0006f  jal zero, 0x12bc
+12b4   00190913  addi s2, s2, 1
+12b8   e7396ee3  bltu s2, s3, 0x1134
+12bc   00100293  addi t0, zero, 1
+12c0   00100513  addi a0, zero, 1
+12c4   00000073  ecall
+12c8 * 2900206f  jal zero, 0x3558
+12cc   00100293  addi t0, zero, 1
+12d0   00000513  addi a0, zero, 0
+12d4   00000073  ecall
+
+sign.tail:
+build_search:
+34b8   b70fe0ef  jal ra, 0x1828
+search:
+34bc   00050e37  lui t3, 0x50
+34c0   00000713  addi a4, zero, 0
+34c4   00000893  addi a7, zero, 0
+34c8   040e4f83  lbu t6, 64(t3)
+34cc   060e4283  lbu t0, 96(t3)
+34d0   09f28263  beq t0, t6, 0x3554
+34d4   1e0e3f03  ld t5, 480(t3)
+34d8   00100e93  addi t4, zero, 1
+trial:
+34dc   60033537  lui a0, 0x60033
+34e0   20050513  addi a0, a0, 512
+34e4   00000593  addi a1, zero, 0
+34e8   1c0e3603  ld a2, 448(t3)
+34ec   1c8e3683  ld a3, 456(t3)
+34f0   01df47b3  xor a5, t5, t4
+34f4   1e8e3803  ld a6, 488(t3)
+34f8   e45fd0ef  jal ra, 0x133c
+34fc   e0dfd0ef  jal ra, 0x1308
+3500   00050793  addi a5, a0, 0
+3504   00058813  addi a6, a1, 0
+3508   70013537  lui a0, 0x70013
+350c   20050513  addi a0, a0, 512
+3510   00000593  addi a1, zero, 0
+3514   0c0e3603  ld a2, 192(t3)
+3518   0c8e3683  ld a3, 200(t3)
+351c   e21fd0ef  jal ra, 0x133c
+3520   de9fd0ef  jal ra, 0x1308
+3524   0ff57293  andi t0, a0, 255
+3528   01f28a63  beq t0, t6, 0x353c
+352c   001e8e93  addi t4, t4, 1
+3530   00fed293  srli t0, t4, 15
+3534   fa0284e3  beq t0, zero, 0x34dc
+exhausted:
+3538   d85fd06f  jal zero, 0x12bc
+commit:
+353c   01df4f33  xor t5, t5, t4
+3540   1fee3023  sd t5, 480(t3)
+3544   0efe3023  sd a5, 224(t3)
+3548   0f0e3423  sd a6, 232(t3)
+354c   06ae3023  sd a0, 96(t3)
+3550   06be3423  sd a1, 104(t3)
+selected:
+3554   ab5fd06f  jal zero, 0x1008
+pack_compact:
+3558   badff0ef  jal ra, 0x3104
+compact:
+355c   000012b7  lui t0, 0x1
+3560   a5528293  addi t0, t0, -1451
+3564   10a28313  addi t1, t0, 266
+compact_byte:
+3568   0012c383  lbu t2, 1(t0)
+356c   00728023  sb t2, 0(t0)
+3570   00128293  addi t0, t0, 1
+3574   fe629ae3  bne t0, t1, 0x3568
+3578   d55fd06f  jal zero, 0x12cc
+
+verify.vf_start:
+1000 * 0b1010ef  jal ra, 0x28b0
+1004   16050063  beq a0, zero, 0x1164
+1008   00001537  lui a0, 0x1
+100c   00300293  addi t0, zero, 3
+1010   00553023  sd t0, 0(a0)
+1014   00001337  lui t1, 0x1
+1018   06030313  addi t1, t1, 96
+101c   00033383  ld t2, 0(t1)
+1020   00833e03  ld t3, 8(t1)
+1024   00753423  sd t2, 8(a0)
+1028   01c53823  sd t3, 16(a0)
+102c   03003383  ld t2, 48(zero)
+1030   00753c23  sd t2, 24(a0)
+1034   03803383  ld t2, 56(zero)
+1038   02753023  sd t2, 32(a0)
+103c   04003383  ld t2, 64(zero)
+1040   02753423  sd t2, 40(a0)
+1044   04803383  ld t2, 72(zero)
+1048   02753823  sd t2, 48(a0)
+104c   02053c23  sd zero, 56(a0)
+1050   00000293  addi t0, zero, 0
+1054   04000593  addi a1, zero, 64
+1058   00001637  lui a2, 0x1
+105c   04060613  addi a2, a2, 64
+1060   00000073  ecall
+1064   3a0000ef  jal ra, 0x1404
+1068   0e050e63  beq a0, zero, 0x1164
+106c   00058413  addi s0, a1, 0
+1070   00058513  addi a0, a1, 0
+1074   430000ef  jal ra, 0x14a4
+1078 * 0580006f  jal zero, 0x10d0
+restore_product:
+107c * d502b303  ld t1, -688(t0)
+1080 * 01d36333  or t1, t1, t4
+1084 * d582b383  ld t2, -680(t0)
+1088   01000e37  lui t3, 0x1000
+108c   df0e0e13  addi t3, t3, -528
+1090   030e3e03  ld t3, 48(t3)
+1094   03c30eb3  mul t4, t1, t3
+1098   03c33f33  mulhu t5, t1, t3
+109c   03c38fb3  mul t6, t2, t3
+10a0   01ff0f33  add t5, t5, t6
+10a4 * 00be8eb3  add t4, t4, a1
+10a8 * 00bebfb3  sltu t6, t4, a1
+10ac   01ff0f33  add t5, t5, t6
+10b0   038f5f93  srli t6, t5, 56
+10b4   0a700313  addi t1, zero, 167
+10b8 * 006fe463  bltu t6, t1, 0x10c0
+10bc * 7b40106f  jal zero, 0x2870
+vf_store_top:
+10c0 * 0002b823  sd zero, 16(t0)
+10c4   01d2b023  sd t4, 0(t0)
+10c8   01e2b423  sd t5, 8(t0)
+10cc * 6bc0106f  jal zero, 0x2788
+10d0   7b1000ef  jal ra, 0x2080
+10d4   00050493  addi s1, a0, 0
+10d8   00058913  addi s2, a1, 0
+10dc   00060993  addi s3, a2, 0
+10e0   00068a13  addi s4, a3, 0
+10e4   00070a93  addi s5, a4, 0
+10e8   00078b13  addi s6, a5, 0
+10ec   00010537  lui a0, 0x10
+10f0   00b00593  addi a1, zero, 11
+10f4   02b00613  addi a2, zero, 43
+10f8   1a200693  addi a3, zero, 418
+10fc   55c000ef  jal ra, 0x1658
+1100   00028537  lui a0, 0x28
+1104   00b00593  addi a1, zero, 11
+1108   03600613  addi a2, zero, 54
+110c   1cf00693  addi a3, zero, 463
+1110   548000ef  jal ra, 0x1658
+1114   620000ef  jal ra, 0x1734
+1118   00048513  addi a0, s1, 0
+111c   00090593  addi a1, s2, 0
+1120   00098613  addi a2, s3, 0
+1124   000a0693  addi a3, s4, 0
+1128   000a8713  addi a4, s5, 0
+112c   000b0793  addi a5, s6, 0
+1130   344010ef  jal ra, 0x2474
+1134   02050863  beq a0, zero, 0x1164
+1138   000012b7  lui t0, 0x1
+113c   04028293  addi t0, t0, 64
+1140   0002b303  ld t1, 0(t0)
+1144   02003383  ld t2, 32(zero)
+1148   00731e63  bne t1, t2, 0x1164
+114c   0082b303  ld t1, 8(t0)
+1150   02803383  ld t2, 40(zero)
+1154   00731863  bne t1, t2, 0x1164
+1158   00100293  addi t0, zero, 1
+115c   00000513  addi a0, zero, 0
+1160   00000073  ecall
+1164   00100293  addi t0, zero, 1
+1168   00100513  addi a0, zero, 1
+116c   00000073  ecall
+
+verify.ht_verify:
+2474   f6010113  addi sp, sp, -160
+2478   00113023  sd ra, 0(sp)
+247c   00813423  sd s0, 8(sp)
+2480   00913823  sd s1, 16(sp)
+2484   01213c23  sd s2, 24(sp)
+2488   03313023  sd s3, 32(sp)
+248c   03413423  sd s4, 40(sp)
+2490   03513823  sd s5, 48(sp)
+2494   03613c23  sd s6, 56(sp)
+2498   05713023  sd s7, 64(sp)
+249c   05813423  sd s8, 72(sp)
+24a0   05913823  sd s9, 80(sp)
+24a4   05a13c23  sd s10, 88(sp)
+24a8   07b13023  sd s11, 96(sp)
+24ac   06a13423  sd a0, 104(sp)
+24b0   06b13823  sd a1, 112(sp)
+24b4   06c13c23  sd a2, 120(sp)
+24b8   08d13023  sd a3, 128(sp)
+24bc   08e13423  sd a4, 136(sp)
+24c0   08f13823  sd a5, 144(sp)
+24c4   00000413  addi s0, zero, 0
+24c8   010002b7  lui t0, 0x1000
+24cc   bf028293  addi t0, t0, -1040
+24d0   00741313  slli t1, s0, 7
+24d4   006284b3  add s1, t0, t1
+24d8   000012b7  lui t0, 0x1
+24dc   0e028293  addi t0, t0, 224
+24e0   0002b303  ld t1, 0(t0)
+24e4   0004b383  ld t2, 0(s1)
+24e8   0104be03  ld t3, 16(s1)
+24ec   01c383b3  add t2, t2, t3
+24f0   00735933  srl s2, t1, t2
+24f4   00341393  slli t2, s0, 3
+24f8   007282b3  add t0, t0, t2
+24fc   0082b983  ld s3, 8(t0)
+2500   000012b7  lui t0, 0x1
+2504   07028293  addi t0, t0, 112
+2508   007282b3  add t0, t0, t2
+250c   0002b303  ld t1, 0(t0)
+2510   07813383  ld t2, 120(sp)
+2514   09013e03  ld t3, 144(sp)
+2518   00400e93  addi t4, zero, 4
+251c   00841f13  slli t5, s0, 8
+2520   01eeeeb3  or t4, t4, t5
+2524   00c99f13  slli t5, s3, 12
+2528   01eeeeb3  or t4, t4, t5
+252c   01831f13  slli t5, t1, 24
+2530   01eeeeb3  or t4, t4, t5
+2534   03039f13  slli t5, t2, 48
+2538   01eeeeb3  or t4, t4, t5
+253c   031e1f13  slli t5, t3, 49
+2540   01eeeeb3  or t4, t4, t5
+2544   00001537  lui a0, 0x1
+2548   01d53023  sd t4, 0(a0)
+254c   01253423  sd s2, 8(a0)
+2550   06813303  ld t1, 104(sp)
+2554   07013383  ld t2, 112(sp)
+2558   08013e03  ld t3, 128(sp)
+255c   08813e83  ld t4, 136(sp)
+2560   00653823  sd t1, 16(a0)
+2564   00753c23  sd t2, 24(a0)
+2568   03c53023  sd t3, 32(a0)
+256c   03d53423  sd t4, 40(a0)
+2570   02053823  sd zero, 48(a0)
+2574   02053c23  sd zero, 56(a0)
+2578   00000293  addi t0, zero, 0
+257c   04000593  addi a1, zero, 64
+2580   00001637  lui a2, 0x1
+2584   04060613  addi a2, a2, 64
+2588   00000073  ecall
+258c   00063503  ld a0, 0(a2)
+2590   00863583  ld a1, 8(a2)
+2594   01063603  ld a2, 16(a2)
+2598   0484b683  ld a3, 72(s1)
+259c   0504b703  ld a4, 80(s1)
+25a0   0584b783  ld a5, 88(s1)
+25a4   d35fe0ef  jal ra, 0x12d8
+25a8   0404b283  ld t0, 64(s1)
+25ac   2c557263  bgeu a0, t0, 0x2870
+25b0   0304b303  ld t1, 48(s1)
+25b4   026573b3  remu t2, a0, t1
+25b8   000012b7  lui t0, 0x1
+25bc   0a028293  addi t0, t0, 160
+25c0   00441e13  slli t3, s0, 4
+25c4   01c282b3  add t0, t0, t3
+25c8   0002be03  ld t3, 0(t0)
+25cc   0082be83  ld t4, 8(t0)
+25d0   026e0f33  mul t5, t3, t1
+25d4   026e3fb3  mulhu t6, t3, t1
+25d8   026e8e33  mul t3, t4, t1
+25dc   01cf8fb3  add t6, t6, t3
+25e0   007f0f33  add t5, t5, t2
+25e4   007f3e33  sltu t3, t5, t2
+25e8   01cf8fb3  add t6, t6, t3
+25ec   038fde13  srli t3, t6, 56
+25f0   0a700e93  addi t4, zero, 167
+25f4   27de7e63  bgeu t3, t4, 0x2870
+25f8   000012b7  lui t0, 0x1
+25fc   36028293  addi t0, t0, 864
+2600   01e2b023  sd t5, 0(t0)
+2604   01f2b423  sd t6, 8(t0)
+2608   0002b823  sd zero, 16(t0)
+260c   00040513  addi a0, s0, 0
+2610   9dcff0ef  jal ra, 0x17ec
+2614   000012b7  lui t0, 0x1
+2618   60028293  addi t0, t0, 1536
+261c   00001337  lui t1, 0x1
+2620   78030313  addi t1, t1, 1920
+2624   0002b023  sd zero, 0(t0)
+2628   00828293  addi t0, t0, 8
+262c   fe62ece3  bltu t0, t1, 0x2624
+2630   0184ba03  ld s4, 24(s1)
+2634   0204ba83  ld s5, 32(s1)
+2638   fffa8a93  addi s5, s5, -1
+263c   000012b7  lui t0, 0x1
+2640   26028293  addi t0, t0, 608
+2644   0b02bb03  ld s6, 176(t0)
+2648   0704bb83  ld s7, 112(s1)
+264c   00000c13  addi s8, zero, 0
+2650   00000c93  addi s9, zero, 0
+2654   016c9663  bne s9, s6, 0x2660
+2658   00140293  addi t0, s0, 1
+265c   00c0006f  jal zero, 0x2668
+2660   000b8293  addi t0, s7, 0
+2664   001b8b93  addi s7, s7, 1
+2668   00529293  slli t0, t0, 5
+266c   00002337  lui t1, 0x2
+2670   005302b3  add t0, t1, t0
+2674   0002b503  ld a0, 0(t0)
+2678   0082b583  ld a1, 8(t0)
+267c   0102b603  ld a2, 16(t0)
+2680   00c41693  slli a3, s0, 12
+2684   01099293  slli t0, s3, 16
+2688   0056e6b3  or a3, a3, t0
+268c   01cc9293  slli t0, s9, 28
+2690   0056e6b3  or a3, a3, t0
+2694   00090713  addi a4, s2, 0
+2698   000012b7  lui t0, 0x1
+269c   26028293  addi t0, t0, 608
+26a0   003c9313  slli t1, s9, 3
+26a4   006282b3  add t0, t0, t1
+26a8   0002b803  ld a6, 0(t0)
+26ac   410a87b3  sub a5, s5, a6
+26b0   00100893  addi a7, zero, 1
+26b4   b71fe0ef  jal ra, 0x1224
+26b8   004c9293  slli t0, s9, 4
+26bc   00001337  lui t1, 0x1
+26c0   61030313  addi t1, t1, 1552
+26c4   00530333  add t1, t1, t0
+26c8   00a33023  sd a0, 0(t1)
+26cc   00b33423  sd a1, 8(t1)
+26d0   019612b3  sll t0, a2, s9
+26d4   005c6c33  or s8, s8, t0
+26d8   001c8c93  addi s9, s9, 1
+26dc   f74cece3  bltu s9, s4, 0x2654
+26e0   00001537  lui a0, 0x1
+26e4   60050513  addi a0, a0, 1536
+26e8   10000313  addi t1, zero, 256
+26ec   00c41393  slli t2, s0, 12
+26f0   00736333  or t1, t1, t2
+26f4   01099393  slli t2, s3, 16
+26f8   00736333  or t1, t1, t2
+26fc   028c1393  slli t2, s8, 40
+2700   00736333  or t1, t1, t2
+2704   00653023  sd t1, 0(a0)
+2708   01253423  sd s2, 8(a0)
+270c   00000293  addi t0, zero, 0
+2710   18000593  addi a1, zero, 384
+2714   00001637  lui a2, 0x1
+2718   04060613  addi a2, a2, 64
+271c   00000073  ecall
+2720   a81fe0ef  jal ra, 0x11a0
+2724   00050a13  addi s4, a0, 0
+2728   00058a93  addi s5, a1, 0
+272c   00060b13  addi s6, a2, 0
+2730   0004bb83  ld s7, 0(s1)
+2734   00300293  addi t0, zero, 3
+2738   00540463  beq s0, t0, 0x2740
+273c   fffb8b93  addi s7, s7, -1
+2740   0784bc03  ld s8, 120(s1)
+2744   00098c93  addi s9, s3, 0
+2748   00000d13  addi s10, zero, 0
+274c   020d0063  beq s10, zero, 0x276c
+2750   00300293  addi t0, zero, 3
+2754   02541263  bne s0, t0, 0x2778
+2758   00800293  addi t0, zero, 8
+275c   005d1e63  bne s10, t0, 0x2778
+2760   000012b7  lui t0, 0x1
+2764   34028293  addi t0, t0, 832
+2768 * 16c0006f  jal zero, 0x28d4
+276c   000012b7  lui t0, 0x1
+2770   36028293  addi t0, t0, 864
+2774   0140006f  jal zero, 0x2788
+2778   005c1293  slli t0, s8, 5
+277c   00002337  lui t1, 0x2
+2780   005302b3  add t0, t1, t0
+2784   001c0c13  addi s8, s8, 1
+2788   001cf313  andi t1, s9, 1
+278c   02031063  bne t1, zero, 0x27ac
+2790   000a0613  addi a2, s4, 0
+2794   000a8693  addi a3, s5, 0
+2798   000b0713  addi a4, s6, 0
+279c   0002b783  ld a5, 0(t0)
+27a0   0082b803  ld a6, 8(t0)
+27a4   0102b883  ld a7, 16(t0)
+27a8   01c0006f  jal zero, 0x27c4
+27ac   0002b603  ld a2, 0(t0)
+27b0   0082b683  ld a3, 8(t0)
+27b4   0102b703  ld a4, 16(t0)
+27b8   000a0793  addi a5, s4, 0
+27bc   000a8813  addi a6, s5, 0
+27c0   000b0893  addi a7, s6, 0
+27c4   001cdc93  srli s9, s9, 1
+27c8   20000513  addi a0, zero, 512
+27cc   00c41293  slli t0, s0, 12
+27d0   00556533  or a0, a0, t0
+27d4   010c9293  slli t0, s9, 16
+27d8   00556533  or a0, a0, t0
+27dc   01cd1293  slli t0, s10, 28
+27e0   00556533  or a0, a0, t0
+27e4   00090593  addi a1, s2, 0
+27e8   9edfe0ef  jal ra, 0x11d4
+27ec   9b5fe0ef  jal ra, 0x11a0
+27f0   00050a13  addi s4, a0, 0
+27f4   00058a93  addi s5, a1, 0
+27f8   00060b13  addi s6, a2, 0
+27fc   001d0d13  addi s10, s10, 1
+2800   f57d66e3  bltu s10, s7, 0x274c
+2804   00300293  addi t0, zero, 3
+2808   06540063  beq s0, t0, 0x2868
+280c   005c1293  slli t0, s8, 5
+2810   00002337  lui t1, 0x2
+2814   005302b3  add t0, t1, t0
+2818   0002b303  ld t1, 0(t0)
+281c   0082b383  ld t2, 8(t0)
+2820   0102be03  ld t3, 16(t0)
+2824   001cfe93  andi t4, s9, 1
+2828   020e9063  bne t4, zero, 0x2848
+282c   07413423  sd s4, 104(sp)
+2830   07513823  sd s5, 112(sp)
+2834   07613c23  sd s6, 120(sp)
+2838   08613023  sd t1, 128(sp)
+283c   08713423  sd t2, 136(sp)
+2840   09c13823  sd t3, 144(sp)
+2844   01c0006f  jal zero, 0x2860
+2848   06613423  sd t1, 104(sp)
+284c   06713823  sd t2, 112(sp)
+2850   07c13c23  sd t3, 120(sp)
+2854   09413023  sd s4, 128(sp)
+2858   09513423  sd s5, 136(sp)
+285c   09613823  sd s6, 144(sp)
+2860   00140413  addi s0, s0, 1
+2864   c65ff06f  jal zero, 0x24c8
+2868   00100513  addi a0, zero, 1
+286c   0080006f  jal zero, 0x2874
+2870   00000513  addi a0, zero, 0
+2874   00013083  ld ra, 0(sp)
+2878   00813403  ld s0, 8(sp)
+287c   01013483  ld s1, 16(sp)
+2880   01813903  ld s2, 24(sp)
+2884   02013983  ld s3, 32(sp)
+2888   02813a03  ld s4, 40(sp)
+288c   03013a83  ld s5, 48(sp)
+2890   03813b03  ld s6, 56(sp)
+2894   04013b83  ld s7, 64(sp)
+2898   04813c03  ld s8, 72(sp)
+289c   05013c83  ld s9, 80(sp)
+28a0   05813d03  ld s10, 88(sp)
+28a4   06013d83  ld s11, 96(sp)
+28a8   0a010113  addi sp, sp, 160
+28ac   00008067  jalr zero, 0(ra)
+
+verify.tail:
+expand:
+28b0   000012b7  lui t0, 0x1
+28b4   b5f28293  addi t0, t0, -1185
+28b8   ef628313  addi t1, t0, -266
+expand_byte:
+28bc   fff2c383  lbu t2, -1(t0)
+28c0   00728023  sb t2, 0(t0)
+28c4   fff28293  addi t0, t0, -1
+28c8   fe629ae3  bne t0, t1, 0x28bc
+28cc   00028023  sb zero, 0(t0)
+28d0   bfcff06f  jal zero, 0x1ccc
+restore_byte:
+28d4   dc82b583  ld a1, -568(t0)
+28d8   40ba0eb3  sub t4, s4, a1
+28dc   06300f13  addi t5, zero, 99
+28e0   03ee8eb3  mul t4, t4, t5
+28e4   0ffefe93  andi t4, t4, 255
+28e8   f94fe06f  jal zero, 0x107c

@@ -1,0 +1,97 @@
+{
+  "command": "python3 -B shared50/screen.py",
+  "parent_revision": "1c9a69efa50180c93d497817654399e11216bea0",
+  "parent_archive_sha256": "4ab90ddd01ea46c614e73e56d3864800fb584dae3eeba43e9b9a4cea4da3a855",
+  "parent_sections_sha256": {
+    "Params": "80c289e5ef968064d5aefc49422dc07a49b29e4227bd7b15f78fb8de6c213461",
+    "Scheme": "4ca04abad0c7b1cb13f1fc1b2634a606be07c2c5463b5bbc1c8b7afada115eaf",
+    "Codebook": "1e196fc1ff5cd22520e2151ad4e6c9831471c4703801c2c3e4ab666fd629bd77",
+    "BudgetsQueries": "8571e198ac3b9b04d37252203ba348d9c10ef5393306bc7e28e06870aaae9b40",
+    "BudgetsCompleteness": "10576b05ce8316691e2d30ef67932368f318ac210553c73882e4bc8d2aa790b7",
+    "BudgetsSignNum": "7078f45c42bfe369be2466c5c33ee4b7093101fc170e6b735a014a88de0a010e",
+    "BudgetsSignPot": "cc55bd728fb916223d747beb7ca33f2f9fa09e3559635a330ac5e41b5752e552",
+    "Security/WaveD/WaveDKernel": "cdcd266dbefc8704c31f5a82b0772b387e0a70254613d1791d3742ed5aad0fe1",
+    "Ext2899/Ext12/MaxForm2899Closure": "5b14aa65909837070b8772ca77d5aec63d0d255ded9d3aa4f59c68d54a857e10",
+    "Ext2899/Ext16/CoverGTOcc2899": "cf085f88699eae957f312046fff41afd5162f7e928a1a4e5c74ab232a1e6aba5"
+  },
+  "scheme": "Shared50",
+  "wire_bytes": 2896,
+  "raw_bits": 21825,
+  "small_bits": 1343,
+  "counter_states": 5623737805098915840,
+  "wire_uses_all_bits": true,
+  "layers": [
+    [
+      20,
+      67,
+      512
+    ],
+    [
+      20,
+      67,
+      512
+    ],
+    [
+      22,
+      43,
+      400
+    ],
+    [
+      22,
+      43,
+      401
+    ]
+  ],
+  "ht_hit_numerator": 496,
+  "hmsg_gate": 14669742,
+  "valid_digit_vectors": [
+    3576779703567398708934991308155425,
+    3576779703567398708934991308155425,
+    3248604555607524564820468934921955,
+    3305254072270103251735460963374380
+  ],
+  "search_caps": [
+    1021063,
+    1021063,
+    1124211,
+    1104943
+  ],
+  "probe_budget": 50,
+  "sign_tree_blocks": [
+    684542,
+    684542,
+    964606,
+    392639
+  ],
+  "keygen_blocks": 392639,
+  "modeled_verification_blocks": 2375,
+  "official_compression_ceiling": 2375,
+  "sign_moment_upper": 64359,
+  "sign_moment_limit": 65536,
+  "level_majorants": [
+    64358,
+    64582,
+    64807,
+    65034,
+    65262,
+    65492,
+    65724,
+    65958,
+    66193,
+    66429,
+    66668,
+    66908,
+    67150,
+    67393,
+    67454,
+    1
+  ],
+  "all_message_no_good_bound_bits": 137,
+  "per_site_rows": 9,
+  "ideal_per_query_fee_ceiling_millionths": 999568,
+  "whole_scheme_kernel_checked": false,
+  "exact_machine_cycles": null,
+  "official_checker": false,
+  "official_score": null,
+  "scope": "Exact arithmetic conditional on the signed parent's structural bounds for this changed scheme. No end-to-end signature, total security or all-path machine-cost claim from this screen."
+}

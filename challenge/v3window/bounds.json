@@ -1,0 +1,68 @@
+{
+  "parent": "4696508b6dd813c157c38dd97a28d62d9fdc7551",
+  "verify_sha256": "779ae92825de068044c7bdbf177b1e8d5623d4bd1451f5eadd90cd0359ebd66e",
+  "parent_tight_proof_sha256": "fefdbfb3b32a3762c43ae67fc475c51cb2102fdf654e47123303bb9cc905d187",
+  "source_sha256": "672cd0ce7eb70931fe272a2a6ce78bf15a0b7615f380f576eee367cbd89b2905",
+  "command": "python3 -B v3window/bounds.py --receipt v3window/bounds.json",
+  "static_words": {
+    "entry": 357,
+    "fts": 77,
+    "wots": 169
+  },
+  "internal_backward_edges": {
+    "entry": [
+      [
+        1141,
+        1128
+      ],
+      [
+        1156,
+        1145
+      ],
+      [
+        1169,
+        1160
+      ],
+      [
+        1178,
+        1173
+      ]
+    ],
+    "fts": [
+      [
+        1405,
+        1383
+      ]
+    ],
+    "wots": [
+      [
+        1566,
+        1559
+      ],
+      [
+        1574,
+        1553
+      ]
+    ]
+  },
+  "all_ranks": 3876,
+  "maximum_failed_bar_tests": 15,
+  "per_digit_loop_cycles": 20,
+  "region_budgets": {
+    "entry_including_jump_and_possible_halt": 868,
+    "fts_ordinary": 608,
+    "wots_ordinary": 7600,
+    "extra_hash_cycles": 2990
+  },
+  "supplement": 12066,
+  "old_core_upper": 542000,
+  "conditional_upper": 554066,
+  "limit": 588400,
+  "assumptions": [
+    "Exact changed core traversal, after erasing inserted work, costs at most 542000. Parent theorem is for 746, not 762.",
+    "First-hit bounds (8,8,4,4,4), radix arithmetic and both digest limits hold at the literal loop entries. Each WOTS half has at most 11 base-w digits; at least one division per iteration until both halves are zero.",
+    "Saved registers and scratch are disjoint from live core; each successful digest is reused. Parent HASH for one attempt per visited site is already included in core cycles."
+  ],
+  "scope": "Upper arithmetic under the enumerated bridge obligations. The full machine-to-model bridge and official worst-case proof are open.",
+  "official_checker": false
+}

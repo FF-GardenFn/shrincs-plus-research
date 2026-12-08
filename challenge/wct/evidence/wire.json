@@ -1,0 +1,102 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "full_vcvio_build": false,
+  "modules_sha256": {
+    "ShrincsGolf.Parameters": "8f1b84ad56535b7675725b1e2856f5c3378859ea7b1e640e03198b8a29b56009",
+    "ShrincsGolfCandidate.Wct5.Params": "918ca0c28f1a7e9edf483867063767824f92a15df61697da93cf6e48d695c1d9",
+    "ShrincsGolfCandidate.Wct5.Codebook": "48025f17c84fffb806a01d437ee40eab1ec9693b0fe047aab321d9ae844988eb",
+    "ShrincsGolfCandidate.Wct5.Scheme": "f348f10417dd1321482d2058562cb21c9aeb4c7b1ae8b23e51953a7c7258e5b7",
+    "ShrincsGolfCandidate.WctCompact.Wire": "cc34fb2dcd2b183f9bda1994b423c5bca4f5729de9f24d2aef67de10d2529cfe",
+    "ShrincsGolfCandidate.WctCompact.Fields": "5e94afcd94fb48cfe6ae2f7a0b1fc5c99fd001af10c65c2421d9eb806cbb3877"
+  },
+  "original_declarations_sha256": {
+    "ShrincsGolf/Parameters.lean:Byte": "0c641a8e6ac81ea7e1efaf144bd823ad0d0fd058ef8ef359e06be458ecd3dab5",
+    "ShrincsGolf/Parameters.lean:Bytes": "dabf928cd03622fe92c90cfd084aa2c1755c6c754be5531795dfd6952c951951",
+    "Wct5/Params.lean:S_BYTES": "70bf55372c14ab52a7f29dc5e1364592150e53d4338464bbcb093ac4f0695486",
+    "Wct5/Params.lean:TOTAL_NODES": "f0a7abf63972c931d6dd90a8ff70c2918f87d4beaa46602cfb245d9056604e6c",
+    "Wct5/Params.lean:OFF_NODES": "1c097a91983d189970211c38f53f77919ab1930abc83db3c8558c7265aa695d2",
+    "Wct5/Params.lean:OFF_HI": "8fb5095aab0d41d3d6afd4cadc4defd474e22733a293a8c6544aacfcd110b4f2",
+    "Wct5/Params.lean:OFF_CTR_FTS": "69f6fd0166576e05c0c950bcab2d986e2781110f882a015d237c7c95622db5a9",
+    "Wct5/Params.lean:OFF_CTR_HT": "42a25ec43316eac9c29634e0f648bd448f34b0c0c7e537caa40786d379ef185b",
+    "Wct5/Params.lean:D_LAYERS": "021d183c86334189a686b2f43b79fe7006fc204e82cd96ed349cc243cdeb5187",
+    "Wct5/Params.lean:M_FTS": "c4dba9c6f93ec070b1a18d8d26f329551b5cb0798de2bcd4d44fee42fec376e0",
+    "Wct5/Params.lean:Node": "e0696bb37e16fd0fe817088639456a3b4790d84e1eabd615aef9baa1ee5f5e57",
+    "Wct5/Params.lean:nodeLo": "8aa643aa68e0f8998c20b3291554f56ec030f6278cb0f0dd01f4c1fbdbdde625",
+    "Wct5/Params.lean:nodeHi": "94a9b78715a8ecb3f2aa8b60add639050455b25cc16a24b53439203c7105a76f",
+    "Wct5/Codebook.lean:bitVecOfFn": "a12cafc688b41155bd6132576eaabe0e83ea4599c168ae136cea90031c8332cd",
+    "Wct5/Codebook.lean:getLsbD_bitVecOfFn": "4e587692b2d8f90d58f192ea154a420b0ebd2da41fd420127cbf82836fd65b44",
+    "Wct5/Scheme.lean:ParsedSig": "6001f98384ad14800d64dac2dceccfdad4bd027a8b53a9e68064d048ba2afafc",
+    "Wct5/Scheme.lean:sigBit": "86bc06182403d69cd66d1caf1cd844eff5316bfda2559c9e9eec5c6b668b0035",
+    "Wct5/Scheme.lean:encodeSig": "c4afaaf022bfb15a7c04728841a882b929ef5404be7b7c46b3079d0bdcbd7883"
+  },
+  "theorems": {
+    "e_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "e_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "at_build": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pack_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "expand_domain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expand_pack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "domain_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "expand_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "signed_pair_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "no_new_oracle_budget": [],
+    "encoded_bit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "honest_fields": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "honest_field_roundtrip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Exact native BitVec wire and honest-domain proof for the original packaged ParsedSig and encodeSig declarations, without changing their source. Does not check the full OracleComp sign/control flow or the official certificate."
+}

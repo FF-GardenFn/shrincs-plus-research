@@ -1,0 +1,36 @@
+{
+  "signature_bytes": 5232,
+  "images": {
+    "keygen": {
+      "instructions": 184,
+      "data_bytes": 0,
+      "data_base": 16777216,
+      "image_bytes": 736,
+      "code_sha256": "399ded882015b40ab6a5f20929c9ad852101a81bec63a7ea14ac9a9c738588e0",
+      "data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sign": {
+      "instructions": 715,
+      "data_bytes": 156832,
+      "data_base": 16620384,
+      "image_bytes": 159692,
+      "code_sha256": "03cda35e3a9699ac055768dfc1dbed099ef9ccc184ba426ebffff59f779a7682",
+      "data_sha256": "2806062b1123634e9ccf810c0eb08da1fd8b860c18620c5f5d118e6248ccda7d"
+    },
+    "verify": {
+      "instructions": 495,
+      "data_bytes": 156832,
+      "data_base": 16620384,
+      "image_bytes": 158812,
+      "code_sha256": "93627a9c495fa2531c608ac5bb5f9330c56015d32b79d34fe107dc3d86d284df",
+      "data_sha256": "2806062b1123634e9ccf810c0eb08da1fd8b860c18620c5f5d118e6248ccda7d"
+    }
+  },
+  "algorithm_bytes": 319240,
+  "layout": {
+    "message": 512,
+    "secret_key": 544,
+    "public_key": 576,
+    "signature": 640
+  }
+}

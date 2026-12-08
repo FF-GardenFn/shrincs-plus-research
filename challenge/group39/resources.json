@@ -1,0 +1,34 @@
+{
+  "parent": "c1107e648b06941a11b4986cf957f65ae206fa66",
+  "official_checker": false,
+  "verifier_sha256": "82d042479da6bb0e897b94bb8581bddf51b9d93ccb999e231c2d0be0dd1d521e",
+  "source_archive_sha256": "c4e2dff48b032b62e69004ce99fe0c7e5822002bb809fd24f553f716e1bd163c",
+  "patched_parent_verifier_words": [
+    0,
+    529
+  ],
+  "unchanged_layer_mask_word": 538,
+  "rank_count": 979,
+  "reserved_ranks": 45,
+  "symbolic_payload_bits": 206,
+  "extra_bits_beyond_wire_ignored": 40,
+  "loader_cycles_to_word_1": [
+    113,
+    186
+  ],
+  "reserved_cycles_through_halt": 14,
+  "post_loader_ordinary_words_assumed": 4,
+  "message_steps_per_probe_from_parent": 376,
+  "extra_message_probes": 192,
+  "parent_total_cycle_bound": 493025,
+  "derived_cycle_bound": 565407,
+  "cycle_limit": 661400,
+  "derived_compression_bound": 2692,
+  "compression_limit": 2712,
+  "extra_compression_margin": 20,
+  "source_theorems_sha256": {
+    "DigestRetry": "4d3a837819b39a6999acfc56f26aa1a3be00898e9251b3c667b85da262906c10",
+    "VerifyOf": "fb5839b887db5f53648942541e02ddb9bb8dcacec0e085aa95f3eeafb1b8554f"
+  },
+  "scope": "Actual loader path and symbol audit; full-program ceilings require re-elaborating the 256-trial induction, identical core fetches and loader contract. Neither ceiling is a full machine certificate."
+}

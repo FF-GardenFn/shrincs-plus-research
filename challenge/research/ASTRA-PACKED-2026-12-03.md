@@ -1,0 +1,28 @@
+# The 4,241-byte packed construction
+
+Produced by GPT 6.2 Astra; kept as produced, not compiled in Lean.
+
+The result concerns the mathematical specification; it has no official attestation.
+
+**The 4,241-byte construction works at the specification level.** Taking the promoted W2 result as the base, it preserves honest completeness and transfers strong unforgeability at the **same total \(Q\)**. The proposed verifier costs at most **3,421 compressions**, 57 below its ceiling. The concrete image and cycle proof remain open.
+
+**Wire check.** The [W2 layout](https://github.com/Layr-Labs/shrincs.golf/blob/e6525251c23886d0659c40027564cf6eb5eb8257/submission/ShrincsGolfCandidate/W2/Spec/Params.lean#L66) has a 20-byte `RC` and five interleaved 3-byte WOTS counters. The remaining bytes are exactly `8·15·16 + (5·20 + 43)·16 = 4,208`. In the proposed little-endian header, the seven fields start at bits `0, 134, 155, 172, 195, 218, 241` and end at bit `264`. There is no padding. The 16 omitted bits are five honest-zero WOTS top bits and eleven searched low bits. The cutoffs, 41,026,688 and 7,000,000, are exact multiples of 32 and 64 respectively.
+
+Expansion must restore the [original hash frames](https://github.com/Layr-Labs/shrincs.golf/blob/e6525251c23886d0659c40027564cf6eb5eb8257/submission/ShrincsGolfCandidate/W2/Spec/Frame.lean#L242): old `RC` has the 26 counter bits **first**, followed by the 134 R bits; `qDigestC` hashes a full **24-bit** counter, zero-extended from 23 bits. Arbitrary old W2 signatures need not have that top bit zero.
+
+**Two identities prove the transfer.** Let `E : Bytes 4243 → Bytes 4241` be pure bit extraction, and `D : Message → Bytes 4241 → OracleComp HashSpec (Option (Bytes 4243))` be the bounded decoder.
+
+1. **Honest recovery:** If signing under fixed \(H\) returns \(y\), then \(D_H(m,E(y))=\mathrm{some}(y)\). The first success from zero is also the first success in its aligned bucket, even if later candidates pass. The executable PoW test is `low24 < 110` despite the `111` comment. Its winning digest supplies the position and eight indices. [FORS correctness](https://github.com/Layr-Labs/shrincs.golf/blob/e6525251c23886d0659c40027564cf6eb5eb8257/submission/ShrincsGolfCandidate/W2/Spec/Fors.lean#L539) gives exactly the child root signed at layer 0, with tree `pos >> 9` and leaf `pos mod 512`. The same first-hit argument applies to the [WOTS predicate](https://github.com/Layr-Labs/shrincs.golf/blob/e6525251c23886d0659c40027564cf6eb5eb8257/submission/ShrincsGolfCandidate/W2/Spec/WotsC.lean#L32): both nibbles zero and digit sum 660. Thus the all-messages success event is unchanged for each key and oracle. W2’s [two cutoff terms](https://github.com/Layr-Labs/shrincs.golf/blob/e6525251c23886d0659c40027564cf6eb5eb8257/submission/ShrincsGolfCandidate/W2/Prob/Cutoff.lean#L89) remain at most \(2^{-129}\) each. Pure packing also preserves keygen and signing compression counts on successes **and failures**, hence their original \(\lambda=16\) budgets.
+2. **Strong freshness:** For *every* packed \(x\), \(D_H(m,x)=\mathrm{some}(y)\Rightarrow E(y)=x\). Expansion preserves every transmitted bit and fills only the omitted positions. This holds even for buckets outside the honest cutoff: there is no reduction modulo the cutoff. If \((m,y)\) occurred in the old signing log, the packed adversary received \((m,E(y))=(m,x)\). Hence a fresh packed pair gives a fresh old pair, including on an already signed message.
+
+In the [counted game](https://github.com/Layr-Labs/shrincs.golf/blob/e6525251c23886d0659c40027564cf6eb5eb8257/submission/ShrincsGolfCandidate/W2/Sec/Game.lean#L25), the old adversary forwards coins and hash requests, forwards each signing request once, and returns `Option.map E` of the answer. Failed requests still count toward \(2^{40}\). On a final candidate it runs `D` through the shared oracle, gives up on `none`, and otherwise submits \(y\) for full W2 verification. This produces the **same ordered hash calls** as packed verification, including failed scans and the repeated verification prefix. Cache hits return the same answer and are charged again. Thus every packed win within \(Q\) maps to an old win within that very \(Q\), giving \(Q/2^{127}\).
+
+| Direct verification stage | Max H calls | Max compressions |
+|---|---:|---:|
+| Decoder: PoW + eight FORS paths and root aggregation + WOTS scan | 32 + 121 + 64 = 217 | 32 + 123 + 64 = 219 |
+| Full W2 verifier | 3,175 | 3,202 |
+| **Total** | **3,392** | **3,421** |
+
+The compression allowance is `⌊4,121·4,241 / 5,024⌋ = 3,478`. Against `200·4,241 = 848,200` cycles, the [tight old bound](https://github.com/Layr-Labs/shrincs.golf/blob/e6525251c23886d0659c40027564cf6eb5eb8257/submission/ShrincsGolfCandidate/W2/Res/Verify.lean#L45) of 508,712 and `219·130 = 28,470` added HASH cycles leave **311,018 cycles for all added non-HASH work**.
+
+**Remaining machine proof:** strengthen the grind lemmas from “returned digest is good” to first-hit minimality and range, and carry the 23-bit bound through all five signer outputs. Prove the two byte identities and the simulation between the differently sized adversary and log types. Match keygen, mapped signing, and `D` followed by full W2 verification as **oracle traces**; fixed-\(H\) verdict equality alone does not establish call counts. Finally, refine the exact RV64IM images: prove safe copies from the unaligned 33-byte header boundary, aligned HASH buffers, a valid entry state for the old verifier, all rejection-path costs, and signer termination below \(2^{36}\) after packing. The supplied files establish the old proof interfaces and numerical headroom; they contain no packed images or certificate.

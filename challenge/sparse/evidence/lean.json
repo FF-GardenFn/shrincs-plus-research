@@ -1,0 +1,86 @@
+{
+  "official_checker": false,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "max_memory_mb_per_module": 500,
+  "scope": "physical wire identities, first-hit recovery under signer field hypotheses, generic adaptive interaction and actual sparse freshness, numeric limits. Not the official game or interpreter refinement.",
+  "conservative_sign_cycles": 18762362341,
+  "modules": {
+    "PackedFirst": {
+      "source_sha256": "47b225577d8e1b54bfcf8237313602b968c8c9666827ccd4ec45f8bfb1410c82",
+      "exit": 0,
+      "theorems": {
+        "PackedFirst.minimal": [],
+        "PackedFirst.recover_parts": [
+          "propext"
+        ],
+        "PackedFirst.no_plain_34_byte_header": [],
+        "PackedFirst.bounds": []
+      }
+    },
+    "PackedTransfer": {
+      "source_sha256": "ca729bd7adb2eec074495d50dc4657afd60cc626eb9824bb0a89dd9a592f3877",
+      "exit": 0,
+      "theorems": {
+        "PackedTransfer.same_interaction": [],
+        "PackedTransfer.run_reduce": [
+          "propext"
+        ],
+        "PackedTransfer.strong_fresh": [],
+        "PackedTransfer.lifetime": [],
+        "PackedTransfer.same_final": []
+      }
+    },
+    "SparseWire": {
+      "source_sha256": "31412578c6a3caac781d86f55fb23eac85c407b024d92e7517966b4f110d03b6",
+      "exit": 0,
+      "theorems": {
+        "SparseWire.checked_right": [],
+        "SparseWire.checked_left": [],
+        "SparseWire.right_index": [
+          "propext"
+        ],
+        "SparseWire.pack_fill": [
+          "propext"
+        ],
+        "SparseWire.fill_pack": [
+          "propext"
+        ],
+        "SparseWire.D_E": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SparseWire.E_D": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SparseWire.caps": [],
+        "SparseWire.one_scan_limit": []
+      }
+    },
+    "SparseRecovery": {
+      "source_sha256": "9f617713d163ac991e9059c5071d492845b8453153afd33304658799f8bdd2d0",
+      "exit": 0,
+      "theorems": {
+        "SparseRecovery.original_returned": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SparseRecovery.reencode": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SparseRecovery.concrete_fresh": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "SparseSignerCeiling": {
+      "source_sha256": "0f55e9732341c83f416b14d14e90106af8c66a0e74aa2d69b8355e5cc80ce04c",
+      "exit": 0,
+      "theorems": {
+        "PackedSignerFuel.sign_with_encoder_lt": []
+      }
+    }
+  }
+}

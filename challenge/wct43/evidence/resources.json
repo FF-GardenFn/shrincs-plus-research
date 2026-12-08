@@ -1,0 +1,113 @@
+{
+  "official_checker": false,
+  "source": {
+    "Machine/VerifyProof": {
+      "sha256": "0484608672cede213cf859f972bcd14740a1d683cd15c6b10edb9cb57a66b0ea",
+      "line_numbers": {
+        "hPreHM : Steps verifyImage s\u2080 30 30 s6": 2562,
+        "cost.cycles \u2264 458000": 2244,
+        "(verifyIdeal (msg, pk, sig)) 80345": 2385
+      }
+    },
+    "Machine/SignProof": {
+      "sha256": "c52e2fc52acc765ab9d4a162599eedfcaf5341648a9bf0f67157bc30777693c4",
+      "line_numbers": {
+        "1 + kBwc <= 12601": 2848,
+        "1 + kBwc + 21": 2932,
+        "c.cycles \u2264 35000000000": 2942,
+        "c.cycles \u2264 23000000000": 3060
+      }
+    },
+    "Params": {
+      "sha256": "cb23f510494665c93e1b4670b0d7a5ca3a07e4e5e8b12473060dbded320ae19f",
+      "line_numbers": {
+        "KEYGEN_BLOCKS      : Nat := 326911": 116,
+        "VERIFY_MAX_BLOCKS  : Nat := 2910": 118
+      }
+    },
+    "Scheme": {
+      "sha256": "55d1c3bc7d93da7b947db06a0ff48d1ef6877080ff76f457e7ddb381f7c2d7bc",
+      "line_numbers": {
+        "theorem compBlocks_verifyIdeal_le": 514,
+        "compBlocks h (verifyWctLoop posBv.toNat coords p.nodes rem roots) = 33 * rem": 533,
+        "1 + ((HT_V + 6 + htHeight": 593
+      }
+    }
+  },
+  "claim": {
+    "S": 3549,
+    "A": 6648,
+    "C": 458397
+  },
+  "arithmetic_score": 238169364984,
+  "adapter_cfg": {
+    "sign": {
+      "minimum_and_maximum_cycles_including_entry_word": {
+        "success": [
+          164,
+          164
+        ],
+        "reject": [
+          22,
+          103
+        ]
+      },
+      "ordinary_and_halt_raw_words_audited": 152,
+      "reads_offset_range": [
+        3531,
+        3549
+      ],
+      "writes_offset_range": [
+        3531,
+        3548
+      ],
+      "hash_ecalls": 0,
+      "image_sha256": "9a38756b90679e0de1a295df76120613b38b8b883221eeaa07e8145278dc0764"
+    },
+    "verify": {
+      "minimum_and_maximum_cycles_including_entry_word": {
+        "handoff": [
+          195,
+          237
+        ],
+        "reject": [
+          18,
+          18
+        ]
+      },
+      "ordinary_and_halt_raw_words_audited": 240,
+      "reads_offset_range": [
+        3531,
+        3548
+      ],
+      "writes_offset_range": [
+        3531,
+        3549
+      ],
+      "hash_ecalls": 0,
+      "image_sha256": "94f075440d4fcaf08a8fb4b5c509f94b2795ffb0b4629482a9399e7ba08f3933"
+    }
+  },
+  "verification": {
+    "source_certified_blocks": 2910,
+    "allowed_blocks": 2911,
+    "exact_block_derivation": 2906,
+    "old_prefix_ordinary": 30,
+    "message_hash_cycles": 130,
+    "old_after_message_hash_bound": 458000,
+    "final_halt_cycles": 1,
+    "adapter_extra_at_most": 236,
+    "derived_cycle_max": 458397,
+    "allowed_cycles": 709800
+  },
+  "sign": {
+    "derived_cycle_max": 35000012916,
+    "adapter_extra_at_most": 163,
+    "strict_limit": 68719476736
+  },
+  "keygen": {
+    "identical_image": true,
+    "compressions": 326911
+  },
+  "scope": "Acyclic adapter bounds ignore branch correlations, so are conservative. Original oracle and cycle bounds transfer conditional on the full machine handoff; no new algorithmic hash calls. The two test runs are not used for these ceilings."
+}

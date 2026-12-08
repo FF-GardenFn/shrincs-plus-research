@@ -1,0 +1,9 @@
+Working notes from the build of the 2,851-byte digest and parameter definitions; kept for their technical detail.
+
+# `DigitsCarry.lean`, `Spec.lean` for 2,851 on 483's tree
+
+- Built on master 76f70a6ac409, unchanged from `prep/`, in `lean/` with the overlay's `Digits`, `F5d/DenseGate`, `DenseFiber`, `DenseRank`: `BUILD_EXIT=0 LOG=f-core-20261206T130023.log`; `#print axioms` for `acceptC_inj` and the three counting lemmas: propext, Classical.choice, Quot.sound. (`tail_limit_lt` at `2^204` closes; `DenseFiber` already carries the `digestNodeM` rename.)
+
+- Changed against 483's text: `DigitsCarry` = the 2,852 file (`htP` 15, 15, 15, 15, ranking decoder, every statement as on 2,852) plus 483's own rename in the fiber block (`loNodeM` -> `digestNodeM`, `card_loNodeM_eq` -> `card_digestNodeM_eq`; six sites, the same text 483 changed); `Spec` = 483's file with `SIG_BYTES 2851`, `MID_BYTES 59` (472 of 475 middle bits: carried middle fields 9 bits each), `TOP_BITS 204` (129 + 4 * 18 + 3), `VERIFY_COMPS 2338` (1 + 445 + 434 + 433 + 484 + 541), layer 1's call count 429 -> 428 in `verifyCallsF` (the `429` after `some r1`; layer 0's stays 429, then 479, 536), headers in the public wording.
+- Not checked without a build: that `tail_limit_lt`'s `decide +kernel` closes at `2^204` (it is 483's proof and a smaller bound than its `2^207`); that 483's `Wire` and `Top39` take the 3-bit top middle field and the 9-bit carried middle fields as constants of `Spec` and `htP` (their widths are `f-wire`'s); that `card_merkleWords_fiber` still rewrites with `digestNodeM` (it is 483's own edit, applied verbatim).
+- Dependency identified by the source check: `F5d/DenseFiber.lean` uses `loNodeM` through `merkleWords` (`flat_merkleWords` at its lines 238-239 and `dense_card_loNodeM_eq` / `card_merkleWords_fiber_flat` at 318-377); on 483's tree `merkleWords = packNodeM (digestNodeM x)`, so those need the same rename before `DigitsCarry` (which imports it) can build.

@@ -1,0 +1,18 @@
+Edited (under leader-2832/submission/ShrincsGolfCandidate/M167_2832/Machine/):
+Images.lean
+LayoutKeygen.lean
+LayoutSign.lean
+SgIdealInv.lean
+L3HeapProof.lean
+HtSignProof.lean
+SgPackSigCommon.lean
+PackSigProof.lean
+KeygenProof.lean
+SignProof.lean
+
+Created (under leader-2832/submission/ShrincsGolfCandidate/M167_2831/Machine/):
+PilotSearch.lean
+PilotCompact.lean
+
+Untouched: PilotImages.lean, PilotLayout.lean (generated), every other accepted file.
+Originals of the edited files: work/orig/.

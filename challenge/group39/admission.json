@@ -1,0 +1,259 @@
+{
+  "official_checker": false,
+  "certificate_export": false,
+  "driver_attempted": false,
+  "parent": "c1107e648b06941a11b4986cf957f65ae206fa66",
+  "command": "python3 -B group39/admit.py --receipt group39/admission.json",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorems": {
+    "common_length": [],
+    "keygenPart0_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygenPart1_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygenPart2_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygenPart3_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygen_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygen_raw_length": [],
+    "keygen_bytes": [],
+    "signPart0_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart1_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart2_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart3_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart4_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart5_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart6_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart7_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart8_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart9_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart10_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart11_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signPart12_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_raw_length": [],
+    "sign_bytes": [],
+    "verifyPart0_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart1_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart2_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart3_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart4_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart5_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart6_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart7_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart8_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart9_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart10_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyPart11_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verify_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verify_raw_length": [],
+    "verify_bytes": [],
+    "signature_bytes": [],
+    "layout_offsets": [],
+    "algorithm_bytes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "admission": [],
+    "cycle_limit": []
+  },
+  "source_modules_sha256": {
+    "RiscvZkvm.Rv64.Word": "548da82615fafd40cfe25c24f5825d8a41e7640ee8b1d66054b544a011904283",
+    "RiscvZkvm.Rv64.Basic": "60288b835a8f8376240e642d273422e7e0ca7e72251487c8b96aceb98b3a24b9",
+    "RiscvZkvm.Interpreter.Decode": "f0da10aced876faf09cf6f3ace0a647ddb4938dd01346e45df919585e724dd77",
+    "ShrincsGolf.Parameters": "d3a89de109ec815c376b8b931254f32c9db3cab691f6558cce24efb14eb60b13",
+    "ShrincsGolf.Riscv": "5c186c04ad329147addb8481063705dc25f1f979323c79a7732b4ebfb64f12a9",
+    "ShrincsGolf.Statements": "fbaffdf08db5bb457010c8c5639efd1f15765c4f49bc083c4b93747887b80298",
+    "ShrincsGolfCandidate.Group39.Price": "5693795ee036c5ea5918ff534cff88bbceb7687608238c5ead07a91eaaa68fe6",
+    "ShrincsGolfCandidate.Group39.DataPart0": "b6e992838484f601351aea7d96a9fa3f2d8a26e33c144515893f60ea6d7743f2",
+    "ShrincsGolfCandidate.Group39.DataPart1": "9dc006cf30da617d6b7daeb753088e9f392456b180d356bf9345a2d9e0146647",
+    "ShrincsGolfCandidate.Group39.DataPart2": "3da6d03d79818e92af0ac2299ce37ec83d444d9a6d80817918f29c4162a9c2d8",
+    "ShrincsGolfCandidate.Group39.DataPart3": "fffb9589a537550767a9ba2ecd4a33366bf4016abc1f6d26cb092fb3ae30786c",
+    "ShrincsGolfCandidate.Group39.DataPart4": "f8857c27b328d9db7e2fc3ed8dafcd34f7150f9669262ce537c879591d4d6c6b",
+    "ShrincsGolfCandidate.Group39.DataPart5": "366a808db3d1f12393e99027b5765764781f7c2d6362f36f3709811c381aaf25",
+    "ShrincsGolfCandidate.Group39.DataPart6": "7ed80bfda3281d1bcdf560050ffc575248f54cec14a48747fccbe8bf36e03bcb",
+    "ShrincsGolfCandidate.Group39.DataPart7": "883d71649d672fe9a7d18f87cc09847a5b456f3fe4dd49556fcf0858e461361a",
+    "ShrincsGolfCandidate.Group39.DataPart8": "7c3eb38676e035952c0fbfd80a437988341c83bf195d9af58747f890cf930922",
+    "ShrincsGolfCandidate.Group39.DataPart9": "885583cdf57b1559fcf424a0bfc69eaf8aef1613fb3c6e6e6c18879a621eeebf",
+    "ShrincsGolfCandidate.Group39.DataPart10": "4e3d7b82348ed223ff41470fde02741d45c5f3d4113f3539c891282fa04e1e9b",
+    "ShrincsGolfCandidate.Group39.DataPart11": "a9154f539d233dc18a84deb67a75fd5c2d02e38d4960c3132f624949e3203558",
+    "ShrincsGolfCandidate.Group39.DataPart12": "0a617d2f0cc39a6b522e498f90cff4e5f3353a2df11a5b39422117c55a10995c",
+    "ShrincsGolfCandidate.Group39.DataPart13": "b33d5bf349f93794559a152b65240f3e3bef868656af52aaae7b456422c7faa9",
+    "ShrincsGolfCandidate.Group39.DataPart14": "62594e71394b367b1a9551a3585e21a9b62468327558af68f9181b6f32a77c53",
+    "ShrincsGolfCandidate.Group39.Data": "d5d1a9b0ac1918a893aa3c168ef92ae4d1ab19b4ae87691b863cf98bd335179e",
+    "ShrincsGolfCandidate.Group39.KeygenPart0": "38c4f1a6c895c06139d18a461f08bc94280a7f3e8b3230c4d0401240abcc5001",
+    "ShrincsGolfCandidate.Group39.KeygenPart1": "7b65476a5526d23ecfb5a1e229d9fc480a51fe8fdcb57a4b51e0e2e91c88caac",
+    "ShrincsGolfCandidate.Group39.KeygenPart2": "1a1b9fdda4277e04762e446ec0b8d0a6469b2db991c82b1593990fd0dd8bc7ab",
+    "ShrincsGolfCandidate.Group39.KeygenPart3": "5989ab8901003e4b6050c988f6e141ab395c6889485b28d8cd83d42ffc485a16",
+    "ShrincsGolfCandidate.Group39.Keygen": "130b83e42ae87fd86b56bebe59348a0ba1a2f1de47853675cb5c335a89524644",
+    "ShrincsGolfCandidate.Group39.SignPart0": "7d437bf867e17b36e4540e29cf9759a94a4fb174fcc291b6025c0fcce67f8774",
+    "ShrincsGolfCandidate.Group39.SignPart1": "7a5787b2639c75bb6322ac1fc3fd69676ca0ac24a3a2f585d84d918c4ee1c7a7",
+    "ShrincsGolfCandidate.Group39.SignPart2": "41b5196b6c668862a24f1a73c631933d82a6821f03f040d435bf998a51c34ecd",
+    "ShrincsGolfCandidate.Group39.SignPart3": "9a46d0abbea6b45fc9abaf6da1d21d8f44076e434455a09fbffedc3ac04159b2",
+    "ShrincsGolfCandidate.Group39.SignPart4": "12b6e7acca3e7d4d52cef626c1a1e70718b37fed7e87e25cc2f95dd38d178d45",
+    "ShrincsGolfCandidate.Group39.SignPart5": "3260d81f06ff6e65fe54413c1d504ba8f2fd407160a47cc296182b419351ac46",
+    "ShrincsGolfCandidate.Group39.SignPart6": "a526248e10e391bc54ada558a6fdc05aa0b7fc5088c47b83e8b356ac30230536",
+    "ShrincsGolfCandidate.Group39.SignPart7": "6f55f957f52f4a4b596058cd8c814f3b240f6a773be89af05a8e17a06c7c83e1",
+    "ShrincsGolfCandidate.Group39.SignPart8": "ff67516161660d3db6046ae63f269df061cb8f7776dab9087cc86b8481092163",
+    "ShrincsGolfCandidate.Group39.SignPart9": "f6075f8e6ce86cb8bde7246cc7260c8236d21ccdf43ed6fbd717820ee510ee84",
+    "ShrincsGolfCandidate.Group39.SignPart10": "f88c7d67056a0cf8ad7ae2d59bd8bf80550dc70c4e81c5106c455c483f61501e",
+    "ShrincsGolfCandidate.Group39.SignPart11": "323984fef0e6ca4d9388414895aac020191ce47cc148a09fc2837431a4b0cda9",
+    "ShrincsGolfCandidate.Group39.SignPart12": "1d647ce68218dc764f78455891e3474b8d7cf84296b6b8b25a39afb9bc0a0447",
+    "ShrincsGolfCandidate.Group39.Sign": "dc51000f83f434fd03353506156035e88e9f614d942702c1cbc0a55c0e3e5845",
+    "ShrincsGolfCandidate.Group39.VerifyPart0": "74fb06caa85af807b18a17c97b9f0e5c76e3a220784845dcb250402f0be1969e",
+    "ShrincsGolfCandidate.Group39.VerifyPart1": "ac99129905c0a3cd4c210021ec6644aa4c218bfec100c23bf314b67ebd7d77f2",
+    "ShrincsGolfCandidate.Group39.VerifyPart2": "c8f84037aeca7ba1e6c88ed0815fb4f8bdd6f3d958c28d542772ae8dd1f4af96",
+    "ShrincsGolfCandidate.Group39.VerifyPart3": "8a2ccde6edfd86e84cba1b4c023f102c61fd00226716877588444b90035b758c",
+    "ShrincsGolfCandidate.Group39.VerifyPart4": "a176077722d734ecb6fd9952b11f060182f2249a2e56064895bf2a08aa8a4f5f",
+    "ShrincsGolfCandidate.Group39.VerifyPart5": "7a10c8a559d6b9aee3b7fa2c7a33048deb088aa48a80a35fa30026e82687995a",
+    "ShrincsGolfCandidate.Group39.VerifyPart6": "d876fb66e6a4dcde6ecfdf4d5b3094406836075b114a216ca0cf24070f3f5701",
+    "ShrincsGolfCandidate.Group39.VerifyPart7": "c7713664503c914bf9931663ec4f486c5e33503052256a9e94242b11393e102c",
+    "ShrincsGolfCandidate.Group39.VerifyPart8": "b6ac76e264c3ff108abf95dd3400934ef83bf16176b4a1e64a2f10990093e842",
+    "ShrincsGolfCandidate.Group39.VerifyPart9": "628cd1346746dae26652b8ea3666c88d086358692a98419df7aa68953cb4abec",
+    "ShrincsGolfCandidate.Group39.VerifyPart10": "4622790a44572f053098d2f81e4cfb45a55d22445f807ff95b836c21e37b7462",
+    "ShrincsGolfCandidate.Group39.VerifyPart11": "7b244a9010dcfe8f05f4c9455086d25fe4bedd4a08f2c659f9ee17ffd9b64dd7",
+    "ShrincsGolfCandidate.Group39.Verify": "61b0002b700bf8841ff263e2036c93239e8ae83166a64a29651e6895a7c7155e",
+    "ShrincsGolfCandidate.Group39.Images": "fb69a9d26839edc1bfc59090a12ff224c65f72fbb404a8b41d41a2e3065f9e44",
+    "ShrincsGolfCandidate.Group39.Submission": "5ee3dbc2965759e8ff1c932cbdb1b21ad8276e22f687681941baaf71266e9f7b"
+  },
+  "source_declarations_sha256": {
+    "Parameters:Byte": "0c641a8e6ac81ea7e1efaf144bd823ad0d0fd058ef8ef359e06be458ecd3dab5",
+    "Parameters:Bytes": "dabf928cd03622fe92c90cfd084aa2c1755c6c754be5531795dfd6952c951951",
+    "Parameters:MEMORY_BYTES": "e659ca130a371752b43e09ce99e71455cef8c29b1daa73cd00652cc21832e366",
+    "Parameters:MAX_PROGRAM_BYTES": "84a224250bb210d538b13f313fcc100e4b0791ed200e48400edf150d467de105",
+    "Parameters:MAX_SIGNATURE_BYTES": "37218f88b27b280fbb6958dbccd1fa9ace22e2dfa503cf6d7336fae54f461c3e",
+    "Parameters:VERIFICATION_CYCLES_PER_BYTE": "7fe3041ffe5267eafc5e25c8b19b82c95617a669e554f527020852f62969b7b5",
+    "Parameters:Program": "5c1970f49a3cc99ca856f12e1369907e27cdf6f5b29525467a4831b7c1bf9739",
+    "Parameters:Sizes": "ef295ad90dc3cf47fbfe9727e01e3f67551c55112e7e2a35fb33e0abf778d02c",
+    "Parameters:Layout": "1c596d77f539d2a9e151d60c76230cca8764ce9a6a4c08a573056a789315a8bf",
+    "Parameters:Sizes.Valid": "bd465c3e695a57190ac430567a720887a7dd8399beebaa9e4b41ece405d570cb",
+    "Riscv:Image": "4efa5f5291da0be92b8ca75debdc48afef2bebc8d7a6244e8abb1b4352e197fe",
+    "Riscv:Image.byteSize": "0461b411aa0c4db4f06b96bbf74f75368492767e75f8e91c735b89e44bd11ef9",
+    "Riscv:WordOp": "4922d96cc82c12deb279f151a86cae6db2610ea861fd1f5826f3b7a9cb496db2",
+    "Riscv:Instruction": "77e2f6a1e6b824aad83145a38bc86fe0369296e0ddafa1c809d83b71fa5b2511",
+    "Riscv:decodeInstruction": "b73268362019bcdb071499484d040a218886695493c48d1547a45f11d5a818cf",
+    "Riscv:instructionCycles": "d7b0ebf0c6a1c90e40e4b22111f6d9f1fe9a20a89fb85a4b06d55b16d192f6a0",
+    "Riscv:dataBase": "4e545e34b7783458f2bbc19720e3dc428ac6e9a118c9e37110b127018e166c6e",
+    "Riscv:layoutBuffers": "5602ade8c78ad296571873dc9fd9878ad25a75f9abc63a637d6d86008230893a",
+    "Riscv:DisjointBuffers": "119aa3932556a97493c03f1022aab47f84c3c356c91b38b432187f4faf991623",
+    "Riscv:LayoutValid": "a50af555024d6621473d84d0fd40220a611fcc057a305a8c4e76afd46d49752e",
+    "Riscv:Image.Valid": "c3e8b9904fc88e1eef615c2b537a88b97cbcf85c8c73e5b14abee10604cfd866",
+    "Programs:Submission": "277b6caa3283f8ef378d1a90484465d0d5fd82cdf9b64714d6d68554e4ead7b0",
+    "Statements:Submission.Admission": "5c18a7edf820cbc89676b22fbf5bc15c3efc2d700e24fe7886364a978ca25606"
+  },
+  "source_archive_sha256": "c4e2dff48b032b62e69004ce99fe0c7e5822002bb809fd24f553f716e1bd163c",
+  "riscv_archive_sha256": "6f717244e7d67bef46e0424664e37520a3c03c627308d897c06eebaa81cd9e06",
+  "words": 1708,
+  "source_policy_exit": 0,
+  "source_policy": {
+    "bytes": 60463,
+    "claim": {
+      "A": 9616,
+      "C": 661400,
+      "S": 3307,
+      "layout": {
+        "message": 0,
+        "public_key": 64,
+        "secret_key": 32,
+        "signature": 2048
+      }
+    },
+    "errors": [],
+    "files": 58,
+    "ok": true
+  },
+  "scope": "Fixed layout, sizes and image Admission plus every ordinary instruction price. No all-state runtime or random-oracle certificate is exported."
+}

@@ -1,0 +1,83 @@
+{
+  "official_checker": false,
+  "scope": "symbolic blocks of decoder; separate RV semantic model, explicit ABI preconditions",
+  "starts": {
+    "sign": "0x1754",
+    "verify": "0x1564"
+  },
+  "identical_bytes_sha256": "2686528d7d4656fbdb0635f38328f0b625a74df7dbba94249749d101c6d77a4b",
+  "instructions": 53,
+  "all_instructions_covered": true,
+  "blocks": {
+    "entry": [
+      {
+        "exit_offset": 92,
+        "instructions": 16
+      }
+    ],
+    "outer": [
+      {
+        "exit_offset": 172,
+        "instructions": 10
+      },
+      {
+        "exit_offset": 172,
+        "instructions": 11
+      }
+    ],
+    "probe": [
+      {
+        "exit_offset": 64,
+        "instructions": 2
+      },
+      {
+        "exit_offset": 136,
+        "instructions": 4
+      },
+      {
+        "exit_offset": 136,
+        "instructions": 5
+      },
+      {
+        "exit_offset": 64,
+        "instructions": 6
+      }
+    ],
+    "skip": [
+      {
+        "exit_offset": 76,
+        "instructions": 9
+      },
+      {
+        "exit_offset": 172,
+        "instructions": 9
+      }
+    ],
+    "accept": [
+      {
+        "exit_offset": 76,
+        "instructions": 3
+      }
+    ],
+    "advance": [
+      {
+        "exit_offset": 196,
+        "instructions": 4
+      },
+      {
+        "exit_offset": 92,
+        "instructions": 4
+      }
+    ],
+    "return": [
+      {
+        "exit_offset": -1,
+        "instructions": 4
+      }
+    ]
+  },
+  "path_satisfiability_checks": 13,
+  "postconditions_unsat": 13,
+  "smt_sha256": "c6ab58a1caa940ddd2c1b176055dd43dfaa3f912c5c9d5e6f62758f570d70c6e",
+  "solver": "Z3 version 4.13.4 - 64 bit"
+}

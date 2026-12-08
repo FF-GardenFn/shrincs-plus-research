@@ -1,0 +1,31 @@
+{
+  "source_policy": {
+    "bytes": 1627216,
+    "claim": {
+      "A": 7040,
+      "C": 690000,
+      "S": 3450,
+      "layout": {
+        "message": 48,
+        "public_key": 32,
+        "secret_key": 0,
+        "signature": 80
+      }
+    },
+    "errors": [],
+    "files": 68,
+    "ok": true
+  },
+  "source_policy_exit": 0,
+  "certificate_export": false,
+  "official_checker": false,
+  "official_score": null,
+  "host": "Darwin",
+  "organizer_revision": "33e3093a7a0d1170ab0ef13d2229dd42e39ca647",
+  "driver_attempted": false,
+  "trusted_driver_sha256": {
+    "verifier/check_submission.py": "421e7333407b8298d80257d354b3d0c5b26474ee303134e71e1fc2048842636f",
+    "scripts/run.py": "9cba7b5cb63d52e8b7bcbc590ecc2af093f4a0ef1f63152bd6d8cac76b924ea8",
+    "verifier/promotion.py": "77de182afe62a7c22cf8909986c53be6fb4b3f11d832dc9e22d93f03387af8d8"
+  }
+}

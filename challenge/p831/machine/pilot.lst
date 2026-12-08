@@ -1,0 +1,169 @@
+# PC    RV word   RV64IM instruction (absolute labels; one instruction per line)
+
+keygen:  # 480 words; old end 0x16b4
+
+1004  6b00006f  jal zero, build_search  # was 544000ef
+
+build_search:
+16b4  00000513  addi a0, zero, 0
+16b8  e91ff0ef  jal ra, build_l3_heap
+search:
+16bc  00050e37  lui t3, 0x50
+16c0  00000713  addi a4, zero, 0
+16c4  00000893  addi a7, zero, 0
+16c8  040e4f83  lbu t6, 64(t3)
+16cc  060e4283  lbu t0, 96(t3)
+16d0  09f28463  beq t0, t6, selected
+16d4  1e0e3f03  ld t5, 480(t3)
+16d8  00100e93  addi t4, zero, 1
+trial:
+16dc  60033537  lui a0, 0x60033
+16e0  20050513  addi a0, a0, 512
+16e4  00000593  addi a1, zero, 0
+16e8  1c0e3603  ld a2, 448(t3)
+16ec  1c8e3683  ld a3, 456(t3)
+16f0  01df47b3  xor a5, t5, t4
+16f4  1e8e3803  ld a6, 488(t3)
+16f8  965ff0ef  jal ra, hash_merge_m
+16fc  92dff0ef  jal ra, hout_nodem
+1700  00050793  addi a5, a0, 0
+1704  00058813  addi a6, a1, 0
+1708  70013537  lui a0, 0x70013
+170c  20050513  addi a0, a0, 512
+1710  00000593  addi a1, zero, 0
+1714  0c0e3603  ld a2, 192(t3)
+1718  0c8e3683  ld a3, 200(t3)
+171c  941ff0ef  jal ra, hash_merge_m
+1720  909ff0ef  jal ra, hout_nodem
+1724  0ff57293  andi t0, a0, 255
+1728  01f28c63  beq t0, t6, commit
+172c  001e8e93  addi t4, t4, 1
+1730  00fed293  srli t0, t4, 15
+1734  fa0284e3  beq t0, zero, trial
+exhausted:
+1738  00100513  addi a0, zero, 1
+173c  8e9ff06f  jal zero, kg_halt
+commit:
+1740  01df4f33  xor t5, t5, t4
+1744  1fee3023  sd t5, 480(t3)
+1748  0efe3023  sd a5, 224(t3)
+174c  0f0e3423  sd a6, 232(t3)
+1750  06ae3023  sd a0, 96(t3)
+1754  06be3423  sd a1, 104(t3)
+selected:
+1758  40002537  lui a0, 0x40002
+175c  90050513  addi a0, a0, -1792
+1760  00151513  slli a0, a0, 1
+1764  00000593  addi a1, zero, 0
+1768  040e3603  ld a2, 64(t3)
+176c  048e3683  ld a3, 72(t3)
+1770  060e3783  ld a5, 96(t3)
+1774  068e3803  ld a6, 104(t3)
+1778  8e5ff0ef  jal ra, hash_merge_m
+177c  88dff06f  jal zero, after_build
+
+sign:  # 2399 words; old end 0x34b8
+
+1004  4b40206f  jal zero, build_search  # was 025000ef
+
+12c8  2900206f  jal zero, pack_compact  # was 63d010ef
+
+build_search:
+34b8  b70fe0ef  jal ra, build_l3_heap
+search:
+34bc  00050e37  lui t3, 0x50
+34c0  00000713  addi a4, zero, 0
+34c4  00000893  addi a7, zero, 0
+34c8  040e4f83  lbu t6, 64(t3)
+34cc  060e4283  lbu t0, 96(t3)
+34d0  09f28263  beq t0, t6, selected
+34d4  1e0e3f03  ld t5, 480(t3)
+34d8  00100e93  addi t4, zero, 1
+trial:
+34dc  60033537  lui a0, 0x60033
+34e0  20050513  addi a0, a0, 512
+34e4  00000593  addi a1, zero, 0
+34e8  1c0e3603  ld a2, 448(t3)
+34ec  1c8e3683  ld a3, 456(t3)
+34f0  01df47b3  xor a5, t5, t4
+34f4  1e8e3803  ld a6, 488(t3)
+34f8  e45fd0ef  jal ra, hash_merge_m
+34fc  e0dfd0ef  jal ra, hout_nodem
+3500  00050793  addi a5, a0, 0
+3504  00058813  addi a6, a1, 0
+3508  70013537  lui a0, 0x70013
+350c  20050513  addi a0, a0, 512
+3510  00000593  addi a1, zero, 0
+3514  0c0e3603  ld a2, 192(t3)
+3518  0c8e3683  ld a3, 200(t3)
+351c  e21fd0ef  jal ra, hash_merge_m
+3520  de9fd0ef  jal ra, hout_nodem
+3524  0ff57293  andi t0, a0, 255
+3528  01f28a63  beq t0, t6, commit
+352c  001e8e93  addi t4, t4, 1
+3530  00fed293  srli t0, t4, 15
+3534  fa0284e3  beq t0, zero, trial
+exhausted:
+3538  d85fd06f  jal zero, sg_fail
+commit:
+353c  01df4f33  xor t5, t5, t4
+3540  1fee3023  sd t5, 480(t3)
+3544  0efe3023  sd a5, 224(t3)
+3548  0f0e3423  sd a6, 232(t3)
+354c  06ae3023  sd a0, 96(t3)
+3550  06be3423  sd a1, 104(t3)
+selected:
+3554  ab5fd06f  jal zero, after_build
+pack_compact:
+3558  badff0ef  jal ra, pack_sig
+compact:
+355c  000012b7  lui t0, 1
+3560  a5528293  addi t0, t0, -1451
+3564  10a28313  addi t1, t0, 266
+compact_byte:
+3568  0012c383  lbu t2, 1(t0)
+356c  00728023  sb t2, 0(t0)
+3570  00128293  addi t0, t0, 1
+3574  fe629ae3  bne t0, t1, compact_byte
+3578  d55fd06f  jal zero, sg_ok
+
+verify:  # 1595 words; old end 0x28b0
+
+1000  0b1010ef  jal ra, expand  # was 4cd000ef
+
+1078  0580006f  jal zero, vf_bgs_call  # was 000012b7
+restore_product:
+107c  d502b303  ld t1, -688(t0)  # was 09028293
+1080  01d36333  or t1, t1, t4  # was 0002b303
+1084  d582b383  ld t2, -680(t0)  # was 0082b383
+
+10a4  00be8eb3  add t4, t4, a1  # was 008e8eb3
+10a8  00bebfb3  sltu t6, t4, a1  # was 008ebfb3
+
+10b8  006fe463  bltu t6, t1, vf_store_top  # was 0a6ff663
+10bc  7b40106f  jal zero, hv_fail  # was 000012b7
+vf_store_top:
+10c0  0002b823  sd zero, 16(t0)  # was 34028293
+
+10cc  6bc0106f  jal zero, hv_sib_ready  # was 0002b823
+
+2768  16c0006f  jal zero, restore_byte  # was 0200006f
+
+expand:
+28b0  000012b7  lui t0, 1
+28b4  b5f28293  addi t0, t0, -1185
+28b8  ef628313  addi t1, t0, -266
+expand_byte:
+28bc  fff2c383  lbu t2, -1(t0)
+28c0  00728023  sb t2, 0(t0)
+28c4  fff28293  addi t0, t0, -1
+28c8  fe629ae3  bne t0, t1, expand_byte
+28cc  00028023  sb zero, 0(t0)
+28d0  bfcff06f  jal zero, unpack_sig
+restore_byte:
+28d4  dc82b583  ld a1, -568(t0)
+28d8  40ba0eb3  sub t4, s4, a1
+28dc  06300f13  addi t5, zero, 99
+28e0  03ee8eb3  mul t4, t4, t5
+28e4  0ffefe93  andi t4, t4, 255
+28e8  f94fe06f  jal zero, restore_product

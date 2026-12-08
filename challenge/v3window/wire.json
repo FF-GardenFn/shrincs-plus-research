@@ -1,0 +1,343 @@
+{
+  "local_source_base": "ea390c6e6ee242f5f6933c723911f84ff0c66a48",
+  "promoted_source_revision": "4696508b6dd813c157c38dd97a28d62d9fdc7551",
+  "promoted_archive_sha256": "742e33b425fd57f2d8da2b8bc27eadc379471dda83938e78c97416933c5fc182",
+  "upstream_declarations": {
+    "golf_revision": "4696508b6dd813c157c38dd97a28d62d9fdc7551",
+    "vcvio_revision": "25f26bfee60d6700644eb1a69f091091948f15da",
+    "vcvio_archive_sha256": "81e0c525e833cf4a5688ba93ee9647a22bf83aa75af8600ef30c6f72f2e958ec",
+    "verbatim_fragments_sha256": {
+      "Byte": "0c641a8e6ac81ea7e1efaf144bd823ad0d0fd058ef8ef359e06be458ecd3dab5",
+      "Bytes": "dabf928cd03622fe92c90cfd084aa2c1755c6c754be5531795dfd6952c951951",
+      "Message": "92dbf7faea1b660f322c7c91f15bdb18553ba184194506c892b73b6b312adfab",
+      "PublicKey": "a3a06c7af06246fda0fc25c5fe8b1f58db09f4e7d52a44def676d41a0f2cefe1",
+      "SecretKey": "c047da85937deaf9986ccf27dbced5b45a37bbf35644951bc78c8b8a9284469d",
+      "Sizes": "ef295ad90dc3cf47fbfe9727e01e3f67551c55112e7e2a35fb33e0abf778d02c",
+      "LIFETIME": "33119802d0398d88e84d72be4c53c14594f9067103e4458beed34e26678f5797",
+      "OracleSpec": "359edc490dbb2cf9391d12156a4f7f5e460587f0869ab9358a91a9b5bad8497d",
+      "Domain": "5d958184d807d5fa3ec2e60713ca9941c6f23b23d25170bba27ee7d77030c7a7",
+      "Range": "2ddd5f8152a29d400d80f55df34e28d31eb40c92aa4d399ba223070467fba269",
+      "ofFn and singletonSpec": "7f7b36d6f1740386a796158f59a41bfed7fdf5efcfc8a06991f9ee7cc073b114",
+      "QueryLog": "40172f0b685b384f76b431bf08c6f612afd64f4de25e77ec40c4b77323a9652d",
+      "SigningSpec": "f8031d77a61e691237b4f5aad0ca0ade389770d506b9fa33d4e050b71a7a758c",
+      "SigningLog": "ae6f7c236f31bf5be858d631527690c8d14a0100c73638f73e855c5e08a09260",
+      "Contains": "548f86aaae88f39342e524f5181cb0a5b4e7c15a4df9496520cd902487421693",
+      "WithinLifetime": "23bac8332644e169bfa52ab628a4d83330c6ca9a82331d8cfa456298f6d037b9",
+      "Sig": "82bc3505acdc21e0cecfe60ef089f84ac93aab26c907c42313b7b366641fb105",
+      "Quotient": "a506a10d276a4a4a05f4d49490961b227b3340c6a06a2486cc2e81a532f30406",
+      "projectLog and lemmas": "d5c63e690b94e9a35a82ff75116e219efaadf47db40af0eca8e08cc0cce2c469"
+    }
+  },
+  "local_driver_sha256": {
+    "wire_check.py": "e31129943bf83b6a30097c1e355c9d839dba6554cf9dfbc2b7c4ea4417012c8f",
+    "log_source.py": "4a300d1dbd0f0809f746e2ad4258629da9fa19e9233687488e8d8a62c6bda87c",
+    "screen.py": "4b8a5dee7b6d6a2d7491c5db6f9fcfad84d97ad03da5329451c82beebd162e1a",
+    "codec.py": "8389b6708ca48b4bf1bbd9f60de0babdfecef98ed9756ae6b83f22dc4d22602f",
+    "../wct/source.py": "8a99f5eb1f1a33d0591d330a332c1bb1240f7fcd611ccaaca0998e0de151068b"
+  },
+  "rv_vector_receipt_sha256": "23f75bbaf261d1dce1bdc609e301ce04409fd7e3fe056f15b3c8b62a6d941ff3",
+  "vectors": {
+    "ascending": {
+      "full_sha256": "2a72d14a88b487afa1d9d3cd4ab36c765bd3423983ab87f70814ed9da3fcca13",
+      "short_sha256": "0b8b556019ed74f58b836a2ae0badc3080708302e78f551552fe91f10f516301",
+      "bytes_full": 2944,
+      "bytes_short": 2942,
+      "counters": [
+        107860,
+        7775,
+        15782,
+        76460,
+        76004
+      ]
+    },
+    "tagged": {
+      "full_sha256": "0de04cb8638888c0d092d16f9d9900d42e080a0ea46c2001e3e6af611e87ddd9",
+      "short_sha256": "98069c271f3b68d3954d062a64f8eea8413cca7c4bc3b891e061e2068b6e3db7",
+      "bytes_full": 2944,
+      "bytes_short": 2942,
+      "counters": [
+        94236,
+        7647,
+        7564,
+        53050,
+        9224
+      ]
+    }
+  },
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "command": "python3 -B v3window/wire_check.py --receipt v3window/wire.json",
+  "module_sha256": {
+    "ShrincsGolfCandidate.V3Window.Colex": "d2a15d648a20c3d263330375a1997ce76bcf03210d4457680b83123d5b326362",
+    "ShrincsGolfCandidate.V3Window.Lanes": "5027d63f966860d80dea513425f0d1ff56d38f89eb02cacee5efcc717918e818",
+    "ShrincsGolfCandidate.V3Window.CounterWire": "3020fde57feb0940e1d06af6313c548338c13996797974967888be030bc2be98",
+    "ShrincsGolfCandidate.V3Window.ByteWire": "19fbd1b721d63b8b8b2efee50dbcf74108e06781ca0a6db334d9dfe48f35a1e6",
+    "ShrincsGolfCandidate.V3Window.Search": "1b73915bc0820fbbb54b2dc0e70d84e4919bf544f0d303dccc79c35be1c73d7e",
+    "ShrincsGolfCandidate.V3Window.FirstHit": "7274df868bea95231e613c6a2201ee302ffbbc9e3190c924ea5f2eb97cae8709",
+    "ShrincsGolf.Parameters": "0950aee4010551d3d995c4c00f50f03f4aebbd1f7ebdf315cdf0ba2f325d1910",
+    "ShrincsGolf.Security": "2ea25ff0516749e894834b9408fbb0778256a3b87fa5787e14b6fd17637b3347",
+    "ShrincsGolfCandidate.V3.Compact2943.Projection": "9a37d297d5e2e50b6355b96ca321ad1827b7686eff0ca00e301c16190ce5ad39",
+    "ShrincsGolfCandidate.V3Window.SigningLog": "cea708dbe8fb967143b243216a94dab339027479553f107521d7944e2ca36e4d",
+    "ShrincsGolfCandidate.V3Window.FixtureAscending": "30ecb0dfe0d42c1d854febbdb91aae08f944669c19ffe49c624ce75c683598bb",
+    "ShrincsGolfCandidate.V3Window.FixtureTagged": "9ee45971c3099903cc6a4e92d6ca2bff93897db3cd90c649556659758473756e"
+  },
+  "theorems": {
+    "Colex.above": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Colex.mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Colex.bar_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Colex.bar_ok": [],
+    "Colex.greatest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Colex.ceiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Colex.rank_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Colex.unrank_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Colex.unrank_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Colex.of_items": [
+      "propext"
+    ],
+    "Colex.items_of": [
+      "propext"
+    ],
+    "Colex.shape": [],
+    "Colex.encode_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Colex.decode_encode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Colex.decode_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.lane0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.lane1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.lane2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.lane3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.mixed_range": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Wire.middle_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.top_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Wire.mixed_again": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Wire.middle_mixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.top_mixed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Wire.field_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.decoded_fields": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.decoded_enc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.decoded_offset": [
+      "propext"
+    ],
+    "Wire.decoded_in_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.usable_enc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.enc_decoded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.raw_range": [],
+    "Wire.off_range": [],
+    "Wire.from_big": [
+      "propext"
+    ],
+    "Wire.to_big": [
+      "propext"
+    ],
+    "Wire.from_small": [
+      "propext"
+    ],
+    "Wire.to_small": [
+      "propext"
+    ],
+    "Wire.from_res": [
+      "propext"
+    ],
+    "Wire.repacks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.restores_signed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.unique_short": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.seek_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Wire.seek_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Wire.scan_honest": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Wire.msg_group": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Wire.msg_position": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.bind_witness": [],
+    "Wire.bind_answers": [],
+    "Wire.public_lift_repacks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.no_alias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.evidence_honest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.signed_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.log_request": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Wire.log_lifetime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Wire.long_seen_short_seen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.fresh_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Wire.suppressed_cannot_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FixtureAscending.bytes_pack": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FixtureAscending.bytes_restore": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FixtureTagged.bytes_pack": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FixtureTagged.bytes_restore": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "full_bytes": 2944,
+  "short_bytes": 2942,
+  "official_checker": false,
+  "full_vcvio_build": false,
+  "scope": "Exact-byte partial inverse, layered first-hit recovery for arbitrary fixed public predicates under the signer-first premise, freshness and lifetime for the pinned dependent signing log, and concrete fixture bytes. No RV refinement, charged game simulation, cryptographic probability bound or official result follows from this receipt."
+}

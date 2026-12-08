@@ -1,0 +1,70 @@
+{
+  "official_checker": false,
+  "full_vcvio_build": false,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "vcvio_archive_sha256": "81e0c525e833cf4a5688ba93ee9647a22bf83aa75af8600ef30c6f72f2e958ec",
+  "declaration_sha256": {
+    "OracleSpec": "359edc490dbb2cf9391d12156a4f7f5e460587f0869ab9358a91a9b5bad8497d",
+    "Domain": "5d958184d807d5fa3ec2e60713ca9941c6f23b23d25170bba27ee7d77030c7a7",
+    "Range": "2ddd5f8152a29d400d80f55df34e28d31eb40c92aa4d399ba223070467fba269",
+    "ofFn and singletonSpec": "7f7b36d6f1740386a796158f59a41bfed7fdf5efcfc8a06991f9ee7cc073b114",
+    "QueryLog": "40172f0b685b384f76b431bf08c6f612afd64f4de25e77ec40c4b77323a9652d",
+    "SigningSpec": "f8031d77a61e691237b4f5aad0ca0ade389770d506b9fa33d4e050b71a7a758c",
+    "SigningLog": "ae6f7c236f31bf5be858d631527690c8d14a0100c73638f73e855c5e08a09260",
+    "Contains": "548f86aaae88f39342e524f5181cb0a5b4e7c15a4df9496520cd902487421693",
+    "WithinLifetime": "23bac8332644e169bfa52ab628a4d83330c6ca9a82331d8cfa456298f6d037b9",
+    "Message": "92dbf7faea1b660f322c7c91f15bdb18553ba184194506c892b73b6b312adfab",
+    "PublicKey": "a3a06c7af06246fda0fc25c5fe8b1f58db09f4e7d52a44def676d41a0f2cefe1",
+    "SecretKey": "c047da85937deaf9986ccf27dbced5b45a37bbf35644951bc78c8b8a9284469d",
+    "Sizes": "ef295ad90dc3cf47fbfe9727e01e3f67551c55112e7e2a35fb33e0abf778d02c",
+    "LIFETIME": "33119802d0398d88e84d72be4c53c14594f9067103e4458beed34e26678f5797",
+    "Forgery": "1cb652236f53cbbe7310f7c8c56e6d063e31f8613576226f186d7499eca0df8f"
+  },
+  "module_sha256": {
+    "ShrincsGolf.Security": "69353b5a1e0c48168d388ecefb8a541dc004d13a3fc945449e114d58d69bab9a",
+    "ShrincsGolfCandidate.WctCompact.Logs": "0752f6af19763edd20d67e70e8777c7a74565a5dc4ad567a741cf1dd6cb0e81f"
+  },
+  "theorems": {
+    "packLog_nil": [
+      "propext",
+      "Quot.sound"
+    ],
+    "packLog_request": [
+      "propext",
+      "Quot.sound"
+    ],
+    "packLog_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "packLog_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "log_lifetime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "log_contains_forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log_fresh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log_contains_back": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log_contains_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Exact VCVio dependent QueryLog, organizer SigningSpec, SigningLog.Contains and WithinLifetime. Any transcript (failed and repeated requests included), append, log length, unconditional freshness implication, and bidirectionality on domain logs. Does not prove adaptive simulation or the probability bound."
+}

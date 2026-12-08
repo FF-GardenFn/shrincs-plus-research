@@ -1,0 +1,225 @@
+{
+  "source_revision": "4696508b6dd813c157c38dd97a28d62d9fdc7551",
+  "archive_sha256": "742e33b425fd57f2d8da2b8bc27eadc379471dda83938e78c97416933c5fc182",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "command": "python3 -B v3window/screen.py --receipt v3window/screen.json",
+  "official_checker": false,
+  "source_sha256": {
+    "Digits": "dc9d79b5e12e2d93888be201bf855a82ce26f3639e6cb03e82ed1a72c785a95b",
+    "Spec": "6e02b72d71c240077257179d510f22bf1811a66a53d3106885b23d334e8943dc",
+    "Requests": "638f8b6621a706b6d2b334e9c9f2e6fae686ab8e1bf7ffc913b066dc94d384cd",
+    "Budgets": "9d49b24f3938d284233f0fe3576936ad44ec0cc9c4178fd650498049a32fd161",
+    "CompactPrefix": "f7422a46fa54f25e91d72d52912bfaf14e573d38cd48add71cfd5251c148e07b",
+    "CompactLifetime": "b11f843320d517203852b1ce0eb064e7a42900cae1824ea45efd6381f4e607b7",
+    "VerifyRun": "fb567a350c1122e4defd04bbed9fa79b6a82a80c1d747bca71558d16ccc2136d",
+    "VerifyHt": "bf0eefe0405ea8c99c1c837b1971d19d80ab479d9a77365580f1875c787a4059",
+    "Compact2943/Counters": "c79975d8b157c30cc29bf9ed51b84335ec5d6369d24e752c71caad27ee826cca",
+    "Compact2943/Wire": "047363f81e76b32339bd053c865364d1a3bfb0e69a039101f0977937f1fef41b",
+    "Compact2943/VerifyRole": "b1fe271ea0eabacabda90f061df4dbfb54fea29f83fbeb1e8454e33805d65828",
+    "Compact2943/VerifyTight": "fefdbfb3b32a3762c43ae67fc475c51cb2102fdf654e47123303bb9cc905d187",
+    "Images": "a2261ee7bac257116d450355b6f52164cd07fa44f311056fc07db80a7e1955e8"
+  },
+  "module_sha256": {
+    "ShrincsGolfCandidate.CounterRank.Tail": "ec71dcddd592d21023b850d1cce04ef0f4885968ddd37eb49f2d16c393e4e97d",
+    "ShrincsGolfCandidate.V3Window.Tail0": "8613b646336882f616e6fa21bd381110bb60715a19482843cd20208f5665137e",
+    "ShrincsGolfCandidate.V3Window.Tail1": "083de4bacaf627d18056166e9e85a1215cab4634ec5c6cceabc7c5a5b966f5c5",
+    "ShrincsGolfCandidate.V3Window.Tail2": "3d501a22a4e045ceb6dda79464bf1f90895f4cf9be2a82d193a98693cfdd9d17",
+    "ShrincsGolfCandidate.V3Window.Tail3": "53b978555678657b9ecccb5a0cca135797b111cd521199a024311a08ef3c246c",
+    "ShrincsGolfCandidate.V3Window.Tail4": "95b95f1d9758b77f734a30b27f151b8615511963cb9da9a6e9829603dd34fc33",
+    "ShrincsGolfCandidate.V3Window.Arithmetic": "85d6e02f808ae17ac58f955aeb8611f684eb7db6ebb86801835e859aa7af797e"
+  },
+  "theorems": {
+    "site0_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site0_search": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site1_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site1_search": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site1_chunk": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site2_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site2_search": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site2_chunk": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site3_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site3_search": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site3_chunk": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site4_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site4_search": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site4_chunk": [
+      "propext",
+      "Quot.sound"
+    ],
+    "digits0": [],
+    "rate0": [],
+    "digits1": [],
+    "rate1": [],
+    "digits2": [],
+    "rate2": [],
+    "digits3": [],
+    "rate3": [],
+    "mixed_width": [],
+    "wire_width": [],
+    "hash_budget": [],
+    "base_union": [],
+    "simplex_lifetime": [],
+    "moment0": [],
+    "moment1": [],
+    "moment2": [],
+    "moment3": [],
+    "moment4": [],
+    "extra_sign_cost": [],
+    "moment_product": []
+  },
+  "wire_tests": {
+    "all_simplex_ranks": 3876,
+    "valid_boundary_roundtrips": 7750,
+    "discarded_out_of_range": 2,
+    "no_hit_cases": 5,
+    "multiple_hits_choose_first": true
+  },
+  "profile": {
+    "w": [
+      54,
+      44,
+      66,
+      46
+    ],
+    "chains": [
+      21,
+      22,
+      20,
+      22
+    ],
+    "sums": [
+      639,
+      534,
+      762,
+      580
+    ],
+    "window": [
+      8,
+      8,
+      4,
+      4,
+      4
+    ],
+    "mixed_radices": [
+      46,
+      56,
+      65,
+      33
+    ]
+  },
+  "accepted_low128": [
+    6933531140661592067488522935636105,
+    5705480780735001564884039477296020,
+    4907820178942417882398658052869100,
+    9713711681861422561782673466550235
+  ],
+  "lower_rates_per_billion": [
+    12526,
+    20375,
+    16766,
+    14422,
+    28546
+  ],
+  "tails": [
+    {
+      "search": {
+        "trials": 33554432,
+        "exponent": 606
+      }
+    },
+    {
+      "search": {
+        "trials": 8388608,
+        "exponent": 246
+      },
+      "chunk": {
+        "trials": 376832,
+        "exponent": 11
+      }
+    },
+    {
+      "search": {
+        "trials": 8388608,
+        "exponent": 202
+      },
+      "chunk": {
+        "trials": 458752,
+        "exponent": 11
+      }
+    },
+    {
+      "search": {
+        "trials": 8388608,
+        "exponent": 174
+      },
+      "chunk": {
+        "trials": 532480,
+        "exponent": 11
+      }
+    },
+    {
+      "search": {
+        "trials": 4194304,
+        "exponent": 172
+      },
+      "chunk": {
+        "trials": 270336,
+        "exponent": 11
+      }
+    }
+  ],
+  "moment_extra_per_thousand": [
+    310,
+    171,
+    215,
+    259,
+    116
+  ],
+  "sign_det_parent": 3412860,
+  "sign_delta_allowance": 16,
+  "core_compression_arithmetic": 2390,
+  "max_extra_if_final_digest_reused": 23,
+  "max_total": 2413,
+  "limit": 2413,
+  "proposed_bytes": 2942,
+  "scope": "Wire and conditional resource/security arithmetic; no candidate program refinement, full game theorem, cycle or official score is implied."
+}

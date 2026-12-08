@@ -1,0 +1,45 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "native_module_sha256": {
+    "NativeSignTree": "355f7060b846e37dd6e9e155f936216d4ce8950b3a7d68a363065ce1c5343abc",
+    "ShrincsGolfCandidate.WctCompact.Leaves": "8c44416fbc8e94ade6d9727ccd4cedfa04755c08d8e42e4bac45ea0d27dd082a"
+  },
+  "source_sha256": "bb606bea7c364ce500b23edac9fc29025233643450e556e5af8214871f70240a",
+  "original_declarations_sha256": {
+    "WCT_K": "10247e2e3f6fe68ea1336cc7d068e4310fdf2aca838e94ebe6cc00cd85cf5185",
+    "ansNode": "17fc533c597b1c31af5b769b9c58e4ad87f150c0cd5acd2224800c3e4ff0600b",
+    "GoodDigest": "fdee7d617542f5435218ae60186adb9d0e9580ac74499ccb6d1bb459a488eafc",
+    "extractWctCoord": "f5031f754ad6ad97796e12fa5ba8c3a6f0184a742309f365913e4e766aa25559",
+    "decodeHMsg": "0bcae5ec0182affbfa55f22a93f3dc3aaa8535c93955ce5ccf6610ca4192a93b",
+    "hQuery": "79d3466d769441df8f8733a856dbbd5ab173cc6df9e5832b720f221c5a38454f",
+    "skPrfOf": "f79fca326f227346df4cd141b8909e15eede06775cf6372ee9d5f7c43607d128",
+    "skSeedOf": "df8c2784256a6aeb207cc3776a8112c1a273266df774371bf20f1369b9d469ab",
+    "searchLoop": "9c3ad0b6138b52c55012b41aff596880a2ed57b1dc16e73e9667c65b417eeb81",
+    "signIdeal": "eac76a02d21259d15308c07577fe592d2c1096daaa8ec39d7f38bc947a8414bb"
+  },
+  "theorems": {
+    "leaves_bind": [],
+    "leaves_mono": [],
+    "leaves_all": [],
+    "bind_with_leaves": [
+      "Quot.sound"
+    ],
+    "search_leaves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "signed_leaves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sign_then_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Actual VCVio free OracleComp HashSpec, real primitive hQuery, verbatim original bounded search, successful signer control, digest decoder and signature encoder. All hash-frame values and both entire forest/HT effect trees are universally quantified. Checks equality of entire honest sign-then-verify trees for every continuation on the expanded compact encoding, including failure; no fixed-oracle consistency restriction is needed."
+}

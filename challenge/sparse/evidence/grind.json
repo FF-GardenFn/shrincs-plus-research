@@ -1,0 +1,47 @@
+{
+  "official_checker": false,
+  "full_vcvio_build": false,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "archive_sha256": "382e6d9047fdd607c3c1beb8e3b19605150f28d1c2491384c0d65be185394e3b",
+  "verbatim_source_sha256": {
+    "def T_POW :": "97c3381997173394a05709a2fe245f3e23d1dcb77efd0309522589ecf91e0b85",
+    "def T_WOTS :": "45fd7117849b3514aede1fe312c833c1c2845c2dfcce004661552b154f17a14c",
+    "def powGrindLoop (": "7908a6e73300c273b79a1b58dae760e9b8d749e28335c443d26c1170664cca2e",
+    "def wotsGrindLoop (": "7a8c83f721e21ddc16191df9b86b5e2dfc9cda977c6d938ed14b7ebaa919856b",
+    "scan and decode": "3266e1aa12e363fc7beb3f5efb47e68f3de4eb6d42c2519603e04557078c2ef0"
+  },
+  "bridge_file_sha256": "debc2bb61fe4af0900629ce0979a6bf7e93a92cc3636858e795a7a62f4062d02",
+  "projected_source_sha256": "f283017a7873fdaef48e3ae9cbac97b7fe09c77d994f2d12d5392ba091487b0e",
+  "scope": "Unchanged promoted signing loops and candidate scan/decode, native overlay wire and exact field offsets, and shared proof text, with a fixed-answer reader on two distinct typed frames. Actual full VCVio import and machine refinement not checked.",
+  "theorems": {
+    "eval_scan": [
+      "propext"
+    ],
+    "original_pow_result": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scan_lt_end": [],
+    "original_pow_block": [
+      "propext",
+      "Quot.sound"
+    ],
+    "original_wots_interval": [
+      "propext",
+      "Quot.sound"
+    ],
+    "honest_wots_width": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decode_original": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "decoded_reencodes": [
+      "propext",
+      "Quot.sound"
+    ]
+  }
+}

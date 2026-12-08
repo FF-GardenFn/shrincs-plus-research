@@ -1,0 +1,24 @@
+{
+  "official_checker": false,
+  "whole_modules_elaborated": false,
+  "originals": {
+    "VerTree": "39ae9b4d2d14d2d832457c3c1a0445e2d39b0ad48aad062a690cd2e287dd3e64",
+    "VerifyProof": "22d55c711c9f571e61624724846186aec5172f957cfa2cc2b922e21f9e34289d",
+    "SignProof": "488fd43526aa1d029f6dab4f4925f1057a6871eb53e9361113135bd3b6931173"
+  },
+  "source_staged": {
+    "TreeCore": {
+      "sha256": "d6c10a6bb0d4b25860299ae6c7de19b6e28db7950f00ca059b729882ae706922",
+      "lines": 2620
+    },
+    "VerifyCore": {
+      "sha256": "a114649aae8c645f884aecc0111bbcd3a88f385a48422b51324131816db03c7d",
+      "lines": 2631
+    },
+    "SignCore": {
+      "sha256": "5ca8257fb27de38d0099774bba0b0896111a88247bf7d111ac04c6f3db07786f",
+      "lines": 3362
+    }
+  },
+  "scope": "Rebased original three master modules with the real changed images, symbolic top arrays, helper witnesses, exact input and output joins and numerical bounds. Source material for a full dependency build, not a kernel receipt for these modules."
+}

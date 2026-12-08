@@ -1,0 +1,10 @@
+{
+  "scope": "native official entry point, pinned organizer archive; preflight only",
+  "host": "Darwin arm64",
+  "command": "python3 -B scripts/run.py",
+  "exit": 1,
+  "diagnostic": "Official verification requires Linux; the upstream macOS mode is unsandboxed",
+  "certificate": false,
+  "score": null,
+  "linux_vm_inventory": "colima list reported default Broken, aarch64, 2 CPUs, 2 GiB RAM; no VM started"
+}

@@ -1,0 +1,142 @@
+{
+ "keygen": {
+  "words": 487,
+  "code_bytes": 1948,
+  "data_bytes": 0,
+  "bytes": 1948,
+  "code_sha256": "6a5e0f12f426fc223e79eb6e365526fbb4c3827812f7d95cd5130c3a46b641ba",
+  "labels": {
+   "keygen_glue": "0x1000",
+   "kg_halt": "0x108c",
+   "run_chain": "0x1094",
+   "hout_red": "0x1134",
+   "write_sig_node": "0x1170",
+   "ht_build_tree": "0x118c",
+   "hbt_pad_leaf": "0x1580",
+   "match_search": "0x1624",
+   "ms_loop": "0x16cc",
+   "ms_found": "0x175c"
+  },
+  "relinked": {
+   "0x11c8": {
+    "routine": "ht_build_tree",
+    "rel": 15,
+    "old": "745b7063",
+    "new": "3a5b7c63",
+    "op": "bgeu",
+    "target": "0x1580"
+   },
+   "0x12b8": {
+    "routine": "ht_build_tree",
+    "rel": 75,
+    "old": "995ff0ef",
+    "new": "dddff0ef",
+    "op": "jal",
+    "target": "0x1094"
+   },
+   "0x12d8": {
+    "routine": "ht_build_tree",
+    "rel": 83,
+    "old": "a51ff0ef",
+    "new": "e99ff0ef",
+    "op": "jal",
+    "target": "0x1170"
+   },
+   "0x1300": {
+    "routine": "ht_build_tree",
+    "rel": 93,
+    "old": "94dff0ef",
+    "new": "d95ff0ef",
+    "op": "jal",
+    "target": "0x1094"
+   },
+   "0x1310": {
+    "routine": "ht_build_tree",
+    "rel": 97,
+    "old": "93dff0ef",
+    "new": "d85ff0ef",
+    "op": "jal",
+    "target": "0x1094"
+   },
+   "0x13d0": {
+    "routine": "ht_build_tree",
+    "rel": 145,
+    "old": "91dff0ef",
+    "new": "d65ff0ef",
+    "op": "jal",
+    "target": "0x1134"
+   },
+   "0x1404": {
+    "routine": "ht_build_tree",
+    "rel": 158,
+    "old": "925ff0ef",
+    "new": "d6dff0ef",
+    "op": "jal",
+    "target": "0x1170"
+   },
+   "0x1550": {
+    "routine": "ht_build_tree",
+    "rel": 241,
+    "old": "f9cff0ef",
+    "new": "be5ff0ef",
+    "op": "jal",
+    "target": "0x1134"
+   },
+   "0x1620": {
+    "routine": "hbt_pad_leaf",
+    "rel": 40,
+    "old": "9a1ff06f",
+    "new": "d29ff06f",
+    "op": "jal",
+    "target": "0x1348"
+   }
+  }
+ },
+ "sign": {
+  "words": 2317,
+  "code_bytes": 9268,
+  "data_bytes": 2195,
+  "bytes": 11463,
+  "code_sha256": "86f4b14acb0897bc1e76bad9dcd1e848389bb34ea5f4994d399b48eee1b692d9",
+  "labels": {
+   "sign_tramp": "0x32a8",
+   "w_fail": "0x32b8",
+   "match_search": "0x32bc",
+   "ms_loop": "0x3364",
+   "ms_found": "0x33f4"
+  },
+  "replaced": {
+   "0x10b0": [
+    "63c010ef",
+    "1f8020ef"
+   ]
+  }
+ },
+ "verify": {
+  "words": 1687,
+  "code_bytes": 6748,
+  "data_bytes": 2195,
+  "bytes": 8943,
+  "code_sha256": "69d3946bc2a3b2c9ad3cd4e4f52d7872f7ddfaf79a7075f8227da79d6e2c8f60",
+  "labels": {
+   "verify_tail": "0x2994",
+   "vw_top": "0x29a0",
+   "vw_cur_right": "0x2a08",
+   "vw_hdr": "0x2a20"
+  },
+  "replaced": {
+   "0x1580": [
+    "57d000ef",
+    "414010ef"
+   ]
+  }
+ },
+ "A": 22354,
+ "fragments": {
+  "match_search": 94,
+  "sign_tramp": 5,
+  "verify_tail": 50,
+  "keygen_glue": 37,
+  "match_search_kg": 94
+ }
+}

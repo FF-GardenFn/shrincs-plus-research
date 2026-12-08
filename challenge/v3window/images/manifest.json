@@ -1,0 +1,39 @@
+{
+  "parent": "4696508b6dd813c157c38dd97a28d62d9fdc7551",
+  "source_sha256": "742e33b425fd57f2d8da2b8bc27eadc379471dda83938e78c97416933c5fc182",
+  "signature_bytes": 2942,
+  "regions": {
+    "sign_tail": [
+      1219,
+      309
+    ],
+    "verify_tail": [
+      987,
+      357
+    ],
+    "fts_probe": [
+      1344,
+      77
+    ],
+    "wots_probe": [
+      1421,
+      169
+    ]
+  },
+  "images": {
+    "keygen": {
+      "words": 168,
+      "sha256": "71314241ab9264664aaa6fb2eb78f70669083e087578cdd7b1ba192d91e51614"
+    },
+    "sign": {
+      "words": 1528,
+      "sha256": "75c9656e7a7d0a0100abaedbcbac0364e280316b078fdb9a41da8a2df3ec6e2c"
+    },
+    "verify": {
+      "words": 1590,
+      "sha256": "779ae92825de068044c7bdbf177b1e8d5623d4bd1451f5eadd90cd0359ebd66e"
+    }
+  },
+  "algorithm_bytes": 13144,
+  "official_checker": false
+}

@@ -1,0 +1,38 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "native_modules_sha256": {
+    "NativeHonest": "35a03a7bf223a460e92d0cec367ca27d7621397bd014f1ed05e4432adc72f781",
+    "ShrincsGolfCandidate.WctCompact.HonestTransfer": "0720b59b76d621fb20285b9cf6deb88c7ca9e9f06e6bb14109c3603f23f325bc"
+  },
+  "original_declarations_sha256": {
+    "Layout": "1c596d77f539d2a9e151d60c76230cca8764ce9a6a4c08a573056a789315a8bf",
+    "Image": "4efa5f5291da0be92b8ca75debdc48afef2bebc8d7a6244e8abb1b4352e197fe",
+    "Submission": "277b6caa3283f8ef378d1a90484465d0d5fd82cdf9b64714d6d68554e4ead7b0",
+    "RunResult": "2abf1566cb0142a186f660ba593d26ff3c52190fc0a99ab23e68e40d867f0e28",
+    "HonestResult": "a8dd0f63592d7f293c04f7eb01326bca22652bc8cf47c0c6a31106411bd66491",
+    "Submission.honest": "99bf82f21e38ab9dd2e2b97c5d016b3083ab30e5a1964f376486b15d35bbd021"
+  },
+  "checked_fragment_sha256": "a3694e56c005d57cd887f7b888b8b177d74f5c3cca26e73e9b41589df3f20c67",
+  "all_source_sha256": "fa890d960a23b9268d86f08db308dc2431b336a9bb9849d0c0686d2ee5416797",
+  "theorems": {
+    "rows_meters": [
+      "propext",
+      "Quot.sound"
+    ],
+    "honest_observed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "honest_meter_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "all_honest_congr": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Verbatim organizer Submission.honest, RunResult, HonestResult, image and submission types, universal underlying run effects, standard nondependent Nat function update. Both byte formats return identical success and per-program compression charges for the complete three-stage honest interaction, assuming canonical signing and the displayed projected machine effects. A whole finite message list remains one oracle computation. The full Finset/ENNReal certificate wrappers and actual RV64 machine premises are separate."
+}

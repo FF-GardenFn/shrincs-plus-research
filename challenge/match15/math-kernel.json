@@ -1,0 +1,88 @@
+{
+  "command": "python3 -B match15/mathproof.py",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "signed_image_revision": "7f61f422430422183babfc06ce4e3597ef71b849",
+  "native_arguments": [
+    "-j1",
+    "-M540",
+    "38s per module"
+  ],
+  "parent_revision": "32ba72f44fa7ee76f08acb94aab64ab25cb61502",
+  "parent_archive_sha256": "00a1d719b8866e76a5b0c06207aed01919896a9e7eb703d652f006866548043a",
+  "wire_helper_receipt_sha256": "20bbb4563c9e952039ff886095218f9eccfeccad0a0c8157129339b544c58d22",
+  "source_sha256": {
+    "WireRetry.lean": "e1048f52ee44e3902e72c54355ecc00a2f816e423ddab140fd68959340224123",
+    "mathproof.py": "51c67972d0fa879ee32b891f50365503a0ef2bd848a990c7f7b7e0a4254b2e16",
+    "tree15.py": "e1c4ad307230b4afeefdd8594cea68aaeb26d3f2c74b34d4f527049743158b5d",
+    "match.c": "191d8984efa280b78c3c2a32e7f508c82de0a204147114a4d8f99365c2ac3df7",
+    "images/manifest.json": "db850b2646b58f55219376d864da82ef69756ff13576ae9b784e18c62efa9234",
+    "vectors/receipt.json": "ee2e2b10a3073dc898332599097bae6cb32c86ebc2c2c939e2a5b87ac4ec0be3"
+  },
+  "generated_modules_sha256": {
+    "Language": "43566c8ef1f96d245b0971f25bf81ccc3f3851fa183b45fb9a3ae84ec7eb3d7d",
+    "AlphabetCount": "b2b967e4c70e9ea0015f919005934b19551591f51710ef8c95bdae0c04325dd0",
+    "Fiber": "22331d41da28794a0afeafe16e90dc9c7c7bc302098012f27a6d5affabf0929e",
+    "RootDigits": "f70e4fc4e7071e796dc55d8575e65507b964096a29265148d956743617e60f34",
+    "RootMoment": "620aa0435d7f034d98fb26ebc99d927c897564b49985e9f20cb825dc6be32d82",
+    "PadWire": "d28de50916e9b3dd0ace10965430e22c69c645e25994120edd6ff5fd932d81ac",
+    "PadRetry": "c046a561552b5933452f01094f3ff93c6b00135dd57b6115398345f205fd8eaf",
+    "WireRetry": "2a5a94ae0aae8f1e78f6037d50803d2020a5cdce8eb010bd782cafda4c884135"
+  },
+  "checked_declarations": {
+    "compact_expand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expand_compact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wrong_label": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wire_resources": [],
+    "label_split_join": [
+      "propext",
+      "Quot.sound"
+    ],
+    "label_join_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "label_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "label_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "left_hazard": [
+      "propext",
+      "Quot.sound"
+    ],
+    "right_hazard": [
+      "propext",
+      "Quot.sound"
+    ],
+    "left_tail_price": [],
+    "right_tail_price": [
+      "propext",
+      "Quot.sound"
+    ],
+    "joint_failure_room": [],
+    "successful_charge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixed_cost_enclosure": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygen_envelope": []
+  },
+  "scope": "Mathematical wire conditioned on the recovered public label, exact fresh-label fibre, cost and bounded retry coefficients. No probability law for the executable, adaptive security, whole-program bound or joint all-message certificate.",
+  "official_checker": false,
+  "official_score": null
+}

@@ -1,0 +1,45 @@
+{
+  "parent": "33e3093a7a0d1170ab0ef13d2229dd42e39ca647",
+  "source_archive_sha256": "7b89c4f1258c9b3d18ccacf472d5bebc46537f0b1da5c2b80a904c0eb5f06f06",
+  "S": 3311,
+  "A": 9316,
+  "images": {
+    "keygen": {
+      "words": 197,
+      "code_sha256": "420d9d793190f26296390b523fbb42ba51d72e4b835b66a9a55d05afc19edb89",
+      "data_sha256": "56552e2a35379d4d0b15fc6c76b59207953b65897e79f0b6069b6b3737d6e978",
+      "bytes": 1716
+    },
+    "sign": {
+      "words": 772,
+      "code_sha256": "db347f362ec6d5d492a3059b2928616cb0fa6c9ab5d66ee8db5c3d710e1be09d",
+      "data_sha256": "56552e2a35379d4d0b15fc6c76b59207953b65897e79f0b6069b6b3737d6e978",
+      "bytes": 4016
+    },
+    "verify": {
+      "words": 664,
+      "code_sha256": "f47b3747cce618277f201508fde4b0708176af25a4f201cac6a06eb8581e5e74",
+      "data_sha256": "56552e2a35379d4d0b15fc6c76b59207953b65897e79f0b6069b6b3737d6e978",
+      "bytes": 3584
+    }
+  },
+  "labels": {
+    "sign": {
+      "dReady": 690,
+      "cLoop": 695,
+      "cDone": 702,
+      "bLoop": 703,
+      "bDone": 709,
+      "bad": 769
+    },
+    "verify": {
+      "dReady": 555,
+      "cLoop": 560,
+      "cDone": 567,
+      "bLoop": 568,
+      "bDone": 574,
+      "bad": 661
+    }
+  },
+  "official_checker": false
+}

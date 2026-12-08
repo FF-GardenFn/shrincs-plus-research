@@ -1,0 +1,47 @@
+{
+  "base_commit": "42da92d6184cd277bb7800518eb042e8e748e4b5",
+  "s": 4226,
+  "algorithm_bytes": 5464,
+  "images": {
+    "keygen": {
+      "base_words": 168,
+      "base_sha256": "05ee18ba93a751ab8d21db8d2aa04437ee0522eb49c361b678f13b4153352635",
+      "image_bytes": 672,
+      "sha256": "05ee18ba93a751ab8d21db8d2aa04437ee0522eb49c361b678f13b4153352635",
+      "adapter": {
+        "instructions": 0,
+        "non_hash_cycle_bound": 0,
+        "hash_compression_bound": 0,
+        "cycle_bound": 0,
+        "loop_count": 0
+      }
+    },
+    "sign": {
+      "base_words": 627,
+      "base_sha256": "3500608fea2dee42bf279578f803354d3827a89101cd8da0a7e78574dc930d33",
+      "image_bytes": 2736,
+      "sha256": "c3e51473707fe5fd6c62d0cad2a3ff12937775e280b0ee08a16bec8b7c25cf22",
+      "adapter": {
+        "instructions": 57,
+        "non_hash_cycle_bound": 57,
+        "hash_compression_bound": 0,
+        "cycle_bound": 57,
+        "loop_count": 0
+      }
+    },
+    "verify": {
+      "base_words": 406,
+      "base_sha256": "490d02c854e173dd0a8984b016458248dd6748f43df87e40590d2eed75fbd40a",
+      "image_bytes": 2056,
+      "sha256": "0270d568c1afb16a244a74f7dddfc1ebb5e1622133eb1a98e1de06850a56dde3",
+      "adapter": {
+        "instructions": 108,
+        "non_hash_cycle_bound": 541,
+        "hash_compression_bound": 32,
+        "cycle_bound": 4701,
+        "loop_count": 1
+      }
+    }
+  },
+  "official_checker": false
+}

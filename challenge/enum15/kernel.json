@@ -1,0 +1,117 @@
+{
+  "command": "python3 -B enum15/proof.py",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "native_arguments": [
+    "-j1",
+    "-M540",
+    "-R",
+    "<fresh-dir>",
+    "-o",
+    "<module>.olean",
+    "<module>.lean"
+  ],
+  "parent_revision": "658f5ff29e11b5927e7de1d1346c38026dbace98",
+  "parent_archive_sha256": "3bfa5219125a4291ea30df51c4083db8de7964ffe892573442b85eab84c62f97",
+  "parent_sources_sha256": {
+    "Params.lean": "37c99c93f7e9b02fa89414eed75ab7af1227d28321b7758e52518078f929806f",
+    "Codebook.lean": "09ada885a0edbee8142cafada0c5e14767d104db81020c4a385963e479cf2b62",
+    "Ext2899/D180/Codebook.lean": "15d7886c7c8ba25c265cd2ba09520844db214603240fd67f1241c7e98623c374",
+    "Scheme.lean": "d44ad705bc185040c35ecbc72012c419db74b000a7bd721e6cf330775297fa12",
+    "SchemeCodec.lean": "e04af758a1c8125fbf24ca7037214b7adc7584b21efdb9b93eac6985f7796ea5",
+    "Machine/VerifyProof.lean": "946c0a3363859427b3992b76d73cafb2da5eb2e8870656ad41e85674d01ae9cd",
+    "Ext2899/BlindProjO2SiteCost.lean": "a7e3336ed126dae44a62983c306a38795b938722f57a6a6c5b6a9852c4e6e50d"
+  },
+  "fixed_target_consumer": {
+    "file": "Ext2899/BlindProjO2SiteCost.lean",
+    "line": 1035,
+    "meaning": "The carry is fixed by sv before sampling the independent answer y."
+  },
+  "source_sha256": {
+    "Fiber": "49cfdaed5578de9ac2d9fd8ac95a72bac705e5aea29e0a120128de8db2bf568b",
+    "Wire": "2c51f4a617cbf0204a795ce64df8d5e6850727daf6c3d055fb0ce3baf1bf193d"
+  },
+  "replay_sha256": "99f45826ecd9462666668efe07ce7110733fc3a7114a0861059dea3147f7196c",
+  "checked_declarations": {
+    "split_join": [
+      "propext",
+      "Quot.sound"
+    ],
+    "join_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_rejected": [
+      "propext"
+    ],
+    "word_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fields_word": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "word_fields": [
+      "propext",
+      "Quot.sound"
+    ],
+    "select_emit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "read_select": [
+      "propext",
+      "Quot.sound"
+    ],
+    "accepted_fields": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shift_reject": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shift_involution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shifted_target": [
+      "propext",
+      "Quot.sound"
+    ],
+    "patch_involution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "first_hit_patch": [
+      "propext",
+      "Quot.sound"
+    ],
+    "profile_bounds": [],
+    "pairFiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "targetFiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wire_size": [],
+    "resources": [],
+    "sibling_roundtrip": [
+      "propext"
+    ],
+    "sibling_fields": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "official_checker": false,
+  "official_score": null,
+  "scope": "Exact finite isomorphisms on 256-bit answers, fixed-target first hit on an addressed table, canonical siblings and integer layout; no unranker refinement, adaptive game or whole-machine theorem."
+}

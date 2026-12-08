@@ -1,0 +1,15 @@
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SVSignCode.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/L3HeapProof.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SgIdealInv.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SVTopSearch.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SgTrialCommon.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SgAttemptStep.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SgTrialLoop.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SgPackSigCommon.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SgPackSigHorner.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/PackSigProof.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SVCompact.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SignProof.lean
+work/NOTES.md
+work/NEEDS.md
+work/OWN.txt

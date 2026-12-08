@@ -1,0 +1,103 @@
+{
+  "signature_bytes": 2889,
+  "images": {
+    "keygen": {
+      "code_bytes": 1452,
+      "data_bytes": 0,
+      "code_sha256": "0c89565dfed5df0f6cadb674842ef5ebe1ccbb97c1a47289c01e20d2f7674e24",
+      "data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parent_code_sha256": "0c89565dfed5df0f6cadb674842ef5ebe1ccbb97c1a47289c01e20d2f7674e24",
+      "parent_data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed_parent_words": {}
+    },
+    "sign": {
+      "code_bytes": 10692,
+      "data_bytes": 630448,
+      "code_sha256": "0fae02422726746683a1343ccd29bb7fa3ac9d864dad03a531e28f3e589489fa",
+      "data_sha256": "e92b5ac6e05dc71481f22b281c8665c0c1292e186fdc9186ddc190a88015d5f0",
+      "parent_code_sha256": "b3b0f9d4104b2e9577d6f5bfec73684eef76a16188531b899b5602ed7e7cc55c",
+      "parent_data_sha256": "0524c4f80144ef5ceb4f8f60ba4194699ed1abfe70a00261157fea4aac7790a4",
+      "changed_parent_words": {
+        "0x1b44": [
+          "00751293",
+          "2780106f"
+        ],
+        "0x2634": [
+          "ff010113",
+          "5c50006f"
+        ],
+        "0x13a0": [
+          "00719293",
+          "00779b13"
+        ],
+        "0x13a4": [
+          "00003337",
+          "031b5b13"
+        ],
+        "0x13a8": [
+          "c0030313",
+          "0180006f"
+        ],
+        "0x14bc": [
+          "00000513",
+          "00000013"
+        ]
+      }
+    },
+    "verify": {
+      "code_bytes": 7896,
+      "data_bytes": 630448,
+      "code_sha256": "15e038a1d4768ff51e32fdde9dc196e038b0caeeedd3f78544878462716cf230",
+      "data_sha256": "e92b5ac6e05dc71481f22b281c8665c0c1292e186fdc9186ddc190a88015d5f0",
+      "parent_code_sha256": "16dc4d088b2f80fb150c103d59cb4f1bcfb17455c660fdf8a42b2130cddd589f",
+      "parent_data_sha256": "0524c4f80144ef5ceb4f8f60ba4194699ed1abfe70a00261157fea4aac7790a4",
+      "changed_parent_words": {
+        "0x1be8": [
+          "00751293",
+          "0610006f"
+        ],
+        "0x2140": [
+          "ff010113",
+          "1450006f"
+        ],
+        "0x14d8": [
+          "070d3e03",
+          "03981e13"
+        ],
+        "0x14dc": [
+          "030e0e33",
+          "02af1e93"
+        ],
+        "0x14e0": [
+          "01ee0e33",
+          "01c7e7b3"
+        ],
+        "0x14e4": [
+          "078d3e83",
+          "01d7e7b3"
+        ],
+        "0x14e8": [
+          "04300393",
+          "00000813"
+        ],
+        "0x14ec": [
+          "03900293",
+          "01c0006f"
+        ]
+      }
+    }
+  },
+  "algorithm_bytes": 1280936,
+  "parent_revision": "1dd11c4f7cc45772b12d2c726e4c3ba47309a5c0",
+  "parent_archive_sha256": "3288044a3f3051b7f89efc1500b7b9622464400b95d0422a4c5decb99e44ac5f",
+  "table_sha256": "d6a94ee78fd45d05d446f00f6f94f1a40237fccea8f31ee42d607e01661710f4",
+  "source_sha256": {
+    "gatebuild.py": "f62216cdecb3ffc18584b15fee6eebd3d6c5e41a119f3673994deba0d09a3754",
+    "gateparent.py": "3a52f9550acbecd8d63d0d78d199b133886c66f15550d6f20f749cf35aa462f9",
+    "wire.c": "464adc73fb2559e15ce03d2f0124a5585f86c69b3463601895441fe90addcb07",
+    "unrank.c": "97592e1ed7bba7b67633789fda6461543d1a629877e2fc805c2a5693b2e3a841",
+    "codec.py": "a436daed8cb9d93f2aff3397db7abbe6665fac49dac9409ee392045f48ffd119"
+  },
+  "official_checker": false,
+  "official_score": null
+}

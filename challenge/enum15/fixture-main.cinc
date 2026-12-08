@@ -1,0 +1,22 @@
+/* Test-only component ABI. Reuses the unmodified instruction loop from rv/runner.c. */
+int main(int argc,char **argv){
+    if(argc!=5)return 2;
+    U dn,n;
+    code=readfile(argv[1],&code_n);
+    unsigned char *data=readfile(argv[2],&dn),*in=readfile(argv[3],&n);
+    if(!code_n || (code_n&3) || code_n+dn>=1U<<20 || n==0 || n%160)stop("fixture shape");
+    mem=calloc(1,memsz);if(!mem)stop("allocation");
+    U base=(memsz-dn)&~15ULL;
+    memcpy(mem+base,data,dn);
+    FILE *out=fopen(argv[4],"wb");if(!out)stop("output");
+    for(U i=0;i<n;i+=160){
+        memset(mem+1024,0,128);memset(mem+0x100000-4096,0,4096);
+        memset(regv,0,sizeof(regv));pc=4096;budget=0;steps=0;calls=0;blocks=0;muls=0;divrems=0;
+        memcpy(mem+256,in+i,160);
+        U verdict=execute();
+        U h[6]={verdict,budget,steps,muls,divrems,calls};
+        if(calls || budget!=steps+3*(muls+divrems) || memcmp(mem+base,data,dn))stop("wrong cost or data write");
+        if(fwrite(h,1,sizeof(h),out)!=sizeof(h) || fwrite(mem+1024,1,128,out)!=128)stop("output");
+    }
+    return fclose(out)!=0;
+}

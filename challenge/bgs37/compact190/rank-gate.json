@@ -1,0 +1,240 @@
+{
+  "source_revision": "5470c762372364f3b73fba6610f3fe28480e91d0",
+  "parent": "f9e8506ff2ad6f69462833372f39b66789818969",
+  "archive_sha256": "4a16a544c8df89f5d53f37d1a895e3674bf7d6e6456de99826b4d50734709485",
+  "riscv_sha256": "6f717244e7d67bef46e0424664e37520a3c03c627308d897c06eebaa81cd9e06",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "image_sha256": "9a2f4d619602ff0578274898772013e414a27d2d32cfddf4b217651389351717",
+  "official_checker": false,
+  "source_sha256": {
+    "RiscvZkvm.Rv64.Word": "548da82615fafd40cfe25c24f5825d8a41e7640ee8b1d66054b544a011904283",
+    "RiscvZkvm.Rv64.Basic": "60288b835a8f8376240e642d273422e7e0ca7e72251487c8b96aceb98b3a24b9",
+    "RiscvZkvm.Interpreter.Decode": "f0da10aced876faf09cf6f3ace0a647ddb4938dd01346e45df919585e724dd77",
+    "RiscvZkvm.Rv64.ZiskAccel": "7c7276c20691340d3fe0e276c68331115207375f6e4da9d8cb754beca31494ab",
+    "RiscvZkvm.Rv64.Instructions": "13c295d56bde0f4c5c2b73788da67d0ab6ced9f16ca6ea9ebd8598d55c40fe3e",
+    "RiscvZkvm.Rv64.Execution": "9db44fc3a2a586d54e46903ca57724a3c6e90fb013ef432d53a319267225fcea",
+    "RiscvZkvm.Rv64.StepOn": "36fce3a20ea783b28cfc6d1ae5a8ca48cac646425559c386393006e26a19bb7d",
+    "ShrincsGolf.Parameters": "07f03755c61408d4bfd000d91c5316e5d20d57553cb1095e74500a4bc7d0ed7d",
+    "ShrincsGolf.Riscv": "a4c7bc961cf97daff73e4ef42c47e130c9e2e9b14857fedb1225f4ea65eb90ad",
+    "ShrincsGolfCandidate.BgsCompact190.Steps": "41f8935e860f852d0860b3b69af6755380416f00a02bce8c5ca38ef5ef32ffcc",
+    "ShrincsGolfCandidate.BgsCompact190.Price": "42c2dba43b1537201bcac93518a9adc42344e8a4c09a59eca7ca64ee6080261f",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice0": "20104b7fecdda4e80a4a08630991af39ddb9c2ca8f8c48374d0381e6ccff4813",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice1": "eadc0924d7adc558b937b0bc8c4b419cd7b7047c6ca3512a85d5fb7acad7531c",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice2": "fe282dae04aea4f871150a624a574a3ad4074f9ac21ec13baabf285d1d6d3ef6",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice3": "261c44a0b540deb2329518941057ba290708a83b056200268ac00305d824e925",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice4": "d89c8cf3dc58343fb7f00d16d1356ed3e33961ba35c3e7581dba2b9101863a46",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice5": "723e039f39724d438655b063f68641c9d0485d97b000ee0a7e70de2ae805f2db",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice6": "5d80679b42d810e9ae62a83e7194be19ce8b8eb80eba0fb57a59a115077a2317",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice7": "d2ce1bc42d3f1699107a8861189982f75b3e22a48f9241added217efe128521e",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice8": "5f027168f3811cf911984675f1579edb37f8eb0d6ac48490f40917b96145336a",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice9": "b0ad40b23cc425e9958647f169ee2b123b1fc9ff511afb95e47881ccb3ef6aa5",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice10": "fd61d321de6f2ef5bbf7260575bc882e49838b366f074811a072be82d1501747",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice11": "bef47fb64f041c16214b819a42f332c4fd39bb2b77679461c7bcc9ee45f077d1",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice12": "f85047ff4c92b22dfdb24c51947349d1722c53052ac6a3be902b0c3223861883",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice13": "68c6932d8dccf5ecf27828db3fe44acf89dd224dbbd4205037dec503ac779ca9",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice14": "6adf95aa1dc28a80db6173bf47970bc13b661fcb29d72ffc3a1106747554b822",
+    "ShrincsGolfCandidate.BgsCompact190.VerifySlice15": "a3e56a68441059a79da48de07465e61e80e3f9ede2c957d35fff8585c55c7082",
+    "ShrincsGolfCandidate.BgsCompact190.Verify": "18f3634ab79b4d4581b44f91371c0ab99c4bd2e46d76477150f5c29e07f785bf",
+    "ShrincsGolfCandidate.BgsCompact190.Wire": "3f903dc2d4774f51d0462640079cf0b9e0dc71cf765947106144325dcb3f661f",
+    "ShrincsGolfCandidate.BgsCompact190.RankBytes": "08395915571784b39833068ac4662c048f6bb7242ade55dbf38ef7a5e01b6f71",
+    "ShrincsGolfCandidate.BgsCompact190.RankWords": "fdd711f0acfb46523ad70a8bb64a5771a2dfee29b0d13fb966e8a5075fd923aa",
+    "ShrincsGolfCandidate.BgsCompact190.RankPrefix": "890db9e8f3bf711d713993fe0ef2b35f495c6a0dbd22443d3bb3474f41d2adb0",
+    "ShrincsGolfCandidate.BgsCompact190.RankGate": "9449d29fb4a3cf5b084f4ded8d7128a54c77a3cf726aa8569e975073b4612a56"
+  },
+  "upstream_declarations_sha256": {
+    "ZiskAccel:keccakRC": "e91a4d373bd626aa6594afbb9e9c3160c010fedc7c10fe02eb53a9ce5a478195",
+    "ZiskAccel:rhoOff": "c9f6b2ed64303005a584f650a5e9d1b8f44f242ceb30c9102060571477c794d1",
+    "ZiskAccel:keccakRound": "80ff64ed0f889dad7d32ef4b3815766e1a11b35cf6315f1fe1df7964a6bd38bb",
+    "ZiskAccel:keccakF": "5aeba36c141f2457edc6dd2a44484b2644720bc914c8d403afc1b46061c7bd8c",
+    "ZiskAccel:keccakRounds": "ff4ba4a8bb73da48636caf3877fe2653946debc0092237c12668ef6998c30318",
+    "ZiskAccel:sha256K": "64ae9c99965d6d8f027c0b4b48e78861a5e9ecf20cedb4eed02266494ea9b99a",
+    "ZiskAccel:sha256W": "ff58456f6551e3618298c7c73e5aa4b7c8049132ce6b3b7345dadaf37ce692cb",
+    "ZiskAccel:sha256Compress": "a36e8dc297d93ba18b8efbe3c9a961971d4651824239f559b9b1905bdbac86db",
+    "ZiskAccel:leLimbsToNat": "a42dcaf975945368255b535c09fa76872148e9a8b6ad18d82271655e22cad39f",
+    "ZiskAccel:natToLeLimbs": "7afeb7a995b907c195e15825c684b996057aab0802de0304c8c017a87dda16bd",
+    "ZiskAccel:arith256Mod": "8c0a94e5bc49cccfdd8f2e713c4c0cdb36e492fa247205f79d832d8014f6bceb",
+    "ZiskAccel:blake2Sigma": "88cdd4a3bbf31932a99d8856c2f88a650e6c49532a79f55cb61cdde08a8f678a",
+    "ZiskAccel:blakeG": "bdc2a7ccce0ce1e330e617e6ddc8ed74a90535ad42aa27b6837292edcf1c2688",
+    "ZiskAccel:blake2bRound": "0b84aa9c388e205bcd310300b403c129ec5e6f1985712d1f36f0cb5e983a7334",
+    "ZiskAccel:powModAux": "d3c84cbfd974be3836accd3c841a09d8d9a493c04d78bd6fbde4f9dbed93d44e",
+    "ZiskAccel:powMod": "8afc1358f96dd2b55073b22a53894b3e136fdabe4840ed7d3823412b7813e264",
+    "ZiskAccel:invMod": "5657bf8e43d141abb4bc3d9b3ee9d3633288c2a6fa11d0748f7e6c9c5a532fba",
+    "ZiskAccel:curveAdd": "d56a3d5dae3938f66f60b5a89500085d598923d1bf702f1d4bd09402d48679e8",
+    "ZiskAccel:curveDbl": "fafa46f62da3a127ffd85c8718f9c0fb702287e92e11c062d82f7a09e445633c",
+    "ZiskAccel:curveAddL": "3f8a82074acea95ab2935c05f357db33968f63a6dc6e50d123a3edcba3a8011c",
+    "ZiskAccel:curveDblL": "cc1f76e088491b0323ed086975dcfda7b7368f000c7470d6a2a39f37d9d4b8cd",
+    "ZiskAccel:ptValid": "233cd6edd22e3b3cdd5b8db0a92a0a76f62d191f9b989d5840e90eddc4b3ffd6",
+    "ZiskAccel:secpP": "1345dd00ea3f0259df94261482e9848177714d902329115171df0aef8d87b958",
+    "ZiskAccel:complexAddL": "5488613a05dac4c9ce6f612194755683b8f4ea944712b418b655b75eb9f6a79e",
+    "ZiskAccel:complexSubL": "fa573c22a574dc41b3018cdacf9c3c2b891f01480b74f8a0ea2246f98166c5aa",
+    "ZiskAccel:complexMulL": "e2b84e12372178bb47c746d0c08684da115ec3a235e2cbf600c7097d42d83313",
+    "ZiskAccel:bn254P": "b5cf96a8aa98f1f83a3fafe543961a7878214b2e4522a5af13f76e43f6204980",
+    "ZiskAccel:bls12P": "91a7dc34f43edf612896175e3b80522a82fbf92ab5e32e34b7d25b6fcf1b7203",
+    "ZiskAccel:dwordsToU32s": "56f6b470a37332108a66e8442c075deb788ede186d076d07c19b4d3444030c5f",
+    "ZiskAccel:byteSwap32": "0b6546189b0f7a29a77486adf7d4fe65e8b502fd51f27c3d306964127d54f193",
+    "ZiskAccel:dwordBE": "acff1334474552cb0b53edbe9294a071bc85f123ae152b0665548ae7541c0428",
+    "ZiskAccel:dwordsToU32sBE": "995d78cae6bb2c5fd560f10dcaf40328aef80a97f3ff09b6c23c0be2060bab4b",
+    "ZiskAccel:u32sToDwords": "77e6c5ba2fb9aa243acc1b307a5014abd97e5b58ce7c6b7539f2259ffb207c77",
+    "ZiskAccel:u32PairWord": "3e8d6dfb3c6efac1bdd90685698757c63760073f8ec3ec5bc233475f0f40aeb7",
+    "ZiskAccel:csrsWrite": "23b955b907b7c98e8171fb458cc40393cfd995cb6e9552efd4bea34f68e892ea",
+    "ZiskAccel:execCsrs": "e9c61e7f1291af1f604ba9fc695706e1ef6d829b56de2d927a1424865137d75c",
+    "Instructions:signExtend12": "318e2ef4a0845150531abde3e1b0821fa1bd6a964fb0cbbb094baaacf897e0d4",
+    "Instructions:signExtend13": "15d2cb07c3df98f7aab5832d077f86a4dae79670c965186073f2f036c44afa90",
+    "Instructions:signExtend21": "3786f5a1096c67113ac70ae5af7af04be8ba553ba3e4d618546e2bdccde40b43",
+    "Instructions:rv64_div": "68f20dbcf65c2c45e3cb3c4143e092883365b797f8e74522a017f5b4d0439546",
+    "Instructions:rv64_divu": "d25814fa0978d9a75762f7fa116f3473b020c9d6344945a9941c091c440ca6ad",
+    "Instructions:rv64_rem": "a909e72f4554091e64268a36e3eea172a6e920711f38bff33811067b81c18dd1",
+    "Instructions:rv64_remu": "76f7af0d1c7ea717beebfc789e30d3f0c61ed709b81f7391b9c697583ecdbb92",
+    "Instructions:rv64_mulh": "f8d309e6db53cb84e98c6307e9e81ee8243de1eafd47069dca0c52d28db2096a",
+    "Instructions:rv64_mulhsu": "08aa9fb74df87199fb17c73d4b37c31d1987ca4c85040bae4a2495db3edf644d",
+    "Instructions:rv64_mulhu": "c6b20e7a81df9fb2397df24aeca16e82ec799b2a9a011225ead7408c32eddefc",
+    "Execution:execInstrBr": "9aa77d2b4647e6d0a64b7f99a33fefb99361e4750a7cea544e7fa3cf3465100c",
+    "StepOn:memAccess": "fc5e4e542ef813a697e61c460d25f93dd0f17f010b9695212106300ad3a3d497",
+    "Parameters:Byte": "0c641a8e6ac81ea7e1efaf144bd823ad0d0fd058ef8ef359e06be458ecd3dab5",
+    "Parameters:Bytes": "dabf928cd03622fe92c90cfd084aa2c1755c6c754be5531795dfd6952c951951",
+    "Parameters:MEMORY_BYTES": "e659ca130a371752b43e09ce99e71455cef8c29b1daa73cd00652cc21832e366",
+    "Parameters:MAX_PROGRAM_BYTES": "84a224250bb210d538b13f313fcc100e4b0791ed200e48400edf150d467de105",
+    "Parameters:MAX_SIGNATURE_BYTES": "37218f88b27b280fbb6958dbccd1fa9ace22e2dfa503cf6d7336fae54f461c3e",
+    "Parameters:VERIFICATION_CYCLES_PER_BYTE": "7fe3041ffe5267eafc5e25c8b19b82c95617a669e554f527020852f62969b7b5",
+    "Parameters:Program": "5c1970f49a3cc99ca856f12e1369907e27cdf6f5b29525467a4831b7c1bf9739",
+    "Parameters:Sizes": "ef295ad90dc3cf47fbfe9727e01e3f67551c55112e7e2a35fb33e0abf778d02c",
+    "Parameters:Layout": "1c596d77f539d2a9e151d60c76230cca8764ce9a6a4c08a573056a789315a8bf",
+    "Parameters:Sizes.Valid": "bd465c3e695a57190ac430567a720887a7dd8399beebaa9e4b41ece405d570cb",
+    "Riscv:Image": "4efa5f5291da0be92b8ca75debdc48afef2bebc8d7a6244e8abb1b4352e197fe",
+    "Riscv:Image.byteSize": "0461b411aa0c4db4f06b96bbf74f75368492767e75f8e91c735b89e44bd11ef9",
+    "Riscv:WordOp": "4922d96cc82c12deb279f151a86cae6db2610ea861fd1f5826f3b7a9cb496db2",
+    "Riscv:Instruction": "77e2f6a1e6b824aad83145a38bc86fe0369296e0ddafa1c809d83b71fa5b2511",
+    "Riscv:decodeInstruction": "b73268362019bcdb071499484d040a218886695493c48d1547a45f11d5a818cf",
+    "Riscv:instructionCycles": "d7b0ebf0c6a1c90e40e4b22111f6d9f1fe9a20a89fb85a4b06d55b16d192f6a0",
+    "Riscv:rangeValid": "d4820b84b5115e48114101c616e9ece73b88bab357d314fe8beef0329ffdd01e",
+    "Riscv:accessValid": "866d18e930d9f880ff123fe8dce190a6d214f07cb0528d692d42122a23ebdc86",
+    "Riscv:wordResult": "5746a443cec4cc88a482d3aac124903927a408abe9bd126b231a02549910b7f6",
+    "Riscv:memoryArgumentsValid": "34510c9f8860ee0299aa77b6daf30ea176bba8ccdbe4d05d2f636b07208a1c6d",
+    "Riscv:ordinaryStep": "bffbd8462b8ba4aadd4806047609a1aa8ae51954c0d5fd0b17a2a9711b3301b3",
+    "Riscv:fetch": "4810ca63fba5500cb0cec84bbad0e7ac7908037ebd4c7d4c6e6c7c0f57b8fcbe",
+    "Riscv:dataBase": "4e545e34b7783458f2bbc19720e3dc428ac6e9a118c9e37110b127018e166c6e",
+    "Riscv:layoutBuffers": "5602ade8c78ad296571873dc9fd9878ad25a75f9abc63a637d6d86008230893a",
+    "Riscv:DisjointBuffers": "119aa3932556a97493c03f1022aab47f84c3c356c91b38b432187f4faf991623",
+    "Riscv:LayoutValid": "a50af555024d6621473d84d0fd40220a611fcc057a305a8c4e76afd46d49752e",
+    "Riscv:Image.Valid": "c3e8b9904fc88e1eef615c2b537a88b97cbcf85c8c73e5b14abee10604cfd866",
+    "Programs:Submission": "277b6caa3283f8ef378d1a90484465d0d5fd82cdf9b64714d6d68554e4ead7b0",
+    "Statements:Submission.Admission": "5c18a7edf820cbc89676b22fbf5bc15c3efc2d700e24fe7886364a978ca25606",
+    "Bgs4/Machine/Rv:Steps": "ef11a51ad3497079542b9dc7b8a8d440fae5036502fdd9339a2adfacaa6cecc3"
+  },
+  "theorems": {
+    "loaded_is_slice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rank_of_three_bytes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at826": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at827": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at828": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at829": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at830": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at831": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at832": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at833": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at834": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at835": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at836": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at837": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at964": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at965": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.at966": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.read_prefix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.read_rank": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.read_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.read_memory": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.fits_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.bad_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.from_wire": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.nat_from_wire": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.legal_wire": [
+      "propext",
+      "Quot.sound"
+    ],
+    "RankGate.rejected_wire": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "command": "python3 -B bgs37/compact190/rank_check.py --receipt bgs37/compact190/rank-gate.json",
+  "scope": "For every initial register/memory state at PC 4096, the three input bytes determine the 17-bit rank. All legal ranks reach word 838 in 13 ordinary steps/cycles with the wire rank in x19. All illegal ranks reach the actual reject ECALL in 15 ordinary steps/cycles with x5=x10=1. All memory words are unchanged. The official HALT costs one extra cycle. The remaining valid-rank expansion and cryptographic verifier are not proved here."
+}

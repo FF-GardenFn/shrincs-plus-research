@@ -1,0 +1,98 @@
+{
+  "command": "python3 -B enum15/full/wireproof.py",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "native_arguments": [
+    "-j1",
+    "-M540",
+    "-R",
+    "<fresh-dir>",
+    "-o",
+    "<module>.olean",
+    "<module>.lean"
+  ],
+  "signed_image_revision": "9916d240a002cb69b3939f12ecd8c21828305a22",
+  "public_parent_revision": "658f5ff29e11b5927e7de1d1346c38026dbace98",
+  "source_sha256": {
+    "Canonical.lean": "870fd55eb1e5adb6bb51bde26c847a4e3620bbf6116576ac1c57843eec340e3e",
+    "wireproof.py": "f20585ef9366b47b6e0bec843d71dbcdd14549b2b2688f76ba1d4bc06c4bf1f3",
+    "reference.py": "772acb8517ba114a7467fa60ece07242e4a180b226c938f26116c6f4416afa63",
+    "images/manifest.json": "65875b2837a053458a52370093a60b7eac490dfcaead669c7cb068cb884fc58d",
+    "vectors/receipt.json": "b68f8815c0be3384cdfbffcf2835fdcb48a9a32d8251f3866e35af14bbefa086"
+  },
+  "generated_modules_sha256": {
+    "Canonical": "dda832399bb44d761970f9c029227589a87d329de98e8afb86dc987d4d91a9eb",
+    "SignedAscending": "07108541fe5142344a2c71bdbfed2d8a284b7e1ffdaf31e918cc9f5b787183fa",
+    "SignedTagged": "20b046f2b685ffd3b1fc6f2138182ab4b46b4de426a2fd9628c11b5592432bec"
+  },
+  "signature_sha256": {
+    "ascending": "f10ca1af125eda627c44d9458b4c649351c3fdd36ad67f0222d9286d65ea2ce5",
+    "tagged": "c0d0bc03bf04736cf0cced9fecb8c9c745e431a48fe89a033dd836bd79cdf94b"
+  },
+  "checked_declarations": {
+    "digits_number": [
+      "propext"
+    ],
+    "number_digits": [
+      "propext"
+    ],
+    "number_lt": [],
+    "digits_of_lt": [
+      "propext"
+    ],
+    "width_sum": [],
+    "high_reserved": [],
+    "high_fits": [],
+    "powers_prod": [
+      "propext"
+    ],
+    "low_prod": [
+      "propext"
+    ],
+    "split_join": [
+      "propext",
+      "Quot.sound"
+    ],
+    "join_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "raw_fits": [
+      "propext"
+    ],
+    "mixed_fits": [],
+    "read_write": [
+      "propext",
+      "Quot.sound"
+    ],
+    "write_read": [
+      "propext",
+      "Quot.sound"
+    ],
+    "canonical_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unique_wire": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counter_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ascending_canonical": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ascending_fields": [],
+    "tagged_canonical": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tagged_fields": []
+  },
+  "scope": "Two-sided partial inverse for the 23,128-bit mathematical wire (raw fields, bounded mixed digits and two parities), exact valid range and all projected fields of each stored signature. Does not refine the RISC-V codec, prove signatures secure, or certify machine bounds.",
+  "official_checker": false,
+  "official_score": null
+}

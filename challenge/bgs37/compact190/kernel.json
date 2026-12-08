@@ -1,0 +1,186 @@
+{
+  "official_checker": false,
+  "source_revision": "f9e8506ff2ad6f69462833372f39b66789818969",
+  "archive_sha256": "4a16a544c8df89f5d53f37d1a895e3674bf7d6e6456de99826b4d50734709485",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "command": "python3 -B bgs37/compact190/prove.py --receipt bgs37/compact190/kernel.json",
+  "source_sha256": {
+    "ShrincsGolfCandidate.BgsCompact190.Wire": "3f903dc2d4774f51d0462640079cf0b9e0dc71cf765947106144325dcb3f661f",
+    "ShrincsGolfCandidate.BgsCompact190.Codeword": "a0862fe34e687b336ee3a4fd413fa5c3fe565b397e02796d9c9c6592238f6c0a",
+    "ShrincsGolfCandidate.BgsCompact190.Row0": "c0bfbee7691b3096da6d7f7d783d317622fb69ce14b18be97413fbaa70edda4b",
+    "ShrincsGolfCandidate.BgsCompact190.Row1": "fcee902d265318ec2688524744b865d9801874b3e9722e9a609d2889d86d68ee",
+    "ShrincsGolfCandidate.BgsCompact190.Row2": "b6d2586bb97c3a7005abed6c156f7d4a22049e9978456654548a0fcff448fe13",
+    "ShrincsGolfCandidate.BgsCompact190.Row3": "0efa1d1d8f0352782a9bee35953778d91bb479496329fa0ba306651bd43a484d",
+    "ShrincsGolfCandidate.BgsCompact190.Row4": "80f9494771a3c23cfaf6c69c336334f00cff09ab1714966a5441ce0471ad71b2",
+    "ShrincsGolfCandidate.BgsCompact190.Row5": "ccaf38481f61a1dd0b11a40ba18ffecb20599d05b5757ad5684d68559e0b80e3",
+    "ShrincsGolfCandidate.BgsCompact190.Row6": "5a7aba18b72c49029289bb005480292aab79172e9a443c12080d305e39e899b8",
+    "ShrincsGolfCandidate.BgsCompact190.Row7": "1705ad2dd5848d85a75e1e56e747ba47d67727b1e6f26e65bdcf0e2ebb95890d",
+    "ShrincsGolfCandidate.BgsCompact190.Row8": "54fc8e325933d3e532b6b07c841333be69023af0d12df68680992dbe2767995b",
+    "ShrincsGolfCandidate.BgsCompact190.Row9": "bb0dd886d614683b7986688c930e9b4c28143847bfb660114831f40b5774a6aa",
+    "ShrincsGolfCandidate.BgsCompact190.Row10": "37ecca43eaee8f1e41a0edeb09923cc5ef570f112ed0a653147e01127e47d183",
+    "ShrincsGolfCandidate.BgsCompact190.Row11": "cb9f3d899538a70bf45e6d670c397280019ef0b911a86bca4038841b013caab9",
+    "ShrincsGolfCandidate.BgsCompact190.Row12": "7c4269b874e76a562864a45891e82dec2fc276ae17a8e4344fd43fdbfb679a6a",
+    "ShrincsGolfCandidate.BgsCompact190.Row13": "a5762b0c46af02d2bb1c015d4e109606d8a2f20d240fc4e751614fa214bf521f",
+    "ShrincsGolfCandidate.BgsCompact190.Row14": "0d5fa9f9baf835a97e2f5710907dd7f506816f371aa682c1d367d70f7961219f",
+    "ShrincsGolfCandidate.BgsCompact190.Row15": "61ae73f2eeaf6a9a740370c97cbee8183774a548cb09a1ad412455be6f9a549b",
+    "ShrincsGolfCandidate.BgsCompact190.Row16": "fa3838358f3fb35a1f7b0777fc0bbb87e9e406c92d4c509204fbc684c1937685",
+    "ShrincsGolfCandidate.BgsCompact190.Row17": "600bcad42f7466eff3239e4066943bb029d97f32685d65d5d9b7285901286fe9",
+    "ShrincsGolfCandidate.BgsCompact190.Row18": "1bed2bc1cb05993090b3d8bf01ab910316d1d00693faf8c97e470348ed8bb8d2",
+    "ShrincsGolfCandidate.BgsCompact190.Row19": "d78e9ed27d22ec452ecd440185958f89afd0536a2a6b4d2daf03b997e358166d",
+    "ShrincsGolfCandidate.BgsCompact190.Row20": "41e576cb2ce328d9a72492e66bb885e11df3152a076f476b7ec8beac0bfe03aa",
+    "ShrincsGolfCandidate.BgsCompact190.TopCount": "be4a510ac30ba19542a271c3011bab862577a792a4c0f60ffafc1144da191f08",
+    "ShrincsGolfCandidate.CounterRank.Tail": "ec71dcddd592d21023b850d1cce04ef0f4885968ddd37eb49f2d16c393e4e97d",
+    "ShrincsGolfCandidate.BgsCompact190.Scaled": "3d6f0553f94333878e4ba90964e406e35f1a9b07bf7caa29253df0d1245e9b77",
+    "ShrincsGolfCandidate.BgsCompact190.MessageTail": "5bf5574117bc6f1caa976d1729ac689fc190eeaaa32a6369c95412c57bcc570a",
+    "ShrincsGolfCandidate.BgsCompact190.LowerTail": "371c9d7f111a822362cae7beb0a360c8fbd503a5b120ee09b2d78e254aeb478a",
+    "ShrincsGolfCandidate.BgsCompact190.ThirdTail": "6dd0798e7a00531caff73c97e979ae57b15b55488615a755b51468aca01eb78d",
+    "ShrincsGolfCandidate.BgsCompact190.TopTail": "4d2404978f72da71647397ac0bc230e2741c3978f215385d470ae02602de9228",
+    "ShrincsGolfCandidate.BgsCompact190.Numbers": "0221328670a724042224d8b214260e346dbd3d189f0aa937faaeb3f49052b3ef"
+  },
+  "parent_modules_sha256": {
+    "Codebook": "bde29e43f5c2c2e9deaf50b809324573296f89cf8071868fe7975d42ea2b178d",
+    "Params": "84f47d18791ead44096068cf3c7750ab2096c55e2fe418774e8023231e3e16f3",
+    "Budgets": "b6b2b6212d43ca68cde21cdc8ac4da00fc2e2ec082f9ee40409bab1cfa70cca5",
+    "Scheme": "d4dea9d6296093177a5b0e511c1abf5483237019c2449a54572c9cd99c34c511",
+    "Security/BlindBound": "7332ec3abd46de45b8128a556aef3cdcf66089cd00e12772559eea28c0c5fbdc",
+    "Machine/Images": "e0311d776b03082850cef8b04738faf79fd136288fceb116830097bff1cf988c",
+    "Machine/VerifyProof": "fdf1fb3a4558d1867ad6bdb2a063d597c8ca82b7dfa38fce45b0ea1e55ed98fe"
+  },
+  "theorems": {
+    "rank_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unrank_fits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "rank_unrank": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unrank_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "expand_packed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pack_expanded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "canonical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "accepted_encoding_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "top_count": [
+      "propext"
+    ],
+    "scaled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "message_tail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lower_tail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "third_tail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "top_tail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_sites_union": [],
+    "message_moment": [],
+    "lower_moment": [],
+    "middle_moment": [],
+    "third_moment": [],
+    "top_moment": [],
+    "moment_product": [],
+    "verifier_resources": [],
+    "counter_bits": []
+  },
+  "tail_rows": {
+    "message": {
+      "cap": 16252928,
+      "pass_numerator": 766989998407910351819971790615868954640384,
+      "pass_denominator": 45671926166590716193865151022383844364247891968,
+      "upper_numerator": 387897719720559997846337010024190957,
+      "precision_bits": 512,
+      "tail_exponent": 393,
+      "checked_by": "message_tail"
+    },
+    "lower": {
+      "cap": 4718592,
+      "pass_numerator": 8487625824947340580793880284267128,
+      "pass_denominator": 340282366920938463463374607431768211456,
+      "upper_numerator": 10287045943980885091834073078476046375472763936484935986362129344746124836951678759832871310532692336443,
+      "precision_bits": 512,
+      "tail_exponent": 169,
+      "checked_by": "lower_tail"
+    },
+    "middle": {
+      "cap": 4718592,
+      "pass_numerator": 8487625824947340580793880284267128,
+      "pass_denominator": 340282366920938463463374607431768211456,
+      "upper_numerator": 10287045943980885091834073078476046375472763936484935986362129344746124836951678759832871310532692336443,
+      "precision_bits": 512,
+      "tail_exponent": 169,
+      "checked_by": "lower_tail"
+    },
+    "third": {
+      "cap": 4194304,
+      "pass_numerator": 8835292385659146280398297657827250,
+      "pass_denominator": 340282366920938463463374607431768211456,
+      "upper_numerator": 67702366499327115965689412427229051946842281363135801210900725541900632456393460623749683813825936059024025,
+      "precision_bits": 512,
+      "tail_exponent": 157,
+      "checked_by": "third_tail"
+    },
+    "top": {
+      "cap": 3145728,
+      "pass_numerator": 11658022268255524712153617995976140,
+      "pass_denominator": 340282366920938463463374607431768211456,
+      "upper_numerator": 209748973848577243271481288796202321132411280719693335786092332776781725723597649372666976817391090382012303,
+      "precision_bits": 512,
+      "tail_exponent": 155,
+      "checked_by": "top_tail"
+    }
+  },
+  "site_bits": [
+    256,
+    37,
+    27,
+    17,
+    8
+  ],
+  "conditional_union_at_most": "2^-131",
+  "fixed_sign_compressions": 3511612,
+  "moment_factors": [
+    "5714537943735015210144424814963644759709/4693690842972199819754300992668340125341",
+    "1060956410978101927851952833238497600173/933350523382750004053187355451584520877",
+    "1060956410978101927851952833238497600173/933350523382750004053187355451584520877",
+    "1472553148589383876306189808786703913625/1302411965128914644574502505070819807897",
+    "971504770193527456560646204735843994035/886434178463292840694802552877901941171"
+  ],
+  "upper_product_including_fixed_fraction": "3101587889283/1562500000000",
+  "scope": "Full-width wire bijection on the accepted subset; the actual upstream dynamic program evaluated at sum 577; deterministic upper bounds on the fixed-frame failure powers, union and moment. Identifying these with the candidate's all-message probability, strong game and machine semantics requires further theorems."
+}

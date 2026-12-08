@@ -1,0 +1,37 @@
+{
+  "official_checker": false,
+  "upstream_sha256": "f89a4638dea34fe98d882b16610952a5fa1901c4b3c81c15c7d19e83e019fdfa",
+  "riscv_source_sha256": "6f717244e7d67bef46e0424664e37520a3c03c627308d897c06eebaa81cd9e06",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "source_sha256": {
+    "Images": "94202518f4cf7b030cd4fa46a17c16d13bbd00ee12f77047e934cfef8cf7207f",
+    "Submission": "f3a5602be92acfca7773ea53dcf3f2d49950fd3e34f8be95b76992d7f65951f1"
+  },
+  "words": 1760,
+  "theorems": {
+    "keygen_raw": [],
+    "keygen_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keygen_bytes": [],
+    "sign_raw": [],
+    "sign_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_bytes": [],
+    "verify_raw": [],
+    "verify_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verify_bytes": [],
+    "signature_bytes": [],
+    "layout_offsets": [],
+    "algorithm_bytes": [],
+    "admission": [],
+    "cycle_limit": []
+  },
+  "scope": "Actual organizer Admission, cycle-limit proposition, image sizes, every decoded raw word and ordinary dispatch pricing. Run-time behavior and other certificate fields require separate evidence."
+}

@@ -1,0 +1,390 @@
+{
+  "command": "python3 -B enum15/gate16/probeproof.py",
+  "native_arguments": [
+    "-j1",
+    "-M540",
+    "38s per module"
+  ],
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "signed_image_revision": "334eef7a430eefcc8ee875b48a5c6cdd01e98e90",
+  "parent_revision": "1dd11c4f7cc45772b12d2c726e4c3ba47309a5c0",
+  "parent_archive_sha256": "3288044a3f3051b7f89efc1500b7b9622464400b95d0422a4c5decb99e44ac5f",
+  "official_sources_sha256": {
+    "ShrincsGolf/Riscv.lean": "f9e9058359898cbe07de6a32a4ddc65d1708e1535347d4d3e913efb4f55d69c2",
+    "ShrincsGolf/Parameters.lean": "38907d68f0dd57675f6bf740055b67f5890e314da0b06b140d24042d43d09481",
+    "ShrincsGolf/Programs.lean": "1128aac1e0f4e797e56e68ad065c0e7bc4662d5d8c82972ee52d365ce09290e1",
+    "ShrincsGolf/Statements.lean": "06e93637254be1fce15c1c6482d94926ee0df727ab828ba7ded64762ccc68f1a",
+    "lake-manifest.json": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996"
+  },
+  "rv_source_archive_sha256": "6f717244e7d67bef46e0424664e37520a3c03c627308d897c06eebaa81cd9e06",
+  "pinned_declarations_sha256": {
+    "ZiskAccel:keccakRC": "e91a4d373bd626aa6594afbb9e9c3160c010fedc7c10fe02eb53a9ce5a478195",
+    "ZiskAccel:rhoOff": "c9f6b2ed64303005a584f650a5e9d1b8f44f242ceb30c9102060571477c794d1",
+    "ZiskAccel:keccakRound": "80ff64ed0f889dad7d32ef4b3815766e1a11b35cf6315f1fe1df7964a6bd38bb",
+    "ZiskAccel:keccakF": "5aeba36c141f2457edc6dd2a44484b2644720bc914c8d403afc1b46061c7bd8c",
+    "ZiskAccel:keccakRounds": "ff4ba4a8bb73da48636caf3877fe2653946debc0092237c12668ef6998c30318",
+    "ZiskAccel:sha256K": "64ae9c99965d6d8f027c0b4b48e78861a5e9ecf20cedb4eed02266494ea9b99a",
+    "ZiskAccel:sha256W": "ff58456f6551e3618298c7c73e5aa4b7c8049132ce6b3b7345dadaf37ce692cb",
+    "ZiskAccel:sha256Compress": "a36e8dc297d93ba18b8efbe3c9a961971d4651824239f559b9b1905bdbac86db",
+    "ZiskAccel:leLimbsToNat": "a42dcaf975945368255b535c09fa76872148e9a8b6ad18d82271655e22cad39f",
+    "ZiskAccel:natToLeLimbs": "7afeb7a995b907c195e15825c684b996057aab0802de0304c8c017a87dda16bd",
+    "ZiskAccel:arith256Mod": "8c0a94e5bc49cccfdd8f2e713c4c0cdb36e492fa247205f79d832d8014f6bceb",
+    "ZiskAccel:blake2Sigma": "88cdd4a3bbf31932a99d8856c2f88a650e6c49532a79f55cb61cdde08a8f678a",
+    "ZiskAccel:blakeG": "bdc2a7ccce0ce1e330e617e6ddc8ed74a90535ad42aa27b6837292edcf1c2688",
+    "ZiskAccel:blake2bRound": "0b84aa9c388e205bcd310300b403c129ec5e6f1985712d1f36f0cb5e983a7334",
+    "ZiskAccel:powModAux": "d3c84cbfd974be3836accd3c841a09d8d9a493c04d78bd6fbde4f9dbed93d44e",
+    "ZiskAccel:powMod": "8afc1358f96dd2b55073b22a53894b3e136fdabe4840ed7d3823412b7813e264",
+    "ZiskAccel:invMod": "5657bf8e43d141abb4bc3d9b3ee9d3633288c2a6fa11d0748f7e6c9c5a532fba",
+    "ZiskAccel:curveAdd": "d56a3d5dae3938f66f60b5a89500085d598923d1bf702f1d4bd09402d48679e8",
+    "ZiskAccel:curveDbl": "fafa46f62da3a127ffd85c8718f9c0fb702287e92e11c062d82f7a09e445633c",
+    "ZiskAccel:curveAddL": "3f8a82074acea95ab2935c05f357db33968f63a6dc6e50d123a3edcba3a8011c",
+    "ZiskAccel:curveDblL": "cc1f76e088491b0323ed086975dcfda7b7368f000c7470d6a2a39f37d9d4b8cd",
+    "ZiskAccel:ptValid": "233cd6edd22e3b3cdd5b8db0a92a0a76f62d191f9b989d5840e90eddc4b3ffd6",
+    "ZiskAccel:secpP": "1345dd00ea3f0259df94261482e9848177714d902329115171df0aef8d87b958",
+    "ZiskAccel:complexAddL": "5488613a05dac4c9ce6f612194755683b8f4ea944712b418b655b75eb9f6a79e",
+    "ZiskAccel:complexSubL": "fa573c22a574dc41b3018cdacf9c3c2b891f01480b74f8a0ea2246f98166c5aa",
+    "ZiskAccel:complexMulL": "e2b84e12372178bb47c746d0c08684da115ec3a235e2cbf600c7097d42d83313",
+    "ZiskAccel:bn254P": "b5cf96a8aa98f1f83a3fafe543961a7878214b2e4522a5af13f76e43f6204980",
+    "ZiskAccel:bls12P": "91a7dc34f43edf612896175e3b80522a82fbf92ab5e32e34b7d25b6fcf1b7203",
+    "ZiskAccel:dwordsToU32s": "56f6b470a37332108a66e8442c075deb788ede186d076d07c19b4d3444030c5f",
+    "ZiskAccel:byteSwap32": "0b6546189b0f7a29a77486adf7d4fe65e8b502fd51f27c3d306964127d54f193",
+    "ZiskAccel:dwordBE": "acff1334474552cb0b53edbe9294a071bc85f123ae152b0665548ae7541c0428",
+    "ZiskAccel:dwordsToU32sBE": "995d78cae6bb2c5fd560f10dcaf40328aef80a97f3ff09b6c23c0be2060bab4b",
+    "ZiskAccel:u32sToDwords": "77e6c5ba2fb9aa243acc1b307a5014abd97e5b58ce7c6b7539f2259ffb207c77",
+    "ZiskAccel:u32PairWord": "3e8d6dfb3c6efac1bdd90685698757c63760073f8ec3ec5bc233475f0f40aeb7",
+    "ZiskAccel:csrsWrite": "23b955b907b7c98e8171fb458cc40393cfd995cb6e9552efd4bea34f68e892ea",
+    "ZiskAccel:execCsrs": "e9c61e7f1291af1f604ba9fc695706e1ef6d829b56de2d927a1424865137d75c",
+    "Instructions:signExtend12": "318e2ef4a0845150531abde3e1b0821fa1bd6a964fb0cbbb094baaacf897e0d4",
+    "Instructions:signExtend13": "15d2cb07c3df98f7aab5832d077f86a4dae79670c965186073f2f036c44afa90",
+    "Instructions:signExtend21": "3786f5a1096c67113ac70ae5af7af04be8ba553ba3e4d618546e2bdccde40b43",
+    "Instructions:rv64_div": "68f20dbcf65c2c45e3cb3c4143e092883365b797f8e74522a017f5b4d0439546",
+    "Instructions:rv64_divu": "d25814fa0978d9a75762f7fa116f3473b020c9d6344945a9941c091c440ca6ad",
+    "Instructions:rv64_rem": "a909e72f4554091e64268a36e3eea172a6e920711f38bff33811067b81c18dd1",
+    "Instructions:rv64_remu": "76f7af0d1c7ea717beebfc789e30d3f0c61ed709b81f7391b9c697583ecdbb92",
+    "Instructions:rv64_mulh": "f8d309e6db53cb84e98c6307e9e81ee8243de1eafd47069dca0c52d28db2096a",
+    "Instructions:rv64_mulhsu": "08aa9fb74df87199fb17c73d4b37c31d1987ca4c85040bae4a2495db3edf644d",
+    "Instructions:rv64_mulhu": "c6b20e7a81df9fb2397df24aeca16e82ec799b2a9a011225ead7408c32eddefc",
+    "Execution:execInstrBr": "9aa77d2b4647e6d0a64b7f99a33fefb99361e4750a7cea544e7fa3cf3465100c",
+    "StepOn:memAccess": "fc5e4e542ef813a697e61c460d25f93dd0f17f010b9695212106300ad3a3d497",
+    "Parameters:Byte": "0c641a8e6ac81ea7e1efaf144bd823ad0d0fd058ef8ef359e06be458ecd3dab5",
+    "Parameters:Bytes": "dabf928cd03622fe92c90cfd084aa2c1755c6c754be5531795dfd6952c951951",
+    "Parameters:MEMORY_BYTES": "e659ca130a371752b43e09ce99e71455cef8c29b1daa73cd00652cc21832e366",
+    "Parameters:MAX_PROGRAM_BYTES": "84a224250bb210d538b13f313fcc100e4b0791ed200e48400edf150d467de105",
+    "Parameters:MAX_SIGNATURE_BYTES": "37218f88b27b280fbb6958dbccd1fa9ace22e2dfa503cf6d7336fae54f461c3e",
+    "Parameters:VERIFICATION_CYCLES_PER_BYTE": "7fe3041ffe5267eafc5e25c8b19b82c95617a669e554f527020852f62969b7b5",
+    "Parameters:Program": "5c1970f49a3cc99ca856f12e1369907e27cdf6f5b29525467a4831b7c1bf9739",
+    "Parameters:Sizes": "ef295ad90dc3cf47fbfe9727e01e3f67551c55112e7e2a35fb33e0abf778d02c",
+    "Parameters:Layout": "1c596d77f539d2a9e151d60c76230cca8764ce9a6a4c08a573056a789315a8bf",
+    "Parameters:Sizes.Valid": "bd465c3e695a57190ac430567a720887a7dd8399beebaa9e4b41ece405d570cb",
+    "Riscv:Image": "4efa5f5291da0be92b8ca75debdc48afef2bebc8d7a6244e8abb1b4352e197fe",
+    "Riscv:Image.byteSize": "0461b411aa0c4db4f06b96bbf74f75368492767e75f8e91c735b89e44bd11ef9",
+    "Riscv:WordOp": "4922d96cc82c12deb279f151a86cae6db2610ea861fd1f5826f3b7a9cb496db2",
+    "Riscv:Instruction": "77e2f6a1e6b824aad83145a38bc86fe0369296e0ddafa1c809d83b71fa5b2511",
+    "Riscv:decodeInstruction": "b73268362019bcdb071499484d040a218886695493c48d1547a45f11d5a818cf",
+    "Riscv:instructionCycles": "d7b0ebf0c6a1c90e40e4b22111f6d9f1fe9a20a89fb85a4b06d55b16d192f6a0",
+    "Riscv:rangeValid": "d4820b84b5115e48114101c616e9ece73b88bab357d314fe8beef0329ffdd01e",
+    "Riscv:accessValid": "866d18e930d9f880ff123fe8dce190a6d214f07cb0528d692d42122a23ebdc86",
+    "Riscv:wordResult": "5746a443cec4cc88a482d3aac124903927a408abe9bd126b231a02549910b7f6",
+    "Riscv:memoryArgumentsValid": "34510c9f8860ee0299aa77b6daf30ea176bba8ccdbe4d05d2f636b07208a1c6d",
+    "Riscv:ordinaryStep": "bffbd8462b8ba4aadd4806047609a1aa8ae51954c0d5fd0b17a2a9711b3301b3",
+    "Riscv:fetch": "4810ca63fba5500cb0cec84bbad0e7ac7908037ebd4c7d4c6e6c7c0f57b8fcbe",
+    "Riscv:dataBase": "4e545e34b7783458f2bbc19720e3dc428ac6e9a118c9e37110b127018e166c6e",
+    "Riscv:layoutBuffers": "5602ade8c78ad296571873dc9fd9878ad25a75f9abc63a637d6d86008230893a",
+    "Riscv:DisjointBuffers": "119aa3932556a97493c03f1022aab47f84c3c356c91b38b432187f4faf991623",
+    "Riscv:LayoutValid": "a50af555024d6621473d84d0fd40220a611fcc057a305a8c4e76afd46d49752e",
+    "Riscv:Image.Valid": "c3e8b9904fc88e1eef615c2b537a88b97cbcf85c8c73e5b14abee10604cfd866",
+    "Programs:Submission": "277b6caa3283f8ef378d1a90484465d0d5fd82cdf9b64714d6d68554e4ead7b0",
+    "Statements:Submission.Admission": "5c18a7edf820cbc89676b22fbf5bc15c3efc2d700e24fe7886364a978ca25606",
+    "Bgs4/Machine/Rv:Steps": "ef11a51ad3497079542b9dc7b8a8d440fae5036502fdd9339a2adfacaa6cecc3"
+  },
+  "code_sha256": "15e038a1d4768ff51e32fdde9dc196e038b0caeeedd3f78544878462716cf230",
+  "data_sha256": "e92b5ac6e05dc71481f22b281c8665c0c1292e186fdc9186ddc190a88015d5f0",
+  "fetch_words": {
+    "0x283c": "000a0a1b",
+    "0x2840": "000d0c93",
+    "0x2844": "edaa54e3",
+    "0x2848": "414c8733",
+    "0x284c": "00175d9b",
+    "0x2850": "014d8d3b",
+    "0x2854": "004d1093",
+    "0x2858": "001980b3",
+    "0x285c": "0080b703",
+    "0x2860": "03870063",
+    "0x2864": "00ec30b3",
+    "0x2868": "00009663",
+    "0x286c": "014d8a33",
+    "0x2870": "001a0a13",
+    "0x2874": "fc0094e3",
+    "0x2878": "000c8d13",
+    "0x287c": "fc1ff06f",
+    "0x2880": "0000b703",
+    "0x2884": "00ebb0b3",
+    "0x2888": "fe0082e3",
+    "0x288c": "fe9ff06f"
+  },
+  "source_sha256": {
+    "ProbeMachine.lean": "555246f5c253c27014b961c2d266073cb17abbeb3dd8200a7a0eb6fbab14bc33",
+    "ProbeIndex.lean": "18d012927ff39b5e1cbe77849966c768755fdab598323ca81c3b72d5bd64c645",
+    "ProbeEdges.lean": "329ee450d42779fbdc0314ba400216ce1d887a23cc52b53d71ea60ef95735d8e",
+    "ProbeIteration.lean": "da59aa9604bbdf249b93757e6fae64327fbdc08ce211e553ee5c98318b8ae830",
+    "ProbeLoop.lean": "913b85d5ef37dc86745903e890b95a62acf41b5478f7d3314ce12f8dbd245ff9",
+    "probeproof.py": "c3672a0f80c55cabb51b0961bb445689e66d9e25e64fc34a4e8e508e6231248e",
+    "probepaths.py": "6b4ed4a735562a69b41fe1fa5de14e0a379e16f01f4ce893e9665373eabbb23a"
+  },
+  "compiler_driver_sha256": "f20585ef9366b47b6e0bec843d71dbcdd14549b2b2688f76ba1d4bc06c4bf1f3",
+  "math_receipt_sha256": "0679c67cbebe92f54d2e0dbce311479eb043a7cbd888045b2ce0cf45f63eb6e2",
+  "search_source_sha256": "947b590bfe00c1739f738b896899a4bba7ea9b60c3ea823af154fb3626359d6c",
+  "generated_modules_sha256": {
+    "RiscvZkvm.Rv64.Word": "ce60c89c8adca680cf838ca27fb5974af246b7c0e40711db1570b499d7ec5de0",
+    "RiscvZkvm.Rv64.Basic": "08bfde11f638e24f1d1d5a7e09a912b33aa6b2ae8e29359c3f6b5adae9df6cae",
+    "RiscvZkvm.Interpreter.Decode": "a657e6239e8d14585400aaebc7aae24a3a8d36930fdc987ba51b380a24030d78",
+    "RiscvZkvm.Rv64.ZiskAccel": "66c088141b0584255f130b8a072f64caf1024b92b3934f289be3c66e619d6e23",
+    "RiscvZkvm.Rv64.Instructions": "37f2ac807b8f22578a518e7eef17763e81a414fedf88e19c60ee45796b72fcdf",
+    "RiscvZkvm.Rv64.Execution": "bce49c8f3dc9ab062778a9be96ea059f81d9a36eee48b9a50e2257f73f3b9b61",
+    "RiscvZkvm.Rv64.StepOn": "f86a6d17d7dfeb89cee6c9af10486aadb9a2ec2f376b685396699516d2ac966f",
+    "ShrincsGolf.Parameters": "127afe36fcc05704c3e515ec4d30ccbcd7b8f2f3f80a7e42b1abd8fa447486d6",
+    "ShrincsGolf.Riscv": "014e7596825dc8b6df141574d12c56ede84ba2898c0f9b922d36aa4ea63eea73",
+    "ShrincsGolf.Statements": "d0e4e4b218c850b2ccdb2e6f03eaa46597793d22f5beff680f299f130b7ddb4a",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Steps": "89613ab9b8e914a545a3844588617c6bcf7a3482513c38eb315f800344454d7a",
+    "Search": "da117d145bc45c4d8c2db55e79db281efcf1cebf7d6fc78b03bc36368423403e",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Front0": "96c44f8faadd241892e630e6df28a8e19e03d52226281e3731be480332db1b1d",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Front240": "8ee716e3be05e74a48ed22ecc7bf0b9b510e46a6ec31a5ba3c589ca2d2b201a8",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Front480": "1b44aa4db33bc59c8cc4973a4287dc668dfab1c0cebfd5461a97d869d25411db",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Front720": "e7eab5504fa58349ced2ddf0daecc26a28914ea0fc7380dd3fb2926e8cbf8204",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Front960": "20b3f58a4a5a929b7ba66ad132396fc1af420c1d1b8c93268560a32995912ad6",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Front1200": "95fae1491ea4dac8186affa4b9c5dc555428f5083d8b0a77aa8e9d5cdedf0e4d",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Front1440": "055f5b12d1298d9bea8705bf04dfc0a638e513d71c1b84d05d625328ef50e657",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Suffixwords0": "cd694fde0755a196d23b9c3ddb004c030936285978a3fb4cae3c669fc0236031",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Suffixwords240": "491a7524b8453ec1f3bede40c2c1d896ebdb86f331d34f572caefda15ab3c438",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Words": "8f590e220094fc1a8fc2f258df457fc39da3ba66603f9c3c231c2beb0bd70df1",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Fetch": "5ed22f138f006d670e6972446cd94efdeb863a2eb686365b00814a02b2d00e52",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.Paths": "938e184a92a5ee25be87a49ee2922853cb5ba9d85840bbf2a206359d4aa299df",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ProbeMachine": "e8bf7bdf50a5b87419fc78ff02122b9d9e2e9ede2a9b288e347b1a15900b7996",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ProbeIndex": "2f5d19c7af9d1818e38e2010752487a4d54d8071ce21fc0eecc20a193671fd56",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ProbeEdges": "504a2d7369e1d0d18aff90134ea57d942ba1c0c66460fcf286ec183893f947c8",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ProbeIteration": "2c5467e33b23316e0f3bcb4c701a467dfd72b7d99f96c48e2d1b7f699527c7fa",
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ProbeLoop": "8a69a9c19882341126fa83aa3d4a489a2a61bac955953278cd77e00091f4f7d3"
+  },
+  "checked_declarations": {
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front0_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front60_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front120_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front180_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front240_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front300_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front360_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front420_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front480_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front540_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front600_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front660_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front720_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front780_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front840_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front900_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front960_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front1020_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front1080_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front1140_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front1200_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front1260_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front1320_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front1380_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front1440_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front1500_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.suffixWords0_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.suffixWords60_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.suffixWords120_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.suffixWords180_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.suffixWords240_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.suffixWords300_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.suffixWords360_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.joinedWords": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.front_len": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.suffixWords_len": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.probeWords_len": [],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch283c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2840": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2844": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2848": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch284c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2850": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2854": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2858": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch285c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2860": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2864": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2868": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch286c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2870": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2874": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2878": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch287c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2880": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2884": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch2888": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.fetch288c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.highAbove": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.highBelow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.tieAbove": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.tieAtOrBelow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.wide_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.compare_prefix_cell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.narrow_ix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.sext_ix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.half32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.stride16": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.midpoint_address": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.join_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.upper_edge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.lower_edge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.ix_int": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.latch_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.probe_iteration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.run_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Enum15.Full.Gate16.first_strict_machine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "For any runtime row satisfying the two aligned load contracts, monotone prefixes, a live upper endpoint, cap at most 524 and interval width below 64: the exact frozen verifier returns the first strictly larger prefix at PC 0x270c, preserving memory, in at most 108 ordinary cycles (no hashes). At equal entry bounds AtBounds requires the exit PC already. Does not establish outer-loop callers, row initialization or whole-program costs.",
+  "official_checker": false,
+  "official_score": null
+}

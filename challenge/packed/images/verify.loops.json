@@ -1,0 +1,206 @@
+[
+  {
+    "start": 410,
+    "end": 426,
+    "bound": 134,
+    "counter": "decrement t4"
+  },
+  {
+    "start": 432,
+    "end": 448,
+    "bound": 21,
+    "counter": "decrement t4"
+  },
+  {
+    "start": 454,
+    "end": 470,
+    "bound": 17,
+    "counter": "decrement t4"
+  },
+  {
+    "start": 478,
+    "end": 494,
+    "bound": 23,
+    "counter": "decrement t4"
+  },
+  {
+    "start": 502,
+    "end": 518,
+    "bound": 23,
+    "counter": "decrement t4"
+  },
+  {
+    "start": 526,
+    "end": 542,
+    "bound": 23,
+    "counter": "decrement t4"
+  },
+  {
+    "start": 550,
+    "end": 566,
+    "bound": 23,
+    "counter": "decrement t4"
+  },
+  {
+    "start": 570,
+    "end": 575,
+    "bound": 1920,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 579,
+    "end": 584,
+    "bound": 464,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 592,
+    "end": 597,
+    "bound": 464,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 605,
+    "end": 610,
+    "bound": 464,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 618,
+    "end": 623,
+    "bound": 448,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 631,
+    "end": 636,
+    "bound": 448,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 645,
+    "end": 650,
+    "bound": 20,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 654,
+    "end": 659,
+    "bound": 32,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 661,
+    "end": 677,
+    "bound": 32,
+    "counter": "increment s3 to 32"
+  },
+  {
+    "start": 684,
+    "end": 689,
+    "bound": 32,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 695,
+    "end": 698,
+    "bound": 24,
+    "counter": "decrement t1"
+  },
+  {
+    "start": 721,
+    "end": 726,
+    "bound": 16,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 729,
+    "end": 732,
+    "bound": 4,
+    "counter": "decrement t1"
+  },
+  {
+    "start": 756,
+    "end": 761,
+    "bound": 16,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 765,
+    "end": 770,
+    "bound": 16,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 740,
+    "end": 780,
+    "bound": 14,
+    "counter": "increment s7 from 1 to 15"
+  },
+  {
+    "start": 786,
+    "end": 791,
+    "bound": 16,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 701,
+    "end": 794,
+    "bound": 8,
+    "counter": "increment s5 to 8"
+  },
+  {
+    "start": 801,
+    "end": 806,
+    "bound": 128,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 814,
+    "end": 817,
+    "bound": 8,
+    "counter": "decrement t1"
+  },
+  {
+    "start": 827,
+    "end": 832,
+    "bound": 16,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 836,
+    "end": 841,
+    "bound": 3,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 859,
+    "end": 866,
+    "bound": 10,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 843,
+    "end": 871,
+    "bound": 64,
+    "counter": "increment s3 to 64"
+  },
+  {
+    "start": 879,
+    "end": 884,
+    "bound": 4243,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 887,
+    "end": 890,
+    "bound": 531,
+    "counter": "decrement t1"
+  },
+  {
+    "start": 893,
+    "end": 896,
+    "bound": 48,
+    "counter": "decrement t1"
+  }
+]

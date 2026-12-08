@@ -1,0 +1,87 @@
+{
+  "command": "python3 -B v3window/charged_recovery.py --receipt v3window/charges.json",
+  "local_source_base": "ea390c6e6ee242f5f6933c723911f84ff0c66a48",
+  "source_revision": "4696508b6dd813c157c38dd97a28d62d9fdc7551",
+  "upstream_sha256": {
+    "Projection.lean": "61b1b84f869f18c49d98f31f41f6bdd45d029a4fa48800289827aef55c382138",
+    "Table.lean": "898604beaf7c977db23370dc261b8b3600071bff6bbcdec926ee105254be956c"
+  },
+  "local_sha256": {
+    "charged_recovery.py": "d18b6b07569942ad63e5654766f7ff59d792db298a0897fee773a001ba3eeebd",
+    "reference.py": "f0e89f393156b15f19c0b42b6f261235cb1f45addea01ab4063785f701394d55",
+    "codec.py": "8389b6708ca48b4bf1bbd9f60de0babdfecef98ed9756ae6b83f22dc4d22602f",
+    "vectors/receipt.json": "23f75bbaf261d1dce1bdc609e301ce04409fd7e3fe056f15b3c8b62a6d941ff3"
+  },
+  "vectors": {
+    "ascending": {
+      "fused": {
+        "calls": 2383,
+        "compressions": 2403,
+        "ordered_sha256": "7efd523137c00336cb10557aeb27a20f128a3d23731e53e77acd36db20487a9c"
+      },
+      "expanded": {
+        "calls": 2370,
+        "compressions": 2390,
+        "ordered_sha256": "edefe057e411ac0dc68f81ff8d49fb8dabacece1b1eff5e6c78422db4b912db8"
+      },
+      "early_stop_extractor": {
+        "calls": 1963,
+        "compressions": 1978,
+        "ordered_sha256": "191d86e7e9f499d06ff4f04c33d74bd3c97f5d81b0d2972eb87db9bae59e73d1"
+      },
+      "unfused_projection": {
+        "calls": 4333,
+        "compressions": 4368,
+        "ordered_sha256": "9887ef042e0c987fba71978cb16934f745b46345030efa558b6db5ccd9e6ab43"
+      },
+      "reexecuted_core_prefix": {
+        "calls": 1950,
+        "compressions": 1965,
+        "ordered_sha256": "ac0d75b9dcf7897e24f4e3198368724d3e4c844c881c5c44a492a8d522d16921"
+      },
+      "probe_visits": [
+        5,
+        8,
+        3,
+        1,
+        1
+      ]
+    },
+    "tagged": {
+      "fused": {
+        "calls": 2383,
+        "compressions": 2403,
+        "ordered_sha256": "78b362811f5037e16c9443f8c92fd906bfde8f25b1d049a6105ac4df26e3ce39"
+      },
+      "expanded": {
+        "calls": 2370,
+        "compressions": 2390,
+        "ordered_sha256": "a5eeea915ed8537df0a18d8b9cf099a09e51796c45cefc36b813114f59623bb4"
+      },
+      "early_stop_extractor": {
+        "calls": 1963,
+        "compressions": 1978,
+        "ordered_sha256": "039576f8aabc16ddbd193ec5c34c468c7a47bc9d1a88a38990a16e54e7228bb4"
+      },
+      "unfused_projection": {
+        "calls": 4333,
+        "compressions": 4368,
+        "ordered_sha256": "b6834d2fbfbafacf565c32053d038e5e29d773333716dad02b3493ac130e3789"
+      },
+      "reexecuted_core_prefix": {
+        "calls": 1950,
+        "compressions": 1965,
+        "ordered_sha256": "afa0390a0e4bce0ecc7ddf5d230806f3b3179ff8e2d349195501c543e37a0835"
+      },
+      "probe_visits": [
+        5,
+        8,
+        1,
+        3,
+        1
+      ]
+    }
+  },
+  "official_checker": false,
+  "scope": "Exact call counts for a specified early-stop public extractor followed by the changed expanded verifier on two valid signatures. This disproves a pointwise call-domination premise for that literal transfer, not security of the candidate or feasibility of a direct charged proof."
+}

@@ -1,0 +1,35 @@
+{
+  "formal_math": {
+    "url": "https://github.com/anthropics/formal-math.git",
+    "revision": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+    "tree": "2855a2c756dd3a374c3056cd2355fe550c1045d7",
+    "tracked_files": 6584
+  },
+  "challenge": {
+    "url": "https://github.com/Layr-Labs/shrincs.golf",
+    "revision": "cc25945a7da0bdd6a0287bc165d7e3535871a9e6",
+    "file_sha256": {
+      "RULES.md": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
+      "benchmark.json": "4f5e7dfaeb9964c517660e1b403cb53a021567d2700455b6ca572eba9811388e"
+    }
+  },
+  "shrincs_spec": {
+    "url": "https://github.com/SHRINCS/shrincs-bip",
+    "revision": "ab78e53e09736576adc53a76a0e6aa0efbc8b6b7",
+    "file_sha256": {
+      "SHRINCS.md": "f280f6da4f8e0eb146f386240710a8ffbdf004f7dc146a0198fe068e7e3d9bb8"
+    }
+  },
+  "shrincs_security_analysis": {
+    "url": "https://github.com/SHRINCS/Security-Analysis",
+    "revision": "ef5230361221be1e97eb795f908719cf6c61ea98"
+  },
+  "bips": {
+    "url": "https://github.com/bitcoin/bips",
+    "revision": "1c7f8c0385d6984efd52e6e05f9cc087f9608b54",
+    "file_sha256": {
+      "bip-0360.mediawiki": "d010d3ec60bc04a049960b62939433a75301c57d88c9e77ecc9a48f4fd0cafcd",
+      "bip-0361.mediawiki": "9d2f8db497cb0aa7054b05d4da0a74668096a8bbd9ea28b8c02b607e08620b9b"
+    }
+  }
+}

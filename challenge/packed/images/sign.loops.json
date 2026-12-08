@@ -1,0 +1,92 @@
+[
+  {
+    "start": 628,
+    "end": 631,
+    "bound": 5,
+    "counter": "decrement t1"
+  },
+  {
+    "start": 637,
+    "end": 653,
+    "bound": 134,
+    "counter": "decrement t4"
+  },
+  {
+    "start": 659,
+    "end": 675,
+    "bound": 21,
+    "counter": "decrement t4"
+  },
+  {
+    "start": 681,
+    "end": 697,
+    "bound": 17,
+    "counter": "decrement t4"
+  },
+  {
+    "start": 705,
+    "end": 721,
+    "bound": 23,
+    "counter": "decrement t4"
+  },
+  {
+    "start": 729,
+    "end": 745,
+    "bound": 23,
+    "counter": "decrement t4"
+  },
+  {
+    "start": 753,
+    "end": 769,
+    "bound": 23,
+    "counter": "decrement t4"
+  },
+  {
+    "start": 777,
+    "end": 793,
+    "bound": 23,
+    "counter": "decrement t4"
+  },
+  {
+    "start": 797,
+    "end": 802,
+    "bound": 1920,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 806,
+    "end": 811,
+    "bound": 464,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 819,
+    "end": 824,
+    "bound": 464,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 832,
+    "end": 837,
+    "bound": 464,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 845,
+    "end": 850,
+    "bound": 448,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 858,
+    "end": 863,
+    "bound": 448,
+    "counter": "decrement t2"
+  },
+  {
+    "start": 868,
+    "end": 873,
+    "bound": 4241,
+    "counter": "decrement t2"
+  }
+]

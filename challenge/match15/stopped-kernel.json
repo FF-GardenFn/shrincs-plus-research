@@ -1,0 +1,110 @@
+{
+  "command": "python3 -B match15/stopproof.py",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "signed_image_revision": "7f61f422430422183babfc06ce4e3597ef71b849",
+  "native_arguments": [
+    "-j1",
+    "-M540",
+    "38s per module"
+  ],
+  "parent": "32ba72f44fa7ee76f08acb94aab64ab25cb61502",
+  "archive_sha256": "00a1d719b8866e76a5b0c06207aed01919896a9e7eb703d652f006866548043a",
+  "contract_oracle_declaration_sha256": {
+    "Query": "99f4c3448f3e5a31f0a00ab680a72b34485753efb3766d2d2fc98e12a9f62d9e",
+    "withRandomOracle": "4f834eca38db85ac0dfb13ba7bbb8f1b55dccbf7314e8a2e0e90dcd19cc676f9",
+    "hashCost": "830ad6534df81891bc07392e1b0f13f12ef300ed9c1399c7909c612fbe84b628",
+    "countedOracle": "ffd03e5062fdd2b02c85387fd5da0e276ead83007ad41cfc93b22a2a4310addf"
+  },
+  "source_sha256": {
+    "Stopped.lean": "db9f4aefb52530eabd732cc6091c59de3e1da5fc3df283ef79c3e93366674f97",
+    "stopproof.py": "76abf1bbeb0cfd55b2f5594f91a4af3216755d0903f6097eccba18424f5c130d",
+    "tree15.py": "e1c4ad307230b4afeefdd8594cea68aaeb26d3f2c74b34d4f527049743158b5d",
+    "match.c": "191d8984efa280b78c3c2a32e7f508c82de0a204147114a4d8f99365c2ac3df7",
+    "images/manifest.json": "db850b2646b58f55219376d864da82ef69756ff13576ae9b784e18c62efa9234"
+  },
+  "modules_sha256": {
+    "PinnedQuery": "5b16ffb423bdd4576e05aab6e5598b2512836f97b7d579292ab12b34f981932c",
+    "Stopped": "e0652b06ecc79c1f641ee68f97958f0852c3c10643ed3b9fa90e954d8b7a665f"
+  },
+  "checked_declarations": {
+    "history_iff_cells": [
+      "propext"
+    ],
+    "same_outcome_and_bill": [
+      "propext"
+    ],
+    "table_left": [
+      "propext"
+    ],
+    "table_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "full_cell": [
+      "propext"
+    ],
+    "full_history": [
+      "propext"
+    ],
+    "patch_unseen": [
+      "propext"
+    ],
+    "conflict_seen": [
+      "propext"
+    ],
+    "bind_full": [],
+    "block_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pad_coords": [
+      "propext",
+      "Quot.sound"
+    ],
+    "different_headers": [],
+    "row_hit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pad_not_row": [
+      "propext",
+      "Quot.sound"
+    ],
+    "left_full": [
+      "propext",
+      "Quot.sound"
+    ],
+    "right_full": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trial_bills": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collect_full": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seek_full": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stopKey_full": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stopped_key_compatibility": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stopped_key_replay": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reduced_value_noninjective": []
+  },
+  "scope": "Two-sided equivalence between compatible full tables and the product of per-query raw cells for any projected stopped observation path. Instantiated with the actual Query type, concrete post-build Match15 frames, distinct-label search, both caps and paid replay. No VCVio probability bridge, full machine refinement, reduced-node binding or adaptive security theorem.",
+  "official_checker": false,
+  "official_score": null
+}

@@ -1,0 +1,177 @@
+{
+  "command": "python3 -B match15/coldproof.py",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "signed_image_revision": "7f61f422430422183babfc06ce4e3597ef71b849",
+  "parent": "32ba72f44fa7ee76f08acb94aab64ab25cb61502",
+  "parent_archive_sha256": "00a1d719b8866e76a5b0c06207aed01919896a9e7eb703d652f006866548043a",
+  "source_sha256": {
+    "Cold.lean": "2b05161eb51c59aff3fb92d93eadfc9b51b6fc651bc7e11f1bf65d0afa778553",
+    "ColdHistory.lean": "c6a9867d55f6877d8f1afc4157466b074c0c6e208a8aaf6cbd7b958efcb8dc02",
+    "ColdRectangle.lean": "e6c3d0b83ea3097fea395fb716273ba1e834642d3f53afa153a8fd92f9b6844f",
+    "coldproof.py": "ce3c28f5e90ed0b0949a85af51173e0b3cf54a6e7fec8a80e72bd641d7a4911d",
+    "Stopped.lean": "db9f4aefb52530eabd732cc6091c59de3e1da5fc3df283ef79c3e93366674f97",
+    "stopped-kernel.json": "995c140736e085a83bd21b44251d19bdf4a7435da1b25b0b0f0123bad6247ef1",
+    "tree15.py": "e1c4ad307230b4afeefdd8594cea68aaeb26d3f2c74b34d4f527049743158b5d",
+    "match.c": "191d8984efa280b78c3c2a32e7f508c82de0a204147114a4d8f99365c2ac3df7"
+  },
+  "module_sha256": {
+    "Cold": "b5f8f63b6be93e487b2cf73c0a9d42c7e43305f92bfacbf09864e78a6a621239",
+    "ColdHistory": "5c5d5031b66ef7d3b1cd2f6897842dab8899199a733e9240d1ab521365cee4a2",
+    "ColdRectangle": "9226261eb2c31b65b63c24c7f27a8f6869efea05ea8bf8fa6315ae778d4b212a"
+  },
+  "checked_declarations": {
+    "remainder_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reduced_pair_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "terminal_label": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "alphabet_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "alphabet_size": [
+      "propext"
+    ],
+    "mem_alphabet": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_node_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "cached_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "cached_union": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fresh_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "terminal_inverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "terminal_surjective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "terminal_target": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "left_distinct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "right_distinct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "left_new": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "right_new": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "left_cylinder": [
+      "propext",
+      "Quot.sound"
+    ],
+    "right_cylinder": [
+      "propext",
+      "Quot.sound"
+    ],
+    "left_fraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "right_fraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pin_free": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "free_pin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "left_wins": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "right_wins": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "history_room": [],
+    "next_pad_absent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "old_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "old_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "builder_clear": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rectangles_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "rectangles_size": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "left_rectangle_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "right_rectangle_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "official_checker": false,
+  "official_score": null
+}

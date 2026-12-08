@@ -1,0 +1,89 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "original_declarations_sha256": {
+    "Programs": "f449b8844f466123e95c8172c17f2a261a259aff60794e9323d2bac9093332ea",
+    "signingOracle": "7e256fc609567ce8190c863acd3724563b530c0b88702c14d7858cd5c2fa74b6",
+    "interact": "c9ae3ea8d6c7a43b15a51a087984d0f5e53dbb9abbe57f4e6f5da59433187fd6",
+    "checkForgery": "03c772b5ff1b4f776d7a3e6eb2e4599d19d6e3105c915526444d224a30b854a2",
+    "game": "ad1d8f403d577ec3295d2a924e1b603ae68612c53288fffe72de0da45bf1e89d",
+    "signingOracle_run": "bc50b81df60bc6e90e576ac5af3f20f60e518666bfc18e2b92c605ffaafdb0ac",
+    "count": "867f4c07559086224478d89b98a51eb04d02d1627d2602626c2afc3e3c1fab6b",
+    "experiment": "5a3179af1631d482a9ceef56d47c81a0b30dd66d15e747f8efe2cbd75a43aa86",
+    "IdealSecure": "46700e72ab95d8817a75bd7959d93828404e3593c7b9c19379af5258935ee8d0",
+    "security_of_ideal": "e42571429e1cda911f77d35e6ca638a161cc65b6ff4a006e7a7cee831843ed55",
+    "SigningSpec": "f8031d77a61e691237b4f5aad0ca0ade389770d506b9fa33d4e050b71a7a758c",
+    "SigningLog": "ae6f7c236f31bf5be858d631527690c8d14a0100c73638f73e855c5e08a09260",
+    "Contains": "548f86aaae88f39342e524f5181cb0a5b4e7c15a4df9496520cd902487421693",
+    "WithinLifetime": "23bac8332644e169bfa52ab628a4d83330c6ca9a82331d8cfa456298f6d037b9",
+    "Forgery": "1cb652236f53cbbe7310f7c8c56e6d063e31f8613576226f186d7499eca0df8f",
+    "Adversary": "f7a0f357e278ef5d09c4f381dabc4f3ca25a543008fbe4578c1f14cf2ec74715"
+  },
+  "modules_sha256": {
+    "ShrincsGolfCandidate.CounterRank.Game": "6b7e7a01bdcc1b4a04dac5f396a8579b90408999d722110dc5637a91ebd97a75",
+    "ShrincsGolfCandidate.CounterRank.Authority": "bbd5dd538faabbacacdd856c4d35747336856ab1a4c9a0e5ad085d33cd755f8a",
+    "ShrincsGolfCandidate.CounterRank.PublicGame": "8c4d091ba67e0f9ab7beb58c331591e9140a56e546b8c84aa1979f8d62e12459",
+    "ShrincsGolfCandidate.CounterRank.Secure": "c5f1c41022519eca04085bf9a17780adedac94e6675b3f39e95305d2446273b8"
+  },
+  "theorems": {
+    "put_get": [],
+    "get_put": [],
+    "within43": [
+      "propext"
+    ],
+    "contains43": [
+      "propext",
+      "Quot.sound"
+    ],
+    "interaction43": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verdict43": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verdict_none43": [
+      "propext",
+      "Quot.sound"
+    ],
+    "small_joint43": [
+      "propext",
+      "Quot.sound"
+    ],
+    "big_joint43": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_game43": [
+      "propext",
+      "Quot.sound"
+    ],
+    "official_handlers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "official_game": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_official43": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_counter43": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_observer43": [
+      "propext",
+      "Quot.sound"
+    ],
+    "actual_game43": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Exact WCT5-H43 game and logging definitions, actual VCVio free effect tree and Mathlib writer semantics (shared source projections), any common secret draw. Complete concrete 3,549-byte game equals reduced 3,550-byte game as an effect tree; any observation thereof, including an arbitrary cache and counter, therefore agrees. Full-project IdealSecure instantiation and image linkage remain separate."
+}

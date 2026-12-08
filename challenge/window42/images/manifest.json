@@ -1,0 +1,37 @@
+{
+  "origin_hash": "f89a4638dea34fe98d882b16610952a5fa1901c4b3c81c15c7d19e83e019fdfa",
+  "source_parent": "407df772d59e7586c6afce77e397b6d68ee1a542",
+  "reference_promotion": "e5b0f4707eb3719884e3eb2a0b65b5a8a72c1282",
+  "S": 3450,
+  "A": 7040,
+  "images": {
+    "keygen": {
+      "words": 291,
+      "bytes": 1164,
+      "sha256": "01745ddc96946405dcc8a95475d6e0ada6b8dded2220ba50743d298c6a049b42"
+    },
+    "sign": {
+      "words": 776,
+      "bytes": 3104,
+      "sha256": "7c409b88090a2086081ca903c1de6096b0aa222dbf44fd2588b9166e7e71bdc6"
+    },
+    "verify": {
+      "words": 693,
+      "bytes": 2772,
+      "sha256": "2a1ecbf9d2395cc2e25176f95974820d1ff4a5648eba05d97f7f559c6c03c037"
+    }
+  },
+  "patched_original_words": {
+    "sign": {
+      "208": "enter wire adapter",
+      "332": "WOTS fixed sum"
+    },
+    "verify": {
+      "0": "enter wire adapter",
+      "453": "WOTS fixed sum",
+      "29": "fts gate continuation",
+      "161": "ht gate continuation"
+    }
+  },
+  "official_checker": false
+}

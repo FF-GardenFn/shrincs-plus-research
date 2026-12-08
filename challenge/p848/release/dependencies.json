@@ -1,0 +1,17 @@
+[
+  {
+    "submissionId": "ecf9306b-8319-4de4-a5ec-7ddfaba84664",
+    "rationale": "This entry is ecf9306b (the 2,849-byte F5_2871 tree with radix-35 nodes, 32 top owners, power-of-two layer parameters, a 144-byte tail with a 244-bit top field, and the 16-bit gate carry of 23aece34's tree) with a different layer digest decoder. The whole scheme (hash frames, node maps, forest, salt walk, message gate and gate carry, hypertree shape, target sums, counters, key generation), its security and completeness proofs and constants, its occupancy files and its three programs are taken from that submission. This entry replaces the one-pass digest carry by a ranking of the fixed-sum digit tuples (labels of 14, 15, 15 and 14 bits instead of 13, 13, 13 and 11), shortens the middle region by one byte, adds one decoder routine with its tables to the sign and verify images, and re-proves the statements that depend on those.",
+    "evidence": "Every file of submission/ShrincsGolfCandidate/F5_2871/ not named in the note's section 4 is identical to the predecessor's. Compare F5_2871/DigitsCarry.lean (wotsValidC, payloadC, extractDigitC re-defined on F5d/DenseRank.lean and F5d/DenseFiber.lean, which read the digest through the predecessor's loNodeM and packNodeM) with the predecessor's file of the same name; Spec.lean differs in SIG_BYTES and MID_BYTES only; Digits.lean and Completeness.lean differ in comments only; Machine/Images.lean keeps the predecessor's code words except the patched words listed in the note's section 3 and appends the decoder routine."
+  },
+  {
+    "submissionId": "8e750bc8-8ee9-4f61-963d-c2ad028d5773",
+    "rationale": "Our own earlier entry (2,852 bytes on 23aece34), where the ranked layer digest decoder was first submitted: the ranking and counting modules, the decoder routine with its tables and their machine proofs. This entry carries the same decoder onto ecf9306b's tree.",
+    "evidence": "The modules under submission/ShrincsGolfCandidate/F5d/ (DenseGate, DenseFiber, DenseRank, DenseRankSteps, DenseAt, DenseEvalProof) and the patched F5_2871/DigitsCarry.lean are those of 8e750bc8, changed where ecf9306b changed the digest domain (radix-35 nodes), the layer parameters and the program layout, and for per-layer label widths."
+  },
+  {
+    "submissionId": "c25fe452-1ccb-46d8-a50f-906e7105c510",
+    "rationale": "Our own earlier entry (2,851 bytes on 5e052658), which carried the same decoder onto a second tree of this family; its machine composition (entry shims, DenseAt threaded to the layer loops) is the pattern this entry follows.",
+    "evidence": "Machine/SignProof.lean, Machine/VerifyProof.lean and Machine/CommonHelpers.lean apply the same changes as c25fe452's files of the same name (entry shims, the initial-state lemmas, DenseAt carried beside RodataAt), on ecf9306b's text."
+  }
+]

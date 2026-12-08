@@ -1,0 +1,1486 @@
+{
+ "verify": {
+  "total": {
+   "mode": "verify",
+   "status": "halt",
+   "exit": 0,
+   "cycles": 436978,
+   "compressions": 2349,
+   "calls": 2329,
+   "steps": 109643,
+   "m_ops": 8098,
+   "pc": 4240,
+   "query_sha256": "f5774982d1d1a3d2da84b1100c19f79daa5ee4a6ebd7bf2081ccb701a833d232",
+   "poison_violations": 0,
+   "poison_first": "",
+   "open_measures": 0
+  },
+  "routines": {
+   "start": {
+    "first": 0,
+    "len": 40,
+    "addr": 4096,
+    "callees": [
+     "bgs_verify",
+     "check_hmsg",
+     "decode_hmsg",
+     "ht_verify",
+     "unpack_sig"
+    ],
+    "wr": [
+     "ra",
+     "sp",
+     "t0",
+     "t1",
+     "t2",
+     "s0",
+     "s1",
+     "a0",
+     "a1",
+     "a2",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "a7",
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "s6",
+     "s7",
+     "s8",
+     "s9",
+     "s10",
+     "s11",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 3,
+    "proofs": [
+     "VerifyProof"
+    ],
+    "excl_cycles": 166,
+    "words_executed": 37,
+    "ram": {
+     "R": "msg [0x30,0x50) 32 B, HBUF [0x1000,0x1040) 64 B, SALT [0x10a0,0x10b8) 24 B",
+     "W": "HBUF [0x1000,0x1040) 64 B, DIG [0x1060,0x1080) 32 B"
+    }
+   },
+   "hout_nodec": {
+    "first": 40,
+    "len": 14,
+    "addr": 4256,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "a1",
+     "a2"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "Base",
+     "BgsVerifyProof"
+    ],
+    "excl_cycles": 1357,
+    "words_executed": 14,
+    "calls": 59,
+    "incl_min": 23,
+    "incl_max": 23,
+    "incl_sum": 1357,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HOUT [0x1040,0x1060) 32 B",
+     "W": "-"
+    }
+   },
+   "hout_nodem": {
+    "first": 54,
+    "len": 14,
+    "addr": 4312,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "a1",
+     "a2"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "Base",
+     "BgsVerifyProof",
+     "HtVerifyProof"
+    ],
+    "excl_cycles": 989,
+    "words_executed": 14,
+    "calls": 43,
+    "incl_min": 23,
+    "incl_max": 23,
+    "incl_sum": 989,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HOUT [0x1040,0x1060) 32 B",
+     "W": "-"
+    }
+   },
+   "hash_merge_c": {
+    "first": 68,
+    "len": 16,
+    "addr": 4368,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "a0",
+     "a1",
+     "a2"
+    ],
+    "ecalls": 1,
+    "proofs": [
+     "Base",
+     "BgsVerifyProof"
+    ],
+    "excl_cycles": 8700,
+    "words_executed": 16,
+    "calls": 60,
+    "incl_min": 145,
+    "incl_max": 145,
+    "incl_sum": 8700,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HBUF [0x1000,0x1040) 64 B",
+     "W": "HBUF/HOUT [0x1000,0x1060) 96 B"
+    }
+   },
+   "hash_merge_m": {
+    "first": 84,
+    "len": 20,
+    "addr": 4432,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "a1",
+     "a2",
+     "t3"
+    ],
+    "ecalls": 1,
+    "proofs": [
+     "Base",
+     "BgsVerifyProof",
+     "HtVerifyProof"
+    ],
+    "excl_cycles": 6258,
+    "words_executed": 20,
+    "calls": 42,
+    "incl_min": 149,
+    "incl_max": 149,
+    "incl_sum": 6258,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HBUF [0x1000,0x1040) 64 B",
+     "W": "HBUF/HOUT [0x1000,0x1060) 96 B"
+    }
+   },
+   "run_chain_c": {
+    "first": 104,
+    "len": 39,
+    "addr": 4512,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "a1",
+     "a2",
+     "a6",
+     "a7",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 1,
+    "proofs": [
+     "Base",
+     "BgsVerifyProof",
+     "HtVerifyProof"
+    ],
+    "excl_cycles": 365986,
+    "words_executed": 39,
+    "calls": 182,
+    "incl_min": 2,
+    "incl_max": 10181,
+    "incl_sum": 365986,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HBUF/HOUT [0x1000,0x1060) 96 B",
+     "W": "HBUF/HOUT [0x1000,0x1060) 96 B"
+    }
+   },
+   "unrank_shape": {
+    "first": 143,
+    "len": 33,
+    "addr": 4668,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a1",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "t3",
+     "t4",
+     "t5"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "DecodeHMsgProof",
+     "UnrankProof",
+     "VerifyProof"
+    ],
+    "excl_cycles": 1713,
+    "words_executed": 33,
+    "calls": 12,
+    "incl_min": 131,
+    "incl_max": 172,
+    "incl_sum": 1713,
+    "saved_changed": 0,
+    "ram": {
+     "R": "rodata [0xfffed0,0xfffff8) 99 B",
+     "W": "DIGS [0x1200,0x14e0) 392 B"
+    }
+   },
+   "check_hmsg": {
+    "first": 176,
+    "len": 18,
+    "addr": 4800,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "t3"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "UnrankProof",
+     "VerifyProof"
+    ],
+    "excl_cycles": 16,
+    "words_executed": 16,
+    "calls": 1,
+    "incl_min": 16,
+    "incl_max": 16,
+    "incl_sum": 16,
+    "saved_changed": 0,
+    "ram": {
+     "R": "DIG [0x1060,0x1080) 24 B, rodata [0xfffeb0,0xfffec8) 16 B",
+     "W": "-"
+    }
+   },
+   "decode_hmsg": {
+    "first": 194,
+    "len": 119,
+    "addr": 4872,
+    "callees": [
+     "unrank_shape"
+    ],
+    "wr": [
+     "ra",
+     "sp",
+     "t0",
+     "t1",
+     "t2",
+     "s0",
+     "s1",
+     "a0",
+     "a1",
+     "a2",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "s2",
+     "s3",
+     "s4",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "DecodeHMsgProof",
+     "VerifyProof"
+    ],
+    "excl_cycles": 380,
+    "words_executed": 119,
+    "calls": 1,
+    "incl_min": 2093,
+    "incl_max": 2093,
+    "incl_sum": 2093,
+    "saved_changed": 0,
+    "ram": {
+     "R": "DIG [0x1060,0x1080) 32 B, stack [0xfffc70,0xfffca0) 48 B, rodata [0xfffeb8,0xfffed0) 16 B",
+     "W": "POS/UINIT/EDGES/OWNERS [0x1100,0x11d0) 208 B, stack [0xfffc70,0xfffca0) 48 B"
+    }
+   },
+   "wots_eval_digest": {
+    "first": 313,
+    "len": 66,
+    "addr": 5348,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "a1",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "a7",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "HtVerifyProof",
+     "WotsEvalProof"
+    ],
+    "excl_cycles": 1354,
+    "words_executed": 62,
+    "calls": 4,
+    "incl_min": 319,
+    "incl_max": 358,
+    "incl_sum": 1354,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HOUT [0x1040,0x1060) 32 B, rodata [0xfffcc8,0xfffe88) 256 B",
+     "W": "WOTS_DIG [0x1500,0x15b8) 184 B"
+    }
+   },
+   "divmod_u32": {
+    "first": 379,
+    "len": 15,
+    "addr": 5612,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "t3",
+     "t4",
+     "t5"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "SigCodecHelpers",
+     "UnpackSigTail"
+    ],
+    "excl_cycles": 4018,
+    "words_executed": 15,
+    "calls": 14,
+    "incl_min": 287,
+    "incl_max": 287,
+    "incl_sum": 4018,
+    "saved_changed": 0,
+    "ram": {
+     "R": "TAIL [0x1900,0x19a0) 160 B",
+     "W": "TAIL [0x1900,0x19a0) 160 B"
+    }
+   },
+   "bit_get": {
+    "first": 394,
+    "len": 21,
+    "addr": 5672,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "t3",
+     "t4"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "SigCodecHelpers",
+     "UnpackSigProof"
+    ],
+    "excl_cycles": 3738,
+    "words_executed": 21,
+    "calls": 178,
+    "incl_min": 21,
+    "incl_max": 21,
+    "incl_sum": 3738,
+    "saved_changed": 0,
+    "ram": {
+     "R": "MIDBUF [0x1800,0x18ae) 174 B",
+     "W": "-"
+    }
+   },
+   "load_le_bytes": {
+    "first": 415,
+    "len": 12,
+    "addr": 5756,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "t3",
+     "t4"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "SigCodecHelpers",
+     "UnpackSigProof",
+     "UnpackSigTail"
+    ],
+    "excl_cycles": 20780,
+    "words_executed": 12,
+    "calls": 376,
+    "incl_min": 33,
+    "incl_max": 61,
+    "incl_sum": 20780,
+    "saved_changed": 0,
+    "ram": {
+     "R": "sig [0x50,0xb87) 2700 B",
+     "W": "-"
+    }
+   },
+   "unpack_sig": {
+    "first": 427,
+    "len": 237,
+    "addr": 5804,
+    "callees": [
+     "bit_get",
+     "divmod_u32",
+     "load_le_bytes"
+    ],
+    "wr": [
+     "ra",
+     "sp",
+     "t0",
+     "t1",
+     "t2",
+     "s0",
+     "s1",
+     "a0",
+     "a1",
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "UnpackSigProof",
+     "UnpackSigTail"
+    ],
+    "excl_cycles": 7512,
+    "words_executed": 236,
+    "calls": 1,
+    "incl_min": 36048,
+    "incl_max": 36048,
+    "incl_sum": 36048,
+    "saved_changed": 0,
+    "ram": {
+     "R": "sig [0xa8c,0xb37) 171 B, TAIL [0x1900,0x19a0) 160 B, NARR [0x31b8,0x3560) 32 B, stack [0xfffc70,0xfffcb0) 64 B",
+     "W": "SALT [0x10a0,0x10b8) 24 B, CTRS [0x10c0,0x10e0) 32 B, MIDBUF [0x1800,0x18c0) 192 B, TAIL [0x1900,0x19a0) 160 B, NARR [0x2000,0x3638) 4304 B, stack [0xfffc70,0xfffcb0) 64 B"
+    }
+   },
+   "bgs_verify": {
+    "first": 664,
+    "len": 304,
+    "addr": 6752,
+    "callees": [
+     "hash_merge_c",
+     "hash_merge_m",
+     "hout_nodec",
+     "hout_nodem",
+     "run_chain_c"
+    ],
+    "wr": [
+     "ra",
+     "sp",
+     "t0",
+     "t1",
+     "t2",
+     "s0",
+     "s1",
+     "a0",
+     "a1",
+     "a2",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "a7",
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "s6",
+     "s7",
+     "s8",
+     "s9",
+     "s10",
+     "s11",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "BgsVerifyProof"
+    ],
+    "excl_cycles": 4916,
+    "words_executed": 298,
+    "calls": 1,
+    "incl_min": 80778,
+    "incl_max": 80778,
+    "incl_sum": 80778,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HOUT [0x1040,0x1060) 32 B, POS/UINIT/EDGES/OWNERS [0x1100,0x11d0) 208 B, DIGS [0x1200,0x14e0) 392 B, NARR [0x2000,0x3198) 1320 B, stack [0xfffc40,0xfffca8) 104 B, rodata [0xfffed0,0xfffeec) 17 B",
+     "W": "CLAIM [0x1080,0x10a0) 32 B, stack [0xfffc40,0xfffca8) 104 B"
+    }
+   },
+   "ht_verify": {
+    "first": 968,
+    "len": 225,
+    "addr": 7968,
+    "callees": [
+     "hash_merge_m",
+     "hout_nodem",
+     "run_chain_c",
+     "wots_eval_digest"
+    ],
+    "wr": [
+     "ra",
+     "sp",
+     "t0",
+     "t1",
+     "t2",
+     "s0",
+     "s1",
+     "a0",
+     "a1",
+     "a2",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "a7",
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "s6",
+     "s7",
+     "s8",
+     "s9",
+     "s10",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 2,
+    "proofs": [
+     "HtVerifyProof"
+    ],
+    "excl_cycles": 9095,
+    "words_executed": 224,
+    "calls": 1,
+    "incl_min": 317877,
+    "incl_max": 317877,
+    "incl_sum": 317877,
+    "saved_changed": 0,
+    "ram": {
+     "R": "pk [0x20,0x30) 16 B, HBUF/HOUT [0x1000,0x1060) 96 B, CLAIM [0x1080,0x10a0) 32 B, CTRS [0x10c0,0x10e0) 32 B, POS [0x1100,0x1108) 8 B, WOTS_DIG [0x1500,0x15b8) 184 B, WBUF [0x1600,0x1780) 384 B, NARR [0x2620,0x3638) 2952 B, stack [0xfffc40,0xfffca0) 96 B, rodata [0xfffcb0,0xfffeb0) 192 B",
+     "W": "HBUF/HOUT [0x1000,0x1060) 96 B, CLAIM [0x1080,0x10a0) 32 B, WBUF [0x1600,0x1780) 384 B, stack [0xfffc40,0xfffca0) 96 B"
+    }
+   }
+  }
+ },
+ "sign": {
+  "total": {
+   "mode": "sign",
+   "status": "halt",
+   "exit": 0,
+   "cycles": 659708062,
+   "compressions": 3902078,
+   "calls": 3887998,
+   "steps": 119314899,
+   "m_ops": 12337007,
+   "pc": 4348,
+   "query_sha256": "45da9fc4212e0184675207f8ee9d3e1a12305021edd70006dd0928325162ac30",
+   "poison_violations": 0,
+   "poison_first": "",
+   "open_measures": 0
+  },
+  "routines": {
+   "start": {
+    "first": 0,
+    "len": 67,
+    "addr": 4096,
+    "callees": [
+     "bgs_sign",
+     "check_hmsg",
+     "decode_hmsg",
+     "ht_sign",
+     "pack_sig"
+    ],
+    "wr": [
+     "ra",
+     "sp",
+     "t0",
+     "t1",
+     "t2",
+     "s0",
+     "s1",
+     "a0",
+     "a1",
+     "a2",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "a7",
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "s6",
+     "s7",
+     "s8",
+     "s9",
+     "s10",
+     "s11",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 4,
+    "proofs": [
+     "SignProof"
+    ],
+    "excl_cycles": 31170739,
+    "words_executed": 63,
+    "ram": {
+     "R": "sk [0x10,0x20) 16 B, msg [0x30,0x50) 32 B, HBUF/HOUT [0x1000,0x1058) 88 B",
+     "W": "HBUF/HOUT/DIG [0x1000,0x1080) 128 B, SALT [0x10a0,0x10b8) 24 B"
+    }
+   },
+   "hout_nodec": {
+    "first": 67,
+    "len": 14,
+    "addr": 4364,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "a1",
+     "a2"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "Base",
+     "BgsBuildOwnerProof",
+     "WotsLeafSignProof"
+    ],
+    "excl_cycles": 3525440,
+    "words_executed": 14,
+    "calls": 153280,
+    "incl_min": 23,
+    "incl_max": 23,
+    "incl_sum": 3525440,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HOUT [0x1040,0x1060) 32 B",
+     "W": "-"
+    }
+   },
+   "hout_nodem": {
+    "first": 81,
+    "len": 14,
+    "addr": 4420,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "a1",
+     "a2"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "Base",
+     "BgsSignProof",
+     "HtTreeSignProof",
+     "WotsLeafSignProof"
+    ],
+    "excl_cycles": 130778,
+    "words_executed": 14,
+    "calls": 5686,
+    "incl_min": 23,
+    "incl_max": 23,
+    "incl_sum": 130778,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HOUT [0x1040,0x1060) 32 B",
+     "W": "-"
+    }
+   },
+   "hash_merge_c": {
+    "first": 95,
+    "len": 16,
+    "addr": 4476,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "a0",
+     "a1",
+     "a2"
+    ],
+    "ecalls": 1,
+    "proofs": [
+     "Base",
+     "BgsBuildOwnerProof",
+     "BgsSignProof"
+    ],
+    "excl_cycles": 12356320,
+    "words_executed": 16,
+    "calls": 85216,
+    "incl_min": 145,
+    "incl_max": 145,
+    "incl_sum": 12356320,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HBUF [0x1000,0x1040) 64 B",
+     "W": "HBUF/HOUT [0x1000,0x1060) 96 B"
+    }
+   },
+   "hash_merge_m": {
+    "first": 111,
+    "len": 20,
+    "addr": 4540,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "a1",
+     "a2",
+     "t3"
+    ],
+    "ecalls": 1,
+    "proofs": [
+     "Base",
+     "BgsSignProof",
+     "HtTreeSignProof"
+    ],
+    "excl_cycles": 423607,
+    "words_executed": 20,
+    "calls": 2843,
+    "incl_min": 149,
+    "incl_max": 149,
+    "incl_sum": 423607,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HBUF [0x1000,0x1040) 64 B",
+     "W": "HBUF/HOUT [0x1000,0x1060) 96 B"
+    }
+   },
+   "run_chain_c": {
+    "first": 131,
+    "len": 39,
+    "addr": 4620,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "a1",
+     "a2",
+     "a6",
+     "a7",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 1,
+    "proofs": [
+     "Base",
+     "BgsBuildOwnerProof",
+     "WotsLeafSignProof"
+    ],
+    "excl_cycles": 531815851,
+    "words_executed": 39,
+    "calls": 150535,
+    "incl_min": 2,
+    "incl_max": 11165,
+    "incl_sum": 531815851,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HBUF/HOUT [0x1000,0x1060) 96 B",
+     "W": "HBUF/HOUT [0x1000,0x1060) 96 B"
+    }
+   },
+   "unrank_shape": {
+    "first": 170,
+    "len": 33,
+    "addr": 4776,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a1",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "t3",
+     "t4",
+     "t5"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "DecodeHMsgProof",
+     "SignProof",
+     "UnrankProof"
+    ],
+    "excl_cycles": 1713,
+    "words_executed": 33,
+    "calls": 12,
+    "incl_min": 131,
+    "incl_max": 172,
+    "incl_sum": 1713,
+    "saved_changed": 0,
+    "ram": {
+     "R": "rodata [0xfffed0,0xfffff8) 99 B",
+     "W": "DIGS [0x1200,0x14e0) 392 B"
+    }
+   },
+   "check_hmsg": {
+    "first": 203,
+    "len": 18,
+    "addr": 4908,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "t3"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "SignProof",
+     "UnrankProof"
+    ],
+    "excl_cycles": 2195116,
+    "words_executed": 18,
+    "calls": 219511,
+    "incl_min": 10,
+    "incl_max": 16,
+    "incl_sum": 2195116,
+    "saved_changed": 0,
+    "ram": {
+     "R": "DIG [0x1060,0x1080) 24 B, rodata [0xfffeb0,0xfffec8) 16 B",
+     "W": "-"
+    }
+   },
+   "decode_hmsg": {
+    "first": 221,
+    "len": 119,
+    "addr": 4980,
+    "callees": [
+     "unrank_shape"
+    ],
+    "wr": [
+     "ra",
+     "sp",
+     "t0",
+     "t1",
+     "t2",
+     "s0",
+     "s1",
+     "a0",
+     "a1",
+     "a2",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "s2",
+     "s3",
+     "s4",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "DecodeHMsgProof",
+     "SignProof"
+    ],
+    "excl_cycles": 380,
+    "words_executed": 119,
+    "calls": 1,
+    "incl_min": 2093,
+    "incl_max": 2093,
+    "incl_sum": 2093,
+    "saved_changed": 0,
+    "ram": {
+     "R": "DIG [0x1060,0x1080) 32 B, stack [0xfffc70,0xfffca0) 48 B, rodata [0xfffeb8,0xfffed0) 16 B",
+     "W": "POS/UINIT/EDGES/OWNERS [0x1100,0x11d0) 208 B, stack [0xfffc70,0xfffca0) 48 B"
+    }
+   },
+   "wots_eval_digest": {
+    "first": 340,
+    "len": 66,
+    "addr": 5456,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "a0",
+     "a1",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "a7",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "HtSignProof",
+     "WotsEvalProof"
+    ],
+    "excl_cycles": 16332276,
+    "words_executed": 66,
+    "calls": 278667,
+    "incl_min": 42,
+    "incl_max": 359,
+    "incl_sum": 16332276,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HOUT [0x1040,0x1060) 32 B, rodata [0xfffcc8,0xfffe88) 256 B",
+     "W": "WOTS_DIG [0x1500,0x15b8) 184 B"
+    }
+   },
+   "muladd_u32": {
+    "first": 406,
+    "len": 15,
+    "addr": 5720,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t5"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "PackSigProof",
+     "SigCodecHelpers"
+    ],
+    "excl_cycles": 3444,
+    "words_executed": 15,
+    "calls": 14,
+    "incl_min": 246,
+    "incl_max": 246,
+    "incl_sum": 3444,
+    "saved_changed": 0,
+    "ram": {
+     "R": "TAIL [0x1900,0x19a0) 160 B",
+     "W": "TAIL [0x1900,0x19a0) 160 B"
+    }
+   },
+   "bit_put": {
+    "first": 421,
+    "len": 22,
+    "addr": 5780,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "t2",
+     "t3",
+     "t4"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "PackSigNodes",
+     "SigCodecHelpers"
+    ],
+    "excl_cycles": 3916,
+    "words_executed": 22,
+    "calls": 178,
+    "incl_min": 22,
+    "incl_max": 22,
+    "incl_sum": 3916,
+    "saved_changed": 0,
+    "ram": {
+     "R": "MIDBUF [0x1800,0x18ae) 174 B",
+     "W": "MIDBUF [0x1800,0x18ae) 174 B"
+    }
+   },
+   "store_le_bytes": {
+    "first": 443,
+    "len": 7,
+    "addr": 5868,
+    "callees": [],
+    "wr": [
+     "t0",
+     "t1",
+     "a1"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "PackSigNodes",
+     "PackSigProof",
+     "SigCodecHelpers"
+    ],
+    "excl_cycles": 14252,
+    "words_executed": 7,
+    "calls": 376,
+    "incl_min": 22,
+    "incl_max": 42,
+    "incl_sum": 14252,
+    "saved_changed": 0,
+    "ram": {
+     "R": "-",
+     "W": "sig [0x50,0xb87) 2700 B"
+    }
+   },
+   "pack_sig": {
+    "first": 450,
+    "len": 224,
+    "addr": 5896,
+    "callees": [
+     "bit_put",
+     "muladd_u32",
+     "store_le_bytes"
+    ],
+    "wr": [
+     "ra",
+     "sp",
+     "t0",
+     "t1",
+     "t2",
+     "s0",
+     "s1",
+     "a0",
+     "a1",
+     "a2",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "PackSigNodes",
+     "PackSigProof"
+    ],
+    "excl_cycles": 6515,
+    "words_executed": 224,
+    "calls": 1,
+    "incl_min": 28127,
+    "incl_max": 28127,
+    "incl_sum": 28127,
+    "saved_changed": 0,
+    "ram": {
+     "R": "SALT [0x10a0,0x10b8) 24 B, CTRS [0x10c0,0x10e0) 32 B, MIDBUF [0x1800,0x18ac) 172 B, TAIL [0x1900,0x19a0) 160 B, NARR [0x2000,0x3638) 4272 B, stack [0xfffc70,0xfffcb0) 64 B",
+     "W": "sig [0xa8c,0xb37) 171 B, MIDBUF [0x1800,0x18c0) 192 B, TAIL [0x1900,0x19a0) 160 B, stack [0xfffc70,0xfffcb0) 64 B"
+    }
+   },
+   "bgs_build_owner": {
+    "first": 674,
+    "len": 307,
+    "addr": 6792,
+    "callees": [
+     "hash_merge_c",
+     "hout_nodec",
+     "run_chain_c"
+    ],
+    "wr": [
+     "ra",
+     "sp",
+     "t0",
+     "t1",
+     "t2",
+     "s0",
+     "s1",
+     "a0",
+     "a1",
+     "a2",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "a7",
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "s6",
+     "s7",
+     "s8",
+     "s9",
+     "s10",
+     "s11",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 1,
+    "proofs": [
+     "BgsBuildOwnerProof"
+    ],
+    "excl_cycles": 6906591,
+    "words_executed": 307,
+    "calls": 2880,
+    "incl_min": 38145,
+    "incl_max": 66178,
+    "incl_sum": 118673485,
+    "saved_changed": 0,
+    "ram": {
+     "R": "sk [0x0,0x10) 16 B, HBUF [0x1000,0x1040) 64 B, POS [0x1100,0x1108) 8 B, EDGES [0x1110,0x1170) 96 B, DIGS [0x1200,0x14e0) 392 B, OSTACK [0x1d00,0x1d78) 96 B, ROW_A [0x4000,0x5ff8) 6144 B, ROW_B [0x6000,0x7ff8) 6144 B, stack [0xfffbd0,0xfffc60) 144 B, rodata [0xfffed0,0xfffeec) 17 B",
+     "W": "HBUF/HOUT [0x1000,0x1060) 96 B, OSTACK [0x1d00,0x1d78) 96 B, NARR [0x2000,0x2618) 1176 B, stack [0xfffbd0,0xfffc60) 144 B"
+    }
+   },
+   "bgs_sign": {
+    "first": 981,
+    "len": 151,
+    "addr": 8020,
+    "callees": [
+     "bgs_build_owner",
+     "hash_merge_c",
+     "hash_merge_m",
+     "hout_nodem"
+    ],
+    "wr": [
+     "ra",
+     "sp",
+     "t0",
+     "t1",
+     "t2",
+     "s0",
+     "s1",
+     "a0",
+     "a1",
+     "a2",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "a7",
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "s6",
+     "s7",
+     "s8",
+     "s9",
+     "s10",
+     "s11",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 0,
+    "proofs": [
+     "BgsSignProof"
+    ],
+    "excl_cycles": 39281,
+    "words_executed": 151,
+    "calls": 1,
+    "incl_min": 118723451,
+    "incl_max": 118723451,
+    "incl_sum": 118723451,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HOUT [0x1040,0x1060) 32 B, POS/UINIT [0x1100,0x1110) 16 B, OWNERS [0x1170,0x11d0) 96 B, ROW_B [0x6000,0x67f8) 1536 B, TOP [0x8000,0x83f8) 768 B, stack [0xfffc60,0xfffca0) 64 B",
+     "W": "CLAIM [0x1080,0x10a0) 32 B, NARR [0x30e0,0x3198) 144 B, ROW_A [0x4000,0x5ff8) 6144 B, ROW_B [0x6000,0x7ff8) 6144 B, TOP [0x8000,0x83f8) 768 B, stack [0xfffc60,0xfffca0) 64 B"
+    }
+   },
+   "wots_leaf_sign": {
+    "first": 1132,
+    "len": 145,
+    "addr": 8624,
+    "callees": [
+     "hout_nodec",
+     "hout_nodem",
+     "run_chain_c"
+    ],
+    "wr": [
+     "ra",
+     "sp",
+     "t0",
+     "t1",
+     "t2",
+     "s0",
+     "s1",
+     "a0",
+     "a1",
+     "a2",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "a7",
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "s6",
+     "s7",
+     "s8",
+     "s9",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 2,
+    "proofs": [
+     "WotsLeafSignProof"
+    ],
+    "excl_cycles": 13929828,
+    "words_executed": 145,
+    "calls": 2816,
+    "incl_min": 137997,
+    "incl_max": 229058,
+    "incl_sum": 449920673,
+    "saved_changed": 0,
+    "ram": {
+     "R": "sk [0x0,0x10) 16 B, HBUF [0x1000,0x1040) 64 B, WOTS_DIG [0x1500,0x15b8) 184 B, WBUF [0x1600,0x1780) 384 B, stack [0xfffbc0,0xfffc18) 88 B, rodata [0xfffcc0,0xfffea8) 96 B",
+     "W": "HBUF/HOUT [0x1000,0x1060) 96 B, WBUF [0x1600,0x1780) 384 B, NARR [0x2620,0x30d8) 2064 B, stack [0xfffbc0,0xfffc18) 88 B"
+    }
+   },
+   "ht_sign": {
+    "first": 1277,
+    "len": 196,
+    "addr": 9204,
+    "callees": [
+     "hash_merge_m",
+     "hout_nodem",
+     "wots_eval_digest",
+     "wots_leaf_sign"
+    ],
+    "wr": [
+     "ra",
+     "sp",
+     "t0",
+     "t1",
+     "t2",
+     "s0",
+     "s1",
+     "a0",
+     "a1",
+     "a2",
+     "a3",
+     "a4",
+     "a5",
+     "a6",
+     "a7",
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "s6",
+     "s7",
+     "s8",
+     "s9",
+     "s10",
+     "s11",
+     "t3",
+     "t4",
+     "t5",
+     "t6"
+    ],
+    "ecalls": 1,
+    "proofs": [
+     "HtSignProof",
+     "HtTreeSignProof"
+    ],
+    "excl_cycles": 40852015,
+    "words_executed": 194,
+    "calls": 1,
+    "incl_min": 507588536,
+    "incl_max": 507588536,
+    "incl_sum": 507588536,
+    "saved_changed": 0,
+    "ram": {
+     "R": "HBUF/HOUT [0x1000,0x1060) 96 B, CLAIM [0x1080,0x10a0) 32 B, POS [0x1100,0x1108) 8 B, AUTH0 [0x1a00,0x1a18) 24 B, MSTACK [0x1b00,0x1c38) 240 B, stack [0xfffc30,0xfffc98) 104 B, rodata [0xfffcb0,0xfffeb0) 192 B",
+     "W": "HBUF/HOUT [0x1000,0x1060) 96 B, CLAIM [0x1080,0x10a0) 32 B, CTRS [0x10c0,0x10e0) 32 B, AUTH0 [0x1a00,0x1a18) 24 B, MSTACK [0x1b00,0x1c38) 240 B, NARR [0x31a0,0x3638) 888 B, stack [0xfffc30,0xfffc98) 104 B"
+    }
+   }
+  }
+ },
+ "verify_phases": [
+  [
+   "unpack_sig (wire decode, tail range check)",
+   36049
+  ],
+  [
+   "H_msg request and hash (1 block)",
+   156
+  ],
+  [
+   "check_hmsg (message gate)",
+   17
+  ],
+  [
+   "decode_hmsg (pos, edges, BGS digits)",
+   2095
+  ],
+  [
+   "bgs_verify (454 blocks)",
+   80779
+  ],
+  [
+   "layer 0: digest request, hash, decode (1 block)",
+   539
+  ],
+  [
+   "layer 0: 23 chains, 386 blocks",
+   64608
+  ],
+  [
+   "layer 0: leaf compress (6 blocks)",
+   816
+  ],
+  [
+   "layer 0: climb (10 blocks)",
+   2042
+  ],
+  [
+   "layer 0: copy root to CLAIM",
+   16
+  ],
+  [
+   "layer 1: digest request, hash, decode (1 block)",
+   526
+  ],
+  [
+   "layer 1: 22 chains, 408 blocks",
+   68166
+  ],
+  [
+   "layer 1: leaf compress (6 blocks)",
+   816
+  ],
+  [
+   "layer 1: climb (10 blocks)",
+   2043
+  ],
+  [
+   "layer 1: copy root to CLAIM",
+   16
+  ],
+  [
+   "layer 2: digest request, hash, decode (1 block)",
+   513
+  ],
+  [
+   "layer 2: 21 chains, 483 blocks",
+   80427
+  ],
+  [
+   "layer 2: leaf compress (6 blocks)",
+   816
+  ],
+  [
+   "layer 2: climb (9 blocks)",
+   1834
+  ],
+  [
+   "layer 2: copy root to CLAIM",
+   16
+  ],
+  [
+   "layer 3: digest request, hash, decode (1 block)",
+   500
+  ],
+  [
+   "layer 3: 20 chains, 552 blocks",
+   91682
+  ],
+  [
+   "layer 3: leaf compress (6 blocks)",
+   816
+  ],
+  [
+   "layer 3: climb (8 blocks)",
+   1623
+  ],
+  [
+   "layer 3: public key compare",
+   48
+  ],
+  [
+   "ht_verify prologue/epilogue, final HALT",
+   19
+  ]
+ ]
+}

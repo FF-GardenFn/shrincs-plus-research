@@ -1,0 +1,12 @@
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SVLowerCode.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SgHtSubtreeBase.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SgHtSubtreeRec.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/HtTreeSignProof.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SVLowerSearch.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SgHtSignGrind.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SgHtSignBody.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/SgHtSignLayer.lean
+leader-2825/submission/ShrincsGolfCandidate/M167_2832/Machine/HtSignProof.lean
+work/NOTES.md
+work/NEEDS.md
+work/OWN.txt

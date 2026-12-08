@@ -1,0 +1,53 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "original_items_sha256": {
+    "bind_assoc": "04beba49c8c2527bc6181ac2a8142a0b6639a9644fe772280b332735099ddc74",
+    "pure_bind": "5b3f1b7dbb3439b27bf6fdf7cba0bca2a6f490319344972bbb4520bc26513855",
+    "bind_pure_comp": "e8b31570c7aafda2d75b3b25941ed44212ef42364fac6a1766ee3dec8f598df7",
+    "id_map": "f9b251c0c116981a211f24360faa0524746e1be6be3a6c28ee19e4c0d462fe1e",
+    "LawfulMonad": "04cb27dbedcffa35104b9cf6c6b39bb6be3d190f0b7a6d118e11320078e80f57",
+    "WriterT.ext": "0c1ba36da63272876f782bd5d78d00d4f17ad68aeae1644e7694865b653e732c",
+    "WriterT.liftTell": "8f3f20bbbbdcea0f81142d2550c6e9c58a0ef848422f7540d6b30d33562d830c",
+    "ofLift": "d002d839e10d70c882fd913b31168729571a09cdd0671ff35e4bd5a3144fa0f5",
+    "QueryImpl.add": "dde33adaa70108da47b4681fef0d04bb99acf253875a01f6205239c28784821e",
+    "QueryImpl.HAdd": "6133461a6eb310fb467d962a14f4bd21425ba273726b50a5621cebd0a13259b8",
+    "run_withLogging_apply": "45c816bbb910e93714934af458a8ddafe74c20922744aa78e007376fbc9fa04f",
+    "Program": "5c1970f49a3cc99ca856f12e1369907e27cdf6f5b29525467a4831b7c1bf9739",
+    "Input": "f93e986d944c84eaabecfad3423841c4ac195daf0e48a8127b5f9e79f933eff6",
+    "Output": "8a9fec7ce861cf2e0d7b7cf1bb41ef9c654054858159d91347331c365ef8a331",
+    "Adversary": "f7a0f357e278ef5d09c4f381dabc4f3ca25a543008fbe4578c1f14cf2ec74715",
+    "Programs": "f449b8844f466123e95c8172c17f2a261a259aff60794e9323d2bac9093332ea",
+    "signingOracle": "7e256fc609567ce8190c863acd3724563b530c0b88702c14d7858cd5c2fa74b6",
+    "interact": "c9ae3ea8d6c7a43b15a51a087984d0f5e53dbb9abbe57f4e6f5da59433187fd6",
+    "checkForgery": "03c772b5ff1b4f776d7a3e6eb2e4599d19d6e3105c915526444d224a30b854a2",
+    "game": "ad1d8f403d577ec3295d2a924e1b603ae68612c53288fffe72de0da45bf1e89d",
+    "signingOracle_run": "bc50b81df60bc6e90e576ac5af3f20f60e518666bfc18e2b92c605ffaafdb0ac"
+  },
+  "modules_sha256": {
+    "NativeOrganizer": "6e89f98ddeed4ee7c3ff0c70ca821f4edc1a90001a7ea8e13d05866ec610e1e2",
+    "ShrincsGolfCandidate.WctCompact.OrganizerGame": "1c113b0a44594debc7f31cd1afa2cab7cb7c11c7da6ab7ca782929ee4a4af119"
+  },
+  "checked_fragment_sha256": "eba4413281bfb46f3a7a099bc20c886f53b6c0d333b06361b92dc42ffc18551c",
+  "theorems": {
+    "official_handlers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "official_game": [
+      "propext",
+      "Quot.sound"
+    ],
+    "joint_official": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "game_probability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Organizer Programs, signingOracle, interact, checkForgery, game, signingOracle_run and input/output/adversary declarations verbatim. Local projection uses genuine FreeM for coins and hashes, specialized sum injections, the proved VCVio withLogging run normal form and an arbitrary identical secret-draw program in both games. Proof applies to every such draw. The no-loss event inequality holds for every shared cache handler and every event functional with map and monotonicity. The SPMF/ENNReal instantiation and machine-to-program joins are separate."
+}

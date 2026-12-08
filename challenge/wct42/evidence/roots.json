@@ -1,0 +1,118 @@
+{
+  "official_checker": false,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "original_declarations_sha256": {
+    "HT_W": "8de218c65b158c9e86f394351ef46d8d7f5357b658b5adce2a6347f93843a9b0",
+    "WCT_HC": "367df5b8b2f74037e3f550b788c7f9ae6070f1b0c5cc8a9a5f64ea837321ac85",
+    "WCT_LC": "ae65387d6fb35e15c21a16e23efa0b7fb7a8c48a9ce549430f5e9e7c792b5ff3",
+    "WCT_WC": "fdfc9000a97dc12bbdd9d6dceaaaae8dc79bee427bef2a0428c625e0839cc1dc",
+    "mkNode": "3c6b1cde4a8de6d0478c2dc75c847140a08ef5fcdc6a31b0af33ea570568ae38",
+    "seedNode": "dad38ff2b0e05820bee64b69e5de88d77acdd87b5a994de1d0e2a77564ee9c96",
+    "WctDigits": "32c11694fd2402d6d3171cdde75f34dbf75e06cca5d6e5371b47eaad6cbc4f2d",
+    "hQuery": "79d3466d769441df8f8733a856dbbd5ab173cc6df9e5832b720f221c5a38454f",
+    "searchLoop": "9c3ad0b6138b52c55012b41aff596880a2ed57b1dc16e73e9667c65b417eeb81",
+    "skPrfOf": "f79fca326f227346df4cd141b8909e15eede06775cf6372ee9d5f7c43607d128",
+    "skSeedOf": "df8c2784256a6aeb207cc3776a8112c1a273266df774371bf20f1369b9d469ab",
+    "validSaveV": "95202666b82ebc68b1ea8ba2d7cdd633b4e1bc6ed55bb21c5e2146cbb88e94e4",
+    "chainM": "b7d93b7e6235c6d1450ebcad71bb35b0f38fa758ccf3840d93bf3ed9b2723b63",
+    "chainM_add": "d490575bef459e1088a657692e312d266fb84f1d2d6bd155b05c44f0cd9b6fdc",
+    "chainWithSave": "a3dd0d6b4708b3a74fdeb3354f94e575e45d3458d2b230a7dfcb007762d7016b",
+    "leafM": "9b857b29173a37159b833b4ee2087da10b86bb593d0f9d1f4a4a036b3e612f69",
+    "treehashM": "a3b1073e1e0819c8fd306d2ecd25864cd3c1c5c302f231dd18b3d09e5f839994",
+    "authClimbM": "4a7ed88f869ef9fd1b3bec2755f338a63c32bfdf23f7e6363948548378970f06",
+    "verifyTreeM": "33f0b33118ac07d3d38f7d1a7fddde80f95c37d40c3b321ec5fdf348d83458ce",
+    "keygenIdeal": "28bed37d81b9f12c159d08d89f20fe8e1a0d4382d69d8584ca975bfa2d1b19cb",
+    "signWctLoop": "5bbf332deff2122e6f789c584ebfe3ae8e96e2fe3e1a1c64e421e604637e550e",
+    "signHtLoop": "cb69a6345bd8e4bb6e4964ad921eb27c02f4a91916b0c696152879962e7fde25",
+    "signIdeal": "b05b9850c12bb09963c93dd2df9b064fd525c89572e605011f7331cecd10b36b",
+    "evalWithAnswerFn_authClimbM_append": "ecdf96a8584fab7322250fe4411365ee8dd014a64fb824d51ba8d491ad693b0c",
+    "evalWithAnswerFn_goChains_append": "e1d32348412b7bf9bce3e46bee181903647a9bbeb2937ffebdf7f8d5814c8258",
+    "evalWithAnswerFn_goChains_rev": "aa72ef23fc5c15edb944dff5e00fb12effc3a4159d1498c2651f3cad0db57cd3",
+    "evalWithAnswerFn_leafM_spec": "bbace1abbb9a0a5dbf31a0596f91132ef1f9982dc153341cc422890822f8d7b0",
+    "evalWithAnswerFn_treehashM_spec": "6499a65110abba923b008bbd8821d6c584357eb701a63e1ab9ee5386e2795969",
+    "htRemPosBound": "52cf6c53b175a5a218408451627656966b8d09b91971e12c13c324ffea845873",
+    "HtPos": "f81f0a5e1592e828b7539959178d998928abf326fa21e5221984a6ed703ca693",
+    "treehashRoot": "1f715e585dbbf32b7e755987cc439b46d2ef80570618af79b6977dd3cf08b2b3",
+    "canonWctRoot": "1e6bee7bad901a226a94ab83a1d8af889b8f1a11f69c4c49b91a606fe3da59cf",
+    "canonForestRoot": "1602e76a87543fc0f043c4af38e4f40db69a0ff7ef435b026ef7c3b9e8976959",
+    "canonHtTreeRoot": "1febdf49fe90543b4fe6db25e19998f4544451fe835028686b6b5a4c5e8f982d",
+    "canonHtCurRoot": "f8d802689af6aee34bb2e93d302addbabe1c9e32e0c6c4410b6d00e73a8082e1"
+  },
+  "module_sources_sha256": {
+    "NativeActualTrees": "8bb74760d4deec068be97ff085f82267d00e630205de63361c5d4d5e24c44681",
+    "NativeTreeCorrect": "f244ca7b6034338ee8e162942ef48eb73371d00e9f1887c461a3a7db84dc3727",
+    "NativeRootDefs": "7c991694febc9953a7a2d25edbfc3b5bf43682bea383de8c3a34a30d9f40bcb6",
+    "ShrincsGolfCandidate.CounterRank.ParentRoots": "b1cf506e2ee669ec04ea9f6dad470af5dd9b11fa89ec2a8b10cc8cf0ee8d555d",
+    "ShrincsGolfCandidate.CounterRank.Search": "d046d08846d794678c68a73bd502169560d1a2356b5d5a932f7acbb8fd976a88",
+    "ShrincsGolfCandidate.CounterRank.SignGood": "51f8b50175ca688e1b4d10acb76d04d7caecfdb715ac2e6f7462973bd3c3f0be",
+    "ShrincsGolfCandidate.CounterRank.CanonicalCore": "ae2578d1eac3aedca0be1b22dcb824846eb904c7d18ab12e4185805e0c33ce06",
+    "ShrincsGolfCandidate.CounterRank.Canonical": "20b32f342fd88260abe75822bfe42342cde61e11c636f21fe2e07d03d666f4fb"
+  },
+  "theorems": {
+    "ShrincsGolfCandidate.Wct5.Scheme.evalWithAnswerFn_leafM_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.Wct5.Scheme.evalWithAnswerFn_treehashM_spec": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.CounterRank.ParentRoots.evalWithAnswerFn_signWctLoop_roots": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.CounterRank.ParentRoots.evalWithAnswerFn_treehashM_fst_eq_root": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.CounterRank.ParentRoots.evalWithAnswerFn_keygenIdeal_exists": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.CounterRank.first_before42": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.CounterRank.first_in_cap42": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.CounterRank.caps_append42": [],
+    "ShrincsGolfCandidate.CounterRank.caps_index42": [
+      "propext"
+    ],
+    "ShrincsGolfCandidate.CounterRank.ht_early42": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.CounterRank.sign_early42": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.CounterRank.position_step42": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.CounterRank.sign_from_positions42": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.CounterRank.forest_parent42": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.CounterRank.tree_parent42": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShrincsGolfCandidate.CounterRank.canonical_good42": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Actual recursive chain, keygen tree, optional saved chain, Merkle traversal, forest signer and full signIdeal from #117. Frame constructors and bounded codeword extraction are universal; original leaf/tree correctness proof checked. For every fixed oracle, success in the stated finite canonical families implies an original honest signature which packs. Global table probability and machine linkage are separate."
+}

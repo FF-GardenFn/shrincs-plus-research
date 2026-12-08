@@ -1,0 +1,37 @@
+{
+  "parent": "c1107e648b06941a11b4986cf957f65ae206fa66",
+  "upstream_archive_sha256": "c4e2dff48b032b62e69004ce99fe0c7e5822002bb809fd24f553f716e1bd163c",
+  "official_checker": false,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "command": "python3 -B group39/wire_check.py --receipt group39/wire.json",
+  "source_sha256": {
+    "ShrincsGolfCandidate.Joint39.Wire": "1e77b6ceb243839a53e2022a195bdd64c09ca77b384f8d0a2f060faf1993b4cb",
+    "ShrincsGolfCandidate.Group39.Wire": "5b678cd0d98c09c54afd4f441fc035dda5f943ca72601f09e7ca8c8aa162c773"
+  },
+  "theorems": {
+    "alphabet_word_fits": [
+      "propext",
+      "Quot.sound"
+    ],
+    "get_put_high": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "put_get_high": [
+      "propext",
+      "Quot.sound"
+    ],
+    "restore_packed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "repack_restored": [
+      "propext",
+      "Quot.sound"
+    ],
+    "raw_sizes": []
+  },
+  "scope": "Full 3,312/3,307-byte wire: restoring original residues after honest compression, and re-encoding any representable expansion for arbitrary residues. No oracle correctness assumption in either byte identity."
+}

@@ -1,0 +1,87 @@
+{
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "full_vcvio_build": false,
+  "sources_sha256": {
+    "cslib-free-268b2bb": "d8d69797045dee264ece907af0ba6111b4cc7f20588d759c0db970e28f80c4b9",
+    "mathlib-pfunctor-0df444a": "638d68371afe6b1e9491e80f24ac7e68c789a051e48e38dceb3893cf91bc56f7",
+    "mathlib-writer-0df444a": "26be80f43486615946f4753b88aff9c481b3a990dcbe31ef1ae188e784e19f49",
+    "PolyFun": "9bf868fda0b5cd44e6a119da47aaaa286a294827ace0dd64281c2b3e8649a86c",
+    "VCVio": "81e0c525e833cf4a5688ba93ee9647a22bf83aa75af8600ef30c6f72f2e958ec"
+  },
+  "original_items_sha256": {
+    "PFunctor": "925d36822308ecbd944d620be8ffaa70550975e8c406549e0c623d631d7dc296",
+    "sum": "882fbe549c052e73d6076f0d571531cda2047630e326cc62a2892e3d0a0c80be",
+    "FreeM": "cb7a47cb00bfa21ea5b6d015b695cc08ec1dc9367516ffbea5cf5fe5f5f95f4d",
+    "FreeM.pure": "ca6bf4f222e3dd92b8bdcca18d234253910aa00bef40e0546e1976556bb49149",
+    "FreeM.lift": "a3f1d61477770281ce261186e4ff2663f9b5bd85c6a83e914ae690cbeba682e2",
+    "FreeM.bind": "cfe4b9197f5093beda1fedca3398ce3d666eaeafe94962d0f125d2316199ac65",
+    "FreeM.bindInst": "6dcca4b466090c7b7657e0f10d86c2c4b11ea38d95d3bac672c5f1cd1e5e8ab4",
+    "FreeM.map": "089b5dfbc34542038a0baf5f0d4255ad54f3033025cc31e1d7fd22640325791b",
+    "FreeM.mapInst": "00e97a9ab5094684cd4fa80b0229d575ff6b0a9df02b5dc4af4f9518aa368dc4",
+    "FreeM.monadInst": "b69da9e7425c211eff7f177c6774f56f6b07aa23dba2975ca768b4f822578dfb",
+    "FreeM.induction": "3f413e463259cf5672624363983156d10c536bf56088558c306a8bdf2442d410",
+    "FreeM.liftM": "f56664b1e021270f3f7df60ece4a9269f7b52573c48418b453e060c7bbd1d019",
+    "toPFunctor": "cb04d0c9d14c926728dc962a33b327ab0e7dd9fa323680450667da46ebd99548",
+    "ofPFunctor": "3cea2bf846be43c4dd2e399750af4f304ad41c4f232cd18d1f7ebfcc52b83dbc",
+    "OracleSpec.add": "33e1afa1a260e6d29f6ad7e91a5a592153c4ad0dad7b2fe9c02e2b26dd522b46",
+    "OracleComp": "63f22ffc113f7f7cf909dedbc8fef6bdb6d057fb7d582ee5eb4abdaf05f99089",
+    "QueryImpl": "2296dd499a640970446a126bf13e173e718db7eca8ed0b1b787352503ddedf5e",
+    "simulateQ": "9564be3091183ae08977292336b1b749ba41a4ee02af83713ae917d8b9f9a2bd",
+    "WriterT": "ecce52496334054ec4289b43752c2261ae385a8c92aa5775d93bbee7478312b9",
+    "WriterT.mk": "87bc9018843de2e27ff7ffbe8bc7967dbc24de197bcbcff7b8110a69d9f3e888",
+    "WriterT.run": "26425c8225984e4684db0022e4e4fcf62c62a1e5c6d9eadc64a417e5964926ad",
+    "WriterT.monad": "9f3ae501cc696e60dd99d258ab11a795855064a41874715f7c61a28c0e4b5269",
+    "WriterT.listInst": "9b7fa38b895be93e82dff1e0e65823efea9556ce89d5020c72e91ccf275414dc"
+  },
+  "projected_modules_sha256": {
+    "NativeFree": "326807585a53ab1f46411673aa1eac509762fbd228970a552ce3b155a46caea5",
+    "ShrincsGolfCandidate.WctCompact.Interaction": "33c8a03033f73a0fdf15ebe4a4e74a4ada24164278d40ab382aceb3f5130943c",
+    "ShrincsGolfCandidate.WctCompact.GameCore": "0fdfe7d6f6b1ee4209b078a5b061fe17d4d1d8a9602521c9f91022c86e954f5e"
+  },
+  "theorems": {
+    "interpret_pure": [],
+    "interpret_world": [
+      "propext",
+      "Quot.sound"
+    ],
+    "interpret_sign": [
+      "propext",
+      "Quot.sound"
+    ],
+    "interaction_forward": [
+      "propext",
+      "Quot.sound"
+    ],
+    "interpret_map": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verdict_forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "compact_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "full_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "coupled_then": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "coupled_games": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Actual Cslib PFunctor.FreeM, VCVio OracleComp, simulateQ and specification sum, actual Mathlib list WriterT monad, actual signing-log predicates. Forwarding equality for arbitrary adaptive finite clients and lawful base monads under the displayed handler equations. This does not itself certify the organizer probability experiment or full machine programs."
+}

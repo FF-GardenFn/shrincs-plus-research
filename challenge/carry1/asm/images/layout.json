@@ -1,0 +1,598 @@
+{
+ "leader_keygen": {
+  "words": 363,
+  "code_bytes": 1452,
+  "data_bytes": 0,
+  "bytes": 1452,
+  "code_sha256": "8e40be9193cb6d75e71be6de9776bc91908952938a6426f280f5481880308fe6",
+  "data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "leader_sign": {
+  "words": 1683,
+  "code_bytes": 6732,
+  "data_bytes": 4600,
+  "bytes": 11332,
+  "code_sha256": "f49d9a88e8bb95d3deedf0ac940a1d3e9af07d6f80c90a05a9680870e1924a6c",
+  "data_sha256": "e47c21fd95a9ea2414bd53d1f9c458c52b6acb34b80b85a76d01ab45047c406c"
+ },
+ "leader_verify": {
+  "words": 1200,
+  "code_bytes": 4800,
+  "data_bytes": 4600,
+  "bytes": 9400,
+  "code_sha256": "ec6ddad903f5d8263abf309128cc059dd85afff4b6e92bb03105a16cc1cfd200",
+  "data_sha256": "e47c21fd95a9ea2414bd53d1f9c458c52b6acb34b80b85a76d01ab45047c406c"
+ },
+ "leader_A": 22184,
+ "sign": {
+  "words": 2291,
+  "code_bytes": 9164,
+  "data_bytes": 4600,
+  "bytes": 13764,
+  "code_sha256": "8f34c8a48a07799f4a175ffceac9a6eba2bb26cd9e423e5b76ee282e061b0a36",
+  "appended_base": "0x2a4c",
+  "appended_words": 608,
+  "group_base": "0x2cfc",
+  "stubs": {
+   "cinit": [
+    "0x2a4c",
+    70
+   ],
+   "ctr_radix": [
+    "0x2b64",
+    5
+   ],
+   "node_split": [
+    "0x2b78",
+    26
+   ],
+   "tsetup": [
+    "0x2be0",
+    18
+   ],
+   "htsel": [
+    "0x2c28",
+    17
+   ],
+   "sdec": [
+    "0x2c6c",
+    18
+   ],
+   "hdig": [
+    "0x2cb4",
+    10
+   ],
+   "gcpk2": [
+    "0x2cdc",
+    8
+   ]
+  },
+  "replaced": {
+   "1": {
+    "pc": "0x1004",
+    "old": "7fc000ef",
+    "new": "249010ef",
+    "old_text": "jal ra, +2044",
+    "new_text": "jal ra, +6728",
+    "why": "_start: bgs_build_dp -> cinit (+ rank fields, both WOTS DP tables)"
+   },
+   "30": {
+    "pc": "0x1078",
+    "old": "0a1010ef",
+    "new": "369010ef",
+    "old_text": "jal ra, +6304",
+    "new_text": "jal ra, +7016",
+    "why": "_start: ttab -> tsetup (+ the digits of both top halves)"
+   },
+   "227": {
+    "pc": "0x138c",
+    "old": "00000193",
+    "new": "09d010ef",
+    "old_text": "addi gp, zero, 0",
+    "new_text": "jal ra, +6300",
+    "why": "HT entry: li gp, 0 -> htsel (+ this position's targets)"
+   },
+   "278": {
+    "pc": "0x1458",
+    "old": "634000ef",
+    "new": "015010ef",
+    "old_text": "jal ra, +1588",
+    "new_text": "jal ra, +6164",
+    "why": "counter loop: decode_wots -> sdec (target decoder)"
+   },
+   "290": {
+    "pc": "0x1488",
+    "old": "02647433",
+    "new": "00000013",
+    "old_text": "remu s0, s0, t1",
+    "new_text": "addi zero, zero, 0",
+    "why": "remu s0, s0, 402717 -> nop: the counter is stored in full"
+   },
+   "1326": {
+    "pc": "0x24b8",
+    "old": "02500393",
+    "new": "02600393",
+    "old_text": "addi t2, zero, 37",
+    "new_text": "addi t2, zero, 38",
+    "why": "muladd_limbs: 37 -> 38 limbs"
+   },
+   "1383": {
+    "pc": "0x259c",
+    "old": "f15ff0ef",
+    "new": "718000ef",
+    "old_text": "jal ra, -236",
+    "new_text": "jal ra, +1816",
+    "why": "pack_sig Horner: node 179's digit is sq"
+   },
+   "1387": {
+    "pc": "0x25ac",
+    "old": "00062537",
+    "new": "5b8000ef",
+    "old_text": "lui a0, 0x62",
+    "new_text": "jal ra, +1464",
+    "why": "pack_sig counters: radix htMaxCtr l (was 402,717)"
+   },
+   "1388": {
+    "pc": "0x25b0",
+    "old": "51d50513",
+    "new": "00000013",
+    "old_text": "addi a0, a0, 1309",
+    "new_text": "addi zero, zero, 0",
+    "why": "the radix constant's addi -> nop"
+   },
+   "1399": {
+    "pc": "0x25dc",
+    "old": "02400393",
+    "new": "02500393",
+    "old_text": "addi t2, zero, 36",
+    "new_text": "addi t2, zero, 37",
+    "why": "LIMBS -> WBUF: 37 + 1 = 38 limbs"
+   },
+   "1409": {
+    "pc": "0x2604",
+    "old": "49f00913",
+    "new": "4a500913",
+    "old_text": "addi s2, zero, 1183",
+    "new_text": "addi s2, zero, 1189",
+    "why": "raw stream starts at bit 1,189 (was 1,183)"
+   },
+   "1436": {
+    "pc": "0x2670",
+    "old": "2780006f",
+    "new": "66c0006f",
+    "old_text": "jal zero, +632",
+    "new_text": "jal zero, +1644",
+    "why": "node 179: 42 raw bits (gcpk2 replaces gcpk)"
+   },
+   "1439": {
+    "pc": "0x267c",
+    "old": "b4138393",
+    "new": "b3a38393",
+    "old_text": "addi t2, t2, -1215",
+    "new_text": "addi t2, t2, -1222",
+    "why": "output 2,874 bytes (was 2,881)"
+   }
+  },
+  "labels": {
+   "cinit": "0x2a4c",
+   "ctr_radix": "0x2b64",
+   "node_split": "0x2b78",
+   "tsetup": "0x2be0",
+   "htsel": "0x2c28",
+   "sdec": "0x2c6c",
+   "sdec_ret": "0x2ca8",
+   "hdig": "0x2cb4",
+   "gcpk2": "0x2cdc",
+   "group": "0x2cfc",
+   "check_hwots_carry": "0x2cfc",
+   "chc_sub1": "0x2d74",
+   "chc_ge": "0x2d9c",
+   "chc_ok": "0x2db0",
+   "chc_fail": "0x2dc0",
+   "wots_build_dp": "0x2dc8",
+   "wbd_g1": "0x2e0c",
+   "wbd_init": "0x2e28",
+   "wbd_r1": "0x2e38",
+   "wbd_row": "0x2e70",
+   "wbd_lim_ok": "0x2e80",
+   "wbd_cell": "0x2ea8",
+   "wbd_pref": "0x2f54",
+   "wbd_pno1": "0x2fa4",
+   "divmod128_64": "0x2fe8",
+   "dm128_loop": "0x2ff0",
+   "dm128_no": "0x3010",
+   "unrank_half0": "0x3024",
+   "uh0_pos": "0x3028",
+   "uh0_d": "0x3044",
+   "uh0_skip": "0x3054",
+   "uh0_pick": "0x3060",
+   "uh0_done": "0x3070",
+   "unrank_half1": "0x3074",
+   "uh1_sh": "0x30c4",
+   "uh1_ins": "0x30dc",
+   "wots_unrank": "0x3104",
+   "wu_g1": "0x3178",
+   "wu_sym": "0x3198",
+   "wu_mk_back": "0x31b8",
+   "wu_bs": "0x31d0",
+   "wu_bs_loop": "0x31d8",
+   "wu_bs_lo": "0x3204",
+   "wu_bs_hi": "0x320c",
+   "wu_bs_done": "0x3214",
+   "wu_fix_back": "0x323c",
+   "wu_have_sa": "0x3270",
+   "wu_c1": "0x32dc",
+   "wu_c0": "0x3344",
+   "wu_c00": "0x3398",
+   "wu_ret": "0x33a4"
+  }
+ },
+ "verify": {
+  "words": 1781,
+  "code_bytes": 7124,
+  "data_bytes": 4600,
+  "bytes": 11724,
+  "code_sha256": "355f50417ce1936b4b04e7fa718f4ce4959e5589aa34e992af07f3674aa81cc5",
+  "appended_base": "0x22c0",
+  "appended_words": 581,
+  "group_base": "0x2504",
+  "stubs": {
+   "cinit": [
+    "0x22c0",
+    70
+   ],
+   "ctr_radix": [
+    "0x23d8",
+    5
+   ],
+   "vdec": [
+    "0x23ec",
+    16
+   ],
+   "rsn179": [
+    "0x242c",
+    40
+   ],
+   "vf179n": [
+    "0x24cc",
+    14
+   ]
+  },
+  "replaced": {
+   "1": {
+    "pc": "0x1004",
+    "old": "0b1000ef",
+    "new": "2bc010ef",
+    "old_text": "jal ra, +2224",
+    "new_text": "jal ra, +4796",
+    "why": "_start: bgs_build_dp -> cinit"
+   },
+   "316": {
+    "pc": "0x14f0",
+    "old": "650000ef",
+    "new": "6fd000ef",
+    "old_text": "jal ra, +1616",
+    "new_text": "jal ra, +3836",
+    "why": "HT loop: decode_wots -> vdec (one probe, digit recorded)"
+   },
+   "317": {
+    "pc": "0x14f4",
+    "old": "04050e63",
+    "new": "08050263",
+    "old_text": "beq a0, zero, +92",
+    "new_text": "beq a0, zero, +132",
+    "why": "a failed probe rejects (was: retry with the next candidate)"
+   },
+   "939": {
+    "pc": "0x1eac",
+    "old": "eadff0ef",
+    "new": "580000ef",
+    "old_text": "jal ra, -340",
+    "new_text": "jal ra, +1408",
+    "why": "ht_ver_tree auth loop: read_sig_node -> rsn179 (the splice, on node 171)"
+   },
+   "1025": {
+    "pc": "0x2004",
+    "old": "89028293",
+    "new": "89428293",
+    "old_text": "addi t0, t0, -1904",
+    "new_text": "addi t0, t0, -1900",
+    "why": "divmod_limbs: top limb at 0x4894 (38 limbs)"
+   },
+   "1027": {
+    "pc": "0x200c",
+    "old": "02500393",
+    "new": "02600393",
+    "old_text": "addi t2, zero, 37",
+    "new_text": "addi t2, zero, 38",
+    "why": "divmod_limbs: 38 limbs"
+   },
+   "1049": {
+    "pc": "0x2064",
+    "old": "02400393",
+    "new": "02500393",
+    "old_text": "addi t2, zero, 36",
+    "new_text": "addi t2, zero, 37",
+    "why": "SIG -> LIMBS: 37 whole words"
+   },
+   "1056": {
+    "pc": "0x2080",
+    "old": "48000513",
+    "new": "4a000513",
+    "old_text": "addi a0, zero, 1152",
+    "new_text": "addi a0, zero, 1184",
+    "why": "limb 37 = get_bits(1184, 5)"
+   },
+   "1057": {
+    "pc": "0x2084",
+    "old": "01f00593",
+    "new": "00500593",
+    "old_text": "addi a1, zero, 31",
+    "new_text": "addi a1, zero, 5",
+    "why": "limb 37 is 5 bits"
+   },
+   "1060": {
+    "pc": "0x2090",
+    "old": "89030313",
+    "new": "89430313",
+    "old_text": "addi t1, t1, -1904",
+    "new_text": "addi t1, t1, -1900",
+    "why": "limb 37 at 0x4894"
+   },
+   "1063": {
+    "pc": "0x209c",
+    "old": "00062537",
+    "new": "33c000ef",
+    "old_text": "lui a0, 0x62",
+    "new_text": "jal ra, +828",
+    "why": "counters: radix htMaxCtr l (was 402,717)"
+   },
+   "1064": {
+    "pc": "0x20a0",
+    "old": "51d50513",
+    "new": "00000013",
+    "old_text": "addi a0, a0, 1309",
+    "new_text": "addi zero, zero, 0",
+    "why": "the radix constant's addi -> nop"
+   },
+   "1107": {
+    "pc": "0x214c",
+    "old": "04500513",
+    "new": "04000513",
+    "old_text": "addi a0, zero, 69",
+    "new_text": "addi a0, zero, 64",
+    "why": "the last digit (node 179's, sq) has radix 64 (was 69)"
+   },
+   "1113": {
+    "pc": "0x2164",
+    "old": "02500313",
+    "new": "02600313",
+    "old_text": "addi t1, zero, 37",
+    "new_text": "addi t1, zero, 38",
+    "why": "final-quotient zero check over 38 limbs"
+   },
+   "1122": {
+    "pc": "0x2188",
+    "old": "49f00913",
+    "new": "4a500913",
+    "old_text": "addi s2, zero, 1183",
+    "new_text": "addi s2, zero, 1189",
+    "why": "raw stream starts at bit 1,189"
+   },
+   "1159": {
+    "pc": "0x221c",
+    "old": "0680006f",
+    "new": "2b00006f",
+    "old_text": "jal zero, +104",
+    "new_text": "jal zero, +688",
+    "why": "node 179: 42 raw bits + the pad check (vf179n replaces vf179)"
+   }
+  },
+  "labels": {
+   "cinit": "0x22c0",
+   "ctr_radix": "0x23d8",
+   "vdec": "0x23ec",
+   "vdec_ret": "0x2420",
+   "rsn179": "0x242c",
+   "vf179n": "0x24cc",
+   "group": "0x2504",
+   "check_hwots_carry": "0x2504",
+   "chc_sub1": "0x257c",
+   "chc_ge": "0x25a4",
+   "chc_ok": "0x25b8",
+   "chc_fail": "0x25c8",
+   "wots_build_dp": "0x25d0",
+   "wbd_g1": "0x2614",
+   "wbd_init": "0x2630",
+   "wbd_r1": "0x2640",
+   "wbd_row": "0x2678",
+   "wbd_lim_ok": "0x2688",
+   "wbd_cell": "0x26b0",
+   "wbd_pref": "0x275c",
+   "wbd_pno1": "0x27ac",
+   "divmod128_64": "0x27f0",
+   "dm128_loop": "0x27f8",
+   "dm128_no": "0x2818",
+   "unrank_half0": "0x282c",
+   "uh0_pos": "0x2830",
+   "uh0_d": "0x284c",
+   "uh0_skip": "0x285c",
+   "uh0_pick": "0x2868",
+   "uh0_done": "0x2878",
+   "unrank_half1": "0x287c",
+   "uh1_sh": "0x28cc",
+   "uh1_ins": "0x28e4",
+   "wots_unrank": "0x290c",
+   "wu_g1": "0x2980",
+   "wu_sym": "0x29a0",
+   "wu_mk_back": "0x29c0",
+   "wu_bs": "0x29d8",
+   "wu_bs_loop": "0x29e0",
+   "wu_bs_lo": "0x2a0c",
+   "wu_bs_hi": "0x2a14",
+   "wu_bs_done": "0x2a1c",
+   "wu_fix_back": "0x2a44",
+   "wu_have_sa": "0x2a78",
+   "wu_c1": "0x2ae4",
+   "wu_c0": "0x2b4c",
+   "wu_c00": "0x2ba0",
+   "wu_ret": "0x2bac"
+  }
+ },
+ "keygen": {
+  "words": 363,
+  "code_bytes": 1452,
+  "data_bytes": 0,
+  "bytes": 1452,
+  "code_sha256": "8e40be9193cb6d75e71be6de9776bc91908952938a6426f280f5481880308fe6",
+  "data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "A": 26940,
+ "donor_group": {
+  "signCode": {
+   "index": 695,
+   "words": 436,
+   "sha256": "18783dd49751a1e2c0142f93e5f035ceb0f75ba7e54ac80e02d69f84f575763b"
+  },
+  "verifyCode": {
+   "index": 710,
+   "words": 436,
+   "sha256": "18783dd49751a1e2c0142f93e5f035ceb0f75ba7e54ac80e02d69f84f575763b"
+  }
+ },
+ "group": {
+  "words": 604,
+  "group_base": "0x12a0",
+  "group_words": 436,
+  "routine_words": {
+   "check_hwots_carry": 51,
+   "wots_build_dp": 136,
+   "divmod128_64": 15,
+   "unrank_half0": 20,
+   "unrank_half1": 36,
+   "wots_unrank": 178
+  },
+  "group_bytes": 1744,
+  "labels": {
+   "drv_loop": "0x1030",
+   "drv_next": "0x1078",
+   "drv_halt": "0x1084",
+   "drv_check": "0x1090",
+   "drv_unrank": "0x10d8",
+   "drv_decode": "0x1124",
+   "drv_div": "0x11b0",
+   "drv_build": "0x11cc",
+   "drv_half0": "0x11d8",
+   "drv_half1": "0x123c",
+   "group": "0x12a0",
+   "check_hwots_carry": "0x12a0",
+   "chc_sub1": "0x1318",
+   "chc_ge": "0x1340",
+   "chc_ok": "0x1354",
+   "chc_fail": "0x1364",
+   "wots_build_dp": "0x136c",
+   "wbd_g1": "0x13b0",
+   "wbd_init": "0x13cc",
+   "wbd_r1": "0x13dc",
+   "wbd_row": "0x1414",
+   "wbd_lim_ok": "0x1424",
+   "wbd_cell": "0x144c",
+   "wbd_pref": "0x14f8",
+   "wbd_pno1": "0x1548",
+   "divmod128_64": "0x158c",
+   "dm128_loop": "0x1594",
+   "dm128_no": "0x15b4",
+   "unrank_half0": "0x15c8",
+   "uh0_pos": "0x15cc",
+   "uh0_d": "0x15e8",
+   "uh0_skip": "0x15f8",
+   "uh0_pick": "0x1604",
+   "uh0_done": "0x1614",
+   "unrank_half1": "0x1618",
+   "uh1_sh": "0x1668",
+   "uh1_ins": "0x1680",
+   "wots_unrank": "0x16a8",
+   "wu_g1": "0x171c",
+   "wu_sym": "0x173c",
+   "wu_mk_back": "0x175c",
+   "wu_bs": "0x1774",
+   "wu_bs_loop": "0x177c",
+   "wu_bs_lo": "0x17a8",
+   "wu_bs_hi": "0x17b0",
+   "wu_bs_done": "0x17b8",
+   "wu_fix_back": "0x17e0",
+   "wu_have_sa": "0x1814",
+   "wu_c1": "0x1880",
+   "wu_c0": "0x18e8",
+   "wu_c00": "0x193c",
+   "wu_ret": "0x1948"
+  },
+  "group_sha256": "5dd6e2cf8a7133ad5f03b5e9aa1232076150d934e422d6c0ad9e409127382e9d",
+  "cmd": "0x100000",
+  "res": "0x180000",
+  "ops": {
+   "halt": 0,
+   "check": 1,
+   "unrank": 2,
+   "decode": 3,
+   "div": 4,
+   "build": 5,
+   "half0": 6,
+   "half1": 7
+  },
+  "regions": {
+   "g0": [
+    [
+     "0x40000",
+     "0x4da68"
+    ],
+    [
+     "0x4e000",
+     "0x4f060"
+    ]
+   ],
+   "g1": [
+    [
+     "0x50000",
+     "0x5bdf8"
+    ],
+    [
+     "0x5c000",
+     "0x5ccb0"
+    ]
+   ]
+  },
+  "changed_vs_donor": [
+   {
+    "index": 61,
+    "routine": "wots_build_dp",
+    "donor": "addi s2, zero, 528",
+    "leader": "addi s2, zero, 521"
+   },
+   {
+    "index": 70,
+    "routine": "wots_build_dp",
+    "donor": "addi s2, zero, 403",
+    "leader": "addi s2, zero, 402"
+   },
+   {
+    "index": 278,
+    "routine": "wots_unrank",
+    "donor": "addi s1, zero, 528",
+    "leader": "addi s1, zero, 521"
+   },
+   {
+    "index": 284,
+    "routine": "wots_unrank",
+    "donor": "addi s6, zero, 265",
+    "leader": "addi s6, zero, 261"
+   },
+   {
+    "index": 288,
+    "routine": "wots_unrank",
+    "donor": "addi s1, zero, 403",
+    "leader": "addi s1, zero, 402"
+   }
+  ]
+ }
+}

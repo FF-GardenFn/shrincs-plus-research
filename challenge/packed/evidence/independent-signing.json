@@ -1,0 +1,34 @@
+{
+  "official_checker": false,
+  "reference_has_no_RV_dependency": true,
+  "vectors": {
+    "ascending": {
+      "keygen": {
+        "h_calls": 325631,
+        "compressions": 326911,
+        "query_sha256": "f13d2b93c3b296077e35117a806680fb860d5d0f3b417c4873becbfb7f08887c"
+      },
+      "sign": {
+        "h_calls": 3327759,
+        "compressions": 3338002,
+        "query_sha256": "eee78a39bf0676749b87c7d165df00fbd45d540fd6cf0133c2e7965c40a2dc6e"
+      },
+      "public_key": "1660afb9b6a2e62335d155ac1273e55d",
+      "signature_sha256": "31254ca98a22b2b866be63ac9c7bab52734c114df0d6ab562cfbfc002f3feac8"
+    },
+    "tagged": {
+      "keygen": {
+        "h_calls": 325631,
+        "compressions": 326911,
+        "query_sha256": "7f9039a673e831e1903558b558da2df78c6ed5624809cef70d49dabbb3a93bfb"
+      },
+      "sign": {
+        "h_calls": 3485851,
+        "compressions": 3496094,
+        "query_sha256": "56ec33dc7f57a4d0c95450d03761cad84f9487cc211cbefd0c0f922a7b845946"
+      },
+      "public_key": "d323b2344816261fd08f06b8cc73cf70",
+      "signature_sha256": "26ac1c0d78414db669e1507a47229bc373f4c8f9561a08a3e20acfc27b62a897"
+    }
+  }
+}

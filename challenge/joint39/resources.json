@@ -1,0 +1,21 @@
+{
+  "raw_verify_sha256": "f47b3747cce618277f201508fde4b0708176af25a4f201cac6a06eb8581e5e74",
+  "official_checker": false,
+  "method": "plain Python symbolic bit routing and exact rank-conditioned control flow on emitted words; no assumed path",
+  "alphabet_ranks": 979,
+  "invalid_ranks": 45,
+  "arbitrary_wire_payload_bits": 238,
+  "input_byte_past_signature": "8 extra unconstrained bits loaded but absent from every address, branch, register and output at handoff",
+  "valid_extra_cycles_min": 113,
+  "valid_extra_cycles_max": 186,
+  "largest_cost_rank": 978,
+  "rejection_cycles_including_halt": [
+    14
+  ],
+  "added_compressions": 0,
+  "parent_ceiling": 660779,
+  "derived_ceiling": 660965,
+  "official_limit": 662200,
+  "path_digest": "12b5eea89141f463ee6d23f7fbc428650fb4bf4cc65ecf20be0e82110453a599",
+  "scope": "All initial input payloads at ABI entry; exact four rewritten tail words and registers at word 1, no other store. Whole-program ceiling assumes parent core refinement carries across this entry hook."
+}

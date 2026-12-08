@@ -1,0 +1,22 @@
+Edited (under leader-2832/submission/ShrincsGolfCandidate/):
+M167_2832/Machine/Images.lean            local verify-image rebinding only (IMAGES-EDIT.md); MK's file replaces it at merge
+M167_2832/Machine/LayoutVerify.lean      CODE_vf_start / CODE_ht_verify := PilotLayout lists; CODE_VF_{expand,expand_byte,restore_byte,restore_product} + codeAt_VF_* witnesses
+M167_2832/Machine/VfCommonHelpers.lean   import Scheme (not SchemeCounts); verify_init_mem on CompactSig
+M167_2832/Machine/VfBgsVerifyHelpers.lean   import Scheme (not SchemeCounts) -- one line, nothing else
+M167_2832/Machine/VfDivmodLimbsProof.lean   S_BYTES -> WIDE_BYTES (pure rename)
+M167_2832/Machine/VfUnpackSigLoops.lean     S_BYTES -> WIDE_BYTES
+M167_2832/Machine/VfUnpackSigSmall.lean     S_BYTES -> WIDE_BYTES
+M167_2832/Machine/VfUnpackSigR2.lean        S_BYTES -> WIDE_BYTES
+M167_2832/Machine/VfUnpackSigR0c.lean       S_BYTES -> WIDE_BYTES
+M167_2832/Machine/VfUnpackSigR0m1.lean      S_BYTES -> WIDE_BYTES
+M167_2832/Machine/VfUnpackSigProof.lean     S_BYTES -> WIDE_BYTES
+M167_2832/Machine/VfHtVerifyClimbLoop.lean  tail factored, ordinary iterations exclude (ly=3,k=8), new hv_mk_top_spec
+M167_2832/Machine/VfHtVerifyClimb.lean      hv_climb_finish_spec: Option result, late restore on layer 3
+M167_2832/Machine/VfHtVerifyLayer.lean      hv_layer_spec: residue argument, restore code sites, AUTH_TOP frame
+M167_2832/Machine/VfHtVerifyProof.lean      htVerifyIdealM/htVerify_spec on the residue; same 92000/337000 bounds
+M167_2832/Machine/VfStartStages.lean        compact verifyIdeal_bounded, one-step skip replaces vf_authTop_spec
+M167_2832/Machine/VerifyProof.lean          expansion + compact entry; cycles <= 549263 (and <= 566200)
+New:
+M167_2831/Machine/PilotLastJoin.lean      restore_byte + restore_product (authTopRestore), arithmetic
+M167_2831/Machine/PilotExpand.lean        expand (compact -> Wide buffer), 1069 steps
+M167_2831/Machine/PilotVerifyCounts.lean  compBlocks (verifyIdeal pilot) <= 2322, independent of SchemeCounts

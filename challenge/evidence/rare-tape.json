@@ -1,0 +1,18 @@
+{
+  "official_checker": false,
+  "scope": "arithmetic for four exceptional events of an iid full signing tape; not an actual-game coupling",
+  "mean_eighth_moment_upper": "204956838785/1099511627776",
+  "lipschitz": 58975,
+  "mcdiarmid_exponent": "8796093022208/86951265625",
+  "exponent_greater_than_145_log2": true,
+  "rare_event_upper_powers_of_two": [
+    -145,
+    -65536,
+    -181,
+    -134
+  ],
+  "total_exception_probability_below": "2^-133",
+  "outside_exception_coverage_at_most": "2^-130",
+  "outside_exception_volume_bound": "41786406157472/5",
+  "maximum_volume_threshold": "8796093022208"
+}

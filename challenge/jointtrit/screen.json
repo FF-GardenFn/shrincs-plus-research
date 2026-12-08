@@ -1,0 +1,156 @@
+{
+  "command": "python3 -B jointtrit/screen.py --receipt jointtrit/screen.json",
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "official_checker": false,
+  "source_revision": "8efbd58e76e2d5c47880f94a3271dc74b247cc40",
+  "archive_sha256": "591b6417bd4b55fa0d592a7d452a726669f703c51a72fdb930a672975603d107",
+  "source_digests": {
+    "BgsCode": "7184f15f4b5ac5e226f8aa36a757ccc8688f1021e405c6385f5cb0323c2d673c",
+    "Digits": "6e542929abdbe5c8eb10b9a2d696116a22ca0afc8f4ee17ec9dcd60d2a0aad3a",
+    "Spec": "cc7b113dcfb38a8656fe29ade877a508a134a1070378296e472ec57a3ceda88f",
+    "Budgets": "a31af1255cc3d3449ea31c6674903e40e0de3c64cb3d51b38aa4f8d1648b6d32",
+    "BgsOccupancy": "e725bdecfee79009e86fd9d0a928e08076b59ee6ef501b7ccdd95942762dd598",
+    "VerifyRun": "be350447bbe14444d1763721b90e90d143d182d7ccab678fd49764c65bbf90cb",
+    "SecFinishTransfer": "c5caacb7db2a021e72c6e0a7c9ef3617121c05a2e02b0baf5cd38c0e36ef7bde",
+    "Security": "f243782b137e211308ab7d7e271a00786b06bed81f8b1f5332c0b1fd63081eb8"
+  },
+  "local_digest": {
+    "jointtrit/screen.py": "39c8a0277ff6579b79dbbc9d4929ed93c5723a4c55c31cd64150bced28d649ad",
+    "jointtrit/wire.py": "76a1b02ea7715ce88729e1bd550615dd46b18e1ddf77f978c90e1078c73f0753",
+    "seedstream/prove.py": "54b3aae97ca1aa4009f0b9f631c6a977aa40b92665fd60c88bd15c67265f5c1a",
+    "seedstream/seedwire.py": "c620abf04145f43c64d781ab9b110f0977acd555b8dc98376b3145e42bd01d4e",
+    "v3window/screen.py": "4b8a5dee7b6d6a2d7491c5db6f9fcfad84d97ad03da5329451c82beebd162e1a",
+    "wct42/Tail.lean": "ec71dcddd592d21023b850d1cce04ef0f4885968ddd37eb49f2d16c393e4e97d"
+  },
+  "module_digest": {
+    "ShrincsGolfCandidate.CounterRank.Tail": "6405e445f728b2eca9b58d4341bb9c46d250610827af7c4fd0a1303fa524f62b",
+    "ShrincsGolfCandidate.JointTrit.Site0": "1377959941b9c497b45bfc22b75e6dfd4d219319011d3d5cf01510903201c565",
+    "ShrincsGolfCandidate.JointTrit.Site1": "2ba3391a9490b21c49ab27eafbc61e253e2b299d518c4c409fee207accf4c013",
+    "ShrincsGolfCandidate.JointTrit.Site2": "1d78c2c0a42512fd2fea83ef2d77702e2cc9907857f396622aeba6fccd64922c",
+    "ShrincsGolfCandidate.JointTrit.Site3": "5a2cb6dfdcf269e6af852007453344cab741e6ce1306cb46e163f18f30b47c09",
+    "ShrincsGolfCandidate.JointTrit.Site4": "e791e8a071279c7c3a657bed1885c4798327b0da51ac9c83763450333a8fd1cf",
+    "ShrincsGolfCandidate.JointTrit.Scaledet": "877111375f76f398b694373cb7e861a97bdb14a8c0decf61bec858ba6e87eb74",
+    "ShrincsGolfCandidate.JointTrit.Scalebudget": "9377fbe9c38a88cdf94996bb481cc5f0502a63a26996274639d1b082bd2f1e9d",
+    "ShrincsGolfCandidate.JointTrit.Counts": "949401fc7f3da8c3a55d1f698f74a3a7700bab42325051555994777f25099ede"
+  },
+  "theorems": {
+    "site0_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site0_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site0_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site1_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site1_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site1_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site2_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site2_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site2_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site3_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site3_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site3_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site4_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site4_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "site4_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "det_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "budget_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "layer0": [],
+    "layer1": [],
+    "layer2": [],
+    "layer3": [],
+    "counter_domain": [],
+    "wire": [],
+    "witnesses": [],
+    "all_message_fractions": [],
+    "cost": [],
+    "det_count": [],
+    "geometric0": [],
+    "geometric1": [],
+    "geometric2": [],
+    "geometric3": [],
+    "geometric4": [],
+    "moment": []
+  },
+  "counter_cells": 19789889803029858327920907264,
+  "trit_cells": 6265787482177970379256224194341930332206694446810665274859598050801,
+  "digit_counts": [
+    7188488938322148801297046527292320,
+    5705480780735001564884039477296020,
+    5555227681421634910284094472211165,
+    8291685907783227969559400681942528
+  ],
+  "half_lives": [
+    81004,
+    24610,
+    31007,
+    31844,
+    21335
+  ],
+  "cap_exponents": [
+    414,
+    170,
+    270,
+    263,
+    196
+  ],
+  "wire_tests": {
+    "valid_boundary_signatures": 2412,
+    "withheld_or_rejected_cases": 1202,
+    "spare_rank_and_trit_reject": true
+  },
+  "moment_upper": [
+    "49914249360899147962259615664081914588848609458731493535018984137227844559095376636513821908186008288274651391627511429431847042478431",
+    "762692439174445295373275232177866632558174151450644684818567308259192928290191682185235013498263088813283404321814539027336921088"
+  ],
+  "moment_display": 65444.79372960273,
+  "conditional_failure_in_units_of_2_to_minus_128": 0.26592826936393976,
+  "scope": "Wire, acceptance counts and exact conditional arithmetic. No full shared-oracle/game theorem, machine certificate, or official score."
+}

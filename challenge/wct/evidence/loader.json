@@ -1,0 +1,82 @@
+{
+  "official_checker": false,
+  "compiler": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "proof_sha256": "3606369912cfbd0d51c5b34dccca4a693d8bbedecb60a13433fd29d2fc3dbdc6",
+  "base_sha256": "a14fe680ba736340a295596d5d8557c75113661649b41c20e6e2c84e7171ba48",
+  "native_modules_sha256": {
+    "NativeLoader": "1348fd854df8578cea5e8e84b5b4afccbe4780f1a893773e11bb485f16b15f8f",
+    "ShrincsGolfCandidate.WctCompact.LoadBase": "76c5723179d147b6a8f8ac1394edf9922b44f120c886422fc11695308283be28",
+    "ShrincsGolfCandidate.WctCompact.Loader": "3606369912cfbd0d51c5b34dccca4a693d8bbedecb60a13433fd29d2fc3dbdc6"
+  },
+  "original_declarations_sha256": {
+    "SecretKey": "c047da85937deaf9986ccf27dbced5b45a37bbf35644951bc78c8b8a9284469d",
+    "Message": "92dbf7faea1b660f322c7c91f15bdb18553ba184194506c892b73b6b312adfab",
+    "PublicKey": "a3a06c7af06246fda0fc25c5fe8b1f58db09f4e7d52a44def676d41a0f2cefe1",
+    "initialMachine": "4c114080a076b2eb8ae056fff499012f1b9ed71c3fc7e7a262f5718d5600de75",
+    "Input": "f93e986d944c84eaabecfad3423841c4ac195daf0e48a8127b5f9e79f933eff6",
+    "bytes": "af48331fc434fdecbaf72823c25cab1b40687c207cbc3c4573f77222fe30e0e2",
+    "inputBuffers": "a4528306b616efede51f1eec930610b4fc885db77a9382be4783d72342aa5c2b",
+    "initialState": "fb0217dc0a19dbef2636431aab8fe43a4f100ed1b57e905d4a1800ab15014371",
+    "LAYOUT_PK": "b9d6e060446857231fd1784b1703358570a3f4543b6f4db5a4f98644ef507a00",
+    "LAYOUT_MSG": "924cbfe80f42dc3629595434684d651f62d021fd7c20da19a7bf10f89bb60ca2",
+    "LAYOUT_SIG": "dc92fba90ee25e496093b66cd9bf90fd97976f53b9bb5c4f651eda4e4b780771",
+    "aligned_add": "d2d96cb52e12c92cd2c1354f1ba12ce7ff08a744baee0dd04800e93ef0de6b06",
+    "bv_ofNat_add": "92ee5442caff9f955a8b08ff6f189180bbbc2326f7308231cef5e6bbe91f558b",
+    "getByte_aligned_eq": "f8ecf6db0dced4feb854b0d002386506d38a926100341a7d877074924c43c26e",
+    "extractByte_bytesToWordLE": "1e2a7d1a58af0a1ebf7f1055b16c4a16ff47509de8cdcea00cd6ee0c02d38976",
+    "getMem_writeBytesAsWords_ne": "37ee873a517cfb7d228e0fc3be88086429c286e63cca7daad03aaa7132de7fa7",
+    "getByte_writeBytesAsWords_eq": "7df2b4ed69cd1f31527c1c3915a6bf97dac45e756c4cb4ef74b7caeebb97b0ae",
+    "getByte_writeBytesAsWords_bytes": "3fc1aa8ad22453bd7c2b2c8f226d073d4ec949946c5165e7edb4e36caaead438",
+    "getMem_of_getByte": "d72cf8b703651240cf17d028b73d35097d193f0b1398bb79458301fc3ead4315",
+    "extractWord32_getLsbD": "0ef011b726e73afa1740bfcd9f35194e8192755b028344ad35645d8b566fa617",
+    "getWord32_of_getByte": "f5773c2aaca4e10ea67386ca02f4a5983bcd5b10ef730bd9baa443cc942d0f3b"
+  },
+  "theorems": {
+    "loader_toNat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "load_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "load_pc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "load_sp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "load_sigBytes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "load_pk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "load_msg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "vr_before_word_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "vr_low_words": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vr_key_message": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Verbatim official inputBuffers, initialState, bytes, RISC-V word loader, all real layout and image values. Original byte loader lemma with an explicit 8-way case split in place of Mathlib interval_cases. Checks from an arbitrary compact signature, key and message at the actual start to the expanded signature, pk and message words, sp/pc/x5 after the 15-step prelude."
+}

@@ -1,0 +1,482 @@
+{
+  "official_checker": false,
+  "oracle": "SHA-256 on each full framed query",
+  "upstream_images": {
+    "upstream": "e6525251c23886d0659c40027564cf6eb5eb8257",
+    "archive_sha256": "b03780caf6a5db62511d3abb046fd7859ba549294eee037670537ecba039bd6f",
+    "images": {
+      "keygen": {
+        "instructions": 168,
+        "code_sha256": "05ee18ba93a751ab8d21db8d2aa04437ee0522eb49c361b678f13b4153352635"
+      },
+      "sign": {
+        "instructions": 623,
+        "code_sha256": "2f91e578fc79693c818d16ecf78ac06bd2e39dc7d04666c814cb328664c12ac4"
+      },
+      "verify": {
+        "instructions": 402,
+        "code_sha256": "d0ce2d1174e742691cf19db59c568aae80ea17261f284bb109320ce3abd18dcf"
+      }
+    }
+  },
+  "vectors": {
+    "ascending": {
+      "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "message": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+      "public_key": "1660afb9b6a2e62335d155ac1273e55d",
+      "pow": 248442,
+      "wots": [
+        60411,
+        4328,
+        5652,
+        63315,
+        12880
+      ],
+      "packed_sha256": "31254ca98a22b2b866be63ac9c7bab52734c114df0d6ab562cfbfc002f3feac8",
+      "base_sha256": "e93929068a0c9e7769a3a49cb7836b031307571d5386043e72f0337aef8f03ac",
+      "decode": {
+        "calls": 208,
+        "compressions": 210
+      },
+      "packed_calls_blocks": [
+        3383,
+        3412
+      ],
+      "traces": {
+        "base_keygen": {
+          "mode": "keygen",
+          "exit": 0,
+          "cycles": 47292255,
+          "compressions": 326911,
+          "calls": 325631,
+          "instructions_including_ecalls": 5119456,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "base_sign": {
+          "mode": "sign",
+          "exit": 0,
+          "cycles": 489702585,
+          "compressions": 3338002,
+          "calls": 3327759,
+          "instructions_including_ecalls": 59090084,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "base_verify": {
+          "mode": "verify",
+          "exit": 0,
+          "cycles": 491998,
+          "compressions": 3202,
+          "calls": 3175,
+          "instructions_including_ecalls": 78913,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "4fe86f003b1158bbb32b6fa585b1c62530b664d4d34af94694a82bc98e25c54d",
+          "handoff_ram_sha256": "a4185cdfb901fb50b25551b2af73f3348d88258baa475f0d5e9a02d88950a1bb",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        },
+        "keygen": {
+          "mode": "keygen",
+          "exit": 0,
+          "cycles": 47292255,
+          "compressions": 326911,
+          "calls": 325631,
+          "instructions_including_ecalls": 5119456,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "sign": {
+          "mode": "sign",
+          "exit": 0,
+          "cycles": 489757874,
+          "compressions": 3338002,
+          "calls": 3327759,
+          "instructions_including_ecalls": 59145373,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "valid": {
+          "mode": "verify",
+          "exit": 0,
+          "cycles": 606554,
+          "compressions": 3412,
+          "calls": 3383,
+          "instructions_including_ecalls": 166377,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "270fe12bfb71b937a7b590118e18e26f4864ef4e507cae4671f16ca7f81eff4c",
+          "handoff_ram_sha256": "a4185cdfb901fb50b25551b2af73f3348d88258baa475f0d5e9a02d88950a1bb",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        },
+        "changed_pk": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 606554,
+          "compressions": 3412,
+          "calls": 3383,
+          "instructions_including_ecalls": 166377,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "270fe12bfb71b937a7b590118e18e26f4864ef4e507cae4671f16ca7f81eff4c",
+          "handoff_ram_sha256": "439ae18240f6603bb5ea45fa04a17b162bed4cdac6de6e58d66f45eb4cfe83f6",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        },
+        "changed_message": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 34817,
+          "compressions": 32,
+          "calls": 32,
+          "instructions_including_ecalls": 30689,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "2e7854ecf9da3de1410ef85b535da830d6f0df7dac01c0abba5050ebbcf10568",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "changed_byte_0": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 34817,
+          "compressions": 32,
+          "calls": 32,
+          "instructions_including_ecalls": 30689,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "e6e64c153172131a62571f5eedad30f40a9bbbd0b4cb7a8bf1a04f272dfa659e",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "changed_byte_19": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 34817,
+          "compressions": 32,
+          "calls": 32,
+          "instructions_including_ecalls": 30689,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "bfc2c62ff878f03d7c43b527d5aa0078d6749d3fd9dda6e957ea8c689ed4c6d0",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "changed_byte_32": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 514937,
+          "compressions": 2798,
+          "calls": 2774,
+          "instructions_including_ecalls": 153971,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "3e9025585379c7ddbfcb25a1fe06b2c553a47f5def50c2598a856869ffa10636",
+          "handoff_ram_sha256": "86f55cf14547772bae9507724c2593709bc1866cd35e57856adc05163c39400e",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        },
+        "changed_byte_33": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 87249,
+          "compressions": 214,
+          "calls": 212,
+          "instructions_including_ecalls": 59641,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "8fea339f88f5ba08fef3fa4c9c2fcc4b26fe456c4da66cb6b6ef11a8e47a3ce3",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "changed_byte_1953": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 238850,
+          "compressions": 951,
+          "calls": 942,
+          "instructions_including_ecalls": 116162,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "0dc5b5e059a82be9a3a2ca369cf55a317726a300cbb2271a78b49fa837b0d7d0",
+          "handoff_ram_sha256": "e7be9bbcd05f471018c8a9bc201238823ea1bf7fafccee2e03f2024acaadbd79",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        },
+        "changed_byte_4240": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 606551,
+          "compressions": 3412,
+          "calls": 3383,
+          "instructions_including_ecalls": 166374,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "b0871cc59af774df608b3669ec2f78b2e3d0100bb5a9b95b9d524f7eca331f28",
+          "handoff_ram_sha256": "1f8a3114b9dad59e649903fbdea598dc1ab7ac8b6ee86fc44da5e2833419f769",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        },
+        "zero_oracle": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 88829,
+          "compressions": 188,
+          "calls": 186,
+          "instructions_including_ecalls": 64575,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "00f3eb24900ca816ba324c6c0f94e050f054e4b13d0cbfd875127a41cabb2044",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "ones_oracle": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 34817,
+          "compressions": 32,
+          "calls": 32,
+          "instructions_including_ecalls": 30689,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "998483b914dea109ce5c13100401e44e8b075948a9711be2db5d86264de91e2a",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "last_oracle": {
+          "mode": "verify",
+          "exit": 0,
+          "cycles": 613245,
+          "compressions": 3421,
+          "calls": 3392,
+          "instructions_including_ecalls": 171907,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "18287562557dc604d3f0aecb1db846d57920edebf1d1dcb6e82d6eff1535344d",
+          "handoff_ram_sha256": "a9b973c112b0d1e72bb324da83e31b9cd48c38e8485e8a076a18c74d05d5e052",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        },
+        "multiple_oracle": {
+          "mode": "verify",
+          "exit": 0,
+          "cycles": 594835,
+          "compressions": 3330,
+          "calls": 3301,
+          "instructions_including_ecalls": 165236,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "db0e800fa14628718635f0cf554c74acbab2fe233f2559c6ebab57b6f8970a4d",
+          "handoff_ram_sha256": "dd757e8a8753952a3d8d602ea64db2b93c8f40ac22ddb286b194da252327fa25",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        }
+      }
+    },
+    "tagged": {
+      "key": "73bf43c861725a6ce263731e88269adcb7fe87336b8c0db4c1ce0819ffe39ce5",
+      "message": "fe0aace539f38c9665e4e4daa8379a225ec955511cb0b9f913fb1f9009bb7fe2",
+      "public_key": "d323b2344816261fd08f06b8cc73cf70",
+      "pow": 320033,
+      "wots": [
+        24315,
+        55718,
+        46786,
+        83195,
+        23073
+      ],
+      "packed_sha256": "26ac1c0d78414db669e1507a47229bc373f4c8f9561a08a3e20acfc27b62a897",
+      "base_sha256": "ccb47f0117491d7e333a382719530e4fd58f29d1ea7b6c64fde56161cbab0e14",
+      "decode": {
+        "calls": 183,
+        "compressions": 185
+      },
+      "packed_calls_blocks": [
+        3358,
+        3387
+      ],
+      "traces": {
+        "base_keygen": {
+          "mode": "keygen",
+          "exit": 0,
+          "cycles": 47292255,
+          "compressions": 326911,
+          "calls": 325631,
+          "instructions_including_ecalls": 5119456,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "base_sign": {
+          "mode": "sign",
+          "exit": 0,
+          "cycles": 512361326,
+          "compressions": 3496094,
+          "calls": 3485851,
+          "instructions_including_ecalls": 61354957,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "base_verify": {
+          "mode": "verify",
+          "exit": 0,
+          "cycles": 491966,
+          "compressions": 3202,
+          "calls": 3175,
+          "instructions_including_ecalls": 78881,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "4a63613327b62664d26eb92927d072d66f1c37ad2ab55afcacc5ab0869348ddc",
+          "handoff_ram_sha256": "d29fcc4a1eab4eb02449e45e13905e3ba858985dc4b7a974204fc44daa75d261",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        },
+        "keygen": {
+          "mode": "keygen",
+          "exit": 0,
+          "cycles": 47292255,
+          "compressions": 326911,
+          "calls": 325631,
+          "instructions_including_ecalls": 5119456,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "sign": {
+          "mode": "sign",
+          "exit": 0,
+          "cycles": 512416615,
+          "compressions": 3496094,
+          "calls": 3485851,
+          "instructions_including_ecalls": 61410246,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "valid": {
+          "mode": "verify",
+          "exit": 0,
+          "cycles": 602872,
+          "compressions": 3387,
+          "calls": 3358,
+          "instructions_including_ecalls": 165920,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "7c9add56b0a30db1b20ac3cb4a5918021dd356d0fd8ea90893b5d43c7dd0a27b",
+          "handoff_ram_sha256": "d29fcc4a1eab4eb02449e45e13905e3ba858985dc4b7a974204fc44daa75d261",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        },
+        "changed_pk": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 602872,
+          "compressions": 3387,
+          "calls": 3358,
+          "instructions_including_ecalls": 165920,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "7c9add56b0a30db1b20ac3cb4a5918021dd356d0fd8ea90893b5d43c7dd0a27b",
+          "handoff_ram_sha256": "06e3880643d0b0ef4aead4a2f99b2fa02d2b8ba56b88311f7c0de87a15957ac3",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        },
+        "changed_message": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 34817,
+          "compressions": 32,
+          "calls": 32,
+          "instructions_including_ecalls": 30689,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "2d9d08dc3ba640ac06d4e04ac84651c03363036a502534f9bbce71edefdae341",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "changed_byte_0": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 34817,
+          "compressions": 32,
+          "calls": 32,
+          "instructions_including_ecalls": 30689,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "dabc6351670a6b16e6e845062ecddf337e9d5844edb5629fc794547d834da477",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "changed_byte_19": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 34817,
+          "compressions": 32,
+          "calls": 32,
+          "instructions_including_ecalls": 30689,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "5588cf58cbb4494e84aed5dd2b31dfcc2f8d1d86dd71feab00e101992165aeab",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "changed_byte_32": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 511239,
+          "compressions": 2773,
+          "calls": 2749,
+          "instructions_including_ecalls": 153498,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "7d32b446ea6db6f41a039734edb407f0ffa7dd5bab0801c8a0a84007d3e87067",
+          "handoff_ram_sha256": "8a5a3b2d44afed5d9b78d6d739409c031e52a3dd4035f4460f37e1114725e285",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        },
+        "changed_byte_33": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 231097,
+          "compressions": 898,
+          "calls": 889,
+          "instructions_including_ecalls": 115246,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "34023c02156b6fb05bebe8a7937bf41812b1d64a8637386ee9f13118a1a7158a",
+          "handoff_ram_sha256": "46abadb1031d4b492b896260bc86d9b28c8b499a89fd17e8f0f37d8b4a8b15e6",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        },
+        "changed_byte_1953": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 235185,
+          "compressions": 926,
+          "calls": 917,
+          "instructions_including_ecalls": 115722,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "0102e1c3726eacd5e1dbbe7bbb34e3732b778ac3708d8c31305e9a995d63d7d3",
+          "handoff_ram_sha256": "76561fd556685218107bbe69cac6fa88fa906ad90231e8461646e572664ba729",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        },
+        "changed_byte_4240": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 602869,
+          "compressions": 3387,
+          "calls": 3358,
+          "instructions_including_ecalls": 165917,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "a7ae90d43d473b3230c337bac9af5800a6acc48d8c0cbcc46586954d464ee869",
+          "handoff_ram_sha256": "5e82435d39fc1b6ba09a73a3937631ca2d516c778607461dae34b4318312329a",
+          "handoff_regs_sha256": "aa1433fd6699f105e1da885a32d30295ac4a21a9b30963efafbb9f95238aab9e"
+        },
+        "zero_oracle": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 88829,
+          "compressions": 188,
+          "calls": 186,
+          "instructions_including_ecalls": 64575,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "05a60a3e7081e93f0994fb8b0a1bbb6819d7e85c2d9f85bb8627e9561bb76a90",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        },
+        "ones_oracle": {
+          "mode": "verify",
+          "exit": 1,
+          "cycles": 34817,
+          "compressions": 32,
+          "calls": 32,
+          "instructions_including_ecalls": 30689,
+          "mul_instructions": 0,
+          "ordered_query_sha256": "c7dcce0976ec849fd483844b838b230bf19aa967fe2cab7966be989ca0443da7",
+          "handoff_ram_sha256": "",
+          "handoff_regs_sha256": ""
+        }
+      }
+    }
+  }
+}
