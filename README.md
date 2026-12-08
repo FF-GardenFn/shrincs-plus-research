@@ -60,10 +60,11 @@ anyone else.
    tree populations, salt and gate as in the reference row: at least 2,820 bytes under the published security
    accounting, 2,815 even if each search is given the whole signing or key generation budget.
    Where: [the study](challenge/p824/k3/REPORT.md) and [how to rerun it](challenge/p824/k3/RUNS.md).
-   Since then the challenge's board has gone below this figure: entries at 2,803 bytes were verified on December 8,
-   2026 ([pull request 641](https://github.com/Layr-Labs/shrincs.golf/pull/641)). By their authors' description they
-   sharpen the security accounting that this floor takes as given, and compute Merkle nodes with two chained hash
-   calls, a node construction this study did not consider. We have not analyzed them.
+   As of this writing (December 8, 2026) the challenge's board has gone below this figure: entries at 2,803 bytes
+   were verified ([pull request 641](https://github.com/Layr-Labs/shrincs.golf/pull/641)). By their authors'
+   description they sharpen the security accounting that this floor takes as given, and compute Merkle nodes with
+   two chained hash calls, a node construction this study did not consider. We have not analyzed them, and we are no
+   longer following the board: later entries are not reflected here.
 6. **Negative results, with scripts.** Three structural ideas tested to a definite no: removing a forest round with
    parity constraints on the route; widening a radix to make room; replacing the forest by seed trees with a
    message-selected frontier (one earlier opening supplies nothing new, two openings each supply half the tree).
@@ -221,7 +222,8 @@ memory and one to three hours.
   entry was promoted while ours was being validated.
 - The 2,822-byte design is not a certificate. Its security chain is not finished.
 - The floor is a statement about one design family under one security accounting, not about every stateless
-  hash-based signature. Verified entries below it exist (2,803 bytes on December 8, 2026).
+  hash-based signature. Verified entries below it exist: 2,803 bytes as of December 8, 2026, when we stopped
+  following the board.
 - The kill tests show that specific designs fail a specific accounting. They are not attacks.
 
 ## Known issues
