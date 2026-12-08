@@ -18,6 +18,19 @@ Only the four entries marked VERIFIED below were checked by the challenge organi
 the stated level of evidence and may contain errors. Nothing here is endorsed by the organizer, by Blockstream, or by
 anyone else.
 
+## Find your way
+
+| To | Go to |
+|---|---|
+| see every research direction on one page, each with its question, result and status | [challenge/README.md](challenge/README.md) |
+| reuse the ranking decoder | [The ranking decoder](#the-ranking-decoder): its files, proofs, routine and ports |
+| reuse the subtree search | [The subtree search](#the-subtree-search): contract, security argument, programs |
+| check what the challenge organizer verified | [Status of each part](#status-of-each-part): four entries, each with its pull request |
+| continue the unfinished 2,822-byte design | [Continuing the 2,822-byte design](#continuing-the-2822-byte-design) |
+| see why this design family stops at 2,820 bytes, and what was tried and failed | [The floor and the negative results](#the-floor-and-the-negative-results) |
+| know what not to take at face value | [KNOWN-ISSUES.md](KNOWN-ISSUES.md) |
+| know whose work this builds on | [NOTICE.md](NOTICE.md) |
+
 ## What is new here
 
 1. **Dense layer labels (a ranking decoder).** Fixed-sum Winternitz signing normally draws digests until one has the
@@ -25,24 +38,31 @@ anyone else.
    converted directly into a digit tuple of the right sum by exact counting, with a small label carried in a tree
    sibling. No rejection loop, no checksum. In the four verified entries; adopted and credited by later leaders of the
    challenge.
+   Where: [the decoder, file by file](#the-ranking-decoder); the definitions are section 2 of
+   [challenge/f5/SPEC.md](challenge/f5/SPEC.md).
 2. **Folded count tables.** The decoder's tables are symmetric and mostly zero above a diagonal; storing half rows cut
    one entry's programs from 483,956 to 176,420 bytes with every proof intact.
+   Where: [challenge/p844f](challenge/p844f/) (verified) and [challenge/p848f](challenge/p848f/); the study that
+   sized the tables is [challenge/radical/f3-table-folding-study.md](challenge/radical/f3-table-folding-study.md).
 3. **The subtree search (first published here).** Every tree of the hypertree has leaves that are never used. Replace
    the label of such an unused subtree, as input to its parent, by the label XOR t for the first t that makes the two
    half-roots agree on a residue. The signature omits the residue and the verifier restores it from the half it
    computes. No counter is sent: the search's choice is absorbed by a value that already travels at full width. Worth
    one byte per site; three sites in the 2,822-byte design.
+   Where: one site, with a full certificate, in [challenge/p831](challenge/p831/); three sites in
+   [challenge/p824](challenge/p824/); [the pieces, file by file](#the-subtree-search).
 4. **Two prices for one signature bit.** In this design family, saving a bit by fewer chains and more grinding costs
    the signer about 45,000 hash blocks; saving it by the subtree search costs about 100. The cheap side is limited
    by the number of sites: agreements stacked on one root path multiply their moduli.
+   See also the exchange table in section 2 of [the floor study](challenge/p824/k3/REPORT.md).
 5. **A floor for the design family.** With chain counts, caps, sums, radices and packing all free, and the forest,
    tree populations, salt and gate as in the reference row: at least 2,820 bytes under the published security
-   accounting, 2,815 even if each search is given the whole signing or key generation budget
-   ([study and scripts](challenge/p824/k3/REPORT.md)).
+   accounting, 2,815 even if each search is given the whole signing or key generation budget.
+   Where: [the study](challenge/p824/k3/REPORT.md) and [how to rerun it](challenge/p824/k3/RUNS.md).
 6. **Negative results, with scripts.** Three structural ideas tested to a definite no: removing a forest round with
    parity constraints on the route; widening a radix to make room; replacing the forest by seed trees with a
    message-selected frontier (one earlier opening supplies nothing new, two openings each supply half the tree).
-   See [challenge/p824/k1](challenge/p824/k1/) and [challenge/p824/k3](challenge/p824/k3/).
+   Where: [one report per idea](#the-floor-and-the-negative-results).
 
 ## Status of each part
 
@@ -56,10 +76,10 @@ anyone else.
 
 | Folder | What | Size | Level |
 |---|---|---:|---|
-| [challenge/p852](challenge/p852/) | dense labels on the 2,854-byte leader (pull request 484) | 2,852 B | VERIFIED |
-| [challenge/p851](challenge/p851/) | the same on a second tree (pull request 495) | 2,851 B | VERIFIED |
-| [challenge/p848](challenge/p848/) | the same on a third tree (pull request 508) | 2,848 B | VERIFIED |
-| [challenge/p844f](challenge/p844f/) | folded tables (pull request 520) | 2,844 B | VERIFIED |
+| [challenge/p852](challenge/p852/) | dense labels on the 2,854-byte leader ([pull request 484](https://github.com/Layr-Labs/shrincs.golf/pull/484)) | 2,852 B | VERIFIED |
+| [challenge/p851](challenge/p851/) | the same on a second tree ([pull request 495](https://github.com/Layr-Labs/shrincs.golf/pull/495)) | 2,851 B | VERIFIED |
+| [challenge/p848](challenge/p848/) | the same on a third tree ([pull request 508](https://github.com/Layr-Labs/shrincs.golf/pull/508)) | 2,848 B | VERIFIED |
+| [challenge/p844f](challenge/p844f/) | folded tables ([pull request 520](https://github.com/Layr-Labs/shrincs.golf/pull/520)) | 2,844 B | VERIFIED |
 | [challenge/p831](challenge/p831/) | the subtree search in the top tree | 2,831 B | CERTIFIED |
 | [challenge/f5](challenge/f5/) | dense labels on the 2,871-byte tree | 2,870 B | CERTIFIED |
 | [challenge/tail8](challenge/tail8/), [challenge/tail7](challenge/tail7/) | earlier one-byte steps | 2,886 B, 2,887 B | CERTIFIED |
@@ -75,15 +95,110 @@ finished proofs. The files under `challenge/p824/lean2822/` are the ones that co
 
 ## Reusing the pieces
 
-- **The ranking decoder** does not depend on the tree it was first built on: the counting and ranking modules, the
-  decoder routine and its machine proof were carried onto three different trees by us and onto others by other teams.
-  Start from `challenge/p844f/`.
-- **The subtree search** applies to any Merkle tree with unused leaves whose two half-roots are both available to the
-  verifier, one computed and one transmitted. The contract is `challenge/p824/z1/SPEC.md`; the security argument is
-  `challenge/p824/z2/SECURITY.md`; a reference implementation and the RISC-V programs are under
-  `challenge/p824/machine-sv/`.
-- **The floor and the kill tests** are standalone Python 3 (standard library). Each report names its scripts and
-  their expected output.
+### The ranking decoder
+
+The ranking decoder does not depend on the tree it was first built on: the counting and ranking modules, the decoder
+routine and its machine proof were carried onto three different trees by us and onto others by other teams.
+Start from [challenge/p844f](challenge/p844f/), the last and smallest version. Its parts:
+
+| Part | File |
+|---|---|
+| Counting and ranking of fixed-sum digit tuples, proved generically in the radix, the two half lengths and the sum | [F5d/DenseRank.lean](challenge/p844f/submission/ShrincsGolfCandidate/F5d/DenseRank.lean) |
+| The lemmas the routine's table search uses, and fast evaluation for test vectors | [F5d/DenseRankSteps.lean](challenge/p844f/submission/ShrincsGolfCandidate/F5d/DenseRankSteps.lean) |
+| Label widths and the gate inequality on the accepted range | [F5d/DenseGate.lean](challenge/p844f/submission/ShrincsGolfCandidate/F5d/DenseGate.lean) |
+| The decoder's arithmetic and the count of accepted digests per label | [F5d/DenseFiber.lean](challenge/p844f/submission/ShrincsGolfCandidate/F5d/DenseFiber.lean) |
+| The tables as they sit in machine memory | [F5d/DenseAt.lean](challenge/p844f/submission/ShrincsGolfCandidate/F5d/DenseAt.lean) |
+| Machine proof of the routine `dense_eval`, block by block, with step and cycle bounds | [F5d/DenseEvalProof.lean](challenge/p844f/submission/ShrincsGolfCandidate/F5d/DenseEvalProof.lean) |
+| The routine's specification as the rest of the certificate uses it (`denseEval_spec`) | [Machine/WotsEvalProof.lean](challenge/p844f/submission/ShrincsGolfCandidate/F5_2871/Machine/WotsEvalProof.lean) |
+| Reference decoder in Python | [tools/dense_ref.py](challenge/p844f/tools/dense_ref.py) |
+| Table folding, and its check against the reference | [tools/fold_images.py](challenge/p844f/tools/fold_images.py), [tools/test_fold.py](challenge/p844f/tools/test_fold.py) |
+| The folded routine in RISC-V assembly, as written for the 2,848-byte images | [f5d_dense.s](challenge/p848f/asm/src/f5d_dense.s) |
+| Table generator and memory layout for those images | [tables.py](challenge/p848f/asm/tables.py), [LAYOUT.md](challenge/p848f/asm/LAYOUT.md) |
+
+The file headers record what each port restated: the label widths (`denseP`), the gate and the fiber counts for
+that tree's range of Merkle words (`DenseGate`, `DenseFiber`), the four literals of `splitLo_values` in
+`DenseRankSteps`, which follow the target sums, and the generated memory layout that `DenseAt` reads. `DenseRank` is
+proved generically, with the four layers as instances; it enumerates no tuple and has the kernel evaluate no table.
+
+The same decoder on each tree it was built on:
+
+| Tree | Folder | Level |
+|---|---|---|
+| the 2,871-byte tree, where it was first built | [challenge/f5](challenge/f5/), with the specification [SPEC.md](challenge/f5/SPEC.md) | CERTIFIED |
+| the 2,854-byte leader | [challenge/p852](challenge/p852/) | VERIFIED |
+| the radix-155 tree | [challenge/p851](challenge/p851/) | VERIFIED |
+| the 2,849-byte tree | [challenge/p848](challenge/p848/); folded tables in [challenge/p848f](challenge/p848f/) | VERIFIED; CERTIFIED |
+| another team's port of these files, with our folded tables | [challenge/p844f](challenge/p844f/) | VERIFIED |
+
+In `f5`, `p852`, `p851`, `p848` and `p848f` the assembly is under `asm/` (the routine is `asm/src/f5d_dense.s`) and
+the proofs under `lean/`; the first four also keep per-module build notes in their `NOTES-*.md` files.
+[NOTICE.md](NOTICE.md) names the submission each folder builds on.
+
+### The subtree search
+
+It applies to any Merkle tree with unused leaves whose two half-roots are both available to the verifier, one
+computed and one transmitted.
+
+| Part | File |
+|---|---|
+| The contract for three sites: scheme, search, failure, exact constants | [z1/SPEC.md](challenge/p824/z1/SPEC.md), [constants.json](challenge/p824/z1/constants.json) |
+| Executable reference scheme and the audit that regenerates the constants | [z1/reference.py](challenge/p824/z1/reference.py), [z1/audit.py](challenge/p824/z1/audit.py) |
+| The security argument (a proof plan with rational witnesses, not a compiled proof) | [z2/SECURITY.md](challenge/p824/z2/SECURITY.md) |
+| RISC-V programs, reference and tests for three sites | [machine-sv/](challenge/p824/machine-sv/), described in [MACHINE.md](challenge/p824/machine-sv/MACHINE.md) |
+| One site, with a full certificate: the construction | [p831/COMMON.md](challenge/p831/COMMON.md) |
+| One site: the search routine in assembly | [p831/machine/search.S](challenge/p831/machine/search.S) |
+| One site: reference implementation and test vectors | [p831/ref/](challenge/p831/ref/) |
+| One site: the Lean certificate | [p831/lean/](challenge/p831/lean/), build record in [release/NOTE.md](challenge/p831/release/NOTE.md) |
+| The 2,826-byte design on paper | [challenge/p826](challenge/p826/) |
+
+### Continuing the 2,822-byte design
+
+Start with [challenge/p824/README.md](challenge/p824/README.md) and
+[COMMON-2822.md](challenge/p824/COMMON-2822.md). Then:
+
+| What | Where |
+|---|---|
+| The Lean files that compiled (no omitted proof among them) | [lean2822/](challenge/p824/lean2822/) |
+| Statements with the proof omitted, each listed with its security group | [skel/](challenge/p824/skel/), list in [skel/FILES.txt](challenge/p824/skel/FILES.txt) |
+| Uncompiled drafts | [lanes/](challenge/p824/lanes/) |
+| Per-module notes: what each module needs, exports and assumes | [notes/](challenge/p824/notes/) |
+| Independent audits of the row | [s1/](challenge/p824/s1/), [t1/](challenge/p824/t1/) |
+
+Compiled: definitions, counts and correctness, budgets, and the three machine theorems (`Machine/KeygenProof`,
+`Machine/SignProof`, `Machine/VerifyProof`). Of the security chain, the groups marked `sec2` and `sec3` in
+`skel/FILES.txt` compiled; `sec4` to `sec10` and the final assembly are unfinished.
+
+### The floor and the negative results
+
+Standalone Python 3 (standard library). Each report names its scripts and their expected output.
+
+| Question | Answer | Report | Rerun |
+|---|---|---|---|
+| How small can this design family get? | 2,820 bytes; 2,815 with unlimited searches | [k3/REPORT.md](challenge/p824/k3/REPORT.md) | [k3/RUNS.md](challenge/p824/k3/RUNS.md) |
+| Can a forest round be removed by parity constraints on the route (2,774 bytes on the wire)? | No: coverage alone exceeds 4.32 times the allowance | [k1/NOTE-2774.md](challenge/p824/k1/NOTE-2774.md), [k1/REPORT-2.md](challenge/p824/k1/REPORT-2.md) | [k1/MOMENTS-2.md](challenge/p824/k1/MOMENTS-2.md) |
+| Can a wider node radix make room? | No: all 19 moduli fail; the first chain step's radix sets the bound | [k1/REPORT.md](challenge/p824/k1/REPORT.md) | [kill_test.py](challenge/p824/k1/kill_test.py) |
+| Can 16 seed trees with a message-selected frontier replace the forest (2,799 bytes or less)? | No: two earlier openings already cover more than 2^-76.226, against a threshold of 2^-105.3473 | [k3/FRONTIER.md](challenge/p824/k3/FRONTIER.md), [k3/REPORT-FRONTIER.md](challenge/p824/k3/REPORT-FRONTIER.md) | [k3/FRONTIER-RUNS.md](challenge/p824/k3/FRONTIER-RUNS.md) |
+
+Some reports quote their commands with a `work/` prefix; the scripts sit beside the report (see
+[KNOWN-ISSUES.md](KNOWN-ISSUES.md)). Earlier design studies and refutations are in
+[challenge/radical](challenge/radical/).
+
+### A size-bounded Merkle opening
+
+[frontier/](frontier/) is self-contained: [frontier.py](frontier/frontier.py) counts the openings and unpacks
+ranks, [opening.py](frontier/opening.py) opens and verifies and reproduces [vector.json](frontier/vector.json), and
+[check.py](frontier/check.py) is an independent exhaustive check on small cases.
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| [challenge/](challenge/) | 39 research directions, one folder each; the index is [challenge/README.md](challenge/README.md) |
+| [frontier/](frontier/) | the Merkle opening study above |
+| [NOTICE.md](NOTICE.md) | what this work builds on, entry by entry |
+| [KNOWN-ISSUES.md](KNOWN-ISSUES.md) | points in the documents not to take at face value |
+| [sources.lock.json](sources.lock.json) | pinned revisions of the external sources the work refers to |
+| [sync_formal_math.py](sync_formal_math.py), `upstream/` | restores one pinned source under `upstream/`, which is otherwise empty and not committed |
 
 ## Building the Lean parts
 
