@@ -29,7 +29,8 @@ Measured with the draft's own budget and costs, not the challenge's ([proposal/]
 | A shared top certificate | 704 saved per added input | several inputs signed with one key share the top one-time signature; twenty inputs save 13,293 bytes at 0.2% more signing work; each signature stays an ordinary one |
 
 Neither has a security proof for the complete scheme; [proposal/README.md](proposal/README.md) lists what is not
-established. The challenge's own techniques, below, do not carry over to the draft.
+established. The challenge's own techniques, below, do not carry over to the draft, and its sizes are not directly
+comparable with the draft's: the challenge counts 64-byte blocks of an idealized oracle, not SHA-256 compressions.
 
 ## Find your way
 
@@ -82,6 +83,7 @@ established. The challenge's own techniques, below, do not carry over to the dra
 6. **Negative results, with scripts.** Three structural ideas tested to a definite no: removing a forest round with
    parity constraints on the route; widening a radix to make room; replacing the forest by seed trees with a
    message-selected frontier (one earlier opening supplies nothing new, two openings each supply half the tree).
+   Each test shows that a design fails a specific accounting; none is an attack.
    Where: [one report per idea](#the-floor-and-the-negative-results).
 
 ## Status of each part
@@ -232,19 +234,6 @@ The Lean files are overlays on the organizer's project: each entry replaces `sub
 [Layr-Labs/shrincs.golf](https://github.com/Layr-Labs/shrincs.golf) at the commit its note names, and builds with
 that project's toolchain (Lean 4.33.1). The organizer's trees are not copied here. A full build needs about 24 GiB of
 memory and one to three hours.
-
-## What is not claimed
-
-- No entry here leads the challenge. Four were verified and none was ranked first: each time a smaller or leaner
-  entry was promoted while ours was being validated.
-- The 2,822-byte design is not a certificate. Its security chain is not finished.
-- The floor is a statement about one design family under one security accounting, not about every stateless
-  hash-based signature. Verified entries below it exist: 2,803 bytes as of December 8, 2026, when we stopped
-  following the board.
-- The kill tests show that specific designs fail a specific accounting. They are not attacks.
-- The two results under `proposal/` are priced designs and test signatures, not a security proof and not a
-  tested change to the draft. The challenge counts 64-byte blocks of an idealized oracle, not SHA-256
-  compressions, so sizes under `challenge/` are not directly comparable with the draft's.
 
 ## Known issues
 
