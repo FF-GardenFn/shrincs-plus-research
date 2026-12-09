@@ -1,0 +1,14 @@
+CHECKED size=5777 verify=(467, 2792) fixed=242 chains=45..510 mean sign=1707228.877095
+CHECKED b=9 suffix=[5073,5777) bytes=704 mean=512 p99=2,356 extra=3,577 (0.209521%) p99-extra=16,485 (0.965600%)
+  g=2 gross/net=704/693 packed=10,861 setup=4 added=3,581 batch-%=0.104878
+  g=5 gross/net=2,816/2,793 packed=26,092 setup=6 added=14,314 batch-%=0.167687
+  g=20 gross/net=13,376/13,293 packed=102,247 setup=14 added=67,977 batch-%=0.199086
+CHECKED b=18 suffix=[4369,5777) bytes=1408 mean=262,144 p99=1,207,216 extra=1,835,001 (107.484182%) p99-extra=8,450,505 (494.983720%)
+  g=2 gross/net=1,408/1,397 packed=10,157 setup=4 added=1,835,005 batch-%=53.742208
+  g=5 gross/net=5,632/5,609 packed=23,276 setup=6 added=7,340,010 batch-%=85.987416
+  g=20 gross/net=26,752/26,669 packed=88,871 setup=14 added=34,865,033 batch-%=102.110014
+CHECKED b=27 suffix=[3665,5777) bytes=2112 mean=134,217,728 p99=618,095,478 extra=939,524,089 (55032.110902%) p99-extra=4,326,668,339 (253432.237297%)
+  g=2 gross/net=2,112/2,101 packed=9,453 setup=4 added=939,524,093 batch-%=27516.055568
+  g=5 gross/net=8,448/8,425 packed=20,460 setup=6 added=3,758,096,362 batch-%=44025.688792
+  g=20 gross/net=40,128/40,045 packed=75,495 setup=14 added=17,850,957,705 batch-%=52280.505398
+CHECKED observed wall=0.027s CPU=0.021s peak_RSS=19.58 MiB

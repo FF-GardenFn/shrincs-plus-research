@@ -1,0 +1,69 @@
+CHECKED endpoint tail bound errors (compressions) avg: [(11, 4, 2.17343650963704e-10), (11, 5, 2.17343650963704e-10)]
+CHECKED endpoint tail bound errors (compressions) p99: [(14, 4, 1.313987237798038e-09), (14, 5, 1.313987237798038e-09)]
+CHECKED endpoint tail bound errors (compressions) avg10: [(11, 4, 7.044608859304994e-10), (11, 5, 7.044608859304994e-10)]
+CHECKED endpoint tail bound errors (compressions) avg25: [(11, 5, 3.9607882934395163e-10)]
+CHECKED numerical ledger (unrounded comparisons; bits are exponents).
+draft        5777 B  V 1577.614523404/2792  mean 1707228.877095319  P99 1707286  keygen 292351  reuse 130.237718224  abort inf  full min margin 0.000000  tunable min margin 2.237718224
+  bottom first [[9, 'T', 4, 0], [9, 'T', 4, 0], [9, 'T', 4, 0], [9, 'T', 4, 0], [9, 'T', 4, 0]]; FORS a/k/g 13/10/0; P[S>P99-1], P[S>P99] = 0.031345684997, 0.006455178119
+  saved B, avg, max, mean, p99, kg vs draft: 0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000
+  H=45; loose reuse 130.236475769952; ungated exact 130.237718224034; filter lifetime exponent inf
+  base bytes/avg/max/kg/fixed (5777, 1577.6145234035212, 2792, 292351, 1707492)
+  5 x T4, n=35, tips=10, suffix=267.122904681, mode=240, offset=0, p=0.000000000000, log2 admissible words 128.000000000, mean draws 0.000000000, miss exponent inf, class lifetime exponent inf
+review       5131 B  V 1571.000000000/1571  mean 1626440.864736566  P99 1634213  keygen 267263  reuse 128.338979384  abort 139.598153232  full min margin 0.000000  tunable min margin 0.338979384
+  bottom first [[8, 'C', 5, 81], [8, 'C', 5, 81], [8, 'C', 5, 81], [9, 'C', 4, 53], [9, 'C', 4, 53]]; FORS a/k/g 14/9/9; P[S>P99-1], P[S>P99] = 0.010000301382, 0.009995415153
+  saved B, avg, max, mean, p99, kg vs draft: 646.000000, 6.614523, 1221.000000, 80788.012359, 73073.000000, 25088.000000
+  H=42; loose reuse 128.337972271262; ungated exact 119.338979383910; filter lifetime exponent 12113997.130660942
+  base bytes/avg/max/kg/fixed (5131, 1571, 1571, 267263, 1621990)
+  3 x C5+81, n=26, tips=7, suffix=323.000000000, mode=402, offset=81, p=0.001915234087, log2 admissible words 118.971736450, mean draws 522.129386973, miss exponent 181.256067081, class lifetime exponent 139.671104580
+  2 x C4+53, n=32, tips=9, suffix=187.000000000, mode=240, offset=53, p=0.001954123863, log2 admissible words 119.000737632, mean draws 511.738287824, miss exponent 184.940163124, class lifetime exponent 143.940163124
+laneB        4987 B  V 2247.000000000/2247  mean 1452197.366452557  P99 1924727  keygen 215039  reuse 128.180816616  abort 757.766027471  full min margin 0.000000  tunable min margin 0.180816616
+  bottom first [[8, 'C', 5, 0], [8, 'C', 5, 0], [8, 'C', 5, 0], [8, 'C', 5, 0], [8, 'C', 5, 0]]; FORS a/k/g 13/10/15; P[S>P99-1], P[S>P99] = 0.010000060213, 0.009999983918
+  saved B, avg, max, mean, p99, kg vs draft: 790.000000, -669.385477, 545.000000, 255031.510643, -217441.000000, 77312.000000
+recommended  5115 B  V 1570.000000000/1570  mean 1523529.864736566  P99 1641678  keygen 133631  reuse 128.784194575  abort 139.598153232  full min margin 0.000000  tunable min margin 0.784194575
+  bottom first [[8, 'C', 5, 81], [8, 'C', 5, 81], [8, 'C', 5, 81], [9, 'C', 4, 53], [8, 'C', 4, 53]]; FORS a/k/g 14/9/13; P[S>P99-1], P[S>P99] = 0.010000006624, 0.009999701434
+  saved B, avg, max, mean, p99, kg vs draft: 662.000000, 7.614523, 1222.000000, 183699.012359, 65608.000000, 158720.000000
+  H=41; loose reuse 128.782872965304; ungated exact 115.784194574503; filter lifetime exponent 756393.867596264
+  base bytes/avg/max/kg/fixed (5115, 1570, 1570, 133631, 1488359)
+  3 x C5+81, n=26, tips=7, suffix=323.000000000, mode=402, offset=81, p=0.001915234087, log2 admissible words 118.971736450, mean draws 522.129386973, miss exponent 181.256067081, class lifetime exponent 139.671104580
+  2 x C4+53, n=32, tips=9, suffix=187.000000000, mode=240, offset=53, p=0.001954123863, log2 admissible words 119.000737632, mean draws 511.738287824, miss exponent 184.940163124, class lifetime exponent 143.940163124
+all          5115 B  V 1577.000000000/1577  mean 1523359.448719228  P99 1641504  keygen 267263  reuse 128.784194575  abort 147.984951024  full min margin 0.000000  tunable min margin 0.784194575
+  bottom first [[8, 'C', 4, 52], [8, 'C', 5, 80], [8, 'C', 5, 79], [8, 'C', 5, 79], [9, 'C', 4, 52]]; FORS a/k/g 14/9/13; P[S>P99-1], P[S>P99] = 0.010000305182, 0.009999999983
+  saved B, avg, max, mean, p99, kg vs draft: 662.000000, 0.614523, 1215.000000, 183869.428376, 65782.000000, 25088.000000
+avg          4971 B  V 2242.000000000/2242  mean 1677678.945862250  P99 1707274  keygen 215039  reuse 128.669890587  abort 128.990631841  full min margin 0.000000  tunable min margin 0.669890587
+  bottom first [[9, 'C', 4, 43], [8, 'C', 5, 77], [8, 'C', 6, 119], [8, 'C', 6, 119], [8, 'C', 5, 76]]; FORS a/k/g 13/10/11; P[S>P99-1], P[S>P99] = 0.010000389100, 0.009999168125
+  saved B, avg, max, mean, p99, kg vs draft: 806.000000, -664.385477, 550.000000, 29549.931233, 12.000000, 77312.000000
+max          5115 B  V 1577.000000000/1577  mean 1523359.448719228  P99 1641504  keygen 267263  reuse 128.784194575  abort 147.984951024  full min margin 0.000000  tunable min margin 0.784194575
+  bottom first [[8, 'C', 4, 52], [8, 'C', 5, 80], [8, 'C', 5, 79], [8, 'C', 5, 79], [9, 'C', 4, 52]]; FORS a/k/g 14/9/13; P[S>P99-1], P[S>P99] = 0.010000305182, 0.009999999983
+  saved B, avg, max, mean, p99, kg vs draft: 662.000000, 0.614523, 1215.000000, 183869.428376, 65782.000000, 25088.000000
+mean         5115 B  V 1577.000000000/1577  mean 1523359.448719228  P99 1641504  keygen 267263  reuse 128.784194575  abort 147.984951024  full min margin 0.000000  tunable min margin 0.784194575
+  bottom first [[8, 'C', 4, 52], [8, 'C', 5, 80], [8, 'C', 5, 79], [8, 'C', 5, 79], [9, 'C', 4, 52]]; FORS a/k/g 14/9/13; P[S>P99-1], P[S>P99] = 0.010000305182, 0.009999999983
+  saved B, avg, max, mean, p99, kg vs draft: 662.000000, 0.614523, 1215.000000, 183869.428376, 65782.000000, 25088.000000
+p99          5067 B  V 1577.000000000/1577  mean 1585017.813970930  P99 1821287  keygen 215039  reuse 128.832113637  abort 128.196930675  full min margin 0.000000  tunable min margin 0.196930675
+  bottom first [[9, 'C', 4, 46], [9, 'C', 4, 46], [9, 'C', 5, 82], [8, 'C', 5, 83], [8, 'C', 5, 82]]; FORS a/k/g 12/10/14; P[S>P99-1], P[S>P99] = 0.010000136290, 0.009999983697
+  saved B, avg, max, mean, p99, kg vs draft: 710.000000, 0.614523, 1215.000000, 122211.063124, -114001.000000, 77312.000000
+kg           5115 B  V 1577.000000000/1577  mean 1523359.448719228  P99 1641504  keygen 267263  reuse 128.784194575  abort 147.984951024  full min margin 0.000000  tunable min margin 0.784194575
+  bottom first [[8, 'C', 4, 52], [8, 'C', 5, 80], [8, 'C', 5, 79], [8, 'C', 5, 79], [9, 'C', 4, 52]]; FORS a/k/g 14/9/13; P[S>P99-1], P[S>P99] = 0.010000305182, 0.009999999983
+  saved B, avg, max, mean, p99, kg vs draft: 662.000000, 0.614523, 1215.000000, 183869.428376, 65782.000000, 25088.000000
+reserve1     5131 B  V 1571.000000000/1571  mean 1628488.864736566  P99 1643427  keygen 267263  reuse 129.338979384  abort 139.598153232  full min margin 0.000000  tunable min margin 1.338979384
+  bottom first [[8, 'C', 5, 81], [8, 'C', 5, 81], [8, 'C', 5, 81], [9, 'C', 4, 53], [9, 'C', 4, 53]]; FORS a/k/g 14/9/10; P[S>P99-1], P[S>P99] = 0.010001715542, 0.009999272822
+  saved B, avg, max, mean, p99, kg vs draft: 646.000000, 6.614523, 1221.000000, 78740.012359, 63859.000000, 25088.000000
+reserve2     5131 B  V 1571.000000000/1571  mean 1632584.864736566  P99 1662197  keygen 267263  reuse 130.338979384  abort 139.598153232  full min margin 0.000000  tunable min margin 2.338979384
+  bottom first [[8, 'C', 5, 81], [8, 'C', 5, 81], [8, 'C', 5, 81], [9, 'C', 4, 53], [9, 'C', 4, 53]]; FORS a/k/g 14/9/11; P[S>P99-1], P[S>P99] = 0.010000086853, 0.009998865915
+  saved B, avg, max, mean, p99, kg vs draft: 646.000000, 6.614523, 1221.000000, 74644.012359, 45089.000000, 25088.000000
+avg10        5099 B  V 1704.000000000/1704  mean 1383861.717513889  P99 1413481  keygen 267263  reuse 128.669890587  abort 128.180688653  full min margin 0.000000  tunable min margin 0.180688653
+  bottom first [[8, 'C', 5, 83], [8, 'C', 5, 82], [8, 'C', 5, 82], [8, 'C', 5, 82], [9, 'C', 4, 53]]; FORS a/k/g 13/10/11; P[S>P99-1], P[S>P99] = 0.010000713225, 0.009999492212
+  saved B, avg, max, mean, p99, kg vs draft: 678.000000, -126.385477, 1088.000000, 323367.159581, 293805.000000, 25088.000000
+avg25        5003 B  V 1837.000000000/1837  mean 1546575.799181293  P99 1576197  keygen 215039  reuse 128.669890587  abort 128.164653173  full min margin 0.000000  tunable min margin 0.164653173
+  bottom first [[9, 'C', 5, 82], [8, 'C', 5, 82], [8, 'C', 5, 82], [8, 'C', 5, 83], [8, 'C', 5, 82]]; FORS a/k/g 13/10/11; P[S>P99-1], P[S>P99] = 0.010000893291, 0.009999672255
+  saved B, avg, max, mean, p99, kg vs draft: 774.000000, -259.385477, 955.000000, 160653.077914, 131089.000000, 77312.000000
+CHECKED resource and size certificates (multisets, AM-GM survivors, surviving shorter geometries): [('all', 74, 0, 0), ('avg', 211, 4, 0), ('max', 74, 0, 0), ('mean', 74, 0, 0), ('p99', 69, 1, 0), ('kg', 74, 0, 0), ('reserve1', 79, 1, 0), ('reserve2', 66, 0, 0), ('avg10', 108, 0, 0), ('avg25', 122, 0, 0)]
+CHECKED full-search work counters: [('all', {'fully_scored': 6, 'improvements': 2, 'multisets': 75, 'structural_pairs': 2}), ('avg', {'fully_scored': 16, 'improvements': 10, 'multisets': 280, 'structural_pairs': 20}), ('max', {'fully_scored': 6, 'improvements': 2, 'multisets': 75, 'structural_pairs': 2}), ('mean', {'fully_scored': 6, 'improvements': 2, 'multisets': 75, 'structural_pairs': 2}), ('p99', {'fully_scored': 8, 'improvements': 4, 'multisets': 74, 'structural_pairs': 4}), ('kg', {'fully_scored': 6, 'improvements': 2, 'multisets': 75, 'structural_pairs': 2}), ('reserve1', {'fully_scored': 5, 'improvements': 2, 'multisets': 79, 'structural_pairs': 1}), ('reserve2', {'fully_scored': 5, 'improvements': 2, 'multisets': 66}), ('avg10', {'fully_scored': 7, 'improvements': 3, 'multisets': 113, 'structural_pairs': 3}), ('avg25', {'fully_scored': 10, 'improvements': 6, 'multisets': 157, 'structural_pairs': 6})]
+CHECKED short-height forest survivors: 0
+DERIVED ideal raw full-digest target 256 bits (margin 128); any of 2^40 known full digests >= 216 (margin 88).
+CHECKED fixed-target cap under 16-byte output: 128; literal +1 and +2 feasible designs: 0, 0.
+DERIVED percentage saved (recommended) 11.459235%; lane B avg rise 42.430230%.
+DERIVED avg10: 678 bytes saved, avg rises by 126.385476596 (8.011176%).
+DERIVED avg25: 774 bytes saved, avg rises by 259.385476596 (16.441626%).
+DERIVED avg: 806 bytes saved, avg rises by 664.385476596 (42.113296%).
+DERIVED p99: 710 bytes saved, p99 rises by 114001.000000000 (6.677323%).
+CHECKED 34 distinct fully evaluated configurations; all fields in candidates.tsv.

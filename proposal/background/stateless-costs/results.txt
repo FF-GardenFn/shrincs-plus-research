@@ -1,0 +1,99 @@
+Calibration
+CHECKED baseline bytes=5777; V=467..2792; mean=1707228.877095 -> 1,707,229; stateless KG=292351
+CHECKED V/B=0.483295828; T=10; T_k=3; FORS build=245753; H_msg=4; PRF_msg=3
+CHECKED WOTS chains=35; suffix min/mean/max=45/267.122904681/510; leaf=570
+CHECKED ITSR=130.237718 bits (omitted probability < 4.92e-75); conservative screen=130.236476 bits
+CHECKED work-factor target: min(128,ITSR) = 128 classical; category-1 target 64 quantum (specification, not a QROM bound).
+
+Round coverage
+CHECKED source load: coverage <= 1506744997644522711747396022709925/2^224 (113.784937594 bits)
+CHECKED 2^40 requests, 2^37 positions: <= 1482972697366682177608533963147670/2^224 (113.807880832 bits)
+CHECKED reweighted coverage bits for heights 37..42: 113.808, 121.005, 126.632, 131.061, 134.609, 137.541
+
+Forest costs
+CHECKED rounded indexed forest example: 54 nodes, 528 verify, 637183 build, 1.000000 mean message draws.
+CHECKED PORS control: Pr[I<=151]=0.000132922
+
+Family search
+TW         abs      [5777, 5457, 5137]
+TW         483      [5825, 5457, 5137]
+TW         820      [5777, 5457, 5137]
+TW         both     [6193, 5457, 5137]
+TW         printed  [5777, 5457, 5137]
+TW         kg       [5777, 5777, 5777]
+padded-TW  abs      [5777, 5457, 5137]
+padded-TW  483      [5825, 5457, 5137]
+padded-TW  820      [5537, 5441, 4897]
+padded-TW  both     [6193, 5457, 5137]
+padded-TW  printed  [5777, 5457, 5137]
+padded-TW  kg       [5777, 5777, 5777]
+T+gate     abs      [5553, 5057, 4865]
+T+gate     483      [5825, 5057, 4865]
+T+gate     820      [5553, 5057, 4865]
+T+gate     both     [5953, 5057, 4865]
+T+gate     printed  [5777, 5057, 4865]
+T+gate     kg       [5777, 5553, 5425]
+C          abs      [5387, 5067, 4633]
+C          483      [5387, 5067, 4777]
+C          820      [5213, 4987, 4633]
+C          both     [5387, 5067, 4777]
+C          printed  [5387, 5067, 4777]
+C          kg       [5387, 5195, 5195]
+C+gate     abs      [4987, 4747, 4233]
+C+gate     483      [4987, 4747, 4489]
+C+gate     820      [4973, 4587, 4233]
+C+gate     both     [4987, 4747, 4489]
+C+gate     printed  [4987, 4747, 4489]
+C+gate     kg       [4987, 4907, 4875]
+PORS       abs      [5281, 4881, 4641]
+PORS       483      [5553, 4881, 4641]
+PORS       820      [5281, 4881, 4641]
+PORS       both     [5553, 4881, 4641]
+PORS       printed  [5553, 4881, 4641]
+PORS       kg       [5553, 5265, 5169]
+rank       abs      [5345, 4945, 4641]
+rank       483      [5361, 4977, 4705]
+rank       820      [5265, 4897, 4641]
+rank       both     [5361, 4977, 4705]
+rank       printed  [5361, 4977, 4705]
+rank       kg       [5361, 5105, 5105]
+dense      abs      [5110, 4662, 4453]
+dense      483      [5126, 4742, 4453]
+dense      820      [5015, 4662, 4422]
+dense      both     [5126, 4742, 4453]
+dense      printed  [5126, 4742, 4453]
+dense      kg       [5126, 4870, 4790]
+rounds     abs      [3318, 2949, 2693]
+rounds     483      [3638, 3141, 3077]
+rounds     820      [3318, 2949, 2821]
+rounds     both     [3638, 3141, 3077]
+rounds     printed  [3638, 3141, 3077]
+rounds     kg       [3638, 3205, 3205]
+subtree    abs      [3331, 3026, 2708]
+subtree    483      [3651, 3154, 3106]
+subtree    820      [3331, 3026, 2834]
+subtree    both     [3651, 3154, 3106]
+subtree    printed  [3651, 3154, 3092]
+subtree    kg       [3651, 3218, 3218]
+
+Independent recount and matched changes
+CHECKED board arithmetic: V/S=0.820193; caps at 2803 B: literal .483=1353, literal .82=2298, challenge=2299
+CHECKED gap=2974; 4987 saves 790 (26.6%); 3638 saves 2139 (71.9%), 835 above board.
+CHECKED board-native two-hash change: 37/8=4.625 bytes of fields; z1 literal padded SHA: 2314+2294=4608 verifier blocks.
+CHECKED 180 grid and sensitivity cells: field capacity, sibling walks, verifier, keygen, caps.
+CHECKED controls: R34/16/211 -> R29/25/337; R27/32/403 -> G24/32/314; 15 carried bits, K=7855999; PORS I=136->108
+checksum to C4: saved 230 B; delta mean -125083.5; V -1350; KG -25088
+independent 10-bit gate; delete one FORS tree: saved 224 B; delta mean -20483.0; V -14; KG +0
+rank only, radix 16: saved 80 B; delta mean -43462.9; V -1500; KG -8704
+larger radix 16 to 25: saved 400 B; delta mean +460675.0; V +625; KG +92160
+rank rejection, radix 32: saved 225 B; delta mean +79103.3; V -445; KG -49664
+dense label on that rejection: saved 9 B; delta mean +0.0; V +0; KG +0
+pack its unchanged counter range: saved 1 B; delta mean +0.0; V +0; KG +0
+PORS path-length filter: saved 448 B; delta mean +117881.1; V -28; KG +0
+linked rounds in place of FORS: saved 1376 B; delta mean +391430.0; V +385; KG +0
+one searched byte, both halves available: saved 1 B; delta mean +510.0; V +0; KG +510
+double two levels, keep 128 bits: saved 0 B; delta mean +28.0; V +10; KG +6
+double and shorten two levels (cost only): saved 1 B; delta mean +28.0; V +10; KG +6
+
+Report
+CHECKED wrote REPORT.md: ten numeric family grids and two unpriced grids.

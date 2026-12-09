@@ -1,0 +1,4 @@
+CHECKED d1-g2: 2 originals identical to expansion; all verified; [5073:5777] SHA256=9c449ae951ea1a4663e9c747e9b6472eed6d140ac4c4ab63a17cc4efdc95783d
+CHECKED d1-g5: 5 originals identical to expansion; all verified; [5073:5777] SHA256=81ddcb1d2d99ae069496be074763144808f900f2803d1e0a0a6a4245036d4039
+CHECKED d2-g2: 2 originals identical to expansion; all verified; [4369:5777] SHA256=9d8d79be045816ae8e6cd85a3fe1b44967a290d6d2e3d3d12ddb7db5459f599d
+CHECKED observed wall=0.044s CPU=0.027s peak_RSS=19.30 MiB

@@ -18,10 +18,24 @@ Only the four entries marked VERIFIED below were checked by the challenge organi
 the stated level of evidence and may contain errors. Nothing here is endorsed by the organizer, by Blockstream, or by
 anyone else.
 
+## For the Bitcoin proposal: two size reductions
+
+Measured with the draft's own budget and costs, not the challenge's ([proposal/](proposal/)):
+
+| | Bytes | What it is |
+|---|---:|---|
+| The draft's stateless signature | 5,777 | |
+| Mixed layers | 5,131 | lower than the draft on every cost measured, with a slightly larger reuse margin; not the standardized algorithm |
+| A shared top certificate | 704 saved per added input | several inputs signed with one key share the top one-time signature; twenty inputs save 13,293 bytes at 0.2% more signing work; each signature stays an ordinary one |
+
+Neither has a security proof for the complete scheme; [proposal/README.md](proposal/README.md) lists what is not
+established. The challenge's own techniques, below, do not carry over to the draft.
+
 ## Find your way
 
 | To | Go to |
 |---|---|
+| see what applies to the Bitcoin proposal's draft | [proposal/README.md](proposal/README.md): two size reductions, their evidence and their limits |
 | see every research direction on one page, each with its question, result and status | [challenge/README.md](challenge/README.md): current work first, then the archive |
 | reuse the ranking decoder | [The ranking decoder](#the-ranking-decoder): its files, proofs, routine and ports |
 | reuse the subtree search | [The subtree search](#the-subtree-search): contract, security argument, programs |
@@ -95,6 +109,8 @@ anyone else.
 | [archive/carry1](archive/carry1/) | a carry plan toward 2,874 bytes, partly built | 2,874 B | PARTIAL BUILD |
 | [challenge/radical](challenge/radical/) | design studies and refutations | | PAPER |
 | [frontier](frontier/) | a size-bounded Merkle opening selected by rank | | LOCAL |
+| [proposal/mixed-layers](proposal/mixed-layers/) | a stateless design for the proposal's draft, lower on every cost | 5,131 B | PAPER |
+| [proposal/shared-certificate](proposal/shared-certificate/) | one top certificate for several signatures of one key; nine test signatures from an independent implementation, not checked against the draft's reference code | 704 B per added input | LOCAL |
 | the other folders under [archive](archive/) | earlier encodings (fixed sums, packed and windowed wires, pads, matched fields), from 5,232 bytes down | | mostly LOCAL; each has its status in [the archive index](archive/README.md) |
 
 The unfinished 2,822-byte design contains proofs marked as skeletons (statements with the proof omitted) under
@@ -203,6 +219,7 @@ ranks, [opening.py](frontier/opening.py) opens and verifies and reproduces [vect
 |---|---|
 | [challenge/](challenge/) | the 10 current directions, one folder each; [challenge/README.md](challenge/README.md) indexes these and the archive |
 | [archive/](archive/) | the 29 earlier directions, superseded and kept in full; index in [archive/README.md](archive/README.md) |
+| [proposal/](proposal/) | two size reductions for the Bitcoin proposal's stateless signature, with the studies behind them |
 | [frontier/](frontier/) | the Merkle opening study above |
 | [NOTICE.md](NOTICE.md) | what this work builds on, entry by entry |
 | [KNOWN-ISSUES.md](KNOWN-ISSUES.md) | points in the documents not to take at face value |
@@ -225,6 +242,9 @@ memory and one to three hours.
   hash-based signature. Verified entries below it exist: 2,803 bytes as of December 8, 2026, when we stopped
   following the board.
 - The kill tests show that specific designs fail a specific accounting. They are not attacks.
+- The two results under `proposal/` are priced designs and test signatures, not a security proof and not a
+  tested change to the draft. The challenge counts 64-byte blocks of an idealized oracle, not SHA-256
+  compressions, so sizes under `challenge/` are not directly comparable with the draft's.
 
 ## Known issues
 

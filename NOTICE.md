@@ -26,6 +26,10 @@ License 2.0 (see [LICENSE](LICENSE)).
   Each entry's own `release/` folder holds the dependency declaration and the public note that was, or would have been,
   submitted with it. The authors of those entries are credited in the challenge's records under those identifiers; we
   thank them. If an attribution here is incomplete or wrong, please open an issue and it will be corrected.
+- **The proposed specification**, [SHRINCS/shrincs-bip](https://github.com/SHRINCS/shrincs-bip), by its authors, licensed
+  CC0-1.0 or MIT. The studies under `proposal/` measure changes against it at commit
+  `f6ec72bce4835a4b881a759c464c34c1aeb6d7a8`. It is not copied here; `proposal/fetch_sources.py` fetches it. The
+  implementation in `proposal/shared-certificate/stateless.py` was written from its text.
 - **Published techniques.** Constant-sum Winternitz encoding and the other published ideas the designs use are cited in
   the documents where they are used.
 

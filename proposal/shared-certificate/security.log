@@ -1,0 +1,25 @@
+CHECKED independent: 130.23771822403 bits
+CHECKED fair g=2: 130.23771822280 / 130.23771759152 / 130.23739440654
+CHECKED fair g=5: 130.23771821910 / 130.23771569396 / 130.23642322440
+CHECKED fair g=20: 130.23771820061 / 130.23770620621 / 130.23157338385
+CHECKED fair g=100: 130.23771810197 / 130.23765560552 / 130.20587659327
+CHECKED fair g=1000: 130.23771699229 / 130.23708642359 / 129.93448324850
+CHECKED append g=2: prefix-only [129.91,129.92] (favored=149/512); full feedback [129.84,129.92]; prefix known before requests [127.71,127.72]; single favored prefix <= 130.23105 bits
+CHECKED append g=5: prefix-only [128.45,128.47] (favored=54/512); full feedback [128.30,128.47]; prefix known before requests [123.84,123.86]; single favored prefix <= 130.04473 bits
+CHECKED append g=20: prefix-only [123.85,123.88] (favored=9/512); full feedback [123.51,123.88]; prefix known before requests [116.52,116.53]; single favored prefix <= 125.47933 bits
+CHECKED append g=100: prefix-only [114.58,114.67] (favored=1/512); full feedback [114.05,114.67]; prefix known before requests [105.65,105.67]; single favored prefix <= 114.66503 bits
+CHECKED append g=1000: prefix-only [100.58,100.73] (favored=1/512); full feedback [99.83,100.73]; prefix known before requests [91.70,91.73]; single favored prefix <= 100.72477 bits
+CHECKED append g=6: prefix-only [128.01,128.03] (favored=43/512); full feedback [127.84,128.03]; prefix known before requests [122.99,123.00]; single favored prefix <= 129.89220 bits
+CHECKED append g=7: prefix-only [127.60,127.62] (favored=35/512); full feedback [127.41,127.62]; prefix known before requests [122.24,122.26]; single favored prefix <= 129.68557 bits
+CHECKED all accepted in one 9-bit prefix: conditional 86.92143480, uniform target 95.92143480; mean visits there=16
+CHECKED all accepted in one 18-bit prefix: conditional 6.61460121, uniform target 24.61460121; mean visits there=8192
+CHECKED all accepted in one 27-bit prefix: conditional < 1e-220, uniform target 27.00000000; mean visits there=4194304
+CHECKED free prefixes b=9, prefix-only worst: 95.92143480 bits
+CHECKED free prefixes b=18, prefix-only worst: 24.61460121 bits
+CHECKED free prefixes b=27, prefix-only worst: [20.2475,20.2477] bits; equal allocation over 142 prefixes attains 20.24763759
+CHECKED append g=2 any feedback; 18 / 27 bits: [127.66,129.92] / [126.73,129.92]
+CHECKED append g=5 any feedback; 18 / 27 bits: [123.76,128.47] / [122.64,128.47]
+CHECKED append g=20 any feedback; 18 / 27 bits: [116.23,123.88] / [114.71,123.88]
+CHECKED append g=100 any feedback; 18 / 27 bits: [104.00,114.67] / [101.84,114.67]
+CHECKED append g=1000 any feedback; 18 / 27 bits: [78.50,100.73] / [75.41,100.72]
+CHECKED observed wall=0.250s CPU=0.244s peak_RSS=15.55 MiB

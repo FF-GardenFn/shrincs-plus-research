@@ -1,0 +1,139 @@
+{
+  "public_key": "202122232425262728292a2b2c2d2e2f017bd5a63a0ec4689a6e7ab02a58182b5e9f327b1a1f0911749bd72e9c504663",
+  "test_seed": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f",
+  "context": "",
+  "groups": [
+    {
+      "label": "d1-g2",
+      "depth": 1,
+      "nonce": "70d54922311e86244713a2f143db1435",
+      "members": [
+        {
+          "input": 1,
+          "message": "b44384acf7acef091301a3157bf6a26627ee0118c84e79ed7616a737729930a1",
+          "R": "d76806f0e860b4e1b05e79adc310e325",
+          "tree": "5dbfa3608",
+          "leaf": 401,
+          "sha256": "713158daf011ff55ecaaedec9bc58c6cec0cea6be894c6ac5dfc4ee9fcf7e58d"
+        },
+        {
+          "input": 4,
+          "message": "23535cbcc82fddc48d04987770b04e6563b7e62100e2129937ac0f21bac5be6a",
+          "R": "cbc96449de1144b5a8af398456c1093e",
+          "tree": "5def9726a",
+          "leaf": 326,
+          "sha256": "8fc9d97b75c36e073be88eef21c9c9a645efb0322fe2b2e06cddc42ab13c75f0"
+        }
+      ],
+      "prefix": 187,
+      "suffix_size": 704,
+      "suffix_sha256": "9c449ae951ea1a4663e9c747e9b6472eed6d140ac4c4ab63a17cc4efdc95783d",
+      "trials": [
+        1,
+        131
+      ],
+      "verify_blocks": [
+        1577,
+        1532
+      ]
+    },
+    {
+      "label": "d1-g5",
+      "depth": 1,
+      "nonce": "ac936468d919ec80e4f9793b4255c5a4",
+      "members": [
+        {
+          "input": 1,
+          "message": "50515ea844cf62058ff8d03a4d65f6c5054ee00aa59ca0d78e51f8b342e414d0",
+          "R": "b398fb452533838b77b8d5a3477cada0",
+          "tree": "0fe92c00b",
+          "leaf": 55,
+          "sha256": "f63f7893a524e8fa92a93897baf48b71d2515051bc9f9c66cb71216ce5f83071"
+        },
+        {
+          "input": 4,
+          "message": "583a2a6479cbf447f6e3cb15ea658ec4b298511ab276f72ab2a09d0d24bd0d0b",
+          "R": "a8039c595dfb811c67d6bcbfa2d065b6",
+          "tree": "0fa963154",
+          "leaf": 123,
+          "sha256": "80ccc1d24b1d122fe38bffb64f2ff1e2f3b38cf18df375ab6fdffeb32efab34e"
+        },
+        {
+          "input": 7,
+          "message": "bd8352f382ab4a5d8fe28485706214ecee076eca8f005f1e996afd77894738b1",
+          "R": "a0512b648a96b0cb35ff4af2b027462b",
+          "tree": "0faf36897",
+          "leaf": 200,
+          "sha256": "0c90696b79422785bdc3382db5fffe489edf7658b20ef0bafa1813bafb8f5f96"
+        },
+        {
+          "input": 10,
+          "message": "f5c7d43ccdec2d42eb4b5e04f7afc106bbf76538db6d2be603ce58341f69dce2",
+          "R": "09f6d243a31e37fe0fc9b6ad58d44cf2",
+          "tree": "0fa1e8168",
+          "leaf": 315,
+          "sha256": "45313225190ade656d7bb7af5357a43cb9985b3ad2b33f30a3d55a902a67afb0"
+        },
+        {
+          "input": 13,
+          "message": "d66088341e2905b536b82b1f7229828d9f938d30828c624406807bd311d3472e",
+          "R": "26e472144508fda4bfbcc94c55d536e1",
+          "tree": "0f80ed30b",
+          "leaf": 417,
+          "sha256": "81adf0deabdca1a62dca36f56c6f7c5ba6068df56b2005d79f24c6036b0ad2a6"
+        }
+      ],
+      "prefix": 31,
+      "suffix_size": 704,
+      "suffix_sha256": "81ddcb1d2d99ae069496be074763144808f900f2803d1e0a0a6a4245036d4039",
+      "trials": [
+        1,
+        429,
+        234,
+        1681,
+        21
+      ],
+      "verify_blocks": [
+        1457,
+        1457,
+        1487,
+        1577,
+        1637
+      ]
+    },
+    {
+      "label": "d2-g2",
+      "depth": 2,
+      "nonce": "374467b146b13ff8a58d97f4e9052938",
+      "members": [
+        {
+          "input": 1,
+          "message": "80e1a9a1a840f05c09409f2b0801384f38fc237d3471a5b674f32a242a977d47",
+          "R": "c75c3e0e8b22312e496d37693253e837",
+          "tree": "52ef5bac9",
+          "leaf": 14,
+          "sha256": "05dbc6d3239d93e54bd146872820c5cd9f6fc005f73712eb57d3e927d000ae29"
+        },
+        {
+          "input": 4,
+          "message": "8854adc26a75a20acf3e8717f6d3c182947c52a6a8f5b8140d842cc1bf6fb739",
+          "R": "0cd5401b78579d322687cad91c37f9f2",
+          "tree": "52ef56fea",
+          "leaf": 264,
+          "sha256": "e4bef3bc47b8512a3bb336c166f16182c1490b5c2d9bbc883f6b9f720542c637"
+        }
+      ],
+      "prefix": 84925,
+      "suffix_size": 1408,
+      "suffix_sha256": "9d8d79be045816ae8e6cd85a3fe1b44967a290d6d2e3d3d12ddb7db5459f599d",
+      "trials": [
+        1,
+        167150
+      ],
+      "verify_blocks": [
+        1607,
+        1682
+      ]
+    }
+  ]
+}

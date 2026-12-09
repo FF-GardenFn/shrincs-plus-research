@@ -31,5 +31,12 @@
       "bip-0360.mediawiki": "d010d3ec60bc04a049960b62939433a75301c57d88c9e77ecc9a48f4fd0cafcd",
       "bip-0361.mediawiki": "9d2f8db497cb0aa7054b05d4da0a74668096a8bbd9ea28b8c02b607e08620b9b"
     }
+  },
+  "shrincs_spec_proposal": {
+    "url": "https://github.com/SHRINCS/shrincs-bip",
+    "revision": "f6ec72bce4835a4b881a759c464c34c1aeb6d7a8",
+    "file_sha256": {
+      "SHRINCS.md": "f71449de33e9a60209f363772d8cc90c1d027c0e3e429f16d47d2fab265f8e82"
+    }
   }
 }

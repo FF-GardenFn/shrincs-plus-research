@@ -1,0 +1,10 @@
+CHECKED public key: 202122232425262728292a2b2c2d2e2f017bd5a63a0ec4689a6e7ab02a58182b5e9f327b1a1f0911749bd72e9c504663
+CHECKED d1-g2: prefix=187; trees=5dbfa3608,5def9726a; bottom leaves=[401, 326]; trials=[1, 131]
+  SHA256 [5073:5777]=9c449ae951ea1a4663e9c747e9b6472eed6d140ac4c4ab63a17cc4efdc95783d; plain=11554 grouped=10861; exact+verified=2; blocks=[1577, 1532]
+CHECKED d1-g5: prefix=31; trees=0fe92c00b,0fa963154,0faf36897,0fa1e8168,0f80ed30b; bottom leaves=[55, 123, 200, 315, 417]; trials=[1, 429, 234, 1681, 21]
+  SHA256 [5073:5777]=81ddcb1d2d99ae069496be074763144808f900f2803d1e0a0a6a4245036d4039; plain=28885 grouped=26092; exact+verified=5; blocks=[1457, 1457, 1487, 1577, 1637]
+CHECKED d2-g2: prefix=84925; trees=52ef5bac9,52ef56fea; bottom leaves=[14, 264]; trials=[1, 167150]
+  SHA256 [4369:5777]=9d8d79be045816ae8e6cd85a3fe1b44967a290d6d2e3d3d12ddb7db5459f599d; plain=11554 grouped=10157; exact+verified=2; blocks=[1607, 1682]
+CHECKED malformed length/tag/map/key/route rejected; changed message/context/companion root/FORS/certificate rejected
+CHECKED 256 nine-bit searches: total=131479 mean=513.590 median=327 empirical-p99=2225 range=5..4108 sample-SD=535.741
+CHECKED observed wall=8.097s CPU=8.046s peak_RSS=23.52 MiB
