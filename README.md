@@ -244,6 +244,7 @@ instead of silently edited. The index of all research directions is [challenge/R
 
 Apache License 2.0 ([LICENSE](LICENSE)). This work builds on the challenge's project and on entries by other
 participants, all under the same licence; see [NOTICE.md](NOTICE.md).
+To cite this work, use [CITATION.cff](CITATION.cff), or the "Cite this repository" button on GitHub.
 
 ## Authors
 

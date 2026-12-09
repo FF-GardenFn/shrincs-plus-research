@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "SHRINCS+ signature-size research"
+type: software
+authors:
+  - name: "F&F"
+    website: "https://github.com/FF-GardenFn"
+repository-code: "https://github.com/FF-GardenFn/shrincs-plus-research"
+url: "https://github.com/FF-GardenFn/shrincs-plus-research"
+license: Apache-2.0
+date-released: 2026-12-08
+abstract: >-
+  Research material on stateless hash-based signatures: a ranking decoder for
+  fixed-sum one-time signatures, a subtree search, a size floor and negative
+  results from the SHRINCS+ signature-size challenge, and two size reductions
+  for the stateless signature of the proposed Bitcoin cryptography upgrade.
+keywords:
+  - hash-based signatures
+  - SPHINCS+
+  - WOTS+C
+  - Bitcoin
+  - post-quantum cryptography
+  - Lean 4
