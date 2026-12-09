@@ -122,8 +122,9 @@ Two findings of the background studies are worth their own line:
 
 - **A slot for a later scheme.** The signature's first byte is fully used (tree heights 0 to 254, and 255 for a
   stateless signature), the key length is fixed and there is no scheme registry. A smaller scheme can be added later
-  without a new output type only if an upgradeable post-quantum leaf version or key type is reserved before
-  deployment ([background/no-transition/REPORT.md](background/no-transition/REPORT.md)).
+  without a new output type only if the output type leaves an upgradeable post-quantum leaf version or key type:
+  one that today's nodes accept and a later soft fork can restrict. The proposal does not yet say how unknown leaf
+  versions are treated ([background/no-transition/REPORT.md](background/no-transition/REPORT.md)).
 - **Tree shape on the stateful path.** With the two prescribed trees of 32 uses, the unbalanced one gives smaller
   signatures through the eighth spend; the balanced one overtakes it at the ninth and is 5,920 bytes ahead after all
   32 ([background/REVIEW.md](background/REVIEW.md)).
