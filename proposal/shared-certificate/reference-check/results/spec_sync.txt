@@ -1,0 +1,11 @@
+spec_sync.py over the four checkouts (each line names the checkout's directory):
+wt-ab78e53: 47 code blocks; not found in impl in order: none; stateless functions covered: 30; stateless functions with no DOC code block: []
+wt-f6ec72b: 47 code blocks; not found in impl in order: none; stateless functions covered: 30; stateless functions with no DOC code block: []
+wt-6717352: 47 code blocks; not found in impl in order: none; stateless functions covered: 30; stateless functions with no DOC code block: []
+wt-b9464f9: 47 code blocks; not found in impl in order: [('sha256', 'def sha256(message: Bytes[:2**61 - 1]) -> Bytes[32]')]; stateless functions covered: 30; stateless functions with no DOC code block: []
+
+spec_sync.py --plant over the same four:
+wt-ab78e53: 47 code blocks; not found in impl in order: [('H_msg_sl', '  return sha256(R + pk_seed + sha256(R + pk_seed + sl_root + M) + zeros(5))')]; stateless functions covered: 30; stateless functions with no DOC code block: []
+wt-f6ec72b: 47 code blocks; not found in impl in order: [('H_msg_sl', '  return sha256(R + pk_seed + sha256(R + pk_seed + sl_root + M) + zeros(5))')]; stateless functions covered: 30; stateless functions with no DOC code block: []
+wt-6717352: 47 code blocks; not found in impl in order: [('H_msg_sl', '  return sha256(R + pk_seed + sha256(R + pk_seed + sl_root + M) + zeros(5))')]; stateless functions covered: 30; stateless functions with no DOC code block: []
+wt-b9464f9: 47 code blocks; not found in impl in order: [('sha256', 'def sha256(message: Bytes[:2**61 - 1]) -> Bytes[32]'), ('H_msg_sl', '  return sha256(R + pk_seed + sha256(R + pk_seed + sl_root + M) + zeros(5))')]; stateless functions covered: 30; stateless functions with no DOC code block: []

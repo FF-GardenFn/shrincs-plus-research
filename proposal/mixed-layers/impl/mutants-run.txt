@@ -1,0 +1,26 @@
+control (no change): exit 0; Ran 23 tests in 32.210s OK; 32.5 s
+public-key length: line 459; exit 1; caught True; Ran 23 tests in 30.805s FAILED (failures=4); 30.9 s
+context length: line 459; exit 1; caught True; Ran 23 tests in 31.072s FAILED (errors=1); 31.2 s
+signature length: line 459; exit 1; caught True; Ran 23 tests in 31.041s FAILED (failures=13); 31.2 s
+tag: line 460; exit 1; caught True; Ran 23 tests in 31.038s FAILED (failures=4); 31.2 s
+filter: line 464; exit 1; caught True; Ran 23 tests in 30.920s FAILED (failures=4); 31.0 s
+sum: line 490; exit 1; caught True; Ran 23 tests in 31.271s FAILED (failures=4); 31.4 s
+root: line 501; exit 1; caught True; Ran 23 tests in 31.140s FAILED (failures=43); 31.3 s
+suite derivation: line 373; exit 1; caught True; Ran 23 tests in 31.099s FAILED (failures=58); 31.2 s
+sum, shared helper: line 232; exit 1; caught True; Ran 23 tests in 30.800s FAILED (failures=59, errors=1); 30.9 s
+filter, shared helper: line 196; exit 1; caught True; Ran 23 tests in 30.219s FAILED (failures=45); 30.3 s
+
+| Mutant | Where | Removes | Line | Suite fails | Failing tests | Summary |
+|---|---|---|---:|---|---|---|
+| public-key length | verify | len(pub) != 48 rejection | 459 | yes (3 tests) | test_negative_vectors_each_need_their_one_check (FAIL); test_public_key_length_shift_is_rejected (FAIL); test_reject_wrong_bindings_key_and_framing (FAIL) | Ran 23 tests in 30.805s FAILED (failures=4) |
+| context length | verify | len(ctx) > 255 rejection | 459 | yes (1 tests) | test_reject_wrong_bindings_key_and_framing (ERROR ValueError) | Ran 23 tests in 31.072s FAILED (errors=1) |
+| signature length | verify | len(sig) != 5,131 rejection | 459 | yes (3 tests) | test_reject_wrong_bindings_key_and_framing (FAIL); test_suites_share_nothing_under_one_seed (FAIL); test_supplied_draft_vectors (FAIL) | Ran 23 tests in 31.041s FAILED (failures=13) |
+| tag | verify | first byte must be ff | 460 | yes (2 tests) | test_negative_vectors_each_need_their_one_check (FAIL); test_reject_bit_flip_in_every_field (FAIL) | Ran 23 tests in 31.038s FAILED (failures=4) |
+| filter | verify | the 11 filter bits must be zero | 464 | yes (3 tests) | test_filter_alone_can_reject_an_otherwise_correct_opening (FAIL); test_negative_vectors_each_need_their_one_check (FAIL); test_reject_bit_flip_in_every_field (FAIL) | Ran 23 tests in 30.920s FAILED (failures=4) |
+| sum | verify | counter digits must sum to the target | 490 | yes (2 tests) | test_negative_vectors_each_need_their_one_check (FAIL); test_toy_forgery_is_complete_except_the_sum_and_rejected (FAIL) | Ran 23 tests in 31.271s FAILED (failures=4) |
+| root | verify | recomputed root must equal sl_root | 501 | yes (2 tests) | test_reject_bit_flip_in_every_field (FAIL); test_reject_second_valid_counter_kept_and_advanced (FAIL) | Ran 23 tests in 31.140s FAILED (failures=43) |
+| suite derivation | keygen | MIXED seeds expanded under the suite label | 373 | yes (7 tests) | test_filter_alone_can_reject_an_otherwise_correct_opening (FAIL); test_keygen_cost_both_roots (FAIL); test_message_filter_search_from_hmac (FAIL); test_negative_vectors_each_need_their_one_check (FAIL); test_stored_vectors_match_fresh_signatures_and_manifest (FAIL); test_suite_seed_derivation (FAIL); test_suites_share_nothing_under_one_seed (FAIL) | Ran 23 tests in 31.099s FAILED (failures=58) |
+| sum, shared helper | signer and verifier | sum test inside _fixed_word | 232 | yes (12 tests) | test_counter_exhaustion_never_wraps (FAIL); test_filter_alone_can_reject_an_otherwise_correct_opening (FAIL); test_negative_vectors_each_need_their_one_check (ERROR ValueError); test_public_key_length_shift_is_rejected (FAIL); test_reject_second_valid_counter_kept_and_advanced (FAIL); test_reject_swapped_certificates_counters_and_fors_records (FAIL); test_signing_cost_and_search_statistics (FAIL); test_stored_vectors_match_fresh_signatures_and_manifest (FAIL); test_suites_share_nothing_under_one_seed (FAIL); test_target_words_and_full_grind_transcript (FAIL); test_toy_forgery_is_complete_except_the_sum_and_rejected (FAIL); test_verify_cost_and_padding_boundary (FAIL) | Ran 23 tests in 30.800s FAILED (failures=59, errors=1) |
+| filter, shared helper | signer and verifier | filter test inside _gate | 196 | yes (6 tests) | test_filter_alone_can_reject_an_otherwise_correct_opening (FAIL); test_message_filter_search_from_hmac (FAIL); test_negative_vectors_each_need_their_one_check (FAIL); test_reject_bit_flip_in_every_field (FAIL); test_stored_vectors_match_fresh_signatures_and_manifest (FAIL); test_uneven_route_and_eleven_disjoint_filter_bits (FAIL) | Ran 23 tests in 30.219s FAILED (failures=45) |
+
+Control passed; all 10 mutants make the suite fail.

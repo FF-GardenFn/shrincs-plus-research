@@ -111,8 +111,8 @@ comparable with the draft's: the challenge counts 64-byte blocks of an idealized
 | [archive/carry1](archive/carry1/) | a carry plan toward 2,874 bytes, partly built | 2,874 B | PARTIAL BUILD |
 | [challenge/radical](challenge/radical/) | design studies and refutations | | PAPER |
 | [frontier](frontier/) | a size-bounded Merkle opening selected by rank | | LOCAL |
-| [proposal/mixed-layers](proposal/mixed-layers/) | a stateless design for the proposal's draft, lower on every cost | 5,131 B | PAPER |
-| [proposal/shared-certificate](proposal/shared-certificate/) | one top certificate for several signatures of one key; nine test signatures from an independent implementation, not checked against the draft's reference code | 704 B per added input | LOCAL |
+| [proposal/mixed-layers](proposal/mixed-layers/) | a stateless design for the proposal's draft, lower on every cost; implemented and measured in [impl/](proposal/mixed-layers/impl/) | 5,131 B | PAPER; LOCAL (impl/) |
+| [proposal/shared-certificate](proposal/shared-certificate/) | one top certificate for several signatures of one key; nine test signatures from an independent implementation, accepted by the draft's reference code | 704 B per added input | LOCAL |
 | the other folders under [archive](archive/) | earlier encodings (fixed sums, packed and windowed wires, pads, matched fields), from 5,232 bytes down | | mostly LOCAL; each has its status in [the archive index](archive/README.md) |
 
 The unfinished 2,822-byte design contains proofs marked as skeletons (statements with the proof omitted) under

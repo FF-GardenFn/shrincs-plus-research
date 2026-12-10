@@ -1,0 +1,108 @@
+test_five_independent_keys_against_read_only_signer (__main__.DraftRegression.test_five_independent_keys_against_read_only_signer) ... ok
+test_supplied_draft_vectors (__main__.DraftRegression.test_supplied_draft_vectors) ... ok
+test_counter_exhaustion_never_wraps (__main__.Encoding.test_counter_exhaustion_never_wraps) ... ok
+test_per_layer_format_dispatch (__main__.Encoding.test_per_layer_format_dispatch) ... ok
+test_suite_seed_derivation (__main__.Encoding.test_suite_seed_derivation) ... ok
+test_target_words_and_full_grind_transcript (__main__.Encoding.test_target_words_and_full_grind_transcript) ... ok
+test_uneven_route_and_eleven_disjoint_filter_bits (__main__.Encoding.test_uneven_route_and_eleven_disjoint_filter_bits) ... ok
+test_filter_alone_can_reject_an_otherwise_correct_opening (__main__.MixedSignatures.test_filter_alone_can_reject_an_otherwise_correct_opening) ... ok
+test_keygen_cost_both_roots (__main__.MixedSignatures.test_keygen_cost_both_roots) ... ok
+test_layout_and_all_signature_lengths (__main__.MixedSignatures.test_layout_and_all_signature_lengths) ... 
+MIXED field layout (zero-based, end exclusive):
+  [   0,    1)  tag                1 B
+  [   1,   17)  R                 16 B
+  [  17,   33)  FORS[0].secret    16 B
+  [  33,  257)  FORS[0].path     224 B
+  [ 257,  273)  FORS[1].secret    16 B
+  [ 273,  497)  FORS[1].path     224 B
+  [ 497,  513)  FORS[2].secret    16 B
+  [ 513,  737)  FORS[2].path     224 B
+  [ 737,  753)  FORS[3].secret    16 B
+  [ 753,  977)  FORS[3].path     224 B
+  [ 977,  993)  FORS[4].secret    16 B
+  [ 993, 1217)  FORS[4].path     224 B
+  [1217, 1233)  FORS[5].secret    16 B
+  [1233, 1457)  FORS[5].path     224 B
+  [1457, 1473)  FORS[6].secret    16 B
+  [1473, 1697)  FORS[6].path     224 B
+  [1697, 1713)  FORS[7].secret    16 B
+  [1713, 1937)  FORS[7].path     224 B
+  [1937, 1953)  FORS[8].secret    16 B
+  [1953, 2177)  FORS[8].path     224 B
+  [2177, 2179)  L0.counter         2 B
+  [2179, 2595)  L0.chains        416 B
+  [2595, 2723)  L0.path          128 B
+  [2723, 2725)  L1.counter         2 B
+  [2725, 3141)  L1.chains        416 B
+  [3141, 3269)  L1.path          128 B
+  [3269, 3271)  L2.counter         2 B
+  [3271, 3687)  L2.chains        416 B
+  [3687, 3815)  L2.path          128 B
+  [3815, 3817)  L3.counter         2 B
+  [3817, 4329)  L3.chains        512 B
+  [4329, 4473)  L3.path          144 B
+  [4473, 4475)  L4.counter         2 B
+  [4475, 4987)  L4.chains        512 B
+  [4987, 5131)  L4.path          144 B
+  Message filter: 0 additional wire bytes. Total: 5,131 B.
+ok
+test_message_filter_search_from_hmac (__main__.MixedSignatures.test_message_filter_search_from_hmac) ... ok
+test_negative_vectors_each_need_their_one_check (__main__.MixedSignatures.test_negative_vectors_each_need_their_one_check) ... ok
+test_public_key_length_shift_is_rejected (__main__.MixedSignatures.test_public_key_length_shift_is_rejected) ... ok
+test_reject_bit_flip_in_every_field (__main__.MixedSignatures.test_reject_bit_flip_in_every_field) ... ok
+test_reject_second_randomizer_passing_the_filter (__main__.MixedSignatures.test_reject_second_randomizer_passing_the_filter) ... ok
+test_reject_second_valid_counter_kept_and_advanced (__main__.MixedSignatures.test_reject_second_valid_counter_kept_and_advanced) ... ok
+test_reject_swapped_certificates_counters_and_fors_records (__main__.MixedSignatures.test_reject_swapped_certificates_counters_and_fors_records) ... ok
+test_reject_wrong_bindings_key_and_framing (__main__.MixedSignatures.test_reject_wrong_bindings_key_and_framing) ... ok
+test_signing_cost_and_search_statistics (__main__.MixedSignatures.test_signing_cost_and_search_statistics) ... 
+Measured cases (one independent key per row; trials include success):
+case,bytes,verify,keygen_sl,keygen_full,sign,filter,L0,L1,L2,L3,L4
+mixed-00,5131,1571,267263,267797,1625656,427,180,82,503,907,473
+mixed-01,5131,1571,267263,267797,1624990,193,253,1710,404,13,35
+mixed-02,5131,1571,267263,267797,1626683,746,34,292,43,1032,495
+mixed-03,5131,1571,267263,267797,1632947,1668,642,204,1982,1139,505
+mixed-04,5131,1571,267263,267797,1629096,1448,306,155,514,436,90
+mixed-05,5131,1571,267263,267797,1634751,2870,549,52,308,151,408
+mixed-06,5131,1571,267263,267797,1639387,3843,606,39,757,176,634
+mixed-07,5131,1571,267263,267797,1628398,1395,118,456,119,269,53
+mixed-08,5131,1571,267263,267797,1623967,137,87,7,246,1215,61
+mixed-09,5131,1571,267263,267797,1629001,1352,138,687,14,582,369
+mixed-10,5131,1571,267263,267797,1624249,26,147,1255,410,357,173
+mixed-11,5131,1571,267263,267797,1635540,2792,897,837,335,220,280
+mixed-12,5131,1571,267263,267797,1625867,525,189,96,613,462,604
+mixed-13,5131,1571,267263,267797,1631751,1230,45,2185,460,770,1568
+mixed-14,5131,1571,267263,267797,1627400,906,626,559,160,349,279
+mixed-15,5131,1571,267263,267797,1659307,8865,476,383,784,78,323
+mixed-16,5131,1571,267263,267797,1627450,876,543,523,713,301,63
+mixed-17,5131,1571,267263,267797,1634456,2257,1740,382,1027,315,161
+mixed-18,5131,1571,267263,267797,1637594,3621,246,238,101,198,524
+mixed-19,5131,1571,267263,267797,1629371,1549,403,311,67,527,64
+
+| Quantity | Measured mean | Sample SD | Min–max | Model mean | Acceptance p | Expected SE of mean |
+|---|---:|---:|---:|---:|---:|---:|
+| Signature bytes | 5,131.00 | 0.00 | 5,131–5,131 | 5,131.00 | — | — |
+| Verify blocks, message + context ≤ 53 B | 1,571.00 | 0.00 | 1,571–1,571 | 1,571.00 | — | — |
+| Keygen: stateless tree | 267,263.00 | 0.00 | 267,263–267,263 | 267,263.00 | — | — |
+| Keygen: companion | 521.00 | 0.00 | 521–521 | — | — | — |
+| Keygen: seed derivation | 13.00 | 0.00 | 13–13 | — | — | — |
+| Keygen: full public key | 267,797.00 | 0.00 | 267,797–267,797 | — | — | — |
+| Sign blocks | 1,631,393.05 | 7,981.26 | 1,623,967–1,659,307 | 1,632,584.86 | — | 1,849.53 |
+| Filter trials | 1,836.30 | 1,991.82 | 26–8,865 | 2,048.00 | 0.000488281250 | 457.83 |
+| L0 trials | 411.25 | 394.55 | 34–1,740 | 522.13 | 0.001915234087 | 116.64 |
+| L1 trials | 522.65 | 580.09 | 7–2,185 | 522.13 | 0.001915234087 | 116.64 |
+| L2 trials | 478.00 | 451.28 | 14–1,982 | 522.13 | 0.001915234087 | 116.64 |
+| L3 trials | 474.85 | 357.15 | 13–1,215 | 511.74 | 0.001954123863 | 114.32 |
+| L4 trials | 358.10 | 348.08 | 35–1,568 | 511.74 | 0.001954123863 | 114.32 |
+Model signing P99: 1,662,197; no population P99 inferred from 20 draws.
+ok
+test_stored_vectors_match_fresh_signatures_and_manifest (__main__.MixedSignatures.test_stored_vectors_match_fresh_signatures_and_manifest) ... ok
+test_suites_share_nothing_under_one_seed (__main__.MixedSignatures.test_suites_share_nothing_under_one_seed)
+One caller seed: the MIXED and DRAFT keys share no secret value, public seed ... ok
+test_verify_cost_and_padding_boundary (__main__.MixedSignatures.test_verify_cost_and_padding_boundary) ... ok
+test_toy_forgery_is_complete_except_the_sum_and_rejected (__main__.ToySumForgery.test_toy_forgery_is_complete_except_the_sum_and_rejected)
+The review's attack, on a suite small enough to run: drop the sum check and ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 30.691s
+
+OK

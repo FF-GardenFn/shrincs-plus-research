@@ -1,0 +1,5 @@
+reference-0: msg 32 B, ctx 0 B, opt 16 B; public key equal True; reference verifier accepts mixed DRAFT True; reference signer bytes equal True (6.0 s)
+reference-1: msg 0 B, ctx 0 B, opt none; public key equal True; reference verifier accepts mixed DRAFT True; reference signer bytes equal True (6.0 s)
+reference-2: msg 77 B, ctx 255 B, opt 16 B; public key equal True; reference verifier accepts mixed DRAFT True (1.8 s)
+mixed-00: MIXED signature (5131 B) under the reference verifier: MIXED key False, DRAFT key False
+ALL HOLD

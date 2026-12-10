@@ -18,9 +18,13 @@ compressions to sign on average) with its own script, then prices changes with t
    (704 bytes) is then identical in all of them. Twenty inputs save 13,293 bytes. Each signature stays an ordinary
    stateless signature.
 
-**Status.** Mixed layers: PAPER (scripts reproduce every figure; no implementation). Shared certificate: LOCAL (an
-independent implementation written from the specification's text produced the signatures; not checked against the
-draft's reference code). No Lean. See [what is not established](#what-is-not-established).
+**Status.** Mixed layers: LOCAL, implemented and measured ([mixed-layers/impl/](mixed-layers/impl/)): every signature
+5,131 bytes; verification 1,571 compressions for a message plus context of at most 53 bytes; stateless key generation
+267,263; signing a mean of 1,631,393 compressions over 20 keys, against the model's 1,632,585. Shared certificate:
+LOCAL; the nine test signatures, produced by an independent implementation written from the specification's text, are
+accepted by the draft's reference code at four revisions and reproduced by its signer byte for byte
+([shared-certificate/reference-check/](shared-certificate/reference-check/)). No Lean. See
+[what is not established](#what-is-not-established).
 
 ## 1. Mixed layers
 
@@ -47,6 +51,16 @@ What it changes in the specification: the stateless one-time signature, two chai
 filter, and one new address type for the stateless grinding hash. Full parameters, the search and its pruning:
 [mixed-layers/REPORT.md](mixed-layers/REPORT.md).
 
+**Implementation.** [mixed-layers/impl/](mixed-layers/impl/) implements the 5,131-byte row and measures it on 20
+independent keys. Size, verification and key generation equal the table's row exactly; signing averages 1,631,393
+compressions, 0.64 standard errors below the model's mean (20 draws do not establish a 99th percentile). The 1,571
+holds for a message plus context of at most 53 bytes; from 54 to 117 bytes it is 1,572, as for the draft. Set to the
+draft's parameters the same code is byte-identical to the independent implementation of section 2. An adversarial
+review found no forgery against the verifier; its three findings (an untested sum check, seed material shared between
+the two suites, an untested key length) are fixed, and a mutation check confirms that deleting any one of ten checks
+makes the suite of 23 tests fail. Choices the specification would have to state, such as how a verifier knows the
+suite, are listed in [mixed-layers/impl/README.md](mixed-layers/impl/README.md).
+
 ## 2. A shared top certificate
 
 If two stateless signatures of one key take routes that agree on the top nine bits of the tree number, the top
@@ -67,7 +81,10 @@ twenty-seven bits is not practical.
 groups, produced by [an independent implementation](shared-certificate/stateless.py). In the first group the two
 signatures sign different messages, differ everywhere before byte 5,073 and are identical after it. Every signature
 verifies on its own and is rejected after a one-bit change. `python3 -B bench.py experiment` regenerates the files
-byte for byte.
+byte for byte. The draft's reference code accepts all nine at four revisions of its repository and rejects 36 altered
+copies; its signer, given each signature's message and randomizer, reproduces all nine byte for byte
+([shared-certificate/reference-check/](shared-certificate/reference-check/)). The reference code was run from its own
+repository, not copied here.
 
 **The signing rule decides the security.** The reuse term at 2^40 signatures, in bits (the draft's own figure is
 130.238):
@@ -92,6 +109,27 @@ Not priced by either study; plain arithmetic on their figures. In the mixed-laye
 bytes, so twenty inputs of one key would take about 90,100 bytes before framing, against 115,540 with the draft
 (22% less). The prefilter cost and the security table would have to be redone for that design.
 
+## Bytes against signing work
+
+In the benchmark thread (Delving Bitcoin topic 3446) it was argued that a stateless witness already pays for its
+verification, so bytes, not verification, bind. [background/signing-frontier/](background/signing-frontier/) asks how
+many bytes each step of extra signing work buys under three verification rules: V0, the draft's limits; V1, a full
+block no slower to check than a block of P2TR payments (197 compressions per Schnorr verification); V2, each input's
+maximum verification within the budget its witness buys (127 per Schnorr-equivalent). Signature bytes at the draft's
+reuse margin:
+
+| Signing work allowed | V0 | V1 | V2 |
+|---|---:|---:|---:|
+| 1× (the draft's) | 5,131 | 5,099 | 4,925 |
+| 2× | 4,809 | 4,809 | 4,539 |
+| 4× | 4,505 | 4,505 | 4,265 |
+
+The signing 99th percentile binds in every cell, and no rule stops buying bytes by 4×. V2 costs nodes: at 197 compressions per
+Schnorr verification (no SHA-NI), a block filled with its 1× winner takes 2.8 times the Schnorr-equivalents of a block
+of P2TR payments, its 4× winner six times (both under the roughly 80,000 Schnorr verifications a block can already demand in the worst case). The same security
+accounting and its limits apply. All rows, both reuse floors and an estimate of device seconds are in [its
+README](background/signing-frontier/README.md).
+
 ## What is not established
 
 - **Security of the mixed design.** The fixed-sum chains have a [published analysis](https://eprint.iacr.org/2022/778).
@@ -99,16 +137,16 @@ bytes, so twenty inputs of one key would take about 90,100 bytes before framing,
   a conjecture. Every term other than reuse sits at exactly 128 bits, as in the draft.
 - **One term, classical.** The reuse figures are one term of a classical accounting under independent uniform
   routes. They are not a proof for the complete scheme and say nothing about a quantum attacker.
-- **The draft's reference code.** The signatures in `shared-certificate/vectors/` were produced and verified by an
-  independent implementation that reproduces the specification's size and its range of verification compressions.
-  They were not run through the draft's own reference implementation.
+- **Mixed layers in other code.** The implementation agrees with one independent verifier written from the same
+  conventions; the draft's reference code implements only the draft's suite.
 - **Adaptive signing.** Collisions, private trials, partial releases, timeouts and restores under the grouping rule
   are not analysed; nor is crash-safe reservation on a device.
 - **Search coverage.** The sizes are the smallest found in the searched families, not proven minimums.
 
-## The five studies
+## The studies
 
-The reports call each other "lane A" to "lane E", and "the review" is [background/REVIEW.md](background/REVIEW.md).
+The five original reports call each other "lane A" to "lane E", and "the review" is
+[background/REVIEW.md](background/REVIEW.md). The last three rows were added on December 10, 2026.
 
 | Lane | Folder | Question | Answer |
 |---|---|---|---|
@@ -117,6 +155,9 @@ The reports call each other "lane A" to "lane E", and "the review" is [backgroun
 | B | [background/stateless-costs/](background/stateless-costs/) | How small is a stateless signature at the proposal's own costs, family by family? | 4,987 with fixed-sum chains and a filter; about 3,300 to 3,600 projected for designs of the challenge's kind, their security unproven in this setting. |
 | A | [background/stateful/](background/stateful/) | Do the challenge's techniques shrink the stateful signature? | No: under one byte. A tidier header saves 1 to 4 bytes at the minimum size, 8 to 11 at the maximum. |
 | C | [background/no-transition/](background/no-transition/) | Where can bytes be saved with no change to what a signing device produces? | Nowhere in a stock stateless signature beyond one byte; the specification has no slot for a later scheme. |
+| | [mixed-layers/impl/](mixed-layers/impl/) | Does the 5,131-byte design hold up as code? | Yes: every signature 5,131 bytes, verification 1,571 for a message plus context of at most 53 bytes, key generation 267,263, signing within 0.64 standard errors of the model; 23 tests pass and all 10 one-line mutants are caught. |
+| | [shared-certificate/reference-check/](shared-certificate/reference-check/) | Does the draft's reference code accept the nine test signatures? | Yes, at four revisions; 36 altered copies rejected; its signer reproduces all nine byte for byte. |
+| | [background/signing-frontier/](background/signing-frontier/) | How many bytes does extra signing work buy when verification is judged by Bitcoin's own measures? | At the draft's signing cost 5,131, 5,099 and 4,925 bytes under the three rules; at four times, 4,505, 4,505 and 4,265. The signing 99th percentile binds. |
 
 Two findings of the background studies are worth their own line:
 
@@ -138,12 +179,19 @@ repository. From the repository root:
 python3 proposal/fetch_sources.py
 cd proposal/mixed-layers        && python3 -B reproduce.py
 cd proposal/shared-certificate  && python3 -B bench.py experiment && python3 -B bench.py audit && python3 -B bench.py security
+python3 -B -u proposal/mixed-layers/impl/test_mixed.py
+python3 -B -u proposal/mixed-layers/impl/mutants.py
+python3 -B proposal/background/signing-frontier/reproduce.py
 ```
+
+The reference check needs a checkout of the draft's repository, which states no licence and is not copied here; its
+commands are in [shared-certificate/reference-check/README.md](shared-certificate/reference-check/README.md).
 
 `fetch_sources.py` downloads the specification and the challenge's rules at pinned revisions and checks their
 SHA-256 ([spec/README.md](spec/README.md)). Each study's `RUNS.md` lists its commands, expected output and runtime.
 Where a run log names `material/spec/SHRINCS.md` it means `proposal/spec/SHRINCS.md`, and `material/ours/` means the
-root of this repository.
+root of this repository. The run logs of `mixed-layers/impl/` and `background/signing-frontier/` name `out/` and
+`inputs/`; each `RUNS.md` says what they map to.
 
 ## Relation to the rest of this repository
 
