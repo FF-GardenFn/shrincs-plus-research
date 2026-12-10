@@ -130,6 +130,24 @@ of P2TR payments, its 4× winner six times (both under the roughly 80,000 Schnor
 accounting and its limits apply. All rows, both reuse floors and an estimate of device seconds are in [its
 README](background/signing-frontier/README.md).
 
+## Spending after the tripwire
+
+If the ECC leaf is disabled, what does one owner pay to sweep twenty eligible inputs into one P2MR output using the
+draft's 5,777-byte stateless signature and the witness format assumed for each rule?
+
+| Spending rule | 20 inputs, vB | Weight saved |
+|---|---:|---:|
+| One signature per input | 30,209 | 0% |
+| The shared certificate (this repository) | 26,886 | 11.0% |
+| OP_CC, identical scriptPubKeys (billymcbip) | 2,668 | 91.2% |
+| One recovery signature (gmaxwell) | 2,909 | 90.4% |
+| OP_CIV, precommitted outpoints (Tadge Dryja) | 3,623 | 88.0% |
+| Common-key leaves, 100 candidates (conduition) | 4,039 | 86.6% |
+
+If all 161,657,794 modeled coins move once, five inputs per owner at full block capacity, that is 1,704.6 days with
+a stateless signature per input or 402.9 to 479.1 with one per eligible sweep. This measures capacity, not a deadline.
+[The study](background/post-tripwire-spend/) gives the stateful figures, the costs before the tripwire and each proposal's source.
+
 ## What is not established
 
 - **Security of the mixed design.** The fixed-sum chains have a [published analysis](https://eprint.iacr.org/2022/778).
@@ -146,7 +164,7 @@ README](background/signing-frontier/README.md).
 ## The studies
 
 The five original reports call each other "lane A" to "lane E", and "the review" is
-[background/REVIEW.md](background/REVIEW.md). The last three rows were added on December 10, 2026.
+[background/REVIEW.md](background/REVIEW.md). The last four rows were added on December 10, 2026.
 
 | Lane | Folder | Question | Answer |
 |---|---|---|---|
@@ -158,6 +176,7 @@ The five original reports call each other "lane A" to "lane E", and "the review"
 | | [mixed-layers/impl/](mixed-layers/impl/) | Does the 5,131-byte design hold up as code? | Yes: every signature 5,131 bytes, verification 1,571 for a message plus context of at most 53 bytes, key generation 267,263, signing within 0.64 standard errors of the model; 23 tests pass and all 10 one-line mutants are caught. |
 | | [shared-certificate/reference-check/](shared-certificate/reference-check/) | Does the draft's reference code accept the nine test signatures? | Yes, at four revisions; 36 altered copies rejected; its signer reproduces all nine byte for byte. |
 | | [background/signing-frontier/](background/signing-frontier/) | How many bytes does extra signing work buy when verification is judged by Bitcoin's own measures? | At the draft's signing cost 5,131, 5,099 and 4,925 bytes under the three rules; at four times, 4,505, 4,505 and 4,265. The signing 99th percentile binds. |
+| | [background/post-tripwire-spend/](background/post-tripwire-spend/) | What does it cost to spend after the ECC leaf is disabled? | For twenty eligible inputs and one output, the shared certificate saves 11.0% of transaction weight; the four proposed rules that use one stateless signature save 86.6% to 91.2%. |
 
 Two findings of the background studies are worth their own line:
 
@@ -172,8 +191,8 @@ Two findings of the background studies are worth their own line:
 
 ## Reproducing
 
-The scripts are Python 3, standard library only, and read two outside documents that are not copied into this
-repository. From the repository root:
+The scripts are Python 3, standard library only. The two outside documents and the migration model are fetched
+separately from this repository. From the repository root:
 
 ```
 python3 proposal/fetch_sources.py
@@ -187,8 +206,8 @@ python3 -B proposal/background/signing-frontier/reproduce.py
 The reference check needs a checkout of the draft's repository, which states no licence and is not copied here; its
 commands are in [shared-certificate/reference-check/README.md](shared-certificate/reference-check/README.md).
 
-`fetch_sources.py` downloads the specification and the challenge's rules at pinned revisions and checks their
-SHA-256 ([spec/README.md](spec/README.md)). Each study's `RUNS.md` lists its commands, expected output and runtime.
+`fetch_sources.py` downloads the specification, the challenge's rules and vnprc's migration repository at pinned
+revisions and checks each file's SHA-256 ([spec/README.md](spec/README.md)). Each study's `RUNS.md` lists its commands, expected output and runtime.
 Where a run log names `material/spec/SHRINCS.md` it means `proposal/spec/SHRINCS.md`, and `material/ours/` means the
 root of this repository. The run logs of `mixed-layers/impl/` and `background/signing-frontier/` name `out/` and
 `inputs/`; each `RUNS.md` says what they map to.

@@ -10,25 +10,44 @@ Working material from five days (December 3 to 7, 2026) on the public SHRINCS+ s
 ([Layr-Labs/shrincs.golf](https://github.com/Layr-Labs/shrincs.golf)): stateless hash-based signatures whose
 correctness and security are certified by a Lean 4 proof about the exact RISC-V programs that sign and verify.
 
+Since December 9, 2026 it also carries open research for the Bitcoin cryptography upgrade proposal
+([Delving Bitcoin](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)): smaller stateless
+signatures measured at the draft's own costs, their implementation and checks, and what signing and spending would
+cost under the rules being discussed ([proposal/](proposal/); the forum topic is
+[Reducing the stateless SHRINCS signature size](https://delvingbitcoin.org/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454)).
+
 It is published so that anyone working on hash-based, quantum-resistant signatures for Bitcoin or elsewhere can
-reuse it, check it, and take it further. We stopped; please continue.
+reuse it, check it, and take it further. The challenge work is finished; the proposal research continues, and issues
+and pull requests are welcome.
 
 **Read this first.** This is research material from a contest, not a product. Nothing here has had a security audit.
 Only the four entries marked VERIFIED below were checked by the challenge organizer; everything else is our own work at
 the stated level of evidence and may contain errors. Nothing here is endorsed by the organizer, by Blockstream, or by
 anyone else.
 
-## For the Bitcoin proposal: two size reductions
+## For the Bitcoin proposal
 
 Measured with the draft's own budget and costs, not the challenge's ([proposal/](proposal/)):
 
 | | Bytes | What it is |
 |---|---:|---|
 | The draft's stateless signature | 5,777 | |
-| Mixed layers | 5,131 | lower than the draft on every cost measured, with a slightly larger reuse margin; not the standardized algorithm |
-| A shared top certificate | 704 saved per added input | several inputs signed with one key share the top one-time signature; twenty inputs save 13,293 bytes at 0.2% more signing work; each signature stays an ordinary one |
+| Mixed layers | 5,131 | lower than the draft on every cost measured, with a slightly larger reuse margin; not the standardized algorithm. [Implemented and measured](proposal/mixed-layers/impl/): every signature 5,131 bytes, verification 1,571 compressions for a message plus context of at most 53 bytes, signing on the model; 23 tests, and deleting any one of ten verifier checks makes them fail |
+| A shared top certificate | 704 saved per added input | several inputs signed with one key share the top one-time signature; twenty inputs save 13,293 bytes at 0.2% more signing work; each signature stays an ordinary one. Its nine test signatures are [accepted by the draft's reference code](proposal/shared-certificate/reference-check/) at four revisions and reproduced by its signer byte for byte |
 
-Neither has a security proof for the complete scheme; [proposal/README.md](proposal/README.md) lists what is not
+Two cost studies on the questions the proposal thread is asking:
+
+- **[Bytes against signing work](proposal/background/signing-frontier/).** If verification is judged by Bitcoin's own
+  measures rather than the draft's limits, the stateless signature is 5,099 bytes at the draft's signing cost when a
+  full block must check no slower than today's, 4,925 when each input's witness pays for its verification, and 4,809
+  and 4,539 at twice the signing work. Signing work is what binds.
+- **[Spending after the tripwire](proposal/background/post-tripwire-spend/).** Once the ECC leaf is disabled, coins
+  move through their SHRINCS leaf. For one owner sweeping twenty inputs, the shared certificate saves 11% of the
+  transaction; the proposed rules that let one signature serve several inputs (OP_CC, OP_CIV, common-key leaves, a
+  shared recovery key; each credited to its author) save 87 to 91% on the inputs that qualify, each at its own price
+  in privacy and consensus change.
+
+None of this is a security proof for a complete scheme; [proposal/README.md](proposal/README.md) lists what is not
 established. The challenge's own techniques, below, do not carry over to the draft, and its sizes are not directly
 comparable with the draft's: the challenge counts 64-byte blocks of an idealized oracle, not SHA-256 compressions.
 
@@ -37,6 +56,10 @@ comparable with the draft's: the challenge counts 64-byte blocks of an idealized
 | To | Go to |
 |---|---|
 | see what applies to the Bitcoin proposal's draft | [proposal/README.md](proposal/README.md): two size reductions, their evidence and their limits |
+| run or port the 5,131-byte design | [proposal/mixed-layers/impl/](proposal/mixed-layers/impl/): code, tests, positive and negative test vectors |
+| check the test signatures against the draft's own code | [proposal/shared-certificate/reference-check/](proposal/shared-certificate/reference-check/) |
+| see what each signing or spending rule would cost | [signing-frontier/](proposal/background/signing-frontier/) and [post-tripwire-spend/](proposal/background/post-tripwire-spend/) |
+| contribute | open an issue or a pull request; each study's `RUNS.md` says how to reproduce it |
 | see every research direction on one page, each with its question, result and status | [challenge/README.md](challenge/README.md): current work first, then the archive |
 | reuse the ranking decoder | [The ranking decoder](#the-ranking-decoder): its files, proofs, routine and ports |
 | reuse the subtree search | [The subtree search](#the-subtree-search): contract, security argument, programs |
@@ -113,6 +136,7 @@ comparable with the draft's: the challenge counts 64-byte blocks of an idealized
 | [frontier](frontier/) | a size-bounded Merkle opening selected by rank | | LOCAL |
 | [proposal/mixed-layers](proposal/mixed-layers/) | a stateless design for the proposal's draft, lower on every cost; implemented and measured in [impl/](proposal/mixed-layers/impl/) | 5,131 B | PAPER; LOCAL (impl/) |
 | [proposal/shared-certificate](proposal/shared-certificate/) | one top certificate for several signatures of one key; nine test signatures from an independent implementation, accepted by the draft's reference code | 704 B per added input | LOCAL |
+| [Post-tripwire spend study](proposal/background/post-tripwire-spend/) | one owner sweeps twenty eligible inputs into one P2MR output after the ECC leaf is disabled | 30,209 vB with a draft stateless signature per input; 2,668 to 4,039 vB with one per sweep | PAPER |
 | the other folders under [archive](archive/) | earlier encodings (fixed sums, packed and windowed wires, pads, matched fields), from 5,232 bytes down | | mostly LOCAL; each has its status in [the archive index](archive/README.md) |
 
 The unfinished 2,822-byte design contains proofs marked as skeletons (statements with the proof omitted) under
@@ -221,7 +245,7 @@ ranks, [opening.py](frontier/opening.py) opens and verifies and reproduces [vect
 |---|---|
 | [challenge/](challenge/) | the 10 current directions, one folder each; [challenge/README.md](challenge/README.md) indexes these and the archive |
 | [archive/](archive/) | the 29 earlier directions, superseded and kept in full; index in [archive/README.md](archive/README.md) |
-| [proposal/](proposal/) | two size reductions for the Bitcoin proposal's stateless signature, with the studies behind them |
+| [proposal/](proposal/) | research for the Bitcoin proposal: two size reductions with their implementation and checks, the studies behind them, and cost studies of signing and of spending after the tripwire |
 | [frontier/](frontier/) | the Merkle opening study above |
 | [NOTICE.md](NOTICE.md) | what this work builds on, entry by entry |
 | [KNOWN-ISSUES.md](KNOWN-ISSUES.md) | points in the documents not to take at face value |

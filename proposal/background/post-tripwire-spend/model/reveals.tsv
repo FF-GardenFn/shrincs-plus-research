@@ -1,0 +1,541 @@
+cohort	m	claim_layout	design	signature	proof_mode	base_authorization	base_key_plus_sig_B	aggregator_depth	wallet_depth	locator_B	txproof_extra_B	transparent_age_B	historical_signature_and_salt_B	pq_policy_B	added_current_pq_sig_B	redundant_context_B	detached_or_zk_B	delegation_and_age_only_framed_B	extra_payload_B	extra_witness_B_per_input	shared_wallet_extra_B_per_input
+all	1	wallet-root	Rubin-SHRINCS	SL5777	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	5826	13	0	12	0	430	0	0	0	0	0	433	430	433	433.000
+all	1	wallet-root	Rubin-SHRINCS	SL5131	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	5180	13	0	12	0	430	0	0	0	0	0	433	430	433	433.000
+all	1	wallet-root	Rubin-SHRINCS	SF0	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	597	13	0	12	0	430	0	0	0	0	0	433	430	433	433.000
+all	1	wallet-root	Rubin-SHRINCS	SFk	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	758	13	0	12	0	430	0	0	0	0	0	433	430	433	433.000
+all	1	wallet-root	Rubin-SHRINCS	SL5777	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	5826	13	0	12	489	919	0	0	0	0	0	922	919	922	922.000
+all	1	wallet-root	Rubin-SHRINCS	SL5131	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	5180	13	0	12	489	919	0	0	0	0	0	922	919	922	922.000
+all	1	wallet-root	Rubin-SHRINCS	SF0	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	597	13	0	12	489	919	0	0	0	0	0	922	919	922	922.000
+all	1	wallet-root	Rubin-SHRINCS	SFk	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	758	13	0	12	489	919	0	0	0	0	0	922	919	922	922.000
+all	1	wallet-root	Rubin-SHRINCS	SL5777	direct-indexed	PQ opening (key and current signature already in ordinary spend)	5826	0	0	12	0	12	0	0	0	0	0	13	12	13	13.000
+all	1	wallet-root	Rubin-SHRINCS	SL5131	direct-indexed	PQ opening (key and current signature already in ordinary spend)	5180	0	0	12	0	12	0	0	0	0	0	13	12	13	13.000
+all	1	wallet-root	Rubin-SHRINCS	SF0	direct-indexed	PQ opening (key and current signature already in ordinary spend)	597	0	0	12	0	12	0	0	0	0	0	13	12	13	13.000
+all	1	wallet-root	Rubin-SHRINCS	SFk	direct-indexed	PQ opening (key and current signature already in ordinary spend)	758	0	0	12	0	12	0	0	0	0	0	13	12	13	13.000
+all	1	wallet-root	Rubin-Lamport	Lamport256	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	24576	13	0	12	0	430	0	0	0	0	0	433	430	433	433.000
+all	1	wallet-root	Rubin-Lamport	Lamport256	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	24576	13	0	12	489	919	0	0	0	0	0	922	919	922	922.000
+all	1	wallet-root	Rubin-Lamport	Lamport256	direct-indexed	PQ opening (key and current signature already in ordinary spend)	24576	0	0	12	0	12	0	0	0	0	0	13	12	13	13.000
+all	1	wallet-root	jsalser	legacy	aggregate-indexed	legacy tx incl pubkey+signature; QR destination	105	13	0	12	0	430	0	0	0	0	0	433	430	433	433.000
+all	1	wallet-root	jsalser	legacy	aggregate-txproof	legacy tx incl pubkey+signature; QR destination	105	13	0	12	489	919	0	0	0	0	0	922	919	922	922.000
+all	1	wallet-root	jsalser	legacy	direct-indexed	legacy tx incl pubkey+signature; QR destination	105	0	0	0	0	0	0	0	0	0	0	0	0	0	0.000
+all	1	wallet-root	PQOP	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5778	0	0	537	6360	6363	
+all	1	wallet-root	PQOP	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5132	0	0	537	5714	5717	
+all	1	wallet-root	PQOP	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	549	0	0	537	1131	1134	
+all	1	wallet-root	PQOP	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	710	0	0	537	1292	1295	
+all	1	wallet-root	PQOP	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5778	0	0	1026	6849	6852	
+all	1	wallet-root	PQOP	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5132	0	0	1026	6203	6206	
+all	1	wallet-root	PQOP	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	549	0	0	1026	1620	1623	
+all	1	wallet-root	PQOP	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	710	0	0	1026	1781	1784	
+all	1	wallet-root	PQOP	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	0	0	117	5942	5945	
+all	1	wallet-root	PQOP	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	0	0	117	5296	5299	
+all	1	wallet-root	PQOP	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	0	0	117	713	716	
+all	1	wallet-root	PQOP	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	0	0	117	874	877	
+all	1	wallet-root	PQOP-explicit	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5778	136	0	673	6496	6499	
+all	1	wallet-root	PQOP-explicit	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5132	136	0	673	5850	5853	
+all	1	wallet-root	PQOP-explicit	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	549	136	0	673	1267	1270	
+all	1	wallet-root	PQOP-explicit	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	710	136	0	673	1428	1431	
+all	1	wallet-root	PQOP-explicit	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5778	136	0	1162	6985	6988	
+all	1	wallet-root	PQOP-explicit	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5132	136	0	1162	6339	6342	
+all	1	wallet-root	PQOP-explicit	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	549	136	0	1162	1756	1759	
+all	1	wallet-root	PQOP-explicit	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	710	136	0	1162	1917	1920	
+all	1	wallet-root	PQOP-explicit	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	136	0	253	6078	6081	
+all	1	wallet-root	PQOP-explicit	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	136	0	253	5432	5435	
+all	1	wallet-root	PQOP-explicit	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	136	0	253	849	852	
+all	1	wallet-root	PQOP-explicit	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	136	0	253	1010	1013	
+all	1	wallet-root	PQOP-ZK	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5778	0					
+all	1	wallet-root	PQOP-ZK	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5132	0					
+all	1	wallet-root	PQOP-ZK	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	549	0					
+all	1	wallet-root	PQOP-ZK	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	710	0					
+all	1	wallet-root	PQOP-ZK	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5778	0					
+all	1	wallet-root	PQOP-ZK	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5132	0					
+all	1	wallet-root	PQOP-ZK	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	549	0					
+all	1	wallet-root	PQOP-ZK	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	710	0					
+all	1	wallet-root	PQOP-ZK	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5778	0					
+all	1	wallet-root	PQOP-ZK	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5132	0					
+all	1	wallet-root	PQOP-ZK	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	549	0					
+all	1	wallet-root	PQOP-ZK	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	710	0					
+all	1	flat-outpoint	PQOP	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5778	0	0	537	6360	6363	
+all	1	flat-outpoint	PQOP	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5132	0	0	537	5714	5717	
+all	1	flat-outpoint	PQOP	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	549	0	0	537	1131	1134	
+all	1	flat-outpoint	PQOP	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	710	0	0	537	1292	1295	
+all	1	flat-outpoint	PQOP	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5778	0	0	1026	6849	6852	
+all	1	flat-outpoint	PQOP	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5132	0	0	1026	6203	6206	
+all	1	flat-outpoint	PQOP	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	549	0	0	1026	1620	1623	
+all	1	flat-outpoint	PQOP	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	710	0	0	1026	1781	1784	
+all	1	flat-outpoint	PQOP	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	0	0	117	5942	5945	
+all	1	flat-outpoint	PQOP	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	0	0	117	5296	5299	
+all	1	flat-outpoint	PQOP	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	0	0	117	713	716	
+all	1	flat-outpoint	PQOP	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	0	0	117	874	877	
+all	1	flat-outpoint	PQOP-explicit	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5778	136	0	673	6496	6499	
+all	1	flat-outpoint	PQOP-explicit	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5132	136	0	673	5850	5853	
+all	1	flat-outpoint	PQOP-explicit	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	549	136	0	673	1267	1270	
+all	1	flat-outpoint	PQOP-explicit	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	710	136	0	673	1428	1431	
+all	1	flat-outpoint	PQOP-explicit	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5778	136	0	1162	6985	6988	
+all	1	flat-outpoint	PQOP-explicit	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5132	136	0	1162	6339	6342	
+all	1	flat-outpoint	PQOP-explicit	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	549	136	0	1162	1756	1759	
+all	1	flat-outpoint	PQOP-explicit	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	710	136	0	1162	1917	1920	
+all	1	flat-outpoint	PQOP-explicit	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	136	0	253	6078	6081	
+all	1	flat-outpoint	PQOP-explicit	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	136	0	253	5432	5435	
+all	1	flat-outpoint	PQOP-explicit	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	136	0	253	849	852	
+all	1	flat-outpoint	PQOP-explicit	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	136	0	253	1010	1013	
+all	1	flat-outpoint	PQOP-ZK	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5778	0					
+all	1	flat-outpoint	PQOP-ZK	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5132	0					
+all	1	flat-outpoint	PQOP-ZK	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	549	0					
+all	1	flat-outpoint	PQOP-ZK	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	710	0					
+all	1	flat-outpoint	PQOP-ZK	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5778	0					
+all	1	flat-outpoint	PQOP-ZK	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5132	0					
+all	1	flat-outpoint	PQOP-ZK	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	549	0					
+all	1	flat-outpoint	PQOP-ZK	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	710	0					
+all	1	flat-outpoint	PQOP-ZK	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5778	0					
+all	1	flat-outpoint	PQOP-ZK	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5132	0					
+all	1	flat-outpoint	PQOP-ZK	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	549	0					
+all	1	flat-outpoint	PQOP-ZK	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	710	0					
+all	5	wallet-root	Rubin-SHRINCS	SL5777	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	5826	11	0	12	0	366	0	0	0	0	0	369	366	369	73.800
+all	5	wallet-root	Rubin-SHRINCS	SL5131	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	5180	11	0	12	0	366	0	0	0	0	0	369	366	369	73.800
+all	5	wallet-root	Rubin-SHRINCS	SF0	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	597	11	0	12	0	366	0	0	0	0	0	369	366	369	73.800
+all	5	wallet-root	Rubin-SHRINCS	SFk	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	758	11	0	12	0	366	0	0	0	0	0	369	366	369	73.800
+all	5	wallet-root	Rubin-SHRINCS	SL5777	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	5826	11	0	12	489	855	0	0	0	0	0	858	855	858	171.600
+all	5	wallet-root	Rubin-SHRINCS	SL5131	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	5180	11	0	12	489	855	0	0	0	0	0	858	855	858	171.600
+all	5	wallet-root	Rubin-SHRINCS	SF0	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	597	11	0	12	489	855	0	0	0	0	0	858	855	858	171.600
+all	5	wallet-root	Rubin-SHRINCS	SFk	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	758	11	0	12	489	855	0	0	0	0	0	858	855	858	171.600
+all	5	wallet-root	Rubin-SHRINCS	SL5777	direct-indexed	PQ opening (key and current signature already in ordinary spend)	5826	0	0	12	0	12	0	0	0	0	0	13	12	13	2.600
+all	5	wallet-root	Rubin-SHRINCS	SL5131	direct-indexed	PQ opening (key and current signature already in ordinary spend)	5180	0	0	12	0	12	0	0	0	0	0	13	12	13	2.600
+all	5	wallet-root	Rubin-SHRINCS	SF0	direct-indexed	PQ opening (key and current signature already in ordinary spend)	597	0	0	12	0	12	0	0	0	0	0	13	12	13	2.600
+all	5	wallet-root	Rubin-SHRINCS	SFk	direct-indexed	PQ opening (key and current signature already in ordinary spend)	758	0	0	12	0	12	0	0	0	0	0	13	12	13	2.600
+all	5	wallet-root	Rubin-Lamport	Lamport256	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	24576	11	0	12	0	366	0	0	0	0	0	369	366	369	73.800
+all	5	wallet-root	Rubin-Lamport	Lamport256	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	24576	11	0	12	489	855	0	0	0	0	0	858	855	858	171.600
+all	5	wallet-root	Rubin-Lamport	Lamport256	direct-indexed	PQ opening (key and current signature already in ordinary spend)	24576	0	0	12	0	12	0	0	0	0	0	13	12	13	2.600
+all	5	wallet-root	jsalser	legacy	aggregate-indexed	legacy tx incl pubkey+signature; QR destination	105	11	0	12	0	366	0	0	0	0	0	369	366	369	73.800
+all	5	wallet-root	jsalser	legacy	aggregate-txproof	legacy tx incl pubkey+signature; QR destination	105	11	0	12	489	855	0	0	0	0	0	858	855	858	171.600
+all	5	wallet-root	jsalser	legacy	direct-indexed	legacy tx incl pubkey+signature; QR destination	105	0	0	0	0	0	0	0	0	0	0	0	0	0	0.000
+all	5	wallet-root	PQOP	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	0	463	104	48	5778	0	0	570	6393	6396	
+all	5	wallet-root	PQOP	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	0	463	104	48	5132	0	0	570	5747	5750	
+all	5	wallet-root	PQOP	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	0	463	104	48	549	0	0	570	1164	1167	
+all	5	wallet-root	PQOP	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	0	463	104	48	710	0	0	570	1325	1328	
+all	5	wallet-root	PQOP	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	489	952	104	48	5778	0	0	1059	6882	6885	
+all	5	wallet-root	PQOP	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	489	952	104	48	5132	0	0	1059	6236	6239	
+all	5	wallet-root	PQOP	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	489	952	104	48	549	0	0	1059	1653	1656	
+all	5	wallet-root	PQOP	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	489	952	104	48	710	0	0	1059	1814	1817	
+all	5	wallet-root	PQOP	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	5778	0	0	214	6039	6042	
+all	5	wallet-root	PQOP	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	5132	0	0	214	5393	5396	
+all	5	wallet-root	PQOP	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	549	0	0	214	810	813	
+all	5	wallet-root	PQOP	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	710	0	0	214	971	974	
+all	5	wallet-root	PQOP-explicit	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	0	463	104	48	5778	136	0	706	6529	6532	
+all	5	wallet-root	PQOP-explicit	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	0	463	104	48	5132	136	0	706	5883	5886	
+all	5	wallet-root	PQOP-explicit	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	0	463	104	48	549	136	0	706	1300	1303	
+all	5	wallet-root	PQOP-explicit	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	0	463	104	48	710	136	0	706	1461	1464	
+all	5	wallet-root	PQOP-explicit	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	489	952	104	48	5778	136	0	1195	7018	7021	
+all	5	wallet-root	PQOP-explicit	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	489	952	104	48	5132	136	0	1195	6372	6375	
+all	5	wallet-root	PQOP-explicit	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	489	952	104	48	549	136	0	1195	1789	1792	
+all	5	wallet-root	PQOP-explicit	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	11	3	12	489	952	104	48	710	136	0	1195	1950	1953	
+all	5	wallet-root	PQOP-explicit	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	5778	136	0	352	6175	6178	
+all	5	wallet-root	PQOP-explicit	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	5132	136	0	352	5529	5532	
+all	5	wallet-root	PQOP-explicit	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	549	136	0	352	946	949	
+all	5	wallet-root	PQOP-explicit	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	710	136	0	352	1107	1110	
+all	5	wallet-root	PQOP-ZK	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	11	3	12			0	48	5778	0					
+all	5	wallet-root	PQOP-ZK	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	11	3	12			0	48	5132	0					
+all	5	wallet-root	PQOP-ZK	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	11	3	12			0	48	549	0					
+all	5	wallet-root	PQOP-ZK	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	11	3	12			0	48	710	0					
+all	5	wallet-root	PQOP-ZK	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	11	3	12			0	48	5778	0					
+all	5	wallet-root	PQOP-ZK	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	11	3	12			0	48	5132	0					
+all	5	wallet-root	PQOP-ZK	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	11	3	12			0	48	549	0					
+all	5	wallet-root	PQOP-ZK	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	11	3	12			0	48	710	0					
+all	5	wallet-root	PQOP-ZK	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12			0	48	5778	0					
+all	5	wallet-root	PQOP-ZK	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12			0	48	5132	0					
+all	5	wallet-root	PQOP-ZK	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12			0	48	549	0					
+all	5	wallet-root	PQOP-ZK	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12			0	48	710	0					
+all	5	flat-outpoint	PQOP	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5778	0	0	537	6360	6363	
+all	5	flat-outpoint	PQOP	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5132	0	0	537	5714	5717	
+all	5	flat-outpoint	PQOP	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	549	0	0	537	1131	1134	
+all	5	flat-outpoint	PQOP	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	710	0	0	537	1292	1295	
+all	5	flat-outpoint	PQOP	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5778	0	0	1026	6849	6852	
+all	5	flat-outpoint	PQOP	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5132	0	0	1026	6203	6206	
+all	5	flat-outpoint	PQOP	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	549	0	0	1026	1620	1623	
+all	5	flat-outpoint	PQOP	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	710	0	0	1026	1781	1784	
+all	5	flat-outpoint	PQOP	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	0	0	117	5942	5945	
+all	5	flat-outpoint	PQOP	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	0	0	117	5296	5299	
+all	5	flat-outpoint	PQOP	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	0	0	117	713	716	
+all	5	flat-outpoint	PQOP	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	0	0	117	874	877	
+all	5	flat-outpoint	PQOP-explicit	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5778	136	0	673	6496	6499	
+all	5	flat-outpoint	PQOP-explicit	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5132	136	0	673	5850	5853	
+all	5	flat-outpoint	PQOP-explicit	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	549	136	0	673	1267	1270	
+all	5	flat-outpoint	PQOP-explicit	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	710	136	0	673	1428	1431	
+all	5	flat-outpoint	PQOP-explicit	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5778	136	0	1162	6985	6988	
+all	5	flat-outpoint	PQOP-explicit	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5132	136	0	1162	6339	6342	
+all	5	flat-outpoint	PQOP-explicit	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	549	136	0	1162	1756	1759	
+all	5	flat-outpoint	PQOP-explicit	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	710	136	0	1162	1917	1920	
+all	5	flat-outpoint	PQOP-explicit	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	136	0	253	6078	6081	
+all	5	flat-outpoint	PQOP-explicit	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	136	0	253	5432	5435	
+all	5	flat-outpoint	PQOP-explicit	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	136	0	253	849	852	
+all	5	flat-outpoint	PQOP-explicit	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	136	0	253	1010	1013	
+all	5	flat-outpoint	PQOP-ZK	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5778	0					
+all	5	flat-outpoint	PQOP-ZK	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5132	0					
+all	5	flat-outpoint	PQOP-ZK	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	549	0					
+all	5	flat-outpoint	PQOP-ZK	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	710	0					
+all	5	flat-outpoint	PQOP-ZK	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5778	0					
+all	5	flat-outpoint	PQOP-ZK	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5132	0					
+all	5	flat-outpoint	PQOP-ZK	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	549	0					
+all	5	flat-outpoint	PQOP-ZK	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	710	0					
+all	5	flat-outpoint	PQOP-ZK	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5778	0					
+all	5	flat-outpoint	PQOP-ZK	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5132	0					
+all	5	flat-outpoint	PQOP-ZK	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	549	0					
+all	5	flat-outpoint	PQOP-ZK	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	710	0					
+all	20	wallet-root	Rubin-SHRINCS	SL5777	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	5826	9	0	12	0	302	0	0	0	0	0	305	302	305	15.250
+all	20	wallet-root	Rubin-SHRINCS	SL5131	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	5180	9	0	12	0	302	0	0	0	0	0	305	302	305	15.250
+all	20	wallet-root	Rubin-SHRINCS	SF0	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	597	9	0	12	0	302	0	0	0	0	0	305	302	305	15.250
+all	20	wallet-root	Rubin-SHRINCS	SFk	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	758	9	0	12	0	302	0	0	0	0	0	305	302	305	15.250
+all	20	wallet-root	Rubin-SHRINCS	SL5777	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	5826	9	0	12	489	791	0	0	0	0	0	794	791	794	39.700
+all	20	wallet-root	Rubin-SHRINCS	SL5131	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	5180	9	0	12	489	791	0	0	0	0	0	794	791	794	39.700
+all	20	wallet-root	Rubin-SHRINCS	SF0	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	597	9	0	12	489	791	0	0	0	0	0	794	791	794	39.700
+all	20	wallet-root	Rubin-SHRINCS	SFk	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	758	9	0	12	489	791	0	0	0	0	0	794	791	794	39.700
+all	20	wallet-root	Rubin-SHRINCS	SL5777	direct-indexed	PQ opening (key and current signature already in ordinary spend)	5826	0	0	12	0	12	0	0	0	0	0	13	12	13	0.650
+all	20	wallet-root	Rubin-SHRINCS	SL5131	direct-indexed	PQ opening (key and current signature already in ordinary spend)	5180	0	0	12	0	12	0	0	0	0	0	13	12	13	0.650
+all	20	wallet-root	Rubin-SHRINCS	SF0	direct-indexed	PQ opening (key and current signature already in ordinary spend)	597	0	0	12	0	12	0	0	0	0	0	13	12	13	0.650
+all	20	wallet-root	Rubin-SHRINCS	SFk	direct-indexed	PQ opening (key and current signature already in ordinary spend)	758	0	0	12	0	12	0	0	0	0	0	13	12	13	0.650
+all	20	wallet-root	Rubin-Lamport	Lamport256	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	24576	9	0	12	0	302	0	0	0	0	0	305	302	305	15.250
+all	20	wallet-root	Rubin-Lamport	Lamport256	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	24576	9	0	12	489	791	0	0	0	0	0	794	791	794	39.700
+all	20	wallet-root	Rubin-Lamport	Lamport256	direct-indexed	PQ opening (key and current signature already in ordinary spend)	24576	0	0	12	0	12	0	0	0	0	0	13	12	13	0.650
+all	20	wallet-root	jsalser	legacy	aggregate-indexed	legacy tx incl pubkey+signature; QR destination	105	9	0	12	0	302	0	0	0	0	0	305	302	305	15.250
+all	20	wallet-root	jsalser	legacy	aggregate-txproof	legacy tx incl pubkey+signature; QR destination	105	9	0	12	489	791	0	0	0	0	0	794	791	794	39.700
+all	20	wallet-root	jsalser	legacy	direct-indexed	legacy tx incl pubkey+signature; QR destination	105	0	0	0	0	0	0	0	0	0	0	0	0	0	0.000
+all	20	wallet-root	PQOP	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	0	463	104	48	5778	0	0	570	6393	6396	
+all	20	wallet-root	PQOP	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	0	463	104	48	5132	0	0	570	5747	5750	
+all	20	wallet-root	PQOP	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	0	463	104	48	549	0	0	570	1164	1167	
+all	20	wallet-root	PQOP	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	0	463	104	48	710	0	0	570	1325	1328	
+all	20	wallet-root	PQOP	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	489	952	104	48	5778	0	0	1059	6882	6885	
+all	20	wallet-root	PQOP	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	489	952	104	48	5132	0	0	1059	6236	6239	
+all	20	wallet-root	PQOP	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	489	952	104	48	549	0	0	1059	1653	1656	
+all	20	wallet-root	PQOP	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	489	952	104	48	710	0	0	1059	1814	1817	
+all	20	wallet-root	PQOP	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	5778	0	0	280	6103	6106	
+all	20	wallet-root	PQOP	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	5132	0	0	280	5457	5460	
+all	20	wallet-root	PQOP	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	549	0	0	280	874	877	
+all	20	wallet-root	PQOP	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	710	0	0	280	1035	1038	
+all	20	wallet-root	PQOP-explicit	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	0	463	104	48	5778	136	0	706	6529	6532	
+all	20	wallet-root	PQOP-explicit	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	0	463	104	48	5132	136	0	706	5883	5886	
+all	20	wallet-root	PQOP-explicit	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	0	463	104	48	549	136	0	706	1300	1303	
+all	20	wallet-root	PQOP-explicit	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	0	463	104	48	710	136	0	706	1461	1464	
+all	20	wallet-root	PQOP-explicit	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	489	952	104	48	5778	136	0	1195	7018	7021	
+all	20	wallet-root	PQOP-explicit	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	489	952	104	48	5132	136	0	1195	6372	6375	
+all	20	wallet-root	PQOP-explicit	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	489	952	104	48	549	136	0	1195	1789	1792	
+all	20	wallet-root	PQOP-explicit	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	5	12	489	952	104	48	710	136	0	1195	1950	1953	
+all	20	wallet-root	PQOP-explicit	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	5778	136	0	416	6239	6242	
+all	20	wallet-root	PQOP-explicit	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	5132	136	0	416	5593	5596	
+all	20	wallet-root	PQOP-explicit	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	549	136	0	416	1010	1013	
+all	20	wallet-root	PQOP-explicit	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	710	136	0	416	1171	1174	
+all	20	wallet-root	PQOP-ZK	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	5	12			0	48	5778	0					
+all	20	wallet-root	PQOP-ZK	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	5	12			0	48	5132	0					
+all	20	wallet-root	PQOP-ZK	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	5	12			0	48	549	0					
+all	20	wallet-root	PQOP-ZK	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	5	12			0	48	710	0					
+all	20	wallet-root	PQOP-ZK	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	5	12			0	48	5778	0					
+all	20	wallet-root	PQOP-ZK	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	5	12			0	48	5132	0					
+all	20	wallet-root	PQOP-ZK	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	5	12			0	48	549	0					
+all	20	wallet-root	PQOP-ZK	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	5	12			0	48	710	0					
+all	20	wallet-root	PQOP-ZK	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12			0	48	5778	0					
+all	20	wallet-root	PQOP-ZK	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12			0	48	5132	0					
+all	20	wallet-root	PQOP-ZK	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12			0	48	549	0					
+all	20	wallet-root	PQOP-ZK	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12			0	48	710	0					
+all	20	flat-outpoint	PQOP	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5778	0	0	537	6360	6363	
+all	20	flat-outpoint	PQOP	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5132	0	0	537	5714	5717	
+all	20	flat-outpoint	PQOP	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	549	0	0	537	1131	1134	
+all	20	flat-outpoint	PQOP	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	710	0	0	537	1292	1295	
+all	20	flat-outpoint	PQOP	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5778	0	0	1026	6849	6852	
+all	20	flat-outpoint	PQOP	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5132	0	0	1026	6203	6206	
+all	20	flat-outpoint	PQOP	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	549	0	0	1026	1620	1623	
+all	20	flat-outpoint	PQOP	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	710	0	0	1026	1781	1784	
+all	20	flat-outpoint	PQOP	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	0	0	117	5942	5945	
+all	20	flat-outpoint	PQOP	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	0	0	117	5296	5299	
+all	20	flat-outpoint	PQOP	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	0	0	117	713	716	
+all	20	flat-outpoint	PQOP	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	0	0	117	874	877	
+all	20	flat-outpoint	PQOP-explicit	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5778	136	0	673	6496	6499	
+all	20	flat-outpoint	PQOP-explicit	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	5132	136	0	673	5850	5853	
+all	20	flat-outpoint	PQOP-explicit	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	549	136	0	673	1267	1270	
+all	20	flat-outpoint	PQOP-explicit	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	0	430	104	48	710	136	0	673	1428	1431	
+all	20	flat-outpoint	PQOP-explicit	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5778	136	0	1162	6985	6988	
+all	20	flat-outpoint	PQOP-explicit	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	5132	136	0	1162	6339	6342	
+all	20	flat-outpoint	PQOP-explicit	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	549	136	0	1162	1756	1759	
+all	20	flat-outpoint	PQOP-explicit	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12	489	919	104	48	710	136	0	1162	1917	1920	
+all	20	flat-outpoint	PQOP-explicit	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	136	0	253	6078	6081	
+all	20	flat-outpoint	PQOP-explicit	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	136	0	253	5432	5435	
+all	20	flat-outpoint	PQOP-explicit	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	136	0	253	849	852	
+all	20	flat-outpoint	PQOP-explicit	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	136	0	253	1010	1013	
+all	20	flat-outpoint	PQOP-ZK	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5778	0					
+all	20	flat-outpoint	PQOP-ZK	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5132	0					
+all	20	flat-outpoint	PQOP-ZK	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	549	0					
+all	20	flat-outpoint	PQOP-ZK	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	710	0					
+all	20	flat-outpoint	PQOP-ZK	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5778	0					
+all	20	flat-outpoint	PQOP-ZK	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	5132	0					
+all	20	flat-outpoint	PQOP-ZK	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	549	0					
+all	20	flat-outpoint	PQOP-ZK	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	13	0	12			0	48	710	0					
+all	20	flat-outpoint	PQOP-ZK	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5778	0					
+all	20	flat-outpoint	PQOP-ZK	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5132	0					
+all	20	flat-outpoint	PQOP-ZK	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	549	0					
+all	20	flat-outpoint	PQOP-ZK	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	710	0					
+visible	1	wallet-root	Rubin-SHRINCS	SL5777	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	5826	12	0	12	0	398	0	0	0	0	0	401	398	401	401.000
+visible	1	wallet-root	Rubin-SHRINCS	SL5131	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	5180	12	0	12	0	398	0	0	0	0	0	401	398	401	401.000
+visible	1	wallet-root	Rubin-SHRINCS	SF0	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	597	12	0	12	0	398	0	0	0	0	0	401	398	401	401.000
+visible	1	wallet-root	Rubin-SHRINCS	SFk	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	758	12	0	12	0	398	0	0	0	0	0	401	398	401	401.000
+visible	1	wallet-root	Rubin-SHRINCS	SL5777	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	5826	12	0	12	489	887	0	0	0	0	0	890	887	890	890.000
+visible	1	wallet-root	Rubin-SHRINCS	SL5131	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	5180	12	0	12	489	887	0	0	0	0	0	890	887	890	890.000
+visible	1	wallet-root	Rubin-SHRINCS	SF0	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	597	12	0	12	489	887	0	0	0	0	0	890	887	890	890.000
+visible	1	wallet-root	Rubin-SHRINCS	SFk	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	758	12	0	12	489	887	0	0	0	0	0	890	887	890	890.000
+visible	1	wallet-root	Rubin-SHRINCS	SL5777	direct-indexed	PQ opening (key and current signature already in ordinary spend)	5826	0	0	12	0	12	0	0	0	0	0	13	12	13	13.000
+visible	1	wallet-root	Rubin-SHRINCS	SL5131	direct-indexed	PQ opening (key and current signature already in ordinary spend)	5180	0	0	12	0	12	0	0	0	0	0	13	12	13	13.000
+visible	1	wallet-root	Rubin-SHRINCS	SF0	direct-indexed	PQ opening (key and current signature already in ordinary spend)	597	0	0	12	0	12	0	0	0	0	0	13	12	13	13.000
+visible	1	wallet-root	Rubin-SHRINCS	SFk	direct-indexed	PQ opening (key and current signature already in ordinary spend)	758	0	0	12	0	12	0	0	0	0	0	13	12	13	13.000
+visible	1	wallet-root	Rubin-Lamport	Lamport256	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	24576	12	0	12	0	398	0	0	0	0	0	401	398	401	401.000
+visible	1	wallet-root	Rubin-Lamport	Lamport256	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	24576	12	0	12	489	887	0	0	0	0	0	890	887	890	890.000
+visible	1	wallet-root	Rubin-Lamport	Lamport256	direct-indexed	PQ opening (key and current signature already in ordinary spend)	24576	0	0	12	0	12	0	0	0	0	0	13	12	13	13.000
+visible	1	wallet-root	jsalser	legacy	aggregate-indexed	legacy tx incl pubkey+signature; QR destination	105	12	0	12	0	398	0	0	0	0	0	401	398	401	401.000
+visible	1	wallet-root	jsalser	legacy	aggregate-txproof	legacy tx incl pubkey+signature; QR destination	105	12	0	12	489	887	0	0	0	0	0	890	887	890	890.000
+visible	1	wallet-root	jsalser	legacy	direct-indexed	legacy tx incl pubkey+signature; QR destination	105	0	0	0	0	0	0	0	0	0	0	0	0	0	0.000
+visible	1	wallet-root	PQOP	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5778	0	0	505	6328	6331	
+visible	1	wallet-root	PQOP	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5132	0	0	505	5682	5685	
+visible	1	wallet-root	PQOP	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	549	0	0	505	1099	1102	
+visible	1	wallet-root	PQOP	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	710	0	0	505	1260	1263	
+visible	1	wallet-root	PQOP	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5778	0	0	994	6817	6820	
+visible	1	wallet-root	PQOP	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5132	0	0	994	6171	6174	
+visible	1	wallet-root	PQOP	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	549	0	0	994	1588	1591	
+visible	1	wallet-root	PQOP	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	710	0	0	994	1749	1752	
+visible	1	wallet-root	PQOP	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	0	0	117	5942	5945	
+visible	1	wallet-root	PQOP	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	0	0	117	5296	5299	
+visible	1	wallet-root	PQOP	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	0	0	117	713	716	
+visible	1	wallet-root	PQOP	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	0	0	117	874	877	
+visible	1	wallet-root	PQOP-explicit	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5778	136	0	641	6464	6467	
+visible	1	wallet-root	PQOP-explicit	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5132	136	0	641	5818	5821	
+visible	1	wallet-root	PQOP-explicit	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	549	136	0	641	1235	1238	
+visible	1	wallet-root	PQOP-explicit	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	710	136	0	641	1396	1399	
+visible	1	wallet-root	PQOP-explicit	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5778	136	0	1130	6953	6956	
+visible	1	wallet-root	PQOP-explicit	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5132	136	0	1130	6307	6310	
+visible	1	wallet-root	PQOP-explicit	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	549	136	0	1130	1724	1727	
+visible	1	wallet-root	PQOP-explicit	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	710	136	0	1130	1885	1888	
+visible	1	wallet-root	PQOP-explicit	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	136	0	253	6078	6081	
+visible	1	wallet-root	PQOP-explicit	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	136	0	253	5432	5435	
+visible	1	wallet-root	PQOP-explicit	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	136	0	253	849	852	
+visible	1	wallet-root	PQOP-explicit	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	136	0	253	1010	1013	
+visible	1	wallet-root	PQOP-ZK	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5778	0					
+visible	1	wallet-root	PQOP-ZK	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5132	0					
+visible	1	wallet-root	PQOP-ZK	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	549	0					
+visible	1	wallet-root	PQOP-ZK	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	710	0					
+visible	1	wallet-root	PQOP-ZK	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5778	0					
+visible	1	wallet-root	PQOP-ZK	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5132	0					
+visible	1	wallet-root	PQOP-ZK	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	549	0					
+visible	1	wallet-root	PQOP-ZK	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	710	0					
+visible	1	wallet-root	PQOP-ZK	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5778	0					
+visible	1	wallet-root	PQOP-ZK	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5132	0					
+visible	1	wallet-root	PQOP-ZK	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	549	0					
+visible	1	wallet-root	PQOP-ZK	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	710	0					
+visible	1	flat-outpoint	PQOP	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5778	0	0	505	6328	6331	
+visible	1	flat-outpoint	PQOP	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5132	0	0	505	5682	5685	
+visible	1	flat-outpoint	PQOP	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	549	0	0	505	1099	1102	
+visible	1	flat-outpoint	PQOP	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	710	0	0	505	1260	1263	
+visible	1	flat-outpoint	PQOP	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5778	0	0	994	6817	6820	
+visible	1	flat-outpoint	PQOP	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5132	0	0	994	6171	6174	
+visible	1	flat-outpoint	PQOP	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	549	0	0	994	1588	1591	
+visible	1	flat-outpoint	PQOP	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	710	0	0	994	1749	1752	
+visible	1	flat-outpoint	PQOP	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	0	0	117	5942	5945	
+visible	1	flat-outpoint	PQOP	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	0	0	117	5296	5299	
+visible	1	flat-outpoint	PQOP	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	0	0	117	713	716	
+visible	1	flat-outpoint	PQOP	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	0	0	117	874	877	
+visible	1	flat-outpoint	PQOP-explicit	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5778	136	0	641	6464	6467	
+visible	1	flat-outpoint	PQOP-explicit	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5132	136	0	641	5818	5821	
+visible	1	flat-outpoint	PQOP-explicit	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	549	136	0	641	1235	1238	
+visible	1	flat-outpoint	PQOP-explicit	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	710	136	0	641	1396	1399	
+visible	1	flat-outpoint	PQOP-explicit	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5778	136	0	1130	6953	6956	
+visible	1	flat-outpoint	PQOP-explicit	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5132	136	0	1130	6307	6310	
+visible	1	flat-outpoint	PQOP-explicit	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	549	136	0	1130	1724	1727	
+visible	1	flat-outpoint	PQOP-explicit	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	710	136	0	1130	1885	1888	
+visible	1	flat-outpoint	PQOP-explicit	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	136	0	253	6078	6081	
+visible	1	flat-outpoint	PQOP-explicit	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	136	0	253	5432	5435	
+visible	1	flat-outpoint	PQOP-explicit	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	136	0	253	849	852	
+visible	1	flat-outpoint	PQOP-explicit	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	136	0	253	1010	1013	
+visible	1	flat-outpoint	PQOP-ZK	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5778	0					
+visible	1	flat-outpoint	PQOP-ZK	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5132	0					
+visible	1	flat-outpoint	PQOP-ZK	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	549	0					
+visible	1	flat-outpoint	PQOP-ZK	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	710	0					
+visible	1	flat-outpoint	PQOP-ZK	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5778	0					
+visible	1	flat-outpoint	PQOP-ZK	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5132	0					
+visible	1	flat-outpoint	PQOP-ZK	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	549	0					
+visible	1	flat-outpoint	PQOP-ZK	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	710	0					
+visible	1	flat-outpoint	PQOP-ZK	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5778	0					
+visible	1	flat-outpoint	PQOP-ZK	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5132	0					
+visible	1	flat-outpoint	PQOP-ZK	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	549	0					
+visible	1	flat-outpoint	PQOP-ZK	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	710	0					
+visible	5	wallet-root	Rubin-SHRINCS	SL5777	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	5826	9	0	12	0	302	0	0	0	0	0	305	302	305	61.000
+visible	5	wallet-root	Rubin-SHRINCS	SL5131	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	5180	9	0	12	0	302	0	0	0	0	0	305	302	305	61.000
+visible	5	wallet-root	Rubin-SHRINCS	SF0	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	597	9	0	12	0	302	0	0	0	0	0	305	302	305	61.000
+visible	5	wallet-root	Rubin-SHRINCS	SFk	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	758	9	0	12	0	302	0	0	0	0	0	305	302	305	61.000
+visible	5	wallet-root	Rubin-SHRINCS	SL5777	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	5826	9	0	12	489	791	0	0	0	0	0	794	791	794	158.800
+visible	5	wallet-root	Rubin-SHRINCS	SL5131	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	5180	9	0	12	489	791	0	0	0	0	0	794	791	794	158.800
+visible	5	wallet-root	Rubin-SHRINCS	SF0	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	597	9	0	12	489	791	0	0	0	0	0	794	791	794	158.800
+visible	5	wallet-root	Rubin-SHRINCS	SFk	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	758	9	0	12	489	791	0	0	0	0	0	794	791	794	158.800
+visible	5	wallet-root	Rubin-SHRINCS	SL5777	direct-indexed	PQ opening (key and current signature already in ordinary spend)	5826	0	0	12	0	12	0	0	0	0	0	13	12	13	2.600
+visible	5	wallet-root	Rubin-SHRINCS	SL5131	direct-indexed	PQ opening (key and current signature already in ordinary spend)	5180	0	0	12	0	12	0	0	0	0	0	13	12	13	2.600
+visible	5	wallet-root	Rubin-SHRINCS	SF0	direct-indexed	PQ opening (key and current signature already in ordinary spend)	597	0	0	12	0	12	0	0	0	0	0	13	12	13	2.600
+visible	5	wallet-root	Rubin-SHRINCS	SFk	direct-indexed	PQ opening (key and current signature already in ordinary spend)	758	0	0	12	0	12	0	0	0	0	0	13	12	13	2.600
+visible	5	wallet-root	Rubin-Lamport	Lamport256	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	24576	9	0	12	0	302	0	0	0	0	0	305	302	305	61.000
+visible	5	wallet-root	Rubin-Lamport	Lamport256	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	24576	9	0	12	489	791	0	0	0	0	0	794	791	794	158.800
+visible	5	wallet-root	Rubin-Lamport	Lamport256	direct-indexed	PQ opening (key and current signature already in ordinary spend)	24576	0	0	12	0	12	0	0	0	0	0	13	12	13	2.600
+visible	5	wallet-root	jsalser	legacy	aggregate-indexed	legacy tx incl pubkey+signature; QR destination	105	9	0	12	0	302	0	0	0	0	0	305	302	305	61.000
+visible	5	wallet-root	jsalser	legacy	aggregate-txproof	legacy tx incl pubkey+signature; QR destination	105	9	0	12	489	791	0	0	0	0	0	794	791	794	158.800
+visible	5	wallet-root	jsalser	legacy	direct-indexed	legacy tx incl pubkey+signature; QR destination	105	0	0	0	0	0	0	0	0	0	0	0	0	0	0.000
+visible	5	wallet-root	PQOP	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	0	399	104	48	5778	0	0	506	6329	6332	
+visible	5	wallet-root	PQOP	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	0	399	104	48	5132	0	0	506	5683	5686	
+visible	5	wallet-root	PQOP	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	0	399	104	48	549	0	0	506	1100	1103	
+visible	5	wallet-root	PQOP	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	0	399	104	48	710	0	0	506	1261	1264	
+visible	5	wallet-root	PQOP	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	489	888	104	48	5778	0	0	995	6818	6821	
+visible	5	wallet-root	PQOP	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	489	888	104	48	5132	0	0	995	6172	6175	
+visible	5	wallet-root	PQOP	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	489	888	104	48	549	0	0	995	1589	1592	
+visible	5	wallet-root	PQOP	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	489	888	104	48	710	0	0	995	1750	1753	
+visible	5	wallet-root	PQOP	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	5778	0	0	214	6039	6042	
+visible	5	wallet-root	PQOP	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	5132	0	0	214	5393	5396	
+visible	5	wallet-root	PQOP	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	549	0	0	214	810	813	
+visible	5	wallet-root	PQOP	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	710	0	0	214	971	974	
+visible	5	wallet-root	PQOP-explicit	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	0	399	104	48	5778	136	0	642	6465	6468	
+visible	5	wallet-root	PQOP-explicit	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	0	399	104	48	5132	136	0	642	5819	5822	
+visible	5	wallet-root	PQOP-explicit	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	0	399	104	48	549	136	0	642	1236	1239	
+visible	5	wallet-root	PQOP-explicit	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	0	399	104	48	710	136	0	642	1397	1400	
+visible	5	wallet-root	PQOP-explicit	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	489	888	104	48	5778	136	0	1131	6954	6957	
+visible	5	wallet-root	PQOP-explicit	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	489	888	104	48	5132	136	0	1131	6308	6311	
+visible	5	wallet-root	PQOP-explicit	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	489	888	104	48	549	136	0	1131	1725	1728	
+visible	5	wallet-root	PQOP-explicit	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	3	12	489	888	104	48	710	136	0	1131	1886	1889	
+visible	5	wallet-root	PQOP-explicit	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	5778	136	0	352	6175	6178	
+visible	5	wallet-root	PQOP-explicit	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	5132	136	0	352	5529	5532	
+visible	5	wallet-root	PQOP-explicit	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	549	136	0	352	946	949	
+visible	5	wallet-root	PQOP-explicit	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12	0	109	104	48	710	136	0	352	1107	1110	
+visible	5	wallet-root	PQOP-ZK	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	3	12			0	48	5778	0					
+visible	5	wallet-root	PQOP-ZK	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	3	12			0	48	5132	0					
+visible	5	wallet-root	PQOP-ZK	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	3	12			0	48	549	0					
+visible	5	wallet-root	PQOP-ZK	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	9	3	12			0	48	710	0					
+visible	5	wallet-root	PQOP-ZK	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	3	12			0	48	5778	0					
+visible	5	wallet-root	PQOP-ZK	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	3	12			0	48	5132	0					
+visible	5	wallet-root	PQOP-ZK	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	3	12			0	48	549	0					
+visible	5	wallet-root	PQOP-ZK	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	9	3	12			0	48	710	0					
+visible	5	wallet-root	PQOP-ZK	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12			0	48	5778	0					
+visible	5	wallet-root	PQOP-ZK	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12			0	48	5132	0					
+visible	5	wallet-root	PQOP-ZK	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12			0	48	549	0					
+visible	5	wallet-root	PQOP-ZK	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	3	12			0	48	710	0					
+visible	5	flat-outpoint	PQOP	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5778	0	0	505	6328	6331	
+visible	5	flat-outpoint	PQOP	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5132	0	0	505	5682	5685	
+visible	5	flat-outpoint	PQOP	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	549	0	0	505	1099	1102	
+visible	5	flat-outpoint	PQOP	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	710	0	0	505	1260	1263	
+visible	5	flat-outpoint	PQOP	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5778	0	0	994	6817	6820	
+visible	5	flat-outpoint	PQOP	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5132	0	0	994	6171	6174	
+visible	5	flat-outpoint	PQOP	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	549	0	0	994	1588	1591	
+visible	5	flat-outpoint	PQOP	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	710	0	0	994	1749	1752	
+visible	5	flat-outpoint	PQOP	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	0	0	117	5942	5945	
+visible	5	flat-outpoint	PQOP	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	0	0	117	5296	5299	
+visible	5	flat-outpoint	PQOP	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	0	0	117	713	716	
+visible	5	flat-outpoint	PQOP	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	0	0	117	874	877	
+visible	5	flat-outpoint	PQOP-explicit	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5778	136	0	641	6464	6467	
+visible	5	flat-outpoint	PQOP-explicit	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5132	136	0	641	5818	5821	
+visible	5	flat-outpoint	PQOP-explicit	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	549	136	0	641	1235	1238	
+visible	5	flat-outpoint	PQOP-explicit	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	710	136	0	641	1396	1399	
+visible	5	flat-outpoint	PQOP-explicit	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5778	136	0	1130	6953	6956	
+visible	5	flat-outpoint	PQOP-explicit	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5132	136	0	1130	6307	6310	
+visible	5	flat-outpoint	PQOP-explicit	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	549	136	0	1130	1724	1727	
+visible	5	flat-outpoint	PQOP-explicit	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	710	136	0	1130	1885	1888	
+visible	5	flat-outpoint	PQOP-explicit	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	136	0	253	6078	6081	
+visible	5	flat-outpoint	PQOP-explicit	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	136	0	253	5432	5435	
+visible	5	flat-outpoint	PQOP-explicit	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	136	0	253	849	852	
+visible	5	flat-outpoint	PQOP-explicit	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	136	0	253	1010	1013	
+visible	5	flat-outpoint	PQOP-ZK	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5778	0					
+visible	5	flat-outpoint	PQOP-ZK	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5132	0					
+visible	5	flat-outpoint	PQOP-ZK	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	549	0					
+visible	5	flat-outpoint	PQOP-ZK	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	710	0					
+visible	5	flat-outpoint	PQOP-ZK	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5778	0					
+visible	5	flat-outpoint	PQOP-ZK	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5132	0					
+visible	5	flat-outpoint	PQOP-ZK	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	549	0					
+visible	5	flat-outpoint	PQOP-ZK	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	710	0					
+visible	5	flat-outpoint	PQOP-ZK	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5778	0					
+visible	5	flat-outpoint	PQOP-ZK	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5132	0					
+visible	5	flat-outpoint	PQOP-ZK	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	549	0					
+visible	5	flat-outpoint	PQOP-ZK	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	710	0					
+visible	20	wallet-root	Rubin-SHRINCS	SL5777	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	5826	7	0	12	0	237	0	0	0	0	0	238	237	238	11.900
+visible	20	wallet-root	Rubin-SHRINCS	SL5131	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	5180	7	0	12	0	237	0	0	0	0	0	238	237	238	11.900
+visible	20	wallet-root	Rubin-SHRINCS	SF0	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	597	7	0	12	0	237	0	0	0	0	0	238	237	238	11.900
+visible	20	wallet-root	Rubin-SHRINCS	SFk	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	758	7	0	12	0	237	0	0	0	0	0	238	237	238	11.900
+visible	20	wallet-root	Rubin-SHRINCS	SL5777	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	5826	7	0	12	489	726	0	0	0	0	0	729	726	729	36.450
+visible	20	wallet-root	Rubin-SHRINCS	SL5131	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	5180	7	0	12	489	726	0	0	0	0	0	729	726	729	36.450
+visible	20	wallet-root	Rubin-SHRINCS	SF0	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	597	7	0	12	489	726	0	0	0	0	0	729	726	729	36.450
+visible	20	wallet-root	Rubin-SHRINCS	SFk	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	758	7	0	12	489	726	0	0	0	0	0	729	726	729	36.450
+visible	20	wallet-root	Rubin-SHRINCS	SL5777	direct-indexed	PQ opening (key and current signature already in ordinary spend)	5826	0	0	12	0	12	0	0	0	0	0	13	12	13	0.650
+visible	20	wallet-root	Rubin-SHRINCS	SL5131	direct-indexed	PQ opening (key and current signature already in ordinary spend)	5180	0	0	12	0	12	0	0	0	0	0	13	12	13	0.650
+visible	20	wallet-root	Rubin-SHRINCS	SF0	direct-indexed	PQ opening (key and current signature already in ordinary spend)	597	0	0	12	0	12	0	0	0	0	0	13	12	13	0.650
+visible	20	wallet-root	Rubin-SHRINCS	SFk	direct-indexed	PQ opening (key and current signature already in ordinary spend)	758	0	0	12	0	12	0	0	0	0	0	13	12	13	0.650
+visible	20	wallet-root	Rubin-Lamport	Lamport256	aggregate-indexed	PQ opening (key and current signature already in ordinary spend)	24576	7	0	12	0	237	0	0	0	0	0	238	237	238	11.900
+visible	20	wallet-root	Rubin-Lamport	Lamport256	aggregate-txproof	PQ opening (key and current signature already in ordinary spend)	24576	7	0	12	489	726	0	0	0	0	0	729	726	729	36.450
+visible	20	wallet-root	Rubin-Lamport	Lamport256	direct-indexed	PQ opening (key and current signature already in ordinary spend)	24576	0	0	12	0	12	0	0	0	0	0	13	12	13	0.650
+visible	20	wallet-root	jsalser	legacy	aggregate-indexed	legacy tx incl pubkey+signature; QR destination	105	7	0	12	0	237	0	0	0	0	0	238	237	238	11.900
+visible	20	wallet-root	jsalser	legacy	aggregate-txproof	legacy tx incl pubkey+signature; QR destination	105	7	0	12	489	726	0	0	0	0	0	729	726	729	36.450
+visible	20	wallet-root	jsalser	legacy	direct-indexed	legacy tx incl pubkey+signature; QR destination	105	0	0	0	0	0	0	0	0	0	0	0	0	0	0.000
+visible	20	wallet-root	PQOP	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	0	398	104	48	5778	0	0	505	6328	6331	
+visible	20	wallet-root	PQOP	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	0	398	104	48	5132	0	0	505	5682	5685	
+visible	20	wallet-root	PQOP	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	0	398	104	48	549	0	0	505	1099	1102	
+visible	20	wallet-root	PQOP	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	0	398	104	48	710	0	0	505	1260	1263	
+visible	20	wallet-root	PQOP	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	489	887	104	48	5778	0	0	994	6817	6820	
+visible	20	wallet-root	PQOP	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	489	887	104	48	5132	0	0	994	6171	6174	
+visible	20	wallet-root	PQOP	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	489	887	104	48	549	0	0	994	1588	1591	
+visible	20	wallet-root	PQOP	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	489	887	104	48	710	0	0	994	1749	1752	
+visible	20	wallet-root	PQOP	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	5778	0	0	280	6103	6106	
+visible	20	wallet-root	PQOP	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	5132	0	0	280	5457	5460	
+visible	20	wallet-root	PQOP	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	549	0	0	280	874	877	
+visible	20	wallet-root	PQOP	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	710	0	0	280	1035	1038	
+visible	20	wallet-root	PQOP-explicit	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	0	398	104	48	5778	136	0	641	6464	6467	
+visible	20	wallet-root	PQOP-explicit	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	0	398	104	48	5132	136	0	641	5818	5821	
+visible	20	wallet-root	PQOP-explicit	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	0	398	104	48	549	136	0	641	1235	1238	
+visible	20	wallet-root	PQOP-explicit	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	0	398	104	48	710	136	0	641	1396	1399	
+visible	20	wallet-root	PQOP-explicit	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	489	887	104	48	5778	136	0	1130	6953	6956	
+visible	20	wallet-root	PQOP-explicit	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	489	887	104	48	5132	136	0	1130	6307	6310	
+visible	20	wallet-root	PQOP-explicit	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	489	887	104	48	549	136	0	1130	1724	1727	
+visible	20	wallet-root	PQOP-explicit	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	7	5	12	489	887	104	48	710	136	0	1130	1885	1888	
+visible	20	wallet-root	PQOP-explicit	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	5778	136	0	416	6239	6242	
+visible	20	wallet-root	PQOP-explicit	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	5132	136	0	416	5593	5596	
+visible	20	wallet-root	PQOP-explicit	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	549	136	0	416	1010	1013	
+visible	20	wallet-root	PQOP-explicit	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12	0	173	104	48	710	136	0	416	1171	1174	
+visible	20	wallet-root	PQOP-ZK	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	7	5	12			0	48	5778	0					
+visible	20	wallet-root	PQOP-ZK	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	7	5	12			0	48	5132	0					
+visible	20	wallet-root	PQOP-ZK	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	7	5	12			0	48	549	0					
+visible	20	wallet-root	PQOP-ZK	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	7	5	12			0	48	710	0					
+visible	20	wallet-root	PQOP-ZK	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	7	5	12			0	48	5778	0					
+visible	20	wallet-root	PQOP-ZK	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	7	5	12			0	48	5132	0					
+visible	20	wallet-root	PQOP-ZK	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	7	5	12			0	48	549	0					
+visible	20	wallet-root	PQOP-ZK	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	7	5	12			0	48	710	0					
+visible	20	wallet-root	PQOP-ZK	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12			0	48	5778	0					
+visible	20	wallet-root	PQOP-ZK	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12			0	48	5132	0					
+visible	20	wallet-root	PQOP-ZK	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12			0	48	549	0					
+visible	20	wallet-root	PQOP-ZK	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	5	12			0	48	710	0					
+visible	20	flat-outpoint	PQOP	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5778	0	0	505	6328	6331	
+visible	20	flat-outpoint	PQOP	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5132	0	0	505	5682	5685	
+visible	20	flat-outpoint	PQOP	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	549	0	0	505	1099	1102	
+visible	20	flat-outpoint	PQOP	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	710	0	0	505	1260	1263	
+visible	20	flat-outpoint	PQOP	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5778	0	0	994	6817	6820	
+visible	20	flat-outpoint	PQOP	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5132	0	0	994	6171	6174	
+visible	20	flat-outpoint	PQOP	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	549	0	0	994	1588	1591	
+visible	20	flat-outpoint	PQOP	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	710	0	0	994	1749	1752	
+visible	20	flat-outpoint	PQOP	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	0	0	117	5942	5945	
+visible	20	flat-outpoint	PQOP	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	0	0	117	5296	5299	
+visible	20	flat-outpoint	PQOP	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	0	0	117	713	716	
+visible	20	flat-outpoint	PQOP	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	0	0	117	874	877	
+visible	20	flat-outpoint	PQOP-explicit	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5778	136	0	641	6464	6467	
+visible	20	flat-outpoint	PQOP-explicit	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	5132	136	0	641	5818	5821	
+visible	20	flat-outpoint	PQOP-explicit	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	549	136	0	641	1235	1238	
+visible	20	flat-outpoint	PQOP-explicit	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	0	398	104	48	710	136	0	641	1396	1399	
+visible	20	flat-outpoint	PQOP-explicit	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5778	136	0	1130	6953	6956	
+visible	20	flat-outpoint	PQOP-explicit	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	5132	136	0	1130	6307	6310	
+visible	20	flat-outpoint	PQOP-explicit	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	549	136	0	1130	1724	1727	
+visible	20	flat-outpoint	PQOP-explicit	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12	489	887	104	48	710	136	0	1130	1885	1888	
+visible	20	flat-outpoint	PQOP-explicit	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5778	136	0	253	6078	6081	
+visible	20	flat-outpoint	PQOP-explicit	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	5132	136	0	253	5432	5435	
+visible	20	flat-outpoint	PQOP-explicit	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	549	136	0	253	849	852	
+visible	20	flat-outpoint	PQOP-explicit	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12	0	12	104	48	710	136	0	253	1010	1013	
+visible	20	flat-outpoint	PQOP-ZK	SL5777	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5778	0					
+visible	20	flat-outpoint	PQOP-ZK	SL5131	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5132	0					
+visible	20	flat-outpoint	PQOP-ZK	SF0	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	549	0					
+visible	20	flat-outpoint	PQOP-ZK	SFk	aggregate-indexed	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	710	0					
+visible	20	flat-outpoint	PQOP-ZK	SL5777	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5778	0					
+visible	20	flat-outpoint	PQOP-ZK	SL5131	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	5132	0					
+visible	20	flat-outpoint	PQOP-ZK	SF0	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	549	0					
+visible	20	flat-outpoint	PQOP-ZK	SFk	aggregate-txproof	current legacy authorization retained; add historical and PQ evidence	105	12	0	12			0	48	710	0					
+visible	20	flat-outpoint	PQOP-ZK	SL5777	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5778	0					
+visible	20	flat-outpoint	PQOP-ZK	SL5131	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	5132	0					
+visible	20	flat-outpoint	PQOP-ZK	SF0	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	549	0					
+visible	20	flat-outpoint	PQOP-ZK	SFk	direct-indexed	current legacy authorization retained; add historical and PQ evidence	105	0	0	12			0	48	710	0					

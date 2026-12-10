@@ -1,0 +1,168 @@
+[
+  {
+    "cmd": "pwd; rg --files --hidden -g '!.git' -g '!__pycache__' -g '!*.pyc'",
+    "exit": 0,
+    "sec": 0.3,
+    "note": "Tool-call wall time, displayed to 0.1 s."
+  },
+  {
+    "cmd": "cat inputs/vnprc/run.sh inputs/vnprc/tests/test_deliverables.py inputs/vnprc/tests/test_analysis.py; cat inputs/vnprc/data/processed/summary.json; rg -n 'matplotlib|figures|def main|argparse|--' inputs/vnprc/src/analyze.py; rg -n 'post 3\\b|5867|5,867|623|~12%|1,300|1,500' inputs/sources/forum/{t3446,t3338}.txt",
+    "exit": 0,
+    "sec": 0.1,
+    "note": "Tool-call wall time, displayed to 0.1 s."
+  },
+  {
+    "cmd": "cat inputs/sources/forum/t3446.txt; cat inputs/vnprc/src/analyze.py | sed -n '1,165p;383,440p'; cat inputs/sources/our-proposal-README.md; cat inputs/sources/SHRINCS-head-b9464f9.md",
+    "exit": 0,
+    "sec": 0.1,
+    "note": "Tool-call wall time, displayed to 0.1 s."
+  },
+  {
+    "cmd": "cat inputs/vnprc/sources/bip-0360.mediawiki | sed -n '30,164p'; sed -n '73,119p' inputs/sources/our-proposal-README.md; cat inputs/vnprc/data/raw/quantum-by-type.csv; rg -n -i 'control block|witness stack|transaction size|block weight' inputs/vnprc/sources/bip-0{141,341}.mediawiki | head -25; python3 -B -c 'import importlib.util,sys;print(sys.version, importlib.util.find_spec(\"matplotlib\"))'",
+    "exit": 0,
+    "sec": 0.2,
+    "note": "Tool-call wall time, displayed to 0.1 s."
+  },
+  {
+    "cmd": "rg -n -i 'depth-1|5,867|5777|5,777|sighash|witness|pqweight|script' inputs/sources/forum/t2749.txt | head -85; rg -n -i 'opcode|sighash|48-byte|schnorr leaf|OP_.*SIG|PUSH|scheme|algor' inputs/sources/forum/t3338.txt | head -35; rg -n 'sig|Script|key' inputs/vnprc/sources/delving-3446.json | cut -c1-700 | head -6; ls -la",
+    "exit": 0,
+    "sec": 0.1,
+    "note": "Tool-call wall time, displayed to 0.1 s."
+  },
+  {
+    "cmd": "python3 -B - <<'PY' [display archived posts 3446 and 2749/46]\nsed -n '36,52p' inputs/sources/forum/t2749.txt; cat inputs/sources/forum/t2177.txt | head -80",
+    "exit": 0,
+    "sec": 0.2,
+    "note": "Tool-call wall time, displayed to 0.1 s."
+  },
+  {
+    "cmd": "rg -n -i 'sighash|51.byte|50.byte|49.byte|tag|push|leaf script|scriptSig|script bytes' inputs/sources/forum/{t3446,t2749}.txt inputs/sources/our-proposal-README.md; cat inputs/sources/OP_CIV-bitcoindev-2025-11-01.txt | head -140; rg -n 'tapscript|leaf version|520|pubkey type' inputs/sources/forum/t3338.txt | head -20; ls -a out",
+    "exit": 0,
+    "sec": 0.1,
+    "note": "Tool-call wall time, displayed to 0.1 s."
+  },
+  {
+    "cmd": "cat > out/wire.py <<'PY' [wire helpers]\ncat > out/regress.py <<'PY' [first gate driver]\npython3 -B out/regress.py\n  (cd COPY && python3 -B -m unittest discover -s tests -v) [exit 0; 0.263s]\n  (cd COPY && python3 -B -c \"import sys; sys.path.insert(0,'src'); import analyze; analyze.make_figures=lambda *args: None; analyze.main()\") [exit 0; 3.352s]",
+    "exit": 0,
+    "sec": 4.011,
+    "note": "First regression run; no extended model had been run."
+  },
+  {
+    "cmd": "wc -lc inputs/sources/forum/{t2158,t2177,t2419,t2467,t3306,t3338,t3489}.txt inputs/sources/OP_CIV-bitcoindev-2025-11-01.txt; cat inputs/sources/forum/t2419.txt",
+    "exit": 0,
+    "sec": 0.089
+  },
+  {
+    "cmd": "cat inputs/sources/forum/t2467.txt inputs/sources/forum/t3306.txt",
+    "exit": 0,
+    "sec": 0.095
+  },
+  {
+    "cmd": "cat inputs/sources/forum/t2158.txt; sed -n '36,71p' inputs/sources/OP_CIV-bitcoindev-2025-11-01.txt; cat inputs/sources/forum/t3489.txt; cat inputs/vnprc/docs/assumptions.md",
+    "exit": 0,
+    "sec": 0.12
+  },
+  {
+    "cmd": "rg -n 'SHRINCS_SF_SIGNATURE_SIZE|FXMSS_(HEIGHT|INDEX_BITS)|WOTS_C_CHAINS_SIZE|548|5,777|5,?131|bounded|WOTS.C.*[Ss]ize' inputs/sources/SHRINCS-head-b9464f9.md | head -68; cat inputs/sources/forum/t2177.txt | tail -41; rg -n 'depth|520|128' inputs/vnprc/sources/bip-0360.mediawiki | tail -23; sed -n '24,38p' inputs/sources/OP_CIV-bitcoindev-2025-11-01.txt",
+    "exit": 0,
+    "sec": 0.149
+  },
+  {
+    "cmd": "sed -n '185,248p;258,282p' inputs/vnprc/sources/bip-0360.mediawiki; rg -n 'assert|sig|earliest|commit' inputs/vnprc/docs/prior-art.md | head -35; sed -n '78,125p' inputs/sources/SHRINCS-head-b9464f9.md; ls -lh out",
+    "exit": 0,
+    "sec": 0.125
+  },
+  {
+    "cmd": "cat inputs/vnprc/data/processed/input_shapes.csv; sed -n '90,115p' inputs/sources/forum/t2177.txt; head -30 inputs/vnprc/docs/results.md; sed -n '6,41p' inputs/sources/forum/t3338.txt",
+    "exit": 0,
+    "sec": 0.124
+  },
+  {
+    "cmd": "cat > out/model.py <<'PY' [scenario and serialization accounting]",
+    "exit": 0,
+    "sec": 0.119
+  },
+  {
+    "cmd": "cat > out/phase.py <<'PY' [commit/reveal accounting]",
+    "exit": 0,
+    "sec": 0.101
+  },
+  {
+    "cmd": "python3 -B - <<'PY' [print grids, selected sweep, phase, reveal rows]",
+    "exit": 0,
+    "sec": 0.201
+  },
+  {
+    "cmd": "python3 -B - <<'PY' [singleton recovery case, BIP depth-zero support]\ncat > out/report.py <<'PY' [regressions, witness costs and assumptions]",
+    "exit": 0,
+    "sec": 0.173
+  },
+  {
+    "cmd": "cat >> out/report.py <<'PY' [holder, network, phase-one and reveal tables]\npython3 -B out/model.py\n  (cd COPY && python3 -B -m unittest discover -s tests -v) [exit 0; 0.139s]\n  (cd COPY && python3 -B -c \"import sys; sys.path.insert(0,'src'); import analyze; analyze.make_figures=lambda *args: None; analyze.main()\") [exit 0; 2.851s]",
+    "exit": 0,
+    "sec": 3.307
+  },
+  {
+    "cmd": "rg -n '^##|^\\|.*[0-9,]{5,}' out/REPORT.md | tail -47; wc -l out/*; cat inputs/vnprc/src/covenant_migration.py | sed -n '20,210p'",
+    "exit": 0,
+    "sec": 0.154
+  },
+  {
+    "cmd": "python3 -B - <<'PY' [expose variable proof/legacy sizes, maturity columns, report refinements]\ncat > out/verify.py <<'PY' [independent round trips and regeneration]\npython3 -B out/model.py\n  (cd COPY && python3 -B -m unittest discover -s tests -v) [exit 0; 0.135s]\n  (cd COPY && python3 -B -c \"import sys; sys.path.insert(0,'src'); import analyze; analyze.make_figures=lambda *args: None; analyze.main()\") [exit 0; 2.848s]",
+    "exit": 0,
+    "sec": 3.285
+  },
+  {
+    "cmd": "python3 -B out/verify.py --numeric-only\n  (cd COPY && python3 -B -m unittest discover -s tests -v) [exit 0; 0.134s]\n  (cd COPY && python3 -B -c \"import sys; sys.path.insert(0,'src'); import analyze; analyze.make_figures=lambda *args: None; analyze.main()\") [exit 0; 3.013s]",
+    "exit": 0,
+    "sec": 3.38
+  },
+  {
+    "cmd": "python3 -B - <<'PY' [exercise alternative parameter set in disposable directory, including a hand-calculated short CIV witness expectation]",
+    "exit": 1,
+    "sec": 0.188,
+    "note": "Post-regression exploratory assertion failed on the hand-expected short CIV witness size."
+  },
+  {
+    "cmd": "python3 -B - <<'PY' [print short script, witness and alternate phase values; 36 B script, 73 B witness]",
+    "exit": 0,
+    "sec": 0.151
+  },
+  {
+    "cmd": "python3 -B - <<'PY' [check the minimal script with the independent serializer]\nsed -n '1,110p;343,374p' out/REPORT.md",
+    "exit": 0,
+    "sec": 0.135
+  },
+  {
+    "cmd": "python3 -B - <<'PY' [expose the CIV position helper, compare Schnorr marginal example, improve citations]\ncat > out/runbook.py <<'PY' [audit recorder/renderer]",
+    "exit": 0,
+    "sec": 0.168
+  },
+  {
+    "cmd": "python3 -B - <<'PY' [format the two requested final tables from the TSVs]",
+    "exit": 0,
+    "sec": 0.166
+  },
+  {
+    "cmd": "python3 -B - <<'PY' [add the same net wire saving divided by original signature bytes, alongside signature payload saving]",
+    "exit": 0,
+    "sec": 0.16
+  }
+,
+  {
+    "cmd": "python3 -B out/runbook.py record\n  python3 -B out/model.py [exit 0; 3.204s; COPY unittest 0.134s and analyze 2.897s, both exit 0]\n  python3 -B out/verify.py --numeric-only [exit 0; 3.137s; COPY unittest 0.133s and analyze 2.857s, both exit 0]\n  python3 -B out/verify.py [exit 0; 3.145s; COPY unittest 0.125s and analyze 2.857s, both exit 0]",
+    "exit": 0,
+    "sec": 9.685,
+    "note": "First sealed build, before adding a separate delegation-plus-age column. All children and mandatory gates passed."
+  },
+  {
+    "cmd": "python3 -B - <<'PY' [add separately framed delegation-plus-age cost over existing dual authorization]",
+    "exit": 0,
+    "sec": 0.163
+  },
+  {
+    "cmd": "python3 -B - <<'PY' [extract timing records from the first sealed build]",
+    "exit": 0,
+    "sec": 0.142
+  }
+]
