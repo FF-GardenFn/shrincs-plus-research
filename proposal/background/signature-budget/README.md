@@ -117,3 +117,11 @@ Neither the search nor the cost checks prove security, establish a universal siz
 device time or make a claim about quantum security. The shorter rows in [sensitivity.tsv](sensitivity.tsv)
 are examples after a limit is relaxed, not minima under that change. [REPORT.md](REPORT.md) gives
 the search bounds, the checksummed controls and the [half-size results](half-wire.tsv).
+
+## Below 2^20
+
+[`small-budgets/`](small-budgets/) runs the same solver down to 2^11 signatures per key, after
+[a later reply (post 5)](https://delvingbitcoin.org/t/3454/5). With twice the signing work, half of the draft's
+size is reached at about 2^11 to 2^12 signatures per key (2,885 bytes); at the draft's own costs the smallest is
+2,901 bytes at 2^11. The folder also states what the stateful part costs the stateless path in the draft: one
+tag byte in the signature and 16 bytes in the public key.
