@@ -1,0 +1,3 @@
+draft, 5,777 B: sigma 6.230748874885931e-40, 130.237718 bits, 130.237718 with the filter, margin over 128 +2.237718
+mixed layers, 5,131 B, 11-bit filter: sigma 1.189563290418357e-36, 119.338979 bits, 130.338979 with the filter, margin over 128 +2.338979
+mixed layers review row, 9-bit filter: sigma 1.189563290418357e-36, 119.338979 bits, 128.338979 with the filter, margin over 128 +0.338979

@@ -1,0 +1,5 @@
+identity exact on Binomial(40, 1/7), j = 0..4
+binomial G (conduition's case), draft: 2^-130.237718
+grouped G, groups of 2, 9-bit shared prefix, non-adaptive: ratio 1.000000000854637, -1.233e-09 bits
+grouped G, groups of 20, 9-bit shared prefix, non-adaptive: ratio 1.000000016238098, -2.343e-08 bits
+grouped G, groups of 1000, 9-bit shared prefix, non-adaptive: ratio 1.000000853782214, -1.232e-06 bits

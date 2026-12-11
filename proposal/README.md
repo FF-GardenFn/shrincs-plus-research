@@ -86,18 +86,23 @@ copies; its signer, given each signature's message and randomizer, reproduces al
 ([shared-certificate/reference-check/](shared-certificate/reference-check/)). The reference code was run from its own
 repository, not copied here.
 
-**The signing rule decides the security.** The reuse term at 2^40 signatures, in bits (the draft's own figure is
-130.238):
+**The signing rule decides the reuse term.** For the draft at 2^40 signatures per key, independent routes give
+130.238 bits. With nine shared route bits and a uniform target drawn after signing, the figures are:
 
 | Rule | Group cap 5 | Group cap 20 |
 |---|---:|---:|
-| The whole group is fixed before the shared prefix is chosen | 130.238 | 130.238 |
-| A host may add inputs after seeing the group's prefix | 128.45 | 123.85 |
-| A host may preview prefixes for free and retry | 95.9 | 95.9 |
+| The group is fixed and its capacity reserved before the prefix is revealed | 130.238 | 130.238 |
+| Every starter is charged before preview; only prefixes guide later appends | 128.46134 to 128.46303 | 123.87102 to 123.87746 |
+| The host may preview prefixes for free and retry | 95.92143 | 95.92143 |
 
-So: fix the ordered inputs first, charge the group's capacity against the key's lifetime budget before any prefix
-can be observed, release all signatures together, and cap the group. The inputs of one transaction are naturally
-signed together.
+Fair groups keep this term above 128 bits at any practical size on both designs. Fix the capacity schedule and
+ordered inputs before revealing a prefix, charge the full reservation even on cancellation, and release the
+signatures together. For a fresh target, if the host may append after a preview, the largest caps are **6 for the
+draft and 3 for the 5,131-byte design** with its 11-bit filter. This holds even with past signatures visible, if
+each starter is charged before preview and each follower before its draw. If the target prefix is known beforehand,
+the paid cap is 1 for both. With free prefix previews even cap 1 fails. The
+[bounds for each rule](shared-certificate/adaptive-grouping/) concern one term of a classical accounting, not a
+proof for the complete scheme.
 
 Who changes: the signing device (it must choose randomizers internally; a signing-only interface would have to build
 a whole signature per trial), the wallet, and the node, because a grouped witness is a consensus format. Without that
@@ -107,7 +112,7 @@ format nothing is saved on-chain. Details: [shared-certificate/REPORT.md](shared
 
 Not priced by either study; plain arithmetic on their figures. In the mixed-layer design the top certificate is 658
 bytes, so twenty inputs of one key would take about 90,100 bytes before framing, against 115,540 with the draft
-(22% less). The prefilter cost and the security table would have to be redone for that design.
+(22% less). The grouping study gives the mixed design's reuse limits; its prefilter cost still needs to be priced.
 
 ## Bytes against signing work
 
@@ -153,18 +158,21 @@ a stateless signature per input or 402.9 to 479.1 with one per eligible sweep. T
 - **Security of the mixed design.** The fixed-sum chains have a [published analysis](https://eprint.iacr.org/2022/778).
   That it carries over to two formats across layers, shifted target sums, a message filter and a new address type is
   a conjecture. Every term other than reuse sits at exactly 128 bits, as in the draft.
-- **One term, classical.** The reuse figures are one term of a classical accounting under independent uniform
-  routes. They are not a proof for the complete scheme and say nothing about a quantum attacker.
+- **One term, classical.** The reuse figures assume independent private trials. The ungrouped routes are uniform
+  and independent; grouped routes share the stipulated prefix. This is one term of a classical accounting, not a
+  proof for the complete scheme or a bound against a quantum attacker.
 - **Mixed layers in other code.** The implementation agrees with one independent verifier written from the same
   conventions; the draft's reference code implements only the draft's suite.
-- **Adaptive signing.** Collisions, private trials, partial releases, timeouts and restores under the grouping rule
-  are not analysed; nor is crash-safe reservation on a device.
+- **Adaptive signing.** When the target is drawn after signing, the exact optimal paid append policies remain open
+  both for hosts that see only prefixes and for hosts that see full signatures. The reduction from a real signer
+  to independent private trials and crash-safe reservation across devices and restores are also open.
 - **Search coverage.** The sizes are the smallest found in the searched families, not proven minimums.
 
 ## The studies
 
 The five original reports call each other "lane A" to "lane E", and "the review" is
-[background/REVIEW.md](background/REVIEW.md). The last four rows were added on December 10, 2026.
+[background/REVIEW.md](background/REVIEW.md). The next four studies were added on December 10, 2026, and the study
+of adaptive grouping on December 11.
 
 | Lane | Folder | Question | Answer |
 |---|---|---|---|
@@ -177,6 +185,7 @@ The five original reports call each other "lane A" to "lane E", and "the review"
 | | [shared-certificate/reference-check/](shared-certificate/reference-check/) | Does the draft's reference code accept the nine test signatures? | Yes, at four revisions; 36 altered copies rejected; its signer reproduces all nine byte for byte. |
 | | [background/signing-frontier/](background/signing-frontier/) | How many bytes does extra signing work buy when verification is judged by Bitcoin's own measures? | At the draft's signing cost 5,131, 5,099 and 4,925 bytes under the three rules; at four times, 4,505, 4,505 and 4,265. The signing 99th percentile binds. |
 | | [background/post-tripwire-spend/](background/post-tripwire-spend/) | What does it cost to spend after the ECC leaf is disabled? | For twenty eligible inputs and one output, the shared certificate saves 11.0% of transaction weight; the four proposed rules that use one stateless signature save 86.6% to 91.2%. |
+| | [shared-certificate/adaptive-grouping/](shared-certificate/adaptive-grouping/) | How large can a group be before reuse falls below 128 bits? | Fair reservations pass at practical sizes. For a fresh target with paid appends the caps are 6 (draft) and 3 (filtered mixed design); with free previews no cap passes. The fair-group formula is machine-checked in Lean. |
 
 Two findings of the background studies are worth their own line:
 
@@ -195,6 +204,7 @@ The scripts are Python 3, standard library only. The two outside documents and t
 separately from this repository. From the repository root:
 
 ```
+python3 -B proposal/shared-certificate/adaptive-grouping/G.py build && python3 -B proposal/shared-certificate/adaptive-grouping/verify.py
 python3 proposal/fetch_sources.py
 cd proposal/mixed-layers        && python3 -B reproduce.py
 cd proposal/shared-certificate  && python3 -B bench.py experiment && python3 -B bench.py audit && python3 -B bench.py security

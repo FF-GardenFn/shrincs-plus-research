@@ -1,0 +1,40 @@
+✔ [2/18] Built SphincsProof.Binomial
+✔ [4/18] Built SphincsProof.Security
+✔ [6/18] Built SphincsProof.ExpPoly
+✔ [8/18] Built SphincsProof.Instance
+ℹ [10/18] Built SphincsProof.Theorem
+info: SphincsProof/Theorem.lean:89:0: 'SphincsProof.fors_closed_eq_sigma_naive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Theorem.lean:90:0: 'SphincsProof.exp_poly_binomial_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/18] Built SphincsProof.Law
+info: SphincsProof/Law.lean:214:0: 'SphincsProof.choose_mgf_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Law.lean:215:0: 'SphincsProof.exp_poly_closed_of_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Law.lean:216:0: 'SphincsProof.exp_poly_binomial_closed_of_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Law.lean:217:0: 'SphincsProof.pgf_binom_pmf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Law.lean:218:0: 'SphincsProof.fors_closed_of_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Law.lean:219:0: 'SphincsProof.factorial_pos' does not depend on any axioms
+info: SphincsProof/Law.lean:220:0: 'SphincsProof.choose_marked' depends on axioms: [propext]
+info: SphincsProof/Law.lean:221:0: 'SphincsProof.choose_mgf_eq_pgf_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Law.lean:222:0: 'SphincsProof.conv_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Law.lean:223:0: 'SphincsProof.sum_rat_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Law.lean:224:0: 'SphincsProof.sum_rat_truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Law.lean:225:0: 'SphincsProof.pgf_conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [14/18] Built SphincsProof.Grouped
+info: SphincsProof/Grouped.lean:192:0: 'SphincsProof.pgf_point_mass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:193:0: 'SphincsProof.group_pmf_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:194:0: 'SphincsProof.pgf_group_pmf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:195:0: 'SphincsProof.grouped_pmf_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:196:0: 'SphincsProof.pgf_grouped_pmf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:197:0: 'SphincsProof.grouped_base_eq_pgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:198:0: 'SphincsProof.fors_grouped_closed_eq_naive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:199:0: 'SphincsProof.p2_mul_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:200:0: 'SphincsProof.grouped_base_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:201:0: 'SphincsProof.fors_grouped_closed_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:202:0: 'SphincsProof.group_pmf_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:203:0: 'SphincsProof.conv_binom_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:204:0: 'SphincsProof.grouped_pmf_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:205:0: 'SphincsProof.grouped_list_pmf_replicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:206:0: 'SphincsProof.grouped_list_pmf_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:207:0: 'SphincsProof.pgf_grouped_list_pmf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SphincsProof/Grouped.lean:208:0: 'SphincsProof.fors_grouped_list_closed_eq_naive' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [16/18] Built SphincsProof
+Build completed successfully (18 jobs).
