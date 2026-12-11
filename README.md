@@ -35,12 +35,16 @@ Measured with the draft's own budget and costs, not the challenge's ([proposal/]
 | Mixed layers | 5,131 | lower than the draft on every cost measured, with a slightly larger reuse margin; not the standardized algorithm. [Implemented and measured](proposal/mixed-layers/impl/): every signature 5,131 bytes, verification 1,571 compressions for a message plus context of at most 53 bytes, signing on the model; 23 tests, and deleting any one of ten verifier checks makes them fail |
 | A shared top certificate | 704 saved per added input | several inputs signed with one key share the top one-time signature; twenty inputs save 13,293 bytes at 0.2% more signing work; each signature stays an ordinary one. Its nine test signatures are [accepted by the draft's reference code](proposal/shared-certificate/reference-check/) at four revisions and reproduced by its signer byte for byte |
 
-Two cost studies on the questions the proposal thread is asking:
+Three cost studies on the questions the proposal thread is asking:
 
 - **[Bytes against signing work](proposal/background/signing-frontier/).** If verification is judged by Bitcoin's own
   measures rather than the draft's limits, the stateless signature is 5,099 bytes at the draft's signing cost when a
   full block must check no slower than today's, 4,925 when each input's witness pays for its verification, and 4,809
   and 4,539 at twice the signing work. Signing work is what binds.
+- **[Bytes against signatures per key](proposal/background/signature-budget/).** At 2^20 signatures per key, mixed
+  layers reach 3,527 bytes at the draft's costs and a 128-bit reuse floor. With twice the signing and key-generation
+  allowances they reach 3,397 bytes even at the draft's reuse floor. That is 41.2% below the draft's 5,777 bytes;
+  neither searched family reaches half under the draft's verification limits.
 - **[Spending after the tripwire](proposal/background/post-tripwire-spend/).** Once the ECC leaf is disabled, coins
   move through their SHRINCS leaf. For one owner sweeping twenty inputs, the shared certificate saves 11% of the
   transaction; the proposed rules that let one signature serve several inputs (OP_CC, OP_CIV, common-key leaves, a

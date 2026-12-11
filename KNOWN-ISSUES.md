@@ -18,6 +18,12 @@ being prepared for publication and are listed here instead of being silently edi
 - **`proposal/`: names inside the reports.** The five studies call each other "lane A" to "lane E"; `proposal/README.md` maps them to folders. Their run logs sometimes name `material/spec/SHRINCS.md` (here `proposal/spec/SHRINCS.md`, fetched, not committed) and `material/ours/` (the root of this repository).
 - **`proposal/background/no-transition/witness.py`** executes code blocks taken from the specification file. It was not rerun for this repository; the other scripts under `proposal/` were.
 - **`proposal/`: what is not established** is listed in `proposal/README.md`: the mixed design's security analysis, any quantum analysis, the mixed design in code other than ours, and adaptive signing under the grouping rule.
+- **Last printed digit of some floats.** Ledgers written at full precision, for example
+  `proposal/mixed-layers/candidates.tsv`, can differ in the last printed digit of a tail probability or a mean
+  between Python builds (seen between two builds of CPython 3.11 on the same machine). Rerunning `reproduce.py` on
+  another build can rewrite such a file with those differences. Sizes, compression counts and margins as the reports
+  print them do not change. The checks under `proposal/background/signature-budget/` compare these floats to one
+  part in 10^12 and everything else exactly.
 - **Units.** The challenge's "compressions" are 64-byte blocks of an idealized random oracle. The draft's are SHA-256 compressions. A size reached under the challenge's limits is not a size at the draft's costs.
 
 Also: where a document refers to an earlier working note, review or log that is not in this repository, the

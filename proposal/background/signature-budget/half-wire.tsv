@@ -1,0 +1,5 @@
+label	log2_budget	family	cost_rule	wire_cap_bytes	sig_bytes	layers_bottom_to_top_h_mode_b_offset	layer_count	total_height_H	fors_height_a	fors_count_k	filter_bits_g	verify_avg_cmp	verify_max_cmp	sign_mean_cmp	sign_p99_cmp	stateless_keygen_cmp	max_reuse_exponent_bits	reuse_margin_bits	any_lifetime_failure_bits
+CHECKED	20	stock	1	2888	2881	"[[10,""T"",5,0],[8,""T"",5,0]]"	2	18	14	7	0	1023.687500000	1820	1502010.156250000	1502108	231679	79.562426916	-48.437573084	inf
+CHECKED	20	stock	2	2888	2849	"[[10,""T"",5,0],[9,""T"",5,0]]"	2	19	16	6	0	1020.687500000	1817	2569273.156250000	2569371	463359	84.753587743	-43.246412257	inf
+CHECKED	20	mixed	1	2888	2883	"[[9,""T"",6,0],[9,""C"",4,-10]]"	2	18	14	7	14	1181.546875000	1846	1467191.591637205	1703453	267263	93.562426916	-34.437573084	1328.949315264
+CHECKED	20	mixed	2	2888	2885	"[[10,""C"",6,0],[9,""C"",5,-18]]"	2	19	15	7	15	1275.000000000	1275	2698144.349753110	3170674	430079	106.205806231	-21.794193769	413.932863369

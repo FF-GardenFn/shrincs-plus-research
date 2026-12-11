@@ -135,6 +135,24 @@ of P2TR payments, its 4× winner six times (both under the roughly 80,000 Schnor
 accounting and its limits apply. All rows, both reuse floors and an estimate of device seconds are in [its
 README](background/signing-frontier/README.md).
 
+## Bytes against signatures per key
+
+[The lifetime study](background/signature-budget/) gives the smallest mixed signatures in bytes at the draft's
+reuse floor and verification limits. The columns cap mean signing work, its 99th percentile and stateless key
+generation at the stated multiple of the draft's costs. Even at 2^20 signatures and twice the work allowance,
+3,397 bytes is 41.2% below the draft's 5,777 but above the half-size target of 2,888.
+At 2^20 signatures per key and eight times the work allowance, the [follow-up](background/signature-budget/halving/REPORT.md)
+finds a mixed minimum of 3,029 bytes at the 128-bit reuse floor with witness-paid or unconstrained verification;
+at or below 2,888 bytes the best reuse exponent is 120.67 bits even with verification unconstrained.
+
+| Signatures per key | 1× (draft costs) | 2× |
+|---|---:|---:|
+| 2^20 | 3,607 | 3,397 |
+| 2^25 | 3,911 | 3,703 |
+| 2^30 | 4,313 | 4,071 |
+| 2^35 | 4,745 | 4,393 |
+| 2^40 | 5,131 | 4,809 |
+
 ## Spending after the tripwire
 
 If the ECC leaf is disabled, what does one owner pay to sweep twenty eligible inputs into one P2MR output using the
@@ -144,10 +162,10 @@ draft's 5,777-byte stateless signature and the witness format assumed for each r
 |---|---:|---:|
 | One signature per input | 30,209 | 0% |
 | The shared certificate (this repository) | 26,886 | 11.0% |
-| OP_CC, identical scriptPubKeys (billymcbip) | 2,668 | 91.2% |
-| One recovery signature (gmaxwell) | 2,909 | 90.4% |
-| OP_CIV, precommitted outpoints (Tadge Dryja) | 3,623 | 88.0% |
-| Common-key leaves, 100 candidates (conduition) | 4,039 | 86.6% |
+| [OP_CC](https://delvingbitcoin.org/t/2177/1), identical scriptPubKeys (billymcbip) | 2,668 | 91.2% |
+| [One recovery signature](https://delvingbitcoin.org/t/2158/15) (gmaxwell) | 2,909 | 90.4% |
+| [OP_CIV](https://groups.google.com/g/bitcoindev/c/oFbEQb_DB3I), precommitted outpoints (Tadge Dryja) | 3,623 | 88.0% |
+| [Common-key leaves](https://groups.google.com/g/bitcoindev/c/oFbEQb_DB3I), 100 candidates (conduition) | 4,039 | 86.6% |
 
 If all 161,657,794 modeled coins move once, five inputs per owner at full block capacity, that is 1,704.6 days with
 a stateless signature per input or 402.9 to 479.1 with one per eligible sweep. This measures capacity, not a deadline.
@@ -186,6 +204,7 @@ of adaptive grouping on December 11.
 | | [background/signing-frontier/](background/signing-frontier/) | How many bytes does extra signing work buy when verification is judged by Bitcoin's own measures? | At the draft's signing cost 5,131, 5,099 and 4,925 bytes under the three rules; at four times, 4,505, 4,505 and 4,265. The signing 99th percentile binds. |
 | | [background/post-tripwire-spend/](background/post-tripwire-spend/) | What does it cost to spend after the ECC leaf is disabled? | For twenty eligible inputs and one output, the shared certificate saves 11.0% of transaction weight; the four proposed rules that use one stateless signature save 86.6% to 91.2%. |
 | | [shared-certificate/adaptive-grouping/](shared-certificate/adaptive-grouping/) | How large can a group be before reuse falls below 128 bits? | Fair reservations pass at practical sizes. For a fresh target with paid appends the caps are 6 (draft) and 3 (filtered mixed design); with free previews no cap passes. The fair-group formula is machine-checked in Lean. |
+| | [background/signature-budget/](background/signature-budget/) | Can a key limited to 2^20 signatures halve the draft's stateless signature? | Neither searched family reaches 2,888 bytes under the draft's verification limits. Mixed layers reach 3,527 at the draft's costs and a 128-bit reuse floor, or 3,397 with twice the signing and key-generation allowances at the draft's floor. |
 
 Two findings of the background studies are worth their own line:
 
@@ -211,6 +230,7 @@ cd proposal/shared-certificate  && python3 -B bench.py experiment && python3 -B 
 python3 -B -u proposal/mixed-layers/impl/test_mixed.py
 python3 -B -u proposal/mixed-layers/impl/mutants.py
 python3 -B proposal/background/signing-frontier/reproduce.py
+python3 -B proposal/background/signature-budget/budget.py && python3 -B proposal/background/signature-budget/verify.py
 ```
 
 The reference check needs a checkout of the draft's repository, which states no licence and is not copied here; its

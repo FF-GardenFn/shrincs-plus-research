@@ -1,0 +1,35 @@
+{
+  "label": "CHECKED",
+  "environment": "CPython 3.15.2, Darwin arm64",
+  "runs": [
+    {
+      "command": "python3 -B proposal/background/signature-budget/budget.py --regression-only",
+      "exit": 0,
+      "wall_s": 0.324
+    },
+    {
+      "command": "python3 -B proposal/background/signature-budget/budget.py --logq 20 --family mixed --rule 2 --floor draft",
+      "exit": 0,
+      "wall_s": 0.595
+    },
+    {
+      "command": "python3 -B proposal/background/signature-budget/budget.py",
+      "exit": 0,
+      "wall_s": 32.491
+    },
+    {
+      "command": "python3 -B proposal/background/signature-budget/verify.py",
+      "exit": 0,
+      "wall_s": 32.7
+    }
+  ],
+  "expected_products": {
+    "results.tsv": "f8f2517828d53edefd6482b788ec830944026e118c6f42a89f96b27706f1a994",
+    "beyond.tsv": "855856f75e3241dc6a4ee26fb8863b85afafe297ea971b27cd4cf35a20dbccdc",
+    "sensitivity.tsv": "e5a69435de24da22d986f111080c60627a1e9a7499202fc24ef3773173152478",
+    "half-wire.tsv": "455ed5b7064c3f1345fdf3249a159c346acd3fe1fd34599fd7553df48d26e9b7",
+    "stock-controls.tsv": "9fdd11e9e69e355ab40d92e9c62f1106d721aed90cf2f7b702facb9a4328346c",
+    "stock-controls-beyond.tsv": "c977b69cf67b1e92bff68113d0b0c165b247ea41b552bc6e541912f4d19d41fa",
+    "REPORT.md": "b14fefa6665bd471dc9462ac958ec57495fdf78edc5b0362f3b2721b56081c63"
+  }
+}
