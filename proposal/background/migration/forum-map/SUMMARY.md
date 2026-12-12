@@ -20,9 +20,8 @@ I use the following cases. They overlap.
 | D | Exposed key alone |
 | E | Shared signing or custody |
 | F | Spending after the tripwire |
-| G | Future wallet design |
 
-A group identifies the case the rule could serve or govern. In particular a D entry can limit movement or expose a loss without distinguishing signers. An infrastructure entry identifies a potential user of the rule. No group assignment estimates adoption.
+A group identifies the case the rule could serve or govern. A row without a group falls outside these cases. In particular a D entry can limit movement or expose a loss without distinguishing signers. An infrastructure entry identifies a potential user of the rule. No group assignment estimates adoption.
 
 ## Limits
 

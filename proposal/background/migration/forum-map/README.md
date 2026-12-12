@@ -24,7 +24,7 @@ The sections on exposure and on recovery therefore use different tests.
 |---|---|
 | [LANDSCAPE.md](LANDSCAPE.md) | Start with the questions or go to [rough agreement](LANDSCAPE.md#rough-agreement), [disagreement](LANDSCAPE.md#live-disagreement) and [open questions](LANDSCAPE.md#unanswered-questions). The [measurements](LANDSCAPE.md#measurements-already-published) keep each scan’s height, definition and corrections. |
 | [MECHANISMS.tsv](MECHANISMS.tsv) | 215 mechanisms and variants in date order. Each row gives the credit, first linked account, requirements, rule, cases and objections. The date is the post date. A report of a proposal need not imply support or priority. |
-| [SUMMARY.md](SUMMARY.md) | Reading record and key to the overlapping cases A1 through G. The cases describe requirements and give no estimate of adoption. |
+| [SUMMARY.md](SUMMARY.md) | Reading record and key to the overlapping cases A1 through F. The cases describe requirements and give no estimate of adoption. |
 | [FORUM-INDEX.tsv](FORUM-INDEX.tsv) | One row per topic with its URL, count, endpoint dates and views. Topic 2552 has a descriptive title. The original URL is retained. |
 | [LINKS.tsv](LINKS.tsv) | One row per cited post, with topic, post number, handle, date, likes and the exact link in the export. |
 | [ATTRIBUTIONS.md](ATTRIBUTIONS.md) | What the linked posts support. The verdict is on the original reading. We narrowed or corrected every weak or wrong attribution in this check. |
