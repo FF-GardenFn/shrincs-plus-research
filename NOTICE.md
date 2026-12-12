@@ -30,6 +30,13 @@ License 2.0 (see [LICENSE](LICENSE)).
   CC0-1.0 or MIT. The studies under `proposal/` measure changes against it at commit
   `f6ec72bce4835a4b881a759c464c34c1aeb6d7a8`. It is not copied here; `proposal/fetch_sources.py` fetches it. The
   implementation in `proposal/shared-certificate/stateless.py` was written from its text.
+- **Material used by the migration studies** under `proposal/background/migration/`. Two public tables of
+  [Written in Bitcoin](https://github.com/SpdVpr/written-in-bitcoin-data) for block 978,959, dated 2026-12-06,
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), are copied unchanged under
+  `exposure-census/tables/public/` as the first check of our own count. Forum posts of
+  [Delving Bitcoin](https://delvingbitcoin.org) are cited by link and quoted in short phrases; they belong to
+  their authors and are not copied here (`forum-map/fetch_forum.py` rebuilds a local export for the link checks).
+  Earlier counts by duncan0k and shridlock, and every mechanism in the map, are credited where they are used.
 - **Published techniques.** Constant-sum Winternitz encoding and the other published ideas the designs use are cited in
   the documents where they are used.
 
