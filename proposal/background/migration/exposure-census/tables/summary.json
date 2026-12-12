@@ -1,0 +1,509 @@
+{
+  "base_hash": "00000000000000000001dc98737b29c470810baf809b94123bbd4e647efa52e8",
+  "base_height": 978959,
+  "by_type": {
+    "multisig": {
+      "coins": 2441108,
+      "satoshis": 5829141707
+    },
+    "nonstandard": {
+      "coins": 148493,
+      "satoshis": 262680015440
+    },
+    "p2a": {
+      "coins": 0,
+      "satoshis": 0
+    },
+    "p2pk": {
+      "coins": 44331,
+      "satoshis": 170286879102067
+    },
+    "p2pkh": {
+      "coins": 43009533,
+      "satoshis": 446040918713349
+    },
+    "p2sh": {
+      "coins": 11382430,
+      "satoshis": 364677038950002
+    },
+    "p2tr": {
+      "coins": 52258901,
+      "satoshis": 20143705107750
+    },
+    "p2wpkh": {
+      "coins": 49694066,
+      "satoshis": 835181225829863
+    },
+    "p2wsh": {
+      "coins": 2827425,
+      "satoshis": 175553652888197
+    },
+    "witness_unknown": {
+      "coins": 98170,
+      "satoshis": 54434857
+    }
+  },
+  "candidates": {
+    "matched": 1053310771,
+    "payments": {
+      "matched": 569431527,
+      "prefilter_passed": 580151925,
+      "tested": 3360221712
+    },
+    "prefilter_passed": 1117528878,
+    "publications": {
+      "matched": 483879244,
+      "prefilter_passed": 537376953,
+      "tested": 18161983296
+    },
+    "tested": 21522205008
+  },
+  "distinct_hashed_scripts": 51990655,
+  "exposed_by_class": {
+    "p2pkh": {
+      "coins": 16886320,
+      "satoshis": 116005011674568
+    },
+    "p2sh": {
+      "coins": 5138431,
+      "satoshis": 120228700075425
+    },
+    "p2wpkh": {
+      "coins": 21502474,
+      "satoshis": 214876668426328
+    },
+    "p2wsh": {
+      "coins": 440411,
+      "satoshis": 77428548986172
+    }
+  },
+  "exposed_by_class_and_route": {
+    "p2pkh": {
+      "its own script was spent before": {
+        "coins": 16660239,
+        "satoshis": 115851920049346
+      },
+      "the key was shown elsewhere": {
+        "coins": 226081,
+        "satoshis": 153091625222
+      }
+    },
+    "p2sh": {
+      "its own script was spent before": {
+        "coins": 5130885,
+        "satoshis": 120170317168028
+      },
+      "the key was shown elsewhere": {
+        "coins": 7546,
+        "satoshis": 58382907397
+      }
+    },
+    "p2wpkh": {
+      "its own script was spent before": {
+        "coins": 21491277,
+        "satoshis": 214826865625211
+      },
+      "the key was shown elsewhere": {
+        "coins": 11197,
+        "satoshis": 49802801117
+      }
+    },
+    "p2wsh": {
+      "its own script was spent before": {
+        "coins": 440148,
+        "satoshis": 77428260294314
+      },
+      "the key was shown elsewhere": {
+        "coins": 263,
+        "satoshis": 288691858
+      }
+    }
+  },
+  "exposed_by_first_shown_year": [
+    {
+      "coins": 164718,
+      "satoshis": 12775445582,
+      "script_class": "p2pkh",
+      "year_first_shown": 2009
+    },
+    {
+      "coins": 45120,
+      "satoshis": 5417250499265,
+      "script_class": "p2pkh",
+      "year_first_shown": 2010
+    },
+    {
+      "coins": 155214,
+      "satoshis": 4435777610680,
+      "script_class": "p2pkh",
+      "year_first_shown": 2011
+    },
+    {
+      "coins": 436616,
+      "satoshis": 4236174128518,
+      "script_class": "p2pkh",
+      "year_first_shown": 2012
+    },
+    {
+      "coins": 1164814,
+      "satoshis": 6237918630924,
+      "script_class": "p2pkh",
+      "year_first_shown": 2013
+    },
+    {
+      "coins": 1497891,
+      "satoshis": 5280932722994,
+      "script_class": "p2pkh",
+      "year_first_shown": 2014
+    },
+    {
+      "coins": 1366788,
+      "satoshis": 3215099617507,
+      "script_class": "p2pkh",
+      "year_first_shown": 2015
+    },
+    {
+      "coins": 1389175,
+      "satoshis": 3314105920008,
+      "script_class": "p2pkh",
+      "year_first_shown": 2016
+    },
+    {
+      "coins": 3290603,
+      "satoshis": 8955755854286,
+      "script_class": "p2pkh",
+      "year_first_shown": 2017
+    },
+    {
+      "coins": 1574333,
+      "satoshis": 11167094530515,
+      "script_class": "p2pkh",
+      "year_first_shown": 2018
+    },
+    {
+      "coins": 2585033,
+      "satoshis": 3613215820041,
+      "script_class": "p2pkh",
+      "year_first_shown": 2019
+    },
+    {
+      "coins": 823197,
+      "satoshis": 2864243460052,
+      "script_class": "p2pkh",
+      "year_first_shown": 2020
+    },
+    {
+      "coins": 591861,
+      "satoshis": 2731929431808,
+      "script_class": "p2pkh",
+      "year_first_shown": 2021
+    },
+    {
+      "coins": 262968,
+      "satoshis": 25926575433356,
+      "script_class": "p2pkh",
+      "year_first_shown": 2022
+    },
+    {
+      "coins": 559136,
+      "satoshis": 10493396920735,
+      "script_class": "p2pkh",
+      "year_first_shown": 2023
+    },
+    {
+      "coins": 428488,
+      "satoshis": 4160684057729,
+      "script_class": "p2pkh",
+      "year_first_shown": 2024
+    },
+    {
+      "coins": 277827,
+      "satoshis": 10363112159675,
+      "script_class": "p2pkh",
+      "year_first_shown": 2025
+    },
+    {
+      "coins": 272538,
+      "satoshis": 3578969430893,
+      "script_class": "p2pkh",
+      "year_first_shown": 2026
+    },
+    {
+      "coins": 4,
+      "satoshis": 112653,
+      "script_class": "p2sh",
+      "year_first_shown": 2011
+    },
+    {
+      "coins": 6,
+      "satoshis": 70302167,
+      "script_class": "p2sh",
+      "year_first_shown": 2012
+    },
+    {
+      "coins": 262,
+      "satoshis": 8014836978,
+      "script_class": "p2sh",
+      "year_first_shown": 2013
+    },
+    {
+      "coins": 87760,
+      "satoshis": 15859166967,
+      "script_class": "p2sh",
+      "year_first_shown": 2014
+    },
+    {
+      "coins": 84449,
+      "satoshis": 57000244487,
+      "script_class": "p2sh",
+      "year_first_shown": 2015
+    },
+    {
+      "coins": 91525,
+      "satoshis": 341654751753,
+      "script_class": "p2sh",
+      "year_first_shown": 2016
+    },
+    {
+      "coins": 165416,
+      "satoshis": 719391112820,
+      "script_class": "p2sh",
+      "year_first_shown": 2017
+    },
+    {
+      "coins": 252601,
+      "satoshis": 47398219236258,
+      "script_class": "p2sh",
+      "year_first_shown": 2018
+    },
+    {
+      "coins": 480131,
+      "satoshis": 3125822879722,
+      "script_class": "p2sh",
+      "year_first_shown": 2019
+    },
+    {
+      "coins": 316662,
+      "satoshis": 3627158528251,
+      "script_class": "p2sh",
+      "year_first_shown": 2020
+    },
+    {
+      "coins": 346328,
+      "satoshis": 4469156473738,
+      "script_class": "p2sh",
+      "year_first_shown": 2021
+    },
+    {
+      "coins": 288662,
+      "satoshis": 14319833291728,
+      "script_class": "p2sh",
+      "year_first_shown": 2022
+    },
+    {
+      "coins": 1474153,
+      "satoshis": 5126211173679,
+      "script_class": "p2sh",
+      "year_first_shown": 2023
+    },
+    {
+      "coins": 1145901,
+      "satoshis": 22392432687352,
+      "script_class": "p2sh",
+      "year_first_shown": 2024
+    },
+    {
+      "coins": 240142,
+      "satoshis": 5602297631886,
+      "script_class": "p2sh",
+      "year_first_shown": 2025
+    },
+    {
+      "coins": 164429,
+      "satoshis": 13025577644986,
+      "script_class": "p2sh",
+      "year_first_shown": 2026
+    },
+    {
+      "coins": 1,
+      "satoshis": 294,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2010
+    },
+    {
+      "coins": 171,
+      "satoshis": 1091061836,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2013
+    },
+    {
+      "coins": 167,
+      "satoshis": 2333916589,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2014
+    },
+    {
+      "coins": 94,
+      "satoshis": 247082037,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2015
+    },
+    {
+      "coins": 123,
+      "satoshis": 728447264,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2016
+    },
+    {
+      "coins": 363,
+      "satoshis": 4181720231,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2017
+    },
+    {
+      "coins": 4518,
+      "satoshis": 98958140089,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2018
+    },
+    {
+      "coins": 29920,
+      "satoshis": 310598657126,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2019
+    },
+    {
+      "coins": 210881,
+      "satoshis": 4206884949076,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2020
+    },
+    {
+      "coins": 930317,
+      "satoshis": 3006443276100,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2021
+    },
+    {
+      "coins": 1148653,
+      "satoshis": 7441344109035,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2022
+    },
+    {
+      "coins": 7685454,
+      "satoshis": 21897247231689,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2023
+    },
+    {
+      "coins": 5440077,
+      "satoshis": 20165490043892,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2024
+    },
+    {
+      "coins": 3069952,
+      "satoshis": 85150775846448,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2025
+    },
+    {
+      "coins": 2981783,
+      "satoshis": 72590343944622,
+      "script_class": "p2wpkh",
+      "year_first_shown": 2026
+    },
+    {
+      "coins": 290,
+      "satoshis": 4131171085,
+      "script_class": "p2wsh",
+      "year_first_shown": 2017
+    },
+    {
+      "coins": 598,
+      "satoshis": 1589905195,
+      "script_class": "p2wsh",
+      "year_first_shown": 2018
+    },
+    {
+      "coins": 723,
+      "satoshis": 16015136374,
+      "script_class": "p2wsh",
+      "year_first_shown": 2019
+    },
+    {
+      "coins": 4230,
+      "satoshis": 16095165034493,
+      "script_class": "p2wsh",
+      "year_first_shown": 2020
+    },
+    {
+      "coins": 4441,
+      "satoshis": 438248086050,
+      "script_class": "p2wsh",
+      "year_first_shown": 2021
+    },
+    {
+      "coins": 8562,
+      "satoshis": 21905065500618,
+      "script_class": "p2wsh",
+      "year_first_shown": 2022
+    },
+    {
+      "coins": 53207,
+      "satoshis": 526935676163,
+      "script_class": "p2wsh",
+      "year_first_shown": 2023
+    },
+    {
+      "coins": 113269,
+      "satoshis": 13129369625348,
+      "script_class": "p2wsh",
+      "year_first_shown": 2024
+    },
+    {
+      "coins": 103574,
+      "satoshis": 17181573247723,
+      "script_class": "p2wsh",
+      "year_first_shown": 2025
+    },
+    {
+      "coins": 151517,
+      "satoshis": 8130455603123,
+      "script_class": "p2wsh",
+      "year_first_shown": 2026
+    }
+  ],
+  "format_version": 2,
+  "parameters": {
+    "bitmap_bits": 34,
+    "files": 5904,
+    "height_mode": "linked",
+    "network": "mainnet",
+    "reused_file_checkpoints": 16,
+    "snapshot_version": 2,
+    "workers": 8,
+    "xor": true
+  },
+  "scan": {
+    "blocks": 978960,
+    "discarded_frames": 6,
+    "inputs": 3589661340,
+    "outputs": 4046371424,
+    "record_bytes": 8958439620,
+    "records": 227545884,
+    "transactions": 1491979652
+  },
+  "timing_seconds": {
+    "header_and_scan": 22887.946150249998,
+    "join": 535.952646800004,
+    "snapshot": 1142.8511896249984,
+    "worker_cpu_sum": 156380.55566774387,
+    "worker_wall_sum": 181199.41059731733
+  },
+  "totals": {
+    "coins": 161904457,
+    "satoshis": 2012151984183232
+  }
+}

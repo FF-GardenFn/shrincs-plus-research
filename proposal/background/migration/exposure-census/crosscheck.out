@@ -1,0 +1,180 @@
+== 1. exact checks
+PASS  type table equals the public table at block 978,959, class by class, outputs and satoshis
+PASS  totals 161,904,457 coins and 2,012,151,984,183,232 satoshis equal the snapshot's
+PASS  p2pkh: hashed-all sums to the type table
+PASS  p2pkh: exposed-hashed sums to hashed-all's exposed rows and to the summary
+PASS  p2wpkh: hashed-all sums to the type table
+PASS  p2wpkh: exposed-hashed sums to hashed-all's exposed rows and to the summary
+PASS  p2sh: hashed-all sums to the type table
+PASS  p2sh: exposed-hashed sums to hashed-all's exposed rows and to the summary
+PASS  p2wsh: hashed-all sums to the type table
+PASS  p2wsh: exposed-hashed sums to hashed-all's exposed rows and to the summary
+PASS  p2pk table sums to the type table
+   p2pk by year, ours (block header time) against the public table (1,000-block intervals):
+     2009: ours 1,071,215.53  public 1,065,265.53  difference 5,950.00
+     2010: ours 575,718.64  public 580,718.63  difference -4,999.99
+     2011: ours 43,666.23  public 44,616.24  difference -950.01
+     2012: ours 9,443.31  public 9,543.48  difference -100.17
+     2013: ours 2,812.88  public 2,712.71  difference 100.17
+     2014: ours 8.71  public 8.71  difference 0.00
+     2015: ours 0.33  public 0.33  difference 0.00
+     2016: ours 0.17  public 0.17  difference 0.00
+     2017: ours 0.97  public 0.97  difference -0.00
+     2018: ours 0.57  public 0.57  difference 0.00
+     2019: ours 0.90  public 0.90  difference -0.00
+     2020: ours 0.13  public 0.13  difference 0.00
+     2021: ours 0.28  public 0.28  difference 0.00
+     2022: ours 0.02  public 0.02  difference 0.00
+     2023: ours 0.00  public 0.00  difference 0.00
+     2024: ours 0.01  public 0.01  difference 0.00
+     2025: ours 0.00  public 0.00  difference 0.00
+     2026: ours 0.11  public 0.11  difference 0.00
+PASS  p2pk by year sums to the public table's p2pk total
+PASS  every first-publication year is at or after 2009 and at or before 2026
+PASS  no exposed coin was created before its script was first paid
+PASS  scan covered 978,960 blocks (0 to 978,959)
+
+== 2. the result
+hashed coins: 106,913,454 holding 18,214,528.36 BTC; exposed: 43,967,636 coins (41.12%) holding 5,285,389.29 BTC (29.02% of hashed value, 26.27% of all unspent value)
+  p2pkh: exposed 16,886,320 of 43,009,533 coins (39.26%), 1,160,050.12 of 4,460,409.19 BTC (26.01%); own script spent 1,158,519.20 BTC in 16,660,239; shown elsewhere only 1,530.92 BTC in 226,081
+  p2wpkh: exposed 21,502,474 of 49,694,066 coins (43.27%), 2,148,766.68 of 8,351,812.26 BTC (25.73%); own script spent 2,148,268.66 BTC in 21,491,277; shown elsewhere only 498.03 BTC in 11,197
+  p2sh: exposed 5,138,431 of 11,382,430 coins (45.14%), 1,202,287.00 of 3,646,770.39 BTC (32.97%); own script spent 1,201,703.17 BTC in 5,130,885; shown elsewhere only 583.83 BTC in 7,546
+  p2wsh: exposed 440,411 of 2,827,425 coins (15.58%), 774,285.49 of 1,755,536.53 BTC (44.11%); own script spent 774,282.60 BTC in 440,148; shown elsewhere only 2.89 BTC in 263
+  shown elsewhere only, all classes: 2,615.66 BTC in 245,087 coins
+visible by type (p2pk + p2tr + bare multisig): 1,904,364.13 BTC
+all exposed: 7,189,753.43 BTC, 35.73% of 20,121,519.84 BTC unspent
+
+exposed hashed value by the year the script was first paid:
+  2009:         32 coins           50.01 BTC    0.00%  cumulative   0.00%
+  2010:      5,980 coins       56,029.08 BTC    1.06%  cumulative   1.06%
+  2011:    287,087 coins       59,368.39 BTC    1.12%  cumulative   2.18%
+  2012:    553,476 coins       48,235.85 BTC    0.91%  cumulative   3.10%
+  2013:  1,500,122 coins       78,704.51 BTC    1.49%  cumulative   4.59%
+  2014:  1,757,025 coins       55,717.57 BTC    1.05%  cumulative   5.64%
+  2015:  1,520,221 coins       38,656.30 BTC    0.73%  cumulative   6.37%
+  2016:  1,337,584 coins       40,924.18 BTC    0.77%  cumulative   7.15%
+  2017:  3,382,087 coins      118,412.78 BTC    2.24%  cumulative   9.39%
+  2018:  1,820,013 coins      593,105.98 BTC   11.22%  cumulative  20.61%
+  2019:  3,127,802 coins      309,238.26 BTC    5.85%  cumulative  26.46%
+  2020:  1,481,333 coins      124,474.94 BTC    2.36%  cumulative  28.81%
+  2021:  2,223,539 coins      254,032.84 BTC    4.81%  cumulative  33.62%
+  2022:  2,082,616 coins      561,150.44 BTC   10.62%  cumulative  44.24%
+  2023: 10,155,780 coins      426,200.06 BTC    8.06%  cumulative  52.30%
+  2024:  6,919,613 coins      664,429.47 BTC   12.57%  cumulative  64.87%
+  2025:  3,300,338 coins    1,325,125.91 BTC   25.07%  cumulative  89.94%
+  2026:  2,512,988 coins      531,532.74 BTC   10.06%  cumulative 100.00%
+  first paid 2009 to 2011: 115,447.48 BTC (2.18%) in 293,099 coins
+  first paid 2009 to 2012: 163,683.32 BTC (3.10%) in 846,575 coins
+  first paid 2009 to 2013: 242,387.83 BTC (4.59%) in 2,346,697 coins
+  first paid 2014 to 2019: 1,156,055.07 BTC (21.87%) in 12,944,732 coins
+  first paid 2020 to 2026: 3,886,946.39 BTC (73.54%) in 28,676,207 coins
+
+exposed hashed value by the year the coin was created, against all hashed value of that year:
+  2009: exposed          50.00 of       9,056.16 BTC    0.55%
+  2010: exposed      51,459.13 of     166,778.30 BTC   30.85%
+  2011: exposed      43,141.72 of     353,373.60 BTC   12.21%
+  2012: exposed      42,399.09 of     199,605.09 BTC   21.24%
+  2013: exposed      66,919.70 of     457,974.97 BTC   14.61%
+  2014: exposed      47,150.27 of     269,110.66 BTC   17.52%
+  2015: exposed      34,408.11 of     174,341.83 BTC   19.74%
+  2016: exposed      43,457.76 of     278,972.22 BTC   15.58%
+  2017: exposed      97,316.97 of     697,129.31 BTC   13.96%
+  2018: exposed      62,337.54 of     496,290.74 BTC   12.56%
+  2019: exposed      82,195.27 of     487,548.15 BTC   16.86%
+  2020: exposed      60,081.27 of     470,108.78 BTC   12.78%
+  2021: exposed     380,435.04 of   1,066,262.01 BTC   35.68%
+  2022: exposed     260,559.09 of     943,885.26 BTC   27.60%
+  2023: exposed     136,369.97 of     683,994.10 BTC   19.94%
+  2024: exposed     439,467.38 of   1,594,207.96 BTC   27.57%
+  2025: exposed     644,922.04 of   3,816,529.39 BTC   16.90%
+  2026: exposed   2,792,718.94 of   6,049,359.82 BTC   46.17%
+
+exposed hashed value: years between the script's first payment and the coin's creation:
+  same year: 25,438,115 coins, 1,842,528.69 BTC (34.86%)
+  1 year: 10,604,139 coins, 1,397,511.52 BTC (26.44%)
+  2 to 4 years: 7,032,112 coins, 1,408,850.35 BTC (26.66%)
+  5 to 9 years: 781,104 coins, 621,809.06 BTC (11.76%)
+  10 years or more: 112,166 coins, 14,689.67 BTC (0.28%)
+
+exposed hashed value by kind shown:
+  p2wpkh | compressed | 21,502,456 coins | 2,148,766.57 BTC | 40.65%
+  p2pkh | compressed | 13,756,927 coins | 909,463.43 BTC | 17.21%
+  p2sh | wrapped-p2wpkh | 3,934,938 coins | 878,051.07 BTC | 16.61%
+  p2wsh | multisig-3-of-5-all-compressed | 13,146 coins | 453,198.65 BTC | 8.57%
+  p2pkh | uncompressed | 3,129,393 coins | 250,586.68 BTC | 4.74%
+  p2wsh | multisig-2-of-2-all-compressed | 60,142 coins | 185,876.36 BTC | 3.52%
+  p2sh | wrapped-p2wsh | 264,591 coins | 147,749.98 BTC | 2.80%
+  p2sh | other | 12,674 coins | 80,867.22 BTC | 1.53%
+  p2wsh | multisig-2-of-3-all-compressed | 300,819 coins | 65,698.79 BTC | 1.24%
+  p2wsh | multisig-3-of-6-all-compressed | 682 coins | 40,407.50 BTC | 0.76%
+  p2sh | multisig-3-of-5-all-compressed | 72,115 coins | 31,174.25 BTC | 0.59%
+  p2sh | multisig-2-of-3-all-compressed | 617,779 coins | 29,758.02 BTC | 0.56%
+  p2sh | multisig-3-of-15-all-compressed | 49 coins | 14,521.88 BTC | 0.27%
+  p2wsh | multisig-3-of-7-all-compressed | 205 coins | 10,211.06 BTC | 0.19%
+  p2wsh | multisig-4-of-7-all-compressed | 151 coins | 8,364.76 BTC | 0.16%
+  p2sh | multisig-4-of-8-all-compressed | 20 coins | 7,383.53 BTC | 0.14%
+  p2wsh | other | 45,925 coins | 5,294.89 BTC | 0.10%
+  p2sh | multisig-2-of-2-all-compressed | 148,834 coins | 2,937.01 BTC | 0.06%
+  p2wsh | multisig-4-of-5-all-compressed | 72 coins | 2,758.87 BTC | 0.05%
+  p2sh | multisig-7-of-12-all-compressed | 38 coins | 2,457.16 BTC | 0.05%
+  p2sh | multisig-2-of-4-all-compressed | 1,619 coins | 2,133.37 BTC | 0.04%
+  p2wsh | multisig-2-of-4-all-compressed | 3,125 coins | 1,174.92 BTC | 0.02%
+  p2sh | multisig-3-of-6-all-compressed | 332 coins | 1,000.77 BTC | 0.02%
+  p2sh | multisig-2-of-4-not-all-compressed | 20,784 coins | 972.32 BTC | 0.02%
+  p2sh | multisig-5-of-7-all-compressed | 81 coins | 881.98 BTC | 0.02%
+  p2wsh | multisig-3-of-3-all-compressed | 1,179 coins | 831.39 BTC | 0.02%
+  p2sh | multisig-4-of-6-all-compressed | 1,541 coins | 761.21 BTC | 0.01%
+  p2sh | multisig-5-of-6-all-compressed | 1,634 coins | 583.41 BTC | 0.01%
+  p2wsh | multisig-3-of-4-all-compressed | 3,337 coins | 357.70 BTC | 0.01%
+  p2sh | multisig-2-of-3-not-all-compressed | 1,559 coins | 266.48 BTC | 0.01%
+  p2sh | multisig-3-of-5-not-all-compressed | 23,071 coins | 209.86 BTC | 0.00%
+  p2sh | multisig-3-of-4-all-compressed | 21,261 coins | 114.34 BTC | 0.00%
+  p2sh | multisig-1-of-2-all-compressed | 1,239 coins | 111.06 BTC | 0.00%
+  p2sh | multisig-1-of-1-all-compressed | 3,488 coins | 109.12 BTC | 0.00%
+  p2sh | multisig-2-of-2-not-all-compressed | 1,305 coins | 70.12 BTC | 0.00%
+  p2sh | multisig-11-of-15-all-compressed | 54 coins | 47.32 BTC | 0.00%
+  p2sh | multisig-3-of-3-all-compressed | 596 coins | 47.16 BTC | 0.00%
+  p2wsh | multisig-1-of-2-all-compressed | 7,933 coins | 45.10 BTC | 0.00%
+  p2wsh | multisig-4-of-4-all-compressed | 17 coins | 44.16 BTC | 0.00%
+  p2sh | multisig-2-of-5-not-all-compressed | 8 coins | 18.32 BTC | 0.00%
+  (116 class and kind pairs in all)
+
+exposed hashed value by year first shown (summary):
+  2009: 127.75 BTC (0.00%)
+  2010: 54,172.50 BTC (1.02%)
+  2011: 44,357.78 BTC (0.84%)
+  2012: 42,362.44 BTC (0.80%)
+  2013: 62,470.25 BTC (1.18%)
+  2014: 52,991.26 BTC (1.00%)
+  2015: 32,723.47 BTC (0.62%)
+  2016: 36,564.89 BTC (0.69%)
+  2017: 96,834.60 BTC (1.83%)
+  2018: 586,658.62 BTC (11.10%)
+  2019: 70,656.52 BTC (1.34%)
+  2020: 267,934.52 BTC (5.07%)
+  2021: 106,457.77 BTC (2.01%)
+  2022: 695,928.18 BTC (13.17%)
+  2023: 380,437.91 BTC (7.20%)
+  2024: 598,479.76 BTC (11.32%)
+  2025: 1,182,977.59 BTC (22.38%)
+  2026: 973,253.47 BTC (18.41%)
+
+== 3. against the earlier censuses (other blocks, other rules: differences, not checks)
+duncan0k, block 975,019 (3,940 blocks earlier):
+  p2pkh: his 1,162,510.91  ours 1,160,050.12  difference -2,460.79 BTC (-0.21%)
+  p2wpkh: his 2,137,831.72  ours 2,148,766.68  difference +10,934.96 BTC (+0.51%)
+  hashed: his 5,227,521.66  ours 5,285,389.29  difference +57,867.63 BTC (+1.11%)
+  visible: his 1,937,232.46  ours 1,904,364.13  difference -32,868.33 BTC (-1.70%)
+  all: his 7,164,754.12  ours 7,189,753.43  difference +24,999.31 BTC (+0.35%)
+shridlock, block 978,760 (199 blocks earlier): 5,361,749 BTC on 8,920,673 spent-from hash addresses of 51,965,403 funded
+  ours, own script spent before: 5,282,773.63 BTC; difference -78,975.37 BTC (-1.47%)
+  ours, distinct hashed scripts holding a coin: 51,990,655; his funded hash addresses 51,965,403; difference +25,252
+shridlock, block 978,760, p2pk: 1,709,518.79 BTC in 44,439 outputs
+  ours: 1,702,868.79 BTC in 44,331 outputs; difference -6,650.00 BTC, -108 outputs
+  ours, p2pk block rewards created 2009 and 2010 still unspent: 1,635,499.91 BTC in 32,712 outputs (his reward split: 1,642,150 BTC, of which 10,550 moved by block 979,094)
+  ours, p2pk: block rewards 1,691,072.58 BTC in 33,916 outputs (99.31%); other 11,796.21 BTC in 10,415
+  ours, p2pk uncompressed keys: 1,697,232.95 BTC in 34,152 outputs
+  ours, p2pk compressed keys: 5,635.84 BTC in 10,174 outputs
+  ours, p2pk hybrid keys: 0.00 BTC in 5 outputs
+
+RESULT PASS

@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-12",
+  "release": "32.1",
+  "archive_sha256": "61545c17c3120fb7412f896d248b11993af04ec8817aad3649c55b2afb044963",
+  "keys_commit": "c06e763de7e56e8f29da028376199683a0ffe666",
+  "fingerprints": [
+    "152812300785C96444D3334D17565732E08E5E41",
+    "0AD83877C1F0CD1EE9BD660AD7CC770B81FD22A8",
+    "E777299FC265DD04793070EB944D35F9AC3DB76A",
+    "F4FC70F07310028424EFC20A8E4256593F177720",
+    "E61773CD6E01040E2F1BD78CE7E2984B6289C93A",
+    "A8FC55F3B04BA3146F3492E79303B33A305224CB",
+    "ED9BDF7AD6A55E232E84524257FF9BDBCC301009",
+    "67AA5B46E7AF78053167FE343B8F814A784218F8"
+  ],
+  "required_builders": 3,
+  "dbcache": 20000,
+  "tip": 978962,
+  "base_hash": "00000000000000000001dc98737b29c470810baf809b94123bbd4e647efa52e8",
+  "txoutset_hash": "efd726d9d937f982b883a9284be4c96c0a4b840d17bab66a028420bb235b4759",
+  "snapshot_bytes": 9230283426,
+  "node_coins": 161904457,
+  "db_gb": "3.5",
+  "snapshot_peak_mb": 171,
+  "dump_start": "04:42",
+  "dump_end": "04:54",
+  "header_threads": 24,
+  "serial_headers_per_second": 146,
+  "threaded_headers_per_second": 1240,
+  "pilot_headers_seconds": 821,
+  "pilot_files": 16,
+  "pilot_peak_mb": 830,
+  "pilot_record_gb": "9.5",
+  "scan_start": "05:40",
+  "scan_end": "12:10",
+  "tables_end": "12:13",
+  "benchmark": {
+    "archive_gb": 790,
+    "fast_free_gb": 80,
+    "slow_free_gb": 150,
+    "targets": 5000000,
+    "result_mb": "231.6",
+    "parent_gb": "2 to 3"
+  },
+  "independent": {
+    "constructed": 18,
+    "coins": 1338,
+    "exposed": 560,
+    "cells": [
+      6,
+      32,
+      33,
+      5
+    ],
+    "tests": 27,
+    "mutants": 20
+  },
+  "offline": {
+    "tests": 21,
+    "constructed": 18,
+    "exposed": 16
+  }
+}

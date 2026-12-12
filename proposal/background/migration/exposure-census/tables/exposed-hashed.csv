@@ -1,0 +1,2292 @@
+script_class,year_first_paid,kind_shown,route,year_created,coins,satoshis
+p2pkh,2009,uncompressed,its own script was spent before,2009,1,5000000000
+p2pkh,2009,uncompressed,its own script was spent before,2014,1,10000
+p2pkh,2009,uncompressed,its own script was spent before,2017,1,12228
+p2pkh,2009,uncompressed,its own script was spent before,2018,5,735554
+p2pkh,2009,uncompressed,its own script was spent before,2019,1,22211
+p2pkh,2009,uncompressed,its own script was spent before,2020,4,2741
+p2pkh,2009,uncompressed,its own script was spent before,2021,1,547
+p2pkh,2009,uncompressed,its own script was spent before,2022,1,1000
+p2pkh,2009,uncompressed,its own script was spent before,2023,5,26456
+p2pkh,2009,uncompressed,its own script was spent before,2024,2,67418
+p2pkh,2009,uncompressed,its own script was spent before,2025,7,23751
+p2pkh,2009,uncompressed,its own script was spent before,2026,3,11367
+p2pkh,2010,uncompressed,its own script was spent before,2010,1068,5145822152233
+p2pkh,2010,uncompressed,its own script was spent before,2011,2181,435587019785
+p2pkh,2010,uncompressed,its own script was spent before,2012,108,3639489085
+p2pkh,2010,uncompressed,its own script was spent before,2013,293,1467555373
+p2pkh,2010,uncompressed,its own script was spent before,2014,198,606479537
+p2pkh,2010,uncompressed,its own script was spent before,2015,853,13535798042
+p2pkh,2010,uncompressed,its own script was spent before,2016,28,474952074
+p2pkh,2010,uncompressed,its own script was spent before,2017,62,321735002
+p2pkh,2010,uncompressed,its own script was spent before,2018,79,136953118
+p2pkh,2010,uncompressed,its own script was spent before,2019,63,2400796
+p2pkh,2010,uncompressed,its own script was spent before,2020,219,5222648
+p2pkh,2010,uncompressed,its own script was spent before,2021,141,6098954
+p2pkh,2010,uncompressed,its own script was spent before,2022,34,1906325
+p2pkh,2010,uncompressed,its own script was spent before,2023,65,45608087
+p2pkh,2010,uncompressed,its own script was spent before,2024,43,194421
+p2pkh,2010,uncompressed,its own script was spent before,2025,256,1004423531
+p2pkh,2010,uncompressed,its own script was spent before,2026,288,158896549
+p2pkh,2010,uncompressed,the key was shown elsewhere,2010,1,91000000
+p2pkh,2011,uncompressed,its own script was spent before,2011,122354,3878484407165
+p2pkh,2011,uncompressed,its own script was spent before,2012,29185,1256731376446
+p2pkh,2011,uncompressed,its own script was spent before,2013,17538,326831452608
+p2pkh,2011,uncompressed,its own script was spent before,2014,5810,114316916015
+p2pkh,2011,uncompressed,its own script was spent before,2015,16656,22737828959
+p2pkh,2011,uncompressed,its own script was spent before,2016,1569,78600564909
+p2pkh,2011,uncompressed,its own script was spent before,2017,4320,110679756431
+p2pkh,2011,uncompressed,its own script was spent before,2018,621,7348503071
+p2pkh,2011,uncompressed,its own script was spent before,2019,368,9989066859
+p2pkh,2011,uncompressed,its own script was spent before,2020,1209,10259535966
+p2pkh,2011,uncompressed,its own script was spent before,2021,612,6373412085
+p2pkh,2011,uncompressed,its own script was spent before,2022,217,1786149461
+p2pkh,2011,uncompressed,its own script was spent before,2023,575,27196983502
+p2pkh,2011,uncompressed,its own script was spent before,2024,174,19283722840
+p2pkh,2011,uncompressed,its own script was spent before,2025,1411,35405869792
+p2pkh,2011,uncompressed,its own script was spent before,2026,561,24901326468
+p2pkh,2011,uncompressed,the key was shown elsewhere,2011,25,101018226
+p2pkh,2011,uncompressed,the key was shown elsewhere,2012,55,701853172
+p2pkh,2011,uncompressed,the key was shown elsewhere,2013,799,693516811
+p2pkh,2011,uncompressed,the key was shown elsewhere,2014,95,47026430
+p2pkh,2011,uncompressed,the key was shown elsewhere,2015,63,78420047
+p2pkh,2011,uncompressed,the key was shown elsewhere,2016,91,39839952
+p2pkh,2011,uncompressed,the key was shown elsewhere,2017,85,20464117
+p2pkh,2011,uncompressed,the key was shown elsewhere,2018,353,45075812
+p2pkh,2011,uncompressed,the key was shown elsewhere,2019,441,122648100
+p2pkh,2011,uncompressed,the key was shown elsewhere,2020,815,22211211
+p2pkh,2011,uncompressed,the key was shown elsewhere,2021,503,17297982
+p2pkh,2011,uncompressed,the key was shown elsewhere,2022,463,103949686
+p2pkh,2011,uncompressed,the key was shown elsewhere,2023,3009,417825200
+p2pkh,2011,uncompressed,the key was shown elsewhere,2024,41475,2756162207
+p2pkh,2011,uncompressed,the key was shown elsewhere,2025,19246,417105605
+p2pkh,2011,uncompressed,the key was shown elsewhere,2026,16389,327717204
+p2pkh,2012,compressed,its own script was spent before,2012,255808,932443817863
+p2pkh,2012,compressed,its own script was spent before,2013,57656,585242944515
+p2pkh,2012,compressed,its own script was spent before,2014,5685,25481132422
+p2pkh,2012,compressed,its own script was spent before,2015,3275,18291667877
+p2pkh,2012,compressed,its own script was spent before,2016,1132,1588887925
+p2pkh,2012,compressed,its own script was spent before,2017,2955,34846805782
+p2pkh,2012,compressed,its own script was spent before,2018,240,6601207594
+p2pkh,2012,compressed,its own script was spent before,2019,180,150333679
+p2pkh,2012,compressed,its own script was spent before,2020,400,255067260
+p2pkh,2012,compressed,its own script was spent before,2021,277,54738208748
+p2pkh,2012,compressed,its own script was spent before,2022,93,3277133915
+p2pkh,2012,compressed,its own script was spent before,2023,166,6561235639
+p2pkh,2012,compressed,its own script was spent before,2024,43,204793207
+p2pkh,2012,compressed,its own script was spent before,2025,369,181686978
+p2pkh,2012,compressed,its own script was spent before,2026,107,18896673770
+p2pkh,2012,compressed,the key was shown elsewhere,2012,2,1924678
+p2pkh,2012,compressed,the key was shown elsewhere,2014,1,1
+p2pkh,2012,compressed,the key was shown elsewhere,2017,3,3
+p2pkh,2012,uncompressed,its own script was spent before,2012,130667,2043827147233
+p2pkh,2012,uncompressed,its own script was spent before,2013,59312,566088143169
+p2pkh,2012,uncompressed,its own script was spent before,2014,7356,147470891928
+p2pkh,2012,uncompressed,its own script was spent before,2015,10850,26108288550
+p2pkh,2012,uncompressed,its own script was spent before,2016,2349,16480401748
+p2pkh,2012,uncompressed,its own script was spent before,2017,11139,11833520432
+p2pkh,2012,uncompressed,its own script was spent before,2018,436,2985800847
+p2pkh,2012,uncompressed,its own script was spent before,2019,360,291425401
+p2pkh,2012,uncompressed,its own script was spent before,2020,857,3328992798
+p2pkh,2012,uncompressed,its own script was spent before,2021,429,11146337474
+p2pkh,2012,uncompressed,its own script was spent before,2022,100,1271228751
+p2pkh,2012,uncompressed,its own script was spent before,2023,295,3584321755
+p2pkh,2012,uncompressed,its own script was spent before,2024,70,81107789358
+p2pkh,2012,uncompressed,its own script was spent before,2025,558,12438868193
+p2pkh,2012,uncompressed,its own script was spent before,2026,159,204214853259
+p2pkh,2012,uncompressed,the key was shown elsewhere,2012,19,2563573975
+p2pkh,2012,uncompressed,the key was shown elsewhere,2013,2,912
+p2pkh,2012,uncompressed,the key was shown elsewhere,2014,5,37514
+p2pkh,2012,uncompressed,the key was shown elsewhere,2015,2,438296
+p2pkh,2012,uncompressed,the key was shown elsewhere,2016,2,505500
+p2pkh,2012,uncompressed,the key was shown elsewhere,2017,2,16067
+p2pkh,2012,uncompressed,the key was shown elsewhere,2018,1,9216
+p2pkh,2012,uncompressed,the key was shown elsewhere,2019,5,470566
+p2pkh,2012,uncompressed,the key was shown elsewhere,2020,19,108417
+p2pkh,2012,uncompressed,the key was shown elsewhere,2021,15,104964
+p2pkh,2012,uncompressed,the key was shown elsewhere,2022,6,6254969
+p2pkh,2012,uncompressed,the key was shown elsewhere,2023,2,252521
+p2pkh,2012,uncompressed,the key was shown elsewhere,2024,8,20061
+p2pkh,2012,uncompressed,the key was shown elsewhere,2025,35,37472
+p2pkh,2012,uncompressed,the key was shown elsewhere,2026,17,17732
+p2pkh,2013,compressed,its own script was spent before,2013,541788,3076272144087
+p2pkh,2013,compressed,its own script was spent before,2014,177577,659549985763
+p2pkh,2013,compressed,its own script was spent before,2015,96105,242816398039
+p2pkh,2013,compressed,its own script was spent before,2016,23713,64643297224
+p2pkh,2013,compressed,its own script was spent before,2017,42543,82979677298
+p2pkh,2013,compressed,its own script was spent before,2018,4240,31481766682
+p2pkh,2013,compressed,its own script was spent before,2019,1993,6816628254
+p2pkh,2013,compressed,its own script was spent before,2020,2577,19347474859
+p2pkh,2013,compressed,its own script was spent before,2021,2045,27654635208
+p2pkh,2013,compressed,its own script was spent before,2022,849,6860156595
+p2pkh,2013,compressed,its own script was spent before,2023,1147,15914898262
+p2pkh,2013,compressed,its own script was spent before,2024,592,57267418120
+p2pkh,2013,compressed,its own script was spent before,2025,1296,34808956808
+p2pkh,2013,compressed,its own script was spent before,2026,482,91991049495
+p2pkh,2013,compressed,the key was shown elsewhere,2013,887,8597935349
+p2pkh,2013,compressed,the key was shown elsewhere,2014,142,122122024
+p2pkh,2013,compressed,the key was shown elsewhere,2015,17,2897340
+p2pkh,2013,compressed,the key was shown elsewhere,2016,1,10000
+p2pkh,2013,compressed,the key was shown elsewhere,2017,56,2687308
+p2pkh,2013,compressed,the key was shown elsewhere,2020,2,228065
+p2pkh,2013,compressed,the key was shown elsewhere,2021,1,547
+p2pkh,2013,compressed,the key was shown elsewhere,2022,3,2094
+p2pkh,2013,compressed,the key was shown elsewhere,2023,1,706
+p2pkh,2013,compressed,the key was shown elsewhere,2025,1,548
+p2pkh,2013,compressed,the key was shown elsewhere,2026,1,546
+p2pkh,2013,uncompressed,its own script was spent before,2013,268640,2121677677911
+p2pkh,2013,uncompressed,its own script was spent before,2014,120215,467704545061
+p2pkh,2013,uncompressed,its own script was spent before,2015,93533,76916332790
+p2pkh,2013,uncompressed,its own script was spent before,2016,41889,47531547914
+p2pkh,2013,uncompressed,its own script was spent before,2017,53636,217228859996
+p2pkh,2013,uncompressed,its own script was spent before,2018,5289,38298863827
+p2pkh,2013,uncompressed,its own script was spent before,2019,5904,29869242762
+p2pkh,2013,uncompressed,its own script was spent before,2020,3292,30562145202
+p2pkh,2013,uncompressed,its own script was spent before,2021,2713,108968003179
+p2pkh,2013,uncompressed,its own script was spent before,2022,1504,62233659643
+p2pkh,2013,uncompressed,its own script was spent before,2023,1638,19330733696
+p2pkh,2013,uncompressed,its own script was spent before,2024,990,100100453680
+p2pkh,2013,uncompressed,its own script was spent before,2025,1607,23613519861
+p2pkh,2013,uncompressed,its own script was spent before,2026,729,90448437151
+p2pkh,2013,uncompressed,the key was shown elsewhere,2013,33,892071842
+p2pkh,2013,uncompressed,the key was shown elsewhere,2014,2,20000
+p2pkh,2013,uncompressed,the key was shown elsewhere,2016,29,26047935
+p2pkh,2013,uncompressed,the key was shown elsewhere,2017,6,311290
+p2pkh,2013,uncompressed,the key was shown elsewhere,2018,5,17205502
+p2pkh,2013,uncompressed,the key was shown elsewhere,2019,9,674767
+p2pkh,2013,uncompressed,the key was shown elsewhere,2020,28,15649
+p2pkh,2013,uncompressed,the key was shown elsewhere,2021,14,29236
+p2pkh,2013,uncompressed,the key was shown elsewhere,2022,13,138921
+p2pkh,2013,uncompressed,the key was shown elsewhere,2023,11,69893
+p2pkh,2013,uncompressed,the key was shown elsewhere,2024,53,336876
+p2pkh,2013,uncompressed,the key was shown elsewhere,2025,38,102221
+p2pkh,2013,uncompressed,the key was shown elsewhere,2026,40,132731
+p2pkh,2014,compressed,its own script was spent before,2014,320440,978754860250
+p2pkh,2014,compressed,its own script was spent before,2015,191774,378193426884
+p2pkh,2014,compressed,its own script was spent before,2016,54431,78713480437
+p2pkh,2014,compressed,its own script was spent before,2017,30470,86653358405
+p2pkh,2014,compressed,its own script was spent before,2018,5776,52962427605
+p2pkh,2014,compressed,its own script was spent before,2019,3178,301963513894
+p2pkh,2014,compressed,its own script was spent before,2020,2459,312852038929
+p2pkh,2014,compressed,its own script was spent before,2021,2091,18370413510
+p2pkh,2014,compressed,its own script was spent before,2022,1508,13509963764
+p2pkh,2014,compressed,its own script was spent before,2023,1065,11437337060
+p2pkh,2014,compressed,its own script was spent before,2024,692,11843283727
+p2pkh,2014,compressed,its own script was spent before,2025,1205,28836757009
+p2pkh,2014,compressed,its own script was spent before,2026,574,107951496487
+p2pkh,2014,compressed,the key was shown elsewhere,2014,559,1188163428
+p2pkh,2014,compressed,the key was shown elsewhere,2015,7,4845710
+p2pkh,2014,compressed,the key was shown elsewhere,2017,2,66168
+p2pkh,2014,compressed,the key was shown elsewhere,2022,1,547
+p2pkh,2014,uncompressed,its own script was spent before,2014,297767,2305851417178
+p2pkh,2014,uncompressed,its own script was spent before,2015,294977,422396960025
+p2pkh,2014,uncompressed,its own script was spent before,2016,118518,87465480489
+p2pkh,2014,uncompressed,its own script was spent before,2017,162628,69738739319
+p2pkh,2014,uncompressed,its own script was spent before,2018,106411,25587518085
+p2pkh,2014,uncompressed,its own script was spent before,2019,35377,18392599543
+p2pkh,2014,uncompressed,its own script was spent before,2020,16347,15330832973
+p2pkh,2014,uncompressed,its own script was spent before,2021,7954,15602145836
+p2pkh,2014,uncompressed,its own script was spent before,2022,4273,82962116648
+p2pkh,2014,uncompressed,its own script was spent before,2023,2895,4230733898
+p2pkh,2014,uncompressed,its own script was spent before,2024,1775,11201255831
+p2pkh,2014,uncompressed,its own script was spent before,2025,1563,23242255936
+p2pkh,2014,uncompressed,its own script was spent before,2026,767,85729196893
+p2pkh,2014,uncompressed,the key was shown elsewhere,2014,88,2121073152
+p2pkh,2014,uncompressed,the key was shown elsewhere,2015,69,283350470
+p2pkh,2014,uncompressed,the key was shown elsewhere,2016,17,116282635
+p2pkh,2014,uncompressed,the key was shown elsewhere,2017,4,4909267
+p2pkh,2014,uncompressed,the key was shown elsewhere,2018,18,7456823
+p2pkh,2014,uncompressed,the key was shown elsewhere,2019,27,850053
+p2pkh,2014,uncompressed,the key was shown elsewhere,2020,88,2421276
+p2pkh,2014,uncompressed,the key was shown elsewhere,2021,61,1305212
+p2pkh,2014,uncompressed,the key was shown elsewhere,2022,6,6340157
+p2pkh,2014,uncompressed,the key was shown elsewhere,2023,4,36532
+p2pkh,2014,uncompressed,the key was shown elsewhere,2024,8,52842
+p2pkh,2014,uncompressed,the key was shown elsewhere,2025,52,28837
+p2pkh,2014,uncompressed,the key was shown elsewhere,2026,26,49139
+p2pkh,2015,compressed,its own script was spent before,2015,659980,1725869411317
+p2pkh,2015,compressed,its own script was spent before,2016,379508,696493301787
+p2pkh,2015,compressed,its own script was spent before,2017,77133,366954354070
+p2pkh,2015,compressed,its own script was spent before,2018,19045,72453134443
+p2pkh,2015,compressed,its own script was spent before,2019,12888,19478780892
+p2pkh,2015,compressed,its own script was spent before,2020,6805,7155980951
+p2pkh,2015,compressed,its own script was spent before,2021,6735,10673746064
+p2pkh,2015,compressed,its own script was spent before,2022,8222,16498314016
+p2pkh,2015,compressed,its own script was spent before,2023,4476,23301042783
+p2pkh,2015,compressed,its own script was spent before,2024,1829,14546883637
+p2pkh,2015,compressed,its own script was spent before,2025,1778,18151545905
+p2pkh,2015,compressed,its own script was spent before,2026,910,33431856944
+p2pkh,2015,compressed,the key was shown elsewhere,2015,583,19855986461
+p2pkh,2015,compressed,the key was shown elsewhere,2016,55,1823168
+p2pkh,2015,compressed,the key was shown elsewhere,2017,31,1472399
+p2pkh,2015,compressed,the key was shown elsewhere,2020,22,16749
+p2pkh,2015,compressed,the key was shown elsewhere,2021,4,2188
+p2pkh,2015,compressed,the key was shown elsewhere,2025,8,4384
+p2pkh,2015,compressed,the key was shown elsewhere,2026,8,4368
+p2pkh,2015,uncompressed,its own script was spent before,2015,109561,457094181935
+p2pkh,2015,uncompressed,its own script was spent before,2016,101062,133463190595
+p2pkh,2015,uncompressed,its own script was spent before,2017,17727,69513831423
+p2pkh,2015,uncompressed,its own script was spent before,2018,2364,6758302333
+p2pkh,2015,uncompressed,its own script was spent before,2019,1178,11053129651
+p2pkh,2015,uncompressed,its own script was spent before,2020,876,1061229119
+p2pkh,2015,uncompressed,its own script was spent before,2021,761,47152546608
+p2pkh,2015,uncompressed,its own script was spent before,2022,4177,4303408902
+p2pkh,2015,uncompressed,its own script was spent before,2023,335,10715858695
+p2pkh,2015,uncompressed,its own script was spent before,2024,207,3255143243
+p2pkh,2015,uncompressed,its own script was spent before,2025,381,23055587150
+p2pkh,2015,uncompressed,its own script was spent before,2026,204,13725741946
+p2pkh,2015,uncompressed,the key was shown elsewhere,2015,1976,2348743026
+p2pkh,2015,uncompressed,the key was shown elsewhere,2016,1,500000
+p2pkh,2015,uncompressed,the key was shown elsewhere,2018,2,10888
+p2pkh,2015,uncompressed,the key was shown elsewhere,2019,6,51722
+p2pkh,2015,uncompressed,the key was shown elsewhere,2020,2171,1234484
+p2pkh,2015,uncompressed,the key was shown elsewhere,2021,838,458389
+p2pkh,2015,uncompressed,the key was shown elsewhere,2022,5,14876
+p2pkh,2015,uncompressed,the key was shown elsewhere,2023,3,223267
+p2pkh,2015,uncompressed,the key was shown elsewhere,2024,4,78546
+p2pkh,2015,uncompressed,the key was shown elsewhere,2025,1636,911883
+p2pkh,2015,uncompressed,the key was shown elsewhere,2026,1630,899435
+p2pkh,2016,compressed,its own script was spent before,2016,793109,2777384348869
+p2pkh,2016,compressed,its own script was spent before,2017,195152,378444127988
+p2pkh,2016,compressed,its own script was spent before,2018,45334,82499879981
+p2pkh,2016,compressed,its own script was spent before,2019,30364,38265954170
+p2pkh,2016,compressed,its own script was spent before,2020,13713,25509244199
+p2pkh,2016,compressed,its own script was spent before,2021,10910,20294116869
+p2pkh,2016,compressed,its own script was spent before,2022,5607,18113601735
+p2pkh,2016,compressed,its own script was spent before,2023,3361,10682774751
+p2pkh,2016,compressed,its own script was spent before,2024,1807,35062403780
+p2pkh,2016,compressed,its own script was spent before,2025,2548,39758290714
+p2pkh,2016,compressed,its own script was spent before,2026,2088,201893035555
+p2pkh,2016,compressed,the key was shown elsewhere,2016,1090,3811912966
+p2pkh,2016,compressed,the key was shown elsewhere,2017,26,405220303
+p2pkh,2016,uncompressed,its own script was spent before,2016,67033,47338084854
+p2pkh,2016,uncompressed,its own script was spent before,2017,54977,17427677679
+p2pkh,2016,uncompressed,its own script was spent before,2018,7988,3760741523
+p2pkh,2016,uncompressed,its own script was spent before,2019,1116,624966402
+p2pkh,2016,uncompressed,its own script was spent before,2020,603,6660534146
+p2pkh,2016,uncompressed,its own script was spent before,2021,559,14636367889
+p2pkh,2016,uncompressed,its own script was spent before,2022,1275,732599799
+p2pkh,2016,uncompressed,its own script was spent before,2023,207,4063160051
+p2pkh,2016,uncompressed,its own script was spent before,2024,170,18989402881
+p2pkh,2016,uncompressed,its own script was spent before,2025,294,1260825655
+p2pkh,2016,uncompressed,its own script was spent before,2026,262,12838155836
+p2pkh,2016,uncompressed,the key was shown elsewhere,2016,31,182569343
+p2pkh,2016,uncompressed,the key was shown elsewhere,2017,6,2142213
+p2pkh,2016,uncompressed,the key was shown elsewhere,2019,8,4704
+p2pkh,2016,uncompressed,the key was shown elsewhere,2020,13,327093
+p2pkh,2016,uncompressed,the key was shown elsewhere,2021,3,1641
+p2pkh,2016,uncompressed,the key was shown elsewhere,2022,16,6549699
+p2pkh,2016,uncompressed,the key was shown elsewhere,2023,1,9828
+p2pkh,2016,uncompressed,the key was shown elsewhere,2024,1,2000
+p2pkh,2016,uncompressed,the key was shown elsewhere,2025,15,9176
+p2pkh,2016,uncompressed,the key was shown elsewhere,2026,17,61706
+p2pkh,2017,compressed,its own script was spent before,2017,569897,6178256132440
+p2pkh,2017,compressed,its own script was spent before,2018,532186,964413295615
+p2pkh,2017,compressed,its own script was spent before,2019,1201426,228748371008
+p2pkh,2017,compressed,its own script was spent before,2020,474096,171413040555
+p2pkh,2017,compressed,its own script was spent before,2021,145516,294020540965
+p2pkh,2017,compressed,its own script was spent before,2022,13789,115158985004
+p2pkh,2017,compressed,its own script was spent before,2023,8915,57890753190
+p2pkh,2017,compressed,its own script was spent before,2024,5480,269291240416
+p2pkh,2017,compressed,its own script was spent before,2025,9003,290694918628
+p2pkh,2017,compressed,its own script was spent before,2026,6616,424226376627
+p2pkh,2017,compressed,the key was shown elsewhere,2017,761,54541375020
+p2pkh,2017,compressed,the key was shown elsewhere,2018,24,185197195
+p2pkh,2017,compressed,the key was shown elsewhere,2019,5,17088916
+p2pkh,2017,compressed,the key was shown elsewhere,2020,9,9512175
+p2pkh,2017,compressed,the key was shown elsewhere,2021,10,39044499
+p2pkh,2017,compressed,the key was shown elsewhere,2022,2,7866998
+p2pkh,2017,compressed,the key was shown elsewhere,2023,1,491500
+p2pkh,2017,compressed,the key was shown elsewhere,2025,5,2789
+p2pkh,2017,compressed,the key was shown elsewhere,2026,1,546
+p2pkh,2017,uncompressed,its own script was spent before,2017,146253,1231688125736
+p2pkh,2017,uncompressed,its own script was spent before,2018,45144,66824456108
+p2pkh,2017,uncompressed,its own script was spent before,2019,8061,11478167463
+p2pkh,2017,uncompressed,its own script was spent before,2020,3653,17600465452
+p2pkh,2017,uncompressed,its own script was spent before,2021,4321,46780754327
+p2pkh,2017,uncompressed,its own script was spent before,2022,1063,7304358148
+p2pkh,2017,uncompressed,its own script was spent before,2023,424,5037121610
+p2pkh,2017,uncompressed,its own script was spent before,2024,386,18941778262
+p2pkh,2017,uncompressed,its own script was spent before,2025,667,21492413495
+p2pkh,2017,uncompressed,its own script was spent before,2026,525,73564239359
+p2pkh,2017,uncompressed,the key was shown elsewhere,2017,22,25261681
+p2pkh,2017,uncompressed,the key was shown elsewhere,2018,3,907277
+p2pkh,2017,uncompressed,the key was shown elsewhere,2019,2,1176
+p2pkh,2017,uncompressed,the key was shown elsewhere,2020,5,2735
+p2pkh,2017,uncompressed,the key was shown elsewhere,2021,4,934737
+p2pkh,2017,uncompressed,the key was shown elsewhere,2022,3,203436
+p2pkh,2017,uncompressed,the key was shown elsewhere,2023,1,16391
+p2pkh,2017,uncompressed,the key was shown elsewhere,2025,6,3340
+p2pkh,2017,uncompressed,the key was shown elsewhere,2026,5,2730
+p2pkh,2018,compressed,its own script was spent before,2018,538160,3308508604674
+p2pkh,2018,compressed,its own script was spent before,2019,624563,4821398016987
+p2pkh,2018,compressed,its own script was spent before,2020,117002,573031466931
+p2pkh,2018,compressed,its own script was spent before,2021,34358,163976673820
+p2pkh,2018,compressed,its own script was spent before,2022,18461,173137784538
+p2pkh,2018,compressed,its own script was spent before,2023,26651,142238011540
+p2pkh,2018,compressed,its own script was spent before,2024,20966,596538457646
+p2pkh,2018,compressed,its own script was spent before,2025,7073,178346666287
+p2pkh,2018,compressed,its own script was spent before,2026,7557,589619377371
+p2pkh,2018,compressed,the key was shown elsewhere,2018,545,855261064
+p2pkh,2018,compressed,the key was shown elsewhere,2019,62,35421900
+p2pkh,2018,compressed,the key was shown elsewhere,2020,2,1174966
+p2pkh,2018,compressed,the key was shown elsewhere,2024,1,13015
+p2pkh,2018,compressed,the key was shown elsewhere,2025,2,30823
+p2pkh,2018,uncompressed,its own script was spent before,2018,80085,62312763094
+p2pkh,2018,uncompressed,its own script was spent before,2019,15110,8893429868
+p2pkh,2018,uncompressed,its own script was spent before,2020,2535,7015432950
+p2pkh,2018,uncompressed,its own script was spent before,2021,1222,72804453893
+p2pkh,2018,uncompressed,its own script was spent before,2022,5461,18043447642
+p2pkh,2018,uncompressed,its own script was spent before,2023,10645,103686051717
+p2pkh,2018,uncompressed,its own script was spent before,2024,489,63830166323
+p2pkh,2018,uncompressed,its own script was spent before,2025,439,14523486531
+p2pkh,2018,uncompressed,its own script was spent before,2026,373,89937112433
+p2pkh,2018,uncompressed,the key was shown elsewhere,2018,47,6018190
+p2pkh,2018,uncompressed,the key was shown elsewhere,2019,22,393498
+p2pkh,2018,uncompressed,the key was shown elsewhere,2020,54,34995
+p2pkh,2018,uncompressed,the key was shown elsewhere,2021,28,29123
+p2pkh,2018,uncompressed,the key was shown elsewhere,2022,1,5200
+p2pkh,2018,uncompressed,the key was shown elsewhere,2023,1,7722
+p2pkh,2018,uncompressed,the key was shown elsewhere,2024,1,26971
+p2pkh,2018,uncompressed,the key was shown elsewhere,2025,58,85712
+p2pkh,2018,uncompressed,the key was shown elsewhere,2026,31,16926
+p2pkh,2019,compressed,its own script was spent before,2019,2104156,627185124473
+p2pkh,2019,compressed,its own script was spent before,2020,246945,411285935340
+p2pkh,2019,compressed,its own script was spent before,2021,55723,124643464197
+p2pkh,2019,compressed,its own script was spent before,2022,24692,68889373209
+p2pkh,2019,compressed,its own script was spent before,2023,30133,60010739898
+p2pkh,2019,compressed,its own script was spent before,2024,21147,367685536225
+p2pkh,2019,compressed,its own script was spent before,2025,9027,170285332766
+p2pkh,2019,compressed,its own script was spent before,2026,5965,868624667697
+p2pkh,2019,compressed,the key was shown elsewhere,2019,1002,4100519139
+p2pkh,2019,compressed,the key was shown elsewhere,2020,10,8369864
+p2pkh,2019,compressed,the key was shown elsewhere,2021,1,5002
+p2pkh,2019,compressed,the key was shown elsewhere,2022,9,48932
+p2pkh,2019,compressed,the key was shown elsewhere,2023,1,1000
+p2pkh,2019,compressed,the key was shown elsewhere,2025,2,1600
+p2pkh,2019,compressed,the key was shown elsewhere,2026,2,12811
+p2pkh,2019,uncompressed,its own script was spent before,2019,49675,11228649391
+p2pkh,2019,uncompressed,its own script was spent before,2020,9817,7204075438
+p2pkh,2019,uncompressed,its own script was spent before,2021,3751,4398336413
+p2pkh,2019,uncompressed,its own script was spent before,2022,729,11936332703
+p2pkh,2019,uncompressed,its own script was spent before,2023,248,1092667160
+p2pkh,2019,uncompressed,its own script was spent before,2024,212,18687038489
+p2pkh,2019,uncompressed,its own script was spent before,2025,371,17673389570
+p2pkh,2019,uncompressed,its own script was spent before,2026,319,75719820700
+p2pkh,2019,uncompressed,the key was shown elsewhere,2019,180,2457480
+p2pkh,2019,uncompressed,the key was shown elsewhere,2020,248,175339
+p2pkh,2019,uncompressed,the key was shown elsewhere,2021,133,72993
+p2pkh,2019,uncompressed,the key was shown elsewhere,2022,3,87019
+p2pkh,2019,uncompressed,the key was shown elsewhere,2023,18,152311
+p2pkh,2019,uncompressed,the key was shown elsewhere,2024,10,98473
+p2pkh,2019,uncompressed,the key was shown elsewhere,2025,170,425296
+p2pkh,2019,uncompressed,the key was shown elsewhere,2026,153,83539
+p2pkh,2020,compressed,its own script was spent before,2020,492052,623085362497
+p2pkh,2020,compressed,its own script was spent before,2021,137041,353988080900
+p2pkh,2020,compressed,its own script was spent before,2022,46338,88871814788
+p2pkh,2020,compressed,its own script was spent before,2023,20937,276513284436
+p2pkh,2020,compressed,its own script was spent before,2024,11000,613400059454
+p2pkh,2020,compressed,its own script was spent before,2025,11390,1309489185260
+p2pkh,2020,compressed,its own script was spent before,2026,10465,486529343174
+p2pkh,2020,compressed,the key was shown elsewhere,2020,1581,2387582481
+p2pkh,2020,compressed,the key was shown elsewhere,2021,121,16247008
+p2pkh,2020,compressed,the key was shown elsewhere,2022,3,1158547
+p2pkh,2020,compressed,the key was shown elsewhere,2023,1,4080886
+p2pkh,2020,compressed,the key was shown elsewhere,2025,63,34524
+p2pkh,2020,compressed,the key was shown elsewhere,2026,62,33852
+p2pkh,2020,uncompressed,its own script was spent before,2020,17739,102211166824
+p2pkh,2020,uncompressed,its own script was spent before,2021,3068,37536030050
+p2pkh,2020,uncompressed,its own script was spent before,2022,968,66318264324
+p2pkh,2020,uncompressed,its own script was spent before,2023,777,8923597696
+p2pkh,2020,uncompressed,its own script was spent before,2024,402,33173354468
+p2pkh,2020,uncompressed,its own script was spent before,2025,862,26054231278
+p2pkh,2020,uncompressed,its own script was spent before,2026,530,80458557327
+p2pkh,2020,uncompressed,the key was shown elsewhere,2020,37900,46304224
+p2pkh,2020,uncompressed,the key was shown elsewhere,2021,11442,6330404
+p2pkh,2020,uncompressed,the key was shown elsewhere,2022,25,123057
+p2pkh,2020,uncompressed,the key was shown elsewhere,2023,35,2547815
+p2pkh,2020,uncompressed,the key was shown elsewhere,2024,266,1831790
+p2pkh,2020,uncompressed,the key was shown elsewhere,2025,23441,12909635
+p2pkh,2020,uncompressed,the key was shown elsewhere,2026,23409,13299235
+p2pkh,2021,compressed,its own script was spent before,2021,316573,453272561734
+p2pkh,2021,compressed,its own script was spent before,2022,59524,152756923586
+p2pkh,2021,compressed,its own script was spent before,2023,41839,101947832121
+p2pkh,2021,compressed,its own script was spent before,2024,24401,124460318182
+p2pkh,2021,compressed,its own script was spent before,2025,30345,102326924590
+p2pkh,2021,compressed,its own script was spent before,2026,31151,465865907754
+p2pkh,2021,compressed,the key was shown elsewhere,2021,1451,4366816985
+p2pkh,2021,compressed,the key was shown elsewhere,2022,22,448136601
+p2pkh,2021,compressed,the key was shown elsewhere,2023,1,5154470
+p2pkh,2021,compressed,the key was shown elsewhere,2025,9,4932
+p2pkh,2021,compressed,the key was shown elsewhere,2026,12,208495
+p2pkh,2021,uncompressed,its own script was spent before,2021,10612,27536823078
+p2pkh,2021,uncompressed,its own script was spent before,2022,1850,15054031271
+p2pkh,2021,uncompressed,its own script was spent before,2023,490,4158264942
+p2pkh,2021,uncompressed,its own script was spent before,2024,430,16676413286
+p2pkh,2021,uncompressed,its own script was spent before,2025,665,61286576488
+p2pkh,2021,uncompressed,its own script was spent before,2026,834,83152248692
+p2pkh,2021,uncompressed,the key was shown elsewhere,2021,3694,2247831
+p2pkh,2021,uncompressed,the key was shown elsewhere,2022,6,30000
+p2pkh,2021,uncompressed,the key was shown elsewhere,2023,21,1512613
+p2pkh,2021,uncompressed,the key was shown elsewhere,2025,3480,1916800
+p2pkh,2021,uncompressed,the key was shown elsewhere,2026,3475,1897350
+p2pkh,2022,compressed,its own script was spent before,2022,95518,12359817003869
+p2pkh,2022,compressed,its own script was spent before,2023,46444,1770594957546
+p2pkh,2022,compressed,its own script was spent before,2024,26785,3406035891317
+p2pkh,2022,compressed,its own script was spent before,2025,26185,2225859862211
+p2pkh,2022,compressed,its own script was spent before,2026,52120,5999192371973
+p2pkh,2022,compressed,the key was shown elsewhere,2022,669,3004093399
+p2pkh,2022,compressed,the key was shown elsewhere,2023,21,161247915
+p2pkh,2022,compressed,the key was shown elsewhere,2024,12,1061716139
+p2pkh,2022,compressed,the key was shown elsewhere,2025,2,232148
+p2pkh,2022,compressed,the key was shown elsewhere,2026,2,500770
+p2pkh,2022,uncompressed,its own script was spent before,2022,3066,10859972364
+p2pkh,2022,uncompressed,its own script was spent before,2023,892,6240296737
+p2pkh,2022,uncompressed,its own script was spent before,2024,386,3106591902
+p2pkh,2022,uncompressed,its own script was spent before,2025,383,5226512670
+p2pkh,2022,uncompressed,its own script was spent before,2026,270,1415453342
+p2pkh,2022,uncompressed,the key was shown elsewhere,2022,12,767240
+p2pkh,2022,uncompressed,the key was shown elsewhere,2025,2,1096
+p2pkh,2022,uncompressed,the key was shown elsewhere,2026,2,1092
+p2pkh,2023,compressed,its own script was spent before,2023,284150,923769326593
+p2pkh,2023,compressed,its own script was spent before,2024,156108,467784241828
+p2pkh,2023,compressed,its own script was spent before,2025,56238,1216172727144
+p2pkh,2023,compressed,its own script was spent before,2026,55481,7681395214635
+p2pkh,2023,compressed,the key was shown elsewhere,2023,1008,11410057392
+p2pkh,2023,compressed,the key was shown elsewhere,2024,26,2497741
+p2pkh,2023,compressed,the key was shown elsewhere,2025,4,1558565
+p2pkh,2023,uncompressed,its own script was spent before,2023,2348,998875196
+p2pkh,2023,uncompressed,its own script was spent before,2024,1820,2120619013
+p2pkh,2023,uncompressed,its own script was spent before,2025,851,9597005136
+p2pkh,2023,uncompressed,its own script was spent before,2026,784,25394336848
+p2pkh,2023,uncompressed,the key was shown elsewhere,2023,17,201076
+p2pkh,2023,uncompressed,the key was shown elsewhere,2024,5,200000
+p2pkh,2023,uncompressed,the key was shown elsewhere,2025,4,2244
+p2pkh,2023,uncompressed,the key was shown elsewhere,2026,3,1638
+p2pkh,2024,compressed,its own script was spent before,2024,194356,372650386410
+p2pkh,2024,compressed,its own script was spent before,2025,76459,524160207836
+p2pkh,2024,compressed,its own script was spent before,2026,63321,1697246880010
+p2pkh,2024,compressed,the key was shown elsewhere,2024,889,4393538081
+p2pkh,2024,compressed,the key was shown elsewhere,2025,24,192498761
+p2pkh,2024,compressed,the key was shown elsewhere,2026,12,381714
+p2pkh,2024,uncompressed,its own script was spent before,2024,2904,8745720702
+p2pkh,2024,uncompressed,its own script was spent before,2025,1029,4844248635
+p2pkh,2024,uncompressed,its own script was spent before,2026,640,37430201607
+p2pkh,2024,uncompressed,the key was shown elsewhere,2024,13,276073
+p2pkh,2024,uncompressed,the key was shown elsewhere,2025,8,4488
+p2pkh,2024,uncompressed,the key was shown elsewhere,2026,6,3276
+p2pkh,2025,compressed,its own script was spent before,2025,106929,822698419952
+p2pkh,2025,compressed,its own script was spent before,2026,112050,6899340655337
+p2pkh,2025,compressed,the key was shown elsewhere,2025,1197,5890208179
+p2pkh,2025,compressed,the key was shown elsewhere,2026,309,402269396
+p2pkh,2025,uncompressed,its own script was spent before,2025,2238,46492232771
+p2pkh,2025,uncompressed,its own script was spent before,2026,2599,14216396512
+p2pkh,2025,uncompressed,the key was shown elsewhere,2025,5032,2778613
+p2pkh,2025,uncompressed,the key was shown elsewhere,2026,5028,2746587
+p2pkh,2026,compressed,its own script was spent before,2026,173561,1927118981575
+p2pkh,2026,compressed,the key was shown elsewhere,2026,893,10806061351
+p2pkh,2026,uncompressed,its own script was spent before,2026,5986,32382677956
+p2pkh,2026,uncompressed,the key was shown elsewhere,2026,1,1500
+p2sh,2012,multisig-1-of-1-all-compressed,its own script was spent before,2017,1,8563
+p2sh,2012,multisig-1-of-1-not-all-compressed,its own script was spent before,2018,2,210000
+p2sh,2012,multisig-1-of-2-all-compressed,its own script was spent before,2013,1,20083604
+p2sh,2012,multisig-2-of-2-not-all-compressed,its own script was spent before,2012,1,0
+p2sh,2012,multisig-2-of-2-not-all-compressed,its own script was spent before,2013,1,50000000
+p2sh,2012,multisig-2-of-2-not-all-compressed,its own script was spent before,2017,1,1000000
+p2sh,2013,multisig-2-of-2-all-compressed,its own script was spent before,2013,19,3394940000
+p2sh,2013,multisig-2-of-2-all-compressed,its own script was spent before,2014,2,200000
+p2sh,2013,multisig-2-of-2-all-compressed,its own script was spent before,2020,2,1094
+p2sh,2013,multisig-2-of-2-all-compressed,its own script was spent before,2025,1,548
+p2sh,2013,multisig-2-of-2-all-compressed,its own script was spent before,2026,1,546
+p2sh,2013,multisig-2-of-2-not-all-compressed,its own script was spent before,2013,6,55120000
+p2sh,2013,multisig-2-of-2-not-all-compressed,its own script was spent before,2014,4,8232409
+p2sh,2013,multisig-2-of-2-not-all-compressed,its own script was spent before,2015,3,757641
+p2sh,2013,multisig-2-of-3-all-compressed,its own script was spent before,2013,7,45238576
+p2sh,2013,multisig-2-of-3-all-compressed,its own script was spent before,2014,2,200000
+p2sh,2013,multisig-2-of-3-all-compressed,its own script was spent before,2019,2,2994738653
+p2sh,2013,multisig-2-of-3-all-compressed,its own script was spent before,2020,3,3023048
+p2sh,2013,multisig-2-of-3-all-compressed,its own script was spent before,2023,4,93601
+p2sh,2013,multisig-2-of-3-all-compressed,its own script was spent before,2025,1,600
+p2sh,2013,multisig-2-of-3-all-compressed,its own script was spent before,2026,3,375701165
+p2sh,2013,multisig-2-of-3-not-all-compressed,its own script was spent before,2013,37,10135444
+p2sh,2013,multisig-2-of-3-not-all-compressed,its own script was spent before,2014,4,18789105
+p2sh,2013,multisig-2-of-3-not-all-compressed,its own script was spent before,2015,1,200000000
+p2sh,2013,multisig-2-of-3-not-all-compressed,its own script was spent before,2016,3,252801
+p2sh,2013,multisig-2-of-3-not-all-compressed,its own script was spent before,2017,5,55788849
+p2sh,2013,multisig-2-of-3-not-all-compressed,its own script was spent before,2023,1,600
+p2sh,2013,multisig-3-of-3-all-compressed,its own script was spent before,2013,4,23000
+p2sh,2013,multisig-3-of-5-not-all-compressed,its own script was spent before,2013,51,631256694
+p2sh,2013,multisig-3-of-5-not-all-compressed,its own script was spent before,2014,31,100923590
+p2sh,2013,multisig-3-of-5-not-all-compressed,its own script was spent before,2015,3,1749367
+p2sh,2013,multisig-3-of-5-not-all-compressed,its own script was spent before,2016,2,2010000
+p2sh,2013,other,its own script was spent before,2013,1,0
+p2sh,2014,multisig-1-of-1-all-compressed,its own script was spent before,2014,20,22932405
+p2sh,2014,multisig-1-of-1-all-compressed,its own script was spent before,2015,5,251938144
+p2sh,2014,multisig-1-of-1-all-compressed,its own script was spent before,2021,1,547
+p2sh,2014,multisig-1-of-1-all-compressed,its own script was spent before,2023,1,600
+p2sh,2014,multisig-1-of-1-not-all-compressed,its own script was spent before,2014,1,65415
+p2sh,2014,multisig-1-of-10-all-compressed,its own script was spent before,2014,1,1
+p2sh,2014,multisig-1-of-2-all-compressed,its own script was spent before,2014,3,14759803
+p2sh,2014,multisig-1-of-2-not-all-compressed,its own script was spent before,2014,5,174004
+p2sh,2014,multisig-1-of-3-not-all-compressed,its own script was spent before,2014,1,1050000
+p2sh,2014,multisig-1-of-4-all-compressed,its own script was spent before,2014,5,23318115
+p2sh,2014,multisig-2-of-2-all-compressed,its own script was spent before,2014,1119,848032934
+p2sh,2014,multisig-2-of-2-all-compressed,its own script was spent before,2015,1272,733635736
+p2sh,2014,multisig-2-of-2-all-compressed,its own script was spent before,2016,204,110391316
+p2sh,2014,multisig-2-of-2-all-compressed,its own script was spent before,2017,36,16071397
+p2sh,2014,multisig-2-of-2-all-compressed,its own script was spent before,2018,12,1439746
+p2sh,2014,multisig-2-of-2-all-compressed,its own script was spent before,2019,24,322240
+p2sh,2014,multisig-2-of-2-all-compressed,its own script was spent before,2020,8,163300
+p2sh,2014,multisig-2-of-2-all-compressed,its own script was spent before,2021,9,7639662
+p2sh,2014,multisig-2-of-2-all-compressed,its own script was spent before,2023,2,59603
+p2sh,2014,multisig-2-of-2-all-compressed,its own script was spent before,2024,4,32769
+p2sh,2014,multisig-2-of-2-not-all-compressed,its own script was spent before,2014,249,4344012374
+p2sh,2014,multisig-2-of-2-not-all-compressed,its own script was spent before,2015,35,25458341
+p2sh,2014,multisig-2-of-2-not-all-compressed,its own script was spent before,2016,8,12934273
+p2sh,2014,multisig-2-of-2-not-all-compressed,its own script was spent before,2017,2,914333
+p2sh,2014,multisig-2-of-2-not-all-compressed,its own script was spent before,2018,1,723900
+p2sh,2014,multisig-2-of-2-not-all-compressed,its own script was spent before,2020,1,547
+p2sh,2014,multisig-2-of-2-not-all-compressed,its own script was spent before,2023,1,600
+p2sh,2014,multisig-2-of-2-not-all-compressed,its own script was spent before,2025,1,600
+p2sh,2014,multisig-2-of-3-all-compressed,its own script was spent before,2014,550,4510930057
+p2sh,2014,multisig-2-of-3-all-compressed,its own script was spent before,2015,256,605596818
+p2sh,2014,multisig-2-of-3-all-compressed,its own script was spent before,2016,458,47233532
+p2sh,2014,multisig-2-of-3-all-compressed,its own script was spent before,2017,30,3114536
+p2sh,2014,multisig-2-of-3-all-compressed,its own script was spent before,2018,2,1332
+p2sh,2014,multisig-2-of-3-all-compressed,its own script was spent before,2019,10,11106
+p2sh,2014,multisig-2-of-3-all-compressed,its own script was spent before,2020,24,220733
+p2sh,2014,multisig-2-of-3-all-compressed,its own script was spent before,2021,6,3282
+p2sh,2014,multisig-2-of-3-all-compressed,its own script was spent before,2025,6,165742
+p2sh,2014,multisig-2-of-3-not-all-compressed,its own script was spent before,2014,219,564062439
+p2sh,2014,multisig-2-of-3-not-all-compressed,its own script was spent before,2015,23,33425284
+p2sh,2014,multisig-2-of-3-not-all-compressed,its own script was spent before,2016,44,149086705
+p2sh,2014,multisig-2-of-3-not-all-compressed,its own script was spent before,2017,20,1011942369
+p2sh,2014,multisig-2-of-3-not-all-compressed,its own script was spent before,2018,29,1023483941
+p2sh,2014,multisig-2-of-3-not-all-compressed,its own script was spent before,2019,5,10009085
+p2sh,2014,multisig-2-of-3-not-all-compressed,its own script was spent before,2021,2,1095013
+p2sh,2014,multisig-2-of-3-not-all-compressed,its own script was spent before,2022,2,988133
+p2sh,2014,multisig-2-of-3-not-all-compressed,its own script was spent before,2023,2,1200
+p2sh,2014,multisig-2-of-3-not-all-compressed,its own script was spent before,2024,1,546
+p2sh,2014,multisig-2-of-3-not-all-compressed,its own script was spent before,2025,1,600
+p2sh,2014,multisig-2-of-4-all-compressed,its own script was spent before,2014,37,20659621
+p2sh,2014,multisig-2-of-4-not-all-compressed,its own script was spent before,2015,20681,20789111
+p2sh,2014,multisig-2-of-4-not-all-compressed,its own script was spent before,2016,1,463795
+p2sh,2014,multisig-2-of-4-not-all-compressed,its own script was spent before,2018,1,20130000
+p2sh,2014,multisig-2-of-5-all-compressed,its own script was spent before,2014,1,17793594
+p2sh,2014,multisig-3-of-3-all-compressed,its own script was spent before,2014,3,593644
+p2sh,2014,multisig-3-of-3-not-all-compressed,its own script was spent before,2014,5,2270000
+p2sh,2014,multisig-3-of-3-not-all-compressed,its own script was spent before,2015,2,390400
+p2sh,2014,multisig-3-of-4-all-compressed,its own script was spent before,2014,4,2960000
+p2sh,2014,multisig-3-of-4-all-compressed,its own script was spent before,2015,3,30000
+p2sh,2014,multisig-3-of-4-all-compressed,its own script was spent before,2016,2,9964638
+p2sh,2014,multisig-3-of-4-all-compressed,its own script was spent before,2025,1,11342
+p2sh,2014,multisig-3-of-4-not-all-compressed,its own script was spent before,2014,7,618003
+p2sh,2014,multisig-3-of-4-not-all-compressed,its own script was spent before,2015,1,1000000000
+p2sh,2014,multisig-3-of-4-not-all-compressed,its own script was spent before,2016,2,76441263
+p2sh,2014,multisig-3-of-4-not-all-compressed,its own script was spent before,2020,1,547
+p2sh,2014,multisig-3-of-4-not-all-compressed,its own script was spent before,2025,1,600
+p2sh,2014,multisig-3-of-5-all-compressed,its own script was spent before,2014,564,1284437504
+p2sh,2014,multisig-3-of-5-all-compressed,its own script was spent before,2015,41732,468374675
+p2sh,2014,multisig-3-of-5-all-compressed,its own script was spent before,2016,136,18943884
+p2sh,2014,multisig-3-of-5-all-compressed,its own script was spent before,2017,4,264372
+p2sh,2014,multisig-3-of-5-all-compressed,its own script was spent before,2018,79,1306650
+p2sh,2014,multisig-3-of-5-all-compressed,its own script was spent before,2019,77,243031
+p2sh,2014,multisig-3-of-5-all-compressed,its own script was spent before,2020,111,64473
+p2sh,2014,multisig-3-of-5-all-compressed,its own script was spent before,2021,9,4923
+p2sh,2014,multisig-3-of-5-not-all-compressed,its own script was spent before,2014,1,560000
+p2sh,2014,multisig-3-of-5-not-all-compressed,its own script was spent before,2015,20823,187390693
+p2sh,2014,multisig-3-of-5-not-all-compressed,its own script was spent before,2016,21,629326580
+p2sh,2014,multisig-3-of-5-not-all-compressed,its own script was spent before,2017,3,3354392
+p2sh,2014,multisig-3-of-5-not-all-compressed,its own script was spent before,2018,1,8000000
+p2sh,2014,multisig-3-of-5-not-all-compressed,its own script was spent before,2020,1,4132135
+p2sh,2014,multisig-3-of-5-not-all-compressed,its own script was spent before,2021,1,5221000
+p2sh,2014,multisig-3-of-5-not-all-compressed,its own script was spent before,2022,2,2332882
+p2sh,2014,multisig-3-of-5-not-all-compressed,its own script was spent before,2025,1,1800
+p2sh,2014,multisig-3-of-6-not-all-compressed,its own script was spent before,2014,3,2690000
+p2sh,2014,multisig-4-of-4-not-all-compressed,its own script was spent before,2015,2,1043913
+p2sh,2014,multisig-4-of-5-all-compressed,its own script was spent before,2014,1,1205000
+p2sh,2014,multisig-4-of-5-not-all-compressed,its own script was spent before,2014,3,30000
+p2sh,2014,multisig-4-of-6-all-compressed,its own script was spent before,2014,1,20000
+p2sh,2014,multisig-4-of-7-not-all-compressed,its own script was spent before,2014,6,2810847
+p2sh,2014,multisig-4-of-7-not-all-compressed,its own script was spent before,2015,2,56143820
+p2sh,2014,multisig-5-of-5-not-all-compressed,its own script was spent before,2015,2,20000
+p2sh,2014,other,its own script was spent before,2014,6,258537
+p2sh,2014,other,its own script was spent before,2026,1,973
+p2sh,2014,other,the key was shown elsewhere,2014,5,17426623
+p2sh,2014,other,the key was shown elsewhere,2015,1,15000
+p2sh,2015,multisig-1-of-1-all-compressed,its own script was spent before,2015,416,6515793222
+p2sh,2015,multisig-1-of-1-all-compressed,its own script was spent before,2016,665,597395002
+p2sh,2015,multisig-1-of-1-all-compressed,its own script was spent before,2017,11,529686
+p2sh,2015,multisig-1-of-1-all-compressed,its own script was spent before,2018,1,105974
+p2sh,2015,multisig-1-of-1-all-compressed,its own script was spent before,2020,4,16600769
+p2sh,2015,multisig-1-of-1-all-compressed,its own script was spent before,2021,1,11772
+p2sh,2015,multisig-1-of-1-not-all-compressed,its own script was spent before,2015,2,1030000
+p2sh,2015,multisig-1-of-14-all-compressed,its own script was spent before,2015,1,1001
+p2sh,2015,multisig-1-of-2-all-compressed,its own script was spent before,2015,14,1716188
+p2sh,2015,multisig-1-of-2-all-compressed,its own script was spent before,2016,4,24040396
+p2sh,2015,multisig-1-of-2-all-compressed,its own script was spent before,2017,20,1244532
+p2sh,2015,multisig-1-of-2-not-all-compressed,its own script was spent before,2015,5,646499
+p2sh,2015,multisig-1-of-3-all-compressed,its own script was spent before,2015,3,340000
+p2sh,2015,multisig-1-of-3-all-compressed,its own script was spent before,2016,3,81326
+p2sh,2015,multisig-1-of-3-all-compressed,its own script was spent before,2017,13,801000
+p2sh,2015,multisig-1-of-3-all-compressed,its own script was spent before,2018,1,4703
+p2sh,2015,multisig-1-of-6-all-compressed,its own script was spent before,2015,6,302000
+p2sh,2015,multisig-11-of-11-all-compressed,its own script was spent before,2015,1,4869900
+p2sh,2015,multisig-2-of-2-all-compressed,its own script was spent before,2015,17811,19584778831
+p2sh,2015,multisig-2-of-2-all-compressed,its own script was spent before,2016,7217,17224574834
+p2sh,2015,multisig-2-of-2-all-compressed,its own script was spent before,2017,1019,1238004123
+p2sh,2015,multisig-2-of-2-all-compressed,its own script was spent before,2018,169,57577791
+p2sh,2015,multisig-2-of-2-all-compressed,its own script was spent before,2019,74,8136122
+p2sh,2015,multisig-2-of-2-all-compressed,its own script was spent before,2020,60,1833722
+p2sh,2015,multisig-2-of-2-all-compressed,its own script was spent before,2021,55,4522403
+p2sh,2015,multisig-2-of-2-all-compressed,its own script was spent before,2022,20,326301
+p2sh,2015,multisig-2-of-2-all-compressed,its own script was spent before,2023,40,392530
+p2sh,2015,multisig-2-of-2-all-compressed,its own script was spent before,2024,30,673135
+p2sh,2015,multisig-2-of-2-all-compressed,its own script was spent before,2025,6,33137
+p2sh,2015,multisig-2-of-2-all-compressed,its own script was spent before,2026,1,991
+p2sh,2015,multisig-2-of-2-not-all-compressed,its own script was spent before,2015,138,368299560
+p2sh,2015,multisig-2-of-2-not-all-compressed,its own script was spent before,2016,118,435383675
+p2sh,2015,multisig-2-of-2-not-all-compressed,its own script was spent before,2017,59,73417592
+p2sh,2015,multisig-2-of-2-not-all-compressed,its own script was spent before,2018,4,2166
+p2sh,2015,multisig-2-of-2-not-all-compressed,its own script was spent before,2019,2,1080
+p2sh,2015,multisig-2-of-2-not-all-compressed,its own script was spent before,2020,3,1620
+p2sh,2015,multisig-2-of-2-not-all-compressed,its own script was spent before,2023,4,2400
+p2sh,2015,multisig-2-of-3-all-compressed,its own script was spent before,2015,19783,3507037031
+p2sh,2015,multisig-2-of-3-all-compressed,its own script was spent before,2016,20112,1389088617
+p2sh,2015,multisig-2-of-3-all-compressed,its own script was spent before,2017,769,427914240
+p2sh,2015,multisig-2-of-3-all-compressed,its own script was spent before,2018,469,366958633
+p2sh,2015,multisig-2-of-3-all-compressed,its own script was spent before,2019,91,58670013
+p2sh,2015,multisig-2-of-3-all-compressed,its own script was spent before,2020,235,2968955
+p2sh,2015,multisig-2-of-3-all-compressed,its own script was spent before,2021,222,22360726
+p2sh,2015,multisig-2-of-3-all-compressed,its own script was spent before,2022,24,7588204
+p2sh,2015,multisig-2-of-3-all-compressed,its own script was spent before,2023,76,31815602
+p2sh,2015,multisig-2-of-3-all-compressed,its own script was spent before,2024,32,10375875
+p2sh,2015,multisig-2-of-3-all-compressed,its own script was spent before,2025,22,20680125
+p2sh,2015,multisig-2-of-3-all-compressed,its own script was spent before,2026,6,5636676
+p2sh,2015,multisig-2-of-3-not-all-compressed,its own script was spent before,2015,174,95921676
+p2sh,2015,multisig-2-of-3-not-all-compressed,its own script was spent before,2016,25,15056636
+p2sh,2015,multisig-2-of-3-not-all-compressed,its own script was spent before,2017,28,3008180
+p2sh,2015,multisig-2-of-3-not-all-compressed,its own script was spent before,2018,14,203746598
+p2sh,2015,multisig-2-of-3-not-all-compressed,its own script was spent before,2019,2,10514
+p2sh,2015,multisig-2-of-3-not-all-compressed,its own script was spent before,2020,3,2200
+p2sh,2015,multisig-2-of-3-not-all-compressed,its own script was spent before,2021,2,1094
+p2sh,2015,multisig-2-of-3-not-all-compressed,its own script was spent before,2023,2,1200
+p2sh,2015,multisig-2-of-3-not-all-compressed,its own script was spent before,2024,3,999973288
+p2sh,2015,multisig-2-of-3-not-all-compressed,its own script was spent before,2025,2,1166
+p2sh,2015,multisig-2-of-3-not-all-compressed,its own script was spent before,2026,7,2941743600
+p2sh,2015,multisig-2-of-4-all-compressed,its own script was spent before,2015,47,471143776
+p2sh,2015,multisig-2-of-4-all-compressed,its own script was spent before,2016,1,11110
+p2sh,2015,multisig-2-of-4-all-compressed,its own script was spent before,2020,15,23328
+p2sh,2015,multisig-2-of-4-all-compressed,its own script was spent before,2021,48,35568
+p2sh,2015,multisig-2-of-4-all-compressed,its own script was spent before,2023,1,600
+p2sh,2015,multisig-2-of-4-all-compressed,its own script was spent before,2025,1,600
+p2sh,2015,multisig-2-of-4-not-all-compressed,its own script was spent before,2015,2,98000
+p2sh,2015,multisig-2-of-4-not-all-compressed,its own script was spent before,2016,1,100000000
+p2sh,2015,multisig-2-of-4-not-all-compressed,its own script was spent before,2023,1,600
+p2sh,2015,multisig-2-of-5-all-compressed,its own script was spent before,2015,5,95212
+p2sh,2015,multisig-2-of-5-all-compressed,its own script was spent before,2017,2,89835
+p2sh,2015,multisig-3-of-3-all-compressed,its own script was spent before,2015,106,30458424
+p2sh,2015,multisig-3-of-3-not-all-compressed,its own script was spent before,2015,2,1381470
+p2sh,2015,multisig-3-of-4-all-compressed,its own script was spent before,2015,368,30921501
+p2sh,2015,multisig-3-of-4-all-compressed,its own script was spent before,2016,16,141470649
+p2sh,2015,multisig-3-of-4-all-compressed,its own script was spent before,2017,2,467939
+p2sh,2015,multisig-3-of-4-not-all-compressed,its own script was spent before,2015,3,870000
+p2sh,2015,multisig-3-of-5-all-compressed,its own script was spent before,2015,21285,59337284
+p2sh,2015,multisig-3-of-5-all-compressed,its own script was spent before,2016,357,19913162
+p2sh,2015,multisig-3-of-5-all-compressed,its own script was spent before,2017,135,5713211
+p2sh,2015,multisig-3-of-5-all-compressed,its own script was spent before,2018,237,478839
+p2sh,2015,multisig-3-of-5-all-compressed,its own script was spent before,2019,104,270895
+p2sh,2015,multisig-3-of-5-all-compressed,its own script was spent before,2020,98,61156
+p2sh,2015,multisig-3-of-5-all-compressed,its own script was spent before,2021,21,194547
+p2sh,2015,multisig-3-of-5-all-compressed,its own script was spent before,2022,4,162432
+p2sh,2015,multisig-3-of-5-all-compressed,its own script was spent before,2023,3,673801
+p2sh,2015,multisig-3-of-5-all-compressed,its own script was spent before,2025,1,1000
+p2sh,2015,multisig-3-of-5-not-all-compressed,its own script was spent before,2015,4,392000
+p2sh,2015,multisig-3-of-5-not-all-compressed,its own script was spent before,2016,1,1743000
+p2sh,2015,multisig-3-of-5-not-all-compressed,its own script was spent before,2017,1,64516900
+p2sh,2015,multisig-3-of-5-not-all-compressed,its own script was spent before,2019,1,547
+p2sh,2015,multisig-3-of-6-all-compressed,its own script was spent before,2016,2,100000
+p2sh,2015,multisig-3-of-6-all-compressed,its own script was spent before,2020,13,28467
+p2sh,2015,multisig-4-of-4-all-compressed,its own script was spent before,2015,3,105079
+p2sh,2015,multisig-4-of-4-all-compressed,its own script was spent before,2016,1,23355
+p2sh,2015,multisig-4-of-4-not-all-compressed,its own script was spent before,2020,2,203007
+p2sh,2015,multisig-4-of-4-not-all-compressed,its own script was spent before,2021,11,1122967
+p2sh,2015,multisig-4-of-4-not-all-compressed,its own script was spent before,2022,4,1374046
+p2sh,2015,multisig-4-of-5-all-compressed,its own script was spent before,2015,6,103035
+p2sh,2015,multisig-4-of-5-all-compressed,its own script was spent before,2016,6,166966
+p2sh,2015,multisig-4-of-5-not-all-compressed,its own script was spent before,2015,2,19420
+p2sh,2015,multisig-4-of-5-not-all-compressed,its own script was spent before,2016,2,218880
+p2sh,2015,multisig-4-of-5-not-all-compressed,its own script was spent before,2021,2,50000
+p2sh,2015,multisig-4-of-6-not-all-compressed,its own script was spent before,2015,2,174757
+p2sh,2015,multisig-5-of-9-all-compressed,its own script was spent before,2015,1,10000
+p2sh,2015,multisig-6-of-6-all-compressed,its own script was spent before,2015,1,123700
+p2sh,2015,multisig-6-of-6-all-compressed,its own script was spent before,2016,7,35058920
+p2sh,2015,multisig-8-of-8-all-compressed,its own script was spent before,2015,2,9802000
+p2sh,2015,other,its own script was spent before,2015,51,3356602
+p2sh,2015,other,the key was shown elsewhere,2015,1,300000
+p2sh,2016,multisig-1-of-1-all-compressed,its own script was spent before,2016,636,50780243
+p2sh,2016,multisig-1-of-1-all-compressed,its own script was spent before,2017,52,265656043
+p2sh,2016,multisig-1-of-1-all-compressed,its own script was spent before,2018,4,1167738
+p2sh,2016,multisig-1-of-1-all-compressed,its own script was spent before,2019,1,98033
+p2sh,2016,multisig-1-of-1-all-compressed,its own script was spent before,2021,1,34651
+p2sh,2016,multisig-1-of-1-all-compressed,its own script was spent before,2022,1,1153700
+p2sh,2016,multisig-1-of-1-not-all-compressed,its own script was spent before,2016,1,4701429
+p2sh,2016,multisig-1-of-1-not-all-compressed,its own script was spent before,2017,1,737698
+p2sh,2016,multisig-1-of-1-not-all-compressed,its own script was spent before,2018,1,30000
+p2sh,2016,multisig-1-of-2-all-compressed,its own script was spent before,2016,47,1157503
+p2sh,2016,multisig-1-of-2-all-compressed,its own script was spent before,2017,32,2800142
+p2sh,2016,multisig-1-of-2-all-compressed,its own script was spent before,2018,1,56055
+p2sh,2016,multisig-1-of-2-all-compressed,its own script was spent before,2019,1,546
+p2sh,2016,multisig-1-of-2-all-compressed,its own script was spent before,2021,1,11244
+p2sh,2016,multisig-1-of-2-not-all-compressed,its own script was spent before,2016,3,534100
+p2sh,2016,multisig-1-of-3-all-compressed,its own script was spent before,2016,2,337256
+p2sh,2016,multisig-1-of-3-all-compressed,its own script was spent before,2017,4,1130622
+p2sh,2016,multisig-1-of-3-all-compressed,its own script was spent before,2018,1,620000
+p2sh,2016,multisig-1-of-3-all-compressed,its own script was spent before,2020,1,547
+p2sh,2016,multisig-1-of-4-all-compressed,its own script was spent before,2016,2,110000
+p2sh,2016,multisig-12-of-12-all-compressed,its own script was spent before,2016,1,2860
+p2sh,2016,multisig-13-of-13-all-compressed,its own script was spent before,2016,1,2172750
+p2sh,2016,multisig-2-of-2-all-compressed,its own script was spent before,2016,39665,42099675478
+p2sh,2016,multisig-2-of-2-all-compressed,its own script was spent before,2017,12016,17833152574
+p2sh,2016,multisig-2-of-2-all-compressed,its own script was spent before,2018,995,2173299036
+p2sh,2016,multisig-2-of-2-all-compressed,its own script was spent before,2019,476,855853399
+p2sh,2016,multisig-2-of-2-all-compressed,its own script was spent before,2020,197,124400721
+p2sh,2016,multisig-2-of-2-all-compressed,its own script was spent before,2021,202,37465322
+p2sh,2016,multisig-2-of-2-all-compressed,its own script was spent before,2022,91,22616835
+p2sh,2016,multisig-2-of-2-all-compressed,its own script was spent before,2023,102,26012888
+p2sh,2016,multisig-2-of-2-all-compressed,its own script was spent before,2024,38,532369
+p2sh,2016,multisig-2-of-2-all-compressed,its own script was spent before,2025,25,167189
+p2sh,2016,multisig-2-of-2-not-all-compressed,its own script was spent before,2016,112,164183588
+p2sh,2016,multisig-2-of-2-not-all-compressed,its own script was spent before,2017,180,544347254
+p2sh,2016,multisig-2-of-2-not-all-compressed,its own script was spent before,2023,1,600
+p2sh,2016,multisig-2-of-2-not-all-compressed,its own script was spent before,2025,1,9387
+p2sh,2016,multisig-2-of-3-all-compressed,its own script was spent before,2016,24805,245921841709
+p2sh,2016,multisig-2-of-3-all-compressed,its own script was spent before,2017,6159,4850014416
+p2sh,2016,multisig-2-of-3-all-compressed,its own script was spent before,2018,1765,587964048
+p2sh,2016,multisig-2-of-3-all-compressed,its own script was spent before,2019,603,198412107
+p2sh,2016,multisig-2-of-3-all-compressed,its own script was spent before,2020,555,105711738
+p2sh,2016,multisig-2-of-3-all-compressed,its own script was spent before,2021,258,38881031
+p2sh,2016,multisig-2-of-3-all-compressed,its own script was spent before,2022,162,38456564
+p2sh,2016,multisig-2-of-3-all-compressed,its own script was spent before,2023,218,255056779
+p2sh,2016,multisig-2-of-3-all-compressed,its own script was spent before,2024,76,23874996
+p2sh,2016,multisig-2-of-3-all-compressed,its own script was spent before,2025,97,7838430
+p2sh,2016,multisig-2-of-3-all-compressed,its own script was spent before,2026,44,8269686052
+p2sh,2016,multisig-2-of-3-not-all-compressed,its own script was spent before,2016,82,413877076
+p2sh,2016,multisig-2-of-3-not-all-compressed,its own script was spent before,2017,74,238801063
+p2sh,2016,multisig-2-of-3-not-all-compressed,its own script was spent before,2018,19,318485
+p2sh,2016,multisig-2-of-3-not-all-compressed,its own script was spent before,2021,2,2700339844
+p2sh,2016,multisig-2-of-3-not-all-compressed,its own script was spent before,2026,44,16853384
+p2sh,2016,multisig-2-of-4-all-compressed,its own script was spent before,2016,55,5369061
+p2sh,2016,multisig-2-of-4-all-compressed,its own script was spent before,2017,9,457809
+p2sh,2016,multisig-2-of-4-all-compressed,its own script was spent before,2018,37,182385
+p2sh,2016,multisig-2-of-4-all-compressed,its own script was spent before,2019,2,973222
+p2sh,2016,multisig-2-of-4-all-compressed,its own script was spent before,2020,15,28728
+p2sh,2016,multisig-2-of-5-all-compressed,its own script was spent before,2016,1,15546
+p2sh,2016,multisig-2-of-6-all-compressed,its own script was spent before,2016,2,22982
+p2sh,2016,multisig-2-of-6-all-compressed,its own script was spent before,2018,8,7890400
+p2sh,2016,multisig-2-of-6-all-compressed,its own script was spent before,2025,4,3690838
+p2sh,2016,multisig-2-of-6-all-compressed,its own script was spent before,2026,28,15264
+p2sh,2016,multisig-3-of-3-all-compressed,its own script was spent before,2016,39,6156932
+p2sh,2016,multisig-3-of-3-all-compressed,its own script was spent before,2017,19,1688153
+p2sh,2016,multisig-3-of-3-not-all-compressed,its own script was spent before,2016,3,50000
+p2sh,2016,multisig-3-of-4-all-compressed,its own script was spent before,2016,2162,223554653
+p2sh,2016,multisig-3-of-4-all-compressed,its own script was spent before,2017,1116,80655062
+p2sh,2016,multisig-3-of-4-all-compressed,its own script was spent before,2018,21,3641217
+p2sh,2016,multisig-3-of-4-all-compressed,its own script was spent before,2019,7,889518
+p2sh,2016,multisig-3-of-4-all-compressed,its own script was spent before,2020,2,1080
+p2sh,2016,multisig-3-of-4-all-compressed,its own script was spent before,2021,1,429514
+p2sh,2016,multisig-3-of-4-all-compressed,its own script was spent before,2022,2,382730
+p2sh,2016,multisig-3-of-4-not-all-compressed,its own script was spent before,2016,6,39632601
+p2sh,2016,multisig-3-of-5-all-compressed,its own script was spent before,2016,935,120606175
+p2sh,2016,multisig-3-of-5-all-compressed,its own script was spent before,2017,619,104868148
+p2sh,2016,multisig-3-of-5-all-compressed,its own script was spent before,2018,48,4083714
+p2sh,2016,multisig-3-of-5-all-compressed,its own script was spent before,2019,60,306392
+p2sh,2016,multisig-3-of-5-all-compressed,its own script was spent before,2020,81,814546
+p2sh,2016,multisig-3-of-5-all-compressed,its own script was spent before,2021,22,700367
+p2sh,2016,multisig-3-of-5-all-compressed,its own script was spent before,2022,1,7194
+p2sh,2016,multisig-3-of-5-all-compressed,its own script was spent before,2026,4,222598
+p2sh,2016,multisig-3-of-5-not-all-compressed,its own script was spent before,2016,2043,54093842
+p2sh,2016,multisig-3-of-5-not-all-compressed,its own script was spent before,2017,65,1288431724
+p2sh,2016,multisig-4-of-4-all-compressed,its own script was spent before,2016,4,27440569
+p2sh,2016,multisig-4-of-4-all-compressed,its own script was spent before,2017,1,4500
+p2sh,2016,multisig-4-of-5-all-compressed,its own script was spent before,2016,4,95759
+p2sh,2016,multisig-4-of-5-all-compressed,its own script was spent before,2017,6,91031
+p2sh,2016,multisig-4-of-6-all-compressed,its own script was spent before,2016,53,6422521
+p2sh,2016,multisig-4-of-6-all-compressed,its own script was spent before,2017,5,227105
+p2sh,2016,multisig-4-of-6-all-compressed,its own script was spent before,2018,9,177121
+p2sh,2016,multisig-4-of-6-all-compressed,its own script was spent before,2019,50,14041037
+p2sh,2016,multisig-5-of-5-all-compressed,its own script was spent before,2017,1,1397000
+p2sh,2016,multisig-5-of-5-not-all-compressed,its own script was spent before,2017,2,20000
+p2sh,2016,multisig-6-of-13-all-compressed,its own script was spent before,2016,1,5895300
+p2sh,2016,multisig-6-of-13-all-compressed,its own script was spent before,2018,2,200000000
+p2sh,2016,multisig-6-of-13-all-compressed,its own script was spent before,2019,14,121801268
+p2sh,2016,multisig-6-of-13-all-compressed,its own script was spent before,2020,105,97030394
+p2sh,2016,multisig-6-of-13-all-compressed,its own script was spent before,2021,47,35477391
+p2sh,2016,multisig-6-of-13-all-compressed,its own script was spent before,2022,64,53377041
+p2sh,2016,multisig-6-of-13-all-compressed,its own script was spent before,2023,39,37979139
+p2sh,2016,multisig-6-of-13-all-compressed,its own script was spent before,2024,45,29112347
+p2sh,2016,multisig-6-of-13-all-compressed,its own script was spent before,2025,27,9339555
+p2sh,2016,multisig-6-of-13-all-compressed,its own script was spent before,2026,29,2612492
+p2sh,2016,multisig-6-of-6-all-compressed,its own script was spent before,2016,3,1820500
+p2sh,2016,multisig-7-of-7-all-compressed,its own script was spent before,2016,5,53412000
+p2sh,2016,multisig-8-of-8-all-compressed,its own script was spent before,2016,2,3518400
+p2sh,2016,multisig-9-of-9-all-compressed,its own script was spent before,2016,1,59400
+p2sh,2016,other,its own script was spent before,2016,12,940391
+p2sh,2016,other,its own script was spent before,2017,62,61907250
+p2sh,2016,other,its own script was spent before,2018,1,100000
+p2sh,2016,other,its own script was spent before,2020,5,2641665
+p2sh,2016,other,the key was shown elsewhere,2016,4,1168804285
+p2sh,2016,wrapped-p2wpkh,the key was shown elsewhere,2016,1,100000
+p2sh,2017,multisig-1-of-1-all-compressed,its own script was spent before,2017,958,17412628
+p2sh,2017,multisig-1-of-1-all-compressed,its own script was spent before,2018,85,18773996
+p2sh,2017,multisig-1-of-1-all-compressed,its own script was spent before,2019,2,1190597
+p2sh,2017,multisig-1-of-1-all-compressed,its own script was spent before,2020,2,4202
+p2sh,2017,multisig-1-of-1-all-compressed,its own script was spent before,2022,1,172802719
+p2sh,2017,multisig-1-of-1-not-all-compressed,its own script was spent before,2017,3,209874270
+p2sh,2017,multisig-1-of-1-not-all-compressed,its own script was spent before,2018,1,100798
+p2sh,2017,multisig-1-of-2-all-compressed,its own script was spent before,2017,69,22864740
+p2sh,2017,multisig-1-of-2-all-compressed,its own script was spent before,2018,16,14491178
+p2sh,2017,multisig-1-of-2-all-compressed,its own script was spent before,2019,6,22358
+p2sh,2017,multisig-1-of-2-all-compressed,its own script was spent before,2020,17,8154547
+p2sh,2017,multisig-1-of-2-all-compressed,its own script was spent before,2021,14,24357632
+p2sh,2017,multisig-1-of-2-all-compressed,its own script was spent before,2022,13,11719288
+p2sh,2017,multisig-1-of-2-all-compressed,its own script was spent before,2023,5,2315107
+p2sh,2017,multisig-1-of-2-all-compressed,its own script was spent before,2024,3,1494311
+p2sh,2017,multisig-1-of-2-all-compressed,its own script was spent before,2025,22,113011
+p2sh,2017,multisig-1-of-2-all-compressed,its own script was spent before,2026,15,1832355
+p2sh,2017,multisig-1-of-3-all-compressed,its own script was spent before,2017,40,11047176
+p2sh,2017,multisig-1-of-3-all-compressed,its own script was spent before,2018,6,8090208
+p2sh,2017,multisig-1-of-3-all-compressed,its own script was spent before,2019,2,99565
+p2sh,2017,multisig-1-of-4-all-compressed,its own script was spent before,2021,1,7648
+p2sh,2017,multisig-1-of-6-all-compressed,its own script was spent before,2017,41,791841
+p2sh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2017,53415,86950554646
+p2sh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2018,1843,1639980624
+p2sh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2019,524,267890386
+p2sh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2020,332,14967682361
+p2sh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2021,261,74034419
+p2sh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2022,1048,107167731
+p2sh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2023,116,67646034
+p2sh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2024,84,6335833
+p2sh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2025,64,10516888
+p2sh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2026,11,190577
+p2sh,2017,multisig-2-of-2-not-all-compressed,its own script was spent before,2017,346,415840192
+p2sh,2017,multisig-2-of-2-not-all-compressed,its own script was spent before,2018,1,54232
+p2sh,2017,multisig-2-of-2-not-all-compressed,its own script was spent before,2021,1,547
+p2sh,2017,multisig-2-of-2-not-all-compressed,its own script was spent before,2023,1,600
+p2sh,2017,multisig-2-of-2-not-all-compressed,its own script was spent before,2025,1,126292700
+p2sh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2017,15900,140348235190
+p2sh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2018,13715,8856360900
+p2sh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2019,5112,1612329531
+p2sh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2020,2386,1330310489
+p2sh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2021,1408,4838863516
+p2sh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2022,946,3454246589
+p2sh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2023,2164,2731332595
+p2sh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2024,1012,1317850925
+p2sh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2025,289,11263637258
+p2sh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2026,449,32319709432
+p2sh,2017,multisig-2-of-3-not-all-compressed,its own script was spent before,2017,240,1390791217
+p2sh,2017,multisig-2-of-3-not-all-compressed,its own script was spent before,2018,8,1597058
+p2sh,2017,multisig-2-of-3-not-all-compressed,its own script was spent before,2019,4,2186
+p2sh,2017,multisig-2-of-3-not-all-compressed,its own script was spent before,2020,3,94729
+p2sh,2017,multisig-2-of-3-not-all-compressed,its own script was spent before,2021,2,2574436163
+p2sh,2017,multisig-2-of-3-not-all-compressed,its own script was spent before,2025,3,42092
+p2sh,2017,multisig-2-of-3-not-all-compressed,its own script was spent before,2026,138,12609509
+p2sh,2017,multisig-2-of-4-all-compressed,its own script was spent before,2017,76,602581121
+p2sh,2017,multisig-2-of-4-all-compressed,its own script was spent before,2018,107,20903446
+p2sh,2017,multisig-2-of-4-all-compressed,its own script was spent before,2019,25,1749504
+p2sh,2017,multisig-2-of-4-all-compressed,its own script was spent before,2020,22,9612604
+p2sh,2017,multisig-2-of-4-all-compressed,its own script was spent before,2021,4,160737
+p2sh,2017,multisig-2-of-4-all-compressed,its own script was spent before,2024,3,266018
+p2sh,2017,multisig-2-of-4-not-all-compressed,its own script was spent before,2017,11,52029802116
+p2sh,2017,multisig-2-of-4-not-all-compressed,its own script was spent before,2018,3,2442
+p2sh,2017,multisig-2-of-4-not-all-compressed,its own script was spent before,2019,1,546
+p2sh,2017,multisig-2-of-4-not-all-compressed,its own script was spent before,2020,6,3335
+p2sh,2017,multisig-2-of-4-not-all-compressed,its own script was spent before,2021,8,4379
+p2sh,2017,multisig-2-of-4-not-all-compressed,its own script was spent before,2023,1,600
+p2sh,2017,multisig-2-of-4-not-all-compressed,its own script was spent before,2025,5,2789
+p2sh,2017,multisig-2-of-4-not-all-compressed,its own script was spent before,2026,1,546
+p2sh,2017,multisig-2-of-5-all-compressed,its own script was spent before,2017,11,3489031
+p2sh,2017,multisig-2-of-5-all-compressed,its own script was spent before,2018,26,112147710
+p2sh,2017,multisig-2-of-5-all-compressed,its own script was spent before,2024,1,31038789
+p2sh,2017,multisig-2-of-5-not-all-compressed,its own script was spent before,2017,5,1831922962
+p2sh,2017,multisig-2-of-5-not-all-compressed,its own script was spent before,2023,2,1200
+p2sh,2017,multisig-2-of-5-not-all-compressed,its own script was spent before,2025,1,600
+p2sh,2017,multisig-2-of-6-all-compressed,its own script was spent before,2017,9,60849
+p2sh,2017,multisig-2-of-6-all-compressed,its own script was spent before,2018,14,13032
+p2sh,2017,multisig-2-of-6-all-compressed,its own script was spent before,2019,9,5488
+p2sh,2017,multisig-2-of-6-all-compressed,its own script was spent before,2020,2,1200
+p2sh,2017,multisig-2-of-6-all-compressed,its own script was spent before,2023,1,600
+p2sh,2017,multisig-2-of-6-all-compressed,its own script was spent before,2025,1,600
+p2sh,2017,multisig-2-of-6-not-all-compressed,its own script was spent before,2017,1,10000
+p2sh,2017,multisig-3-of-3-all-compressed,its own script was spent before,2017,24,48134471
+p2sh,2017,multisig-3-of-3-all-compressed,its own script was spent before,2018,20,83778714
+p2sh,2017,multisig-3-of-3-all-compressed,its own script was spent before,2019,3,1638
+p2sh,2017,multisig-3-of-3-all-compressed,its own script was spent before,2024,1,75415100
+p2sh,2017,multisig-3-of-3-not-all-compressed,its own script was spent before,2017,9,680000
+p2sh,2017,multisig-3-of-4-all-compressed,its own script was spent before,2017,16705,2449469504
+p2sh,2017,multisig-3-of-4-all-compressed,its own script was spent before,2018,269,70474807
+p2sh,2017,multisig-3-of-4-all-compressed,its own script was spent before,2019,43,609398725
+p2sh,2017,multisig-3-of-4-all-compressed,its own script was spent before,2020,6,3388
+p2sh,2017,multisig-3-of-4-all-compressed,its own script was spent before,2021,1,200000
+p2sh,2017,multisig-3-of-4-all-compressed,its own script was spent before,2022,3,481206
+p2sh,2017,multisig-3-of-4-not-all-compressed,its own script was spent before,2026,2,10540
+p2sh,2017,multisig-3-of-5-all-compressed,its own script was spent before,2017,1477,1222531279
+p2sh,2017,multisig-3-of-5-all-compressed,its own script was spent before,2018,157,12809082
+p2sh,2017,multisig-3-of-5-all-compressed,its own script was spent before,2019,84,17249510
+p2sh,2017,multisig-3-of-5-all-compressed,its own script was spent before,2020,119,729109
+p2sh,2017,multisig-3-of-5-all-compressed,its own script was spent before,2021,35,968057
+p2sh,2017,multisig-3-of-5-all-compressed,its own script was spent before,2022,1,3498470
+p2sh,2017,multisig-3-of-5-all-compressed,its own script was spent before,2023,4,2400
+p2sh,2017,multisig-3-of-5-all-compressed,its own script was spent before,2025,3,1750
+p2sh,2017,multisig-3-of-5-not-all-compressed,its own script was spent before,2017,3,18000000000
+p2sh,2017,multisig-3-of-5-not-all-compressed,its own script was spent before,2018,1,888
+p2sh,2017,multisig-3-of-5-not-all-compressed,its own script was spent before,2019,1,546
+p2sh,2017,multisig-3-of-5-not-all-compressed,its own script was spent before,2020,2,1094
+p2sh,2017,multisig-3-of-5-not-all-compressed,its own script was spent before,2025,1,546
+p2sh,2017,multisig-3-of-6-all-compressed,its own script was spent before,2017,110,1010312
+p2sh,2017,multisig-3-of-6-all-compressed,its own script was spent before,2018,2,239288
+p2sh,2017,multisig-3-of-6-all-compressed,its own script was spent before,2019,1,546
+p2sh,2017,multisig-3-of-6-all-compressed,its own script was spent before,2020,12,3852923
+p2sh,2017,multisig-3-of-6-all-compressed,its own script was spent before,2021,11,1279135
+p2sh,2017,multisig-3-of-6-all-compressed,its own script was spent before,2022,8,9645265
+p2sh,2017,multisig-3-of-6-all-compressed,its own script was spent before,2023,5,208291
+p2sh,2017,multisig-3-of-6-all-compressed,its own script was spent before,2024,1,231887
+p2sh,2017,multisig-3-of-6-all-compressed,its own script was spent before,2025,4,177792
+p2sh,2017,multisig-3-of-7-not-all-compressed,its own script was spent before,2017,2,1138878249
+p2sh,2017,multisig-3-of-7-not-all-compressed,its own script was spent before,2018,1,161881518
+p2sh,2017,multisig-4-of-4-all-compressed,its own script was spent before,2017,6,22998100
+p2sh,2017,multisig-4-of-4-all-compressed,its own script was spent before,2018,6,618392
+p2sh,2017,multisig-4-of-4-all-compressed,its own script was spent before,2019,1,95134
+p2sh,2017,multisig-4-of-4-not-all-compressed,its own script was spent before,2017,1,20000
+p2sh,2017,multisig-4-of-5-all-compressed,its own script was spent before,2017,25,1132590
+p2sh,2017,multisig-4-of-5-all-compressed,its own script was spent before,2018,68,15112215
+p2sh,2017,multisig-4-of-5-all-compressed,its own script was spent before,2019,2,250689
+p2sh,2017,multisig-4-of-6-all-compressed,its own script was spent before,2017,186,118454682
+p2sh,2017,multisig-4-of-6-all-compressed,its own script was spent before,2018,5,146651
+p2sh,2017,multisig-4-of-6-all-compressed,its own script was spent before,2019,4,20000
+p2sh,2017,multisig-5-of-5-all-compressed,its own script was spent before,2017,1,20000
+p2sh,2017,other,its own script was spent before,2017,22,24099848
+p2sh,2017,other,its own script was spent before,2018,46,15418175
+p2sh,2017,other,its own script was spent before,2019,2845,1750508
+p2sh,2017,other,its own script was spent before,2020,14,110540
+p2sh,2017,other,its own script was spent before,2021,10,2856448
+p2sh,2017,other,its own script was spent before,2022,5,959407
+p2sh,2017,other,its own script was spent before,2023,2,113734
+p2sh,2017,other,its own script was spent before,2024,6,1300026
+p2sh,2017,other,its own script was spent before,2025,5,2002600
+p2sh,2017,other,its own script was spent before,2026,7,2785509
+p2sh,2017,wrapped-p2wpkh,its own script was spent before,2017,16522,480767095616
+p2sh,2017,wrapped-p2wpkh,its own script was spent before,2018,24237,216098398707
+p2sh,2017,wrapped-p2wpkh,its own script was spent before,2019,7769,63746116821
+p2sh,2017,wrapped-p2wpkh,its own script was spent before,2020,3543,16795689956
+p2sh,2017,wrapped-p2wpkh,its own script was spent before,2021,2366,20407420392
+p2sh,2017,wrapped-p2wpkh,its own script was spent before,2022,1031,34182127195
+p2sh,2017,wrapped-p2wpkh,its own script was spent before,2023,685,8891761082
+p2sh,2017,wrapped-p2wpkh,its own script was spent before,2024,415,9084442986
+p2sh,2017,wrapped-p2wpkh,its own script was spent before,2025,679,17640634434
+p2sh,2017,wrapped-p2wpkh,its own script was spent before,2026,427,16525374480
+p2sh,2017,wrapped-p2wpkh,the key was shown elsewhere,2017,18,258520607
+p2sh,2017,wrapped-p2wpkh,the key was shown elsewhere,2018,2,10025488
+p2sh,2017,wrapped-p2wsh,its own script was spent before,2017,5714,1753792202
+p2sh,2017,wrapped-p2wsh,its own script was spent before,2018,12240,1307074498
+p2sh,2017,wrapped-p2wsh,its own script was spent before,2019,624,452535423
+p2sh,2017,wrapped-p2wsh,its own script was spent before,2020,374,559930573
+p2sh,2017,wrapped-p2wsh,its own script was spent before,2021,310,143242048
+p2sh,2017,wrapped-p2wsh,its own script was spent before,2022,306,22799087
+p2sh,2017,wrapped-p2wsh,its own script was spent before,2023,47,11117532
+p2sh,2017,wrapped-p2wsh,its own script was spent before,2024,31,7652801
+p2sh,2017,wrapped-p2wsh,its own script was spent before,2025,27,30045248
+p2sh,2017,wrapped-p2wsh,its own script was spent before,2026,19,181419958
+p2sh,2018,multisig-1-of-1-all-compressed,its own script was spent before,2018,200,29769109
+p2sh,2018,multisig-1-of-1-all-compressed,its own script was spent before,2019,2,105386
+p2sh,2018,multisig-1-of-1-all-compressed,its own script was spent before,2020,2,9489341
+p2sh,2018,multisig-1-of-1-all-compressed,its own script was spent before,2022,1,10552
+p2sh,2018,multisig-1-of-1-not-all-compressed,its own script was spent before,2018,2,173494
+p2sh,2018,multisig-1-of-2-all-compressed,its own script was spent before,2018,52,33061738
+p2sh,2018,multisig-1-of-2-all-compressed,its own script was spent before,2019,47,4565609
+p2sh,2018,multisig-1-of-2-all-compressed,its own script was spent before,2020,73,138917922
+p2sh,2018,multisig-1-of-2-all-compressed,its own script was spent before,2021,140,376577997
+p2sh,2018,multisig-1-of-2-all-compressed,its own script was spent before,2024,1,593
+p2sh,2018,multisig-1-of-2-not-all-compressed,its own script was spent before,2018,1,7000
+p2sh,2018,multisig-1-of-3-all-compressed,its own script was spent before,2018,25,10823096
+p2sh,2018,multisig-1-of-3-all-compressed,its own script was spent before,2019,12,13111046
+p2sh,2018,multisig-1-of-3-all-compressed,its own script was spent before,2021,3,3163950
+p2sh,2018,multisig-1-of-5-all-compressed,its own script was spent before,2018,1,888
+p2sh,2018,multisig-1-of-5-all-compressed,its own script was spent before,2020,1,3142
+p2sh,2018,multisig-11-of-15-all-compressed,its own script was spent before,2019,2,66547
+p2sh,2018,multisig-2-of-2-all-compressed,its own script was spent before,2018,427,533810559
+p2sh,2018,multisig-2-of-2-all-compressed,its own script was spent before,2019,251,307908090
+p2sh,2018,multisig-2-of-2-all-compressed,its own script was spent before,2020,73,148549629
+p2sh,2018,multisig-2-of-2-all-compressed,its own script was spent before,2021,91,486603246
+p2sh,2018,multisig-2-of-2-all-compressed,its own script was spent before,2022,31,29006328
+p2sh,2018,multisig-2-of-2-all-compressed,its own script was spent before,2023,8,1560380
+p2sh,2018,multisig-2-of-2-all-compressed,its own script was spent before,2024,11,52128736
+p2sh,2018,multisig-2-of-2-all-compressed,its own script was spent before,2025,8,8993240
+p2sh,2018,multisig-2-of-2-all-compressed,its own script was spent before,2026,2,17374
+p2sh,2018,multisig-2-of-3-all-compressed,its own script was spent before,2018,50253,105773225788
+p2sh,2018,multisig-2-of-3-all-compressed,its own script was spent before,2019,37085,9270215581
+p2sh,2018,multisig-2-of-3-all-compressed,its own script was spent before,2020,3679,6597886123
+p2sh,2018,multisig-2-of-3-all-compressed,its own script was spent before,2021,1279,3182362506
+p2sh,2018,multisig-2-of-3-all-compressed,its own script was spent before,2022,789,1324424410
+p2sh,2018,multisig-2-of-3-all-compressed,its own script was spent before,2023,461,443137421
+p2sh,2018,multisig-2-of-3-all-compressed,its own script was spent before,2024,414,296601660
+p2sh,2018,multisig-2-of-3-all-compressed,its own script was spent before,2025,573,1387520047
+p2sh,2018,multisig-2-of-3-all-compressed,its own script was spent before,2026,1629,13376948926
+p2sh,2018,multisig-2-of-3-not-all-compressed,its own script was spent before,2018,12,596396
+p2sh,2018,multisig-2-of-3-not-all-compressed,its own script was spent before,2019,5,11698
+p2sh,2018,multisig-2-of-3-not-all-compressed,its own script was spent before,2022,1,500000
+p2sh,2018,multisig-2-of-3-not-all-compressed,its own script was spent before,2025,3,2331
+p2sh,2018,multisig-2-of-3-not-all-compressed,its own script was spent before,2026,75,5479109
+p2sh,2018,multisig-2-of-4-all-compressed,its own script was spent before,2018,66,178854367
+p2sh,2018,multisig-2-of-4-all-compressed,its own script was spent before,2019,104,8595392
+p2sh,2018,multisig-2-of-4-all-compressed,its own script was spent before,2020,31,5121163
+p2sh,2018,multisig-2-of-4-all-compressed,its own script was spent before,2021,108,1402726
+p2sh,2018,multisig-2-of-4-all-compressed,its own script was spent before,2022,26,707124
+p2sh,2018,multisig-2-of-4-all-compressed,its own script was spent before,2023,6,109181206
+p2sh,2018,multisig-2-of-4-all-compressed,its own script was spent before,2024,3,60771
+p2sh,2018,multisig-2-of-4-all-compressed,its own script was spent before,2026,4,90328947694
+p2sh,2018,multisig-2-of-4-not-all-compressed,its own script was spent before,2018,11,22465182161
+p2sh,2018,multisig-2-of-4-not-all-compressed,its own script was spent before,2019,17,16505127
+p2sh,2018,multisig-2-of-4-not-all-compressed,its own script was spent before,2020,17,16367177485
+p2sh,2018,multisig-2-of-4-not-all-compressed,its own script was spent before,2021,9,4926
+p2sh,2018,multisig-2-of-4-not-all-compressed,its own script was spent before,2025,5,5661902293
+p2sh,2018,multisig-2-of-4-not-all-compressed,its own script was spent before,2026,2,550000000
+p2sh,2018,multisig-2-of-5-all-compressed,its own script was spent before,2018,20,4862693
+p2sh,2018,multisig-2-of-5-all-compressed,its own script was spent before,2019,25,1629147
+p2sh,2018,multisig-2-of-5-all-compressed,its own script was spent before,2020,2,1200
+p2sh,2018,multisig-2-of-5-all-compressed,its own script was spent before,2023,1,55179
+p2sh,2018,multisig-2-of-5-all-compressed,its own script was spent before,2024,1,1000
+p2sh,2018,multisig-2-of-5-all-compressed,its own script was spent before,2025,1,1373
+p2sh,2018,multisig-2-of-6-all-compressed,its own script was spent before,2018,19,742387
+p2sh,2018,multisig-2-of-6-all-compressed,its own script was spent before,2019,1,7358
+p2sh,2018,multisig-2-of-6-all-compressed,its own script was spent before,2021,1,185217
+p2sh,2018,multisig-3-of-3-all-compressed,its own script was spent before,2018,159,135791653
+p2sh,2018,multisig-3-of-3-all-compressed,its own script was spent before,2019,42,7337421
+p2sh,2018,multisig-3-of-3-all-compressed,its own script was spent before,2020,4,2241
+p2sh,2018,multisig-3-of-3-all-compressed,its own script was spent before,2021,2,1094
+p2sh,2018,multisig-3-of-4-all-compressed,its own script was spent before,2018,119,6294435122
+p2sh,2018,multisig-3-of-4-all-compressed,its own script was spent before,2019,45,6423627
+p2sh,2018,multisig-3-of-4-all-compressed,its own script was spent before,2020,88,2434308
+p2sh,2018,multisig-3-of-4-all-compressed,its own script was spent before,2021,41,1454534124
+p2sh,2018,multisig-3-of-4-all-compressed,its own script was spent before,2022,4,1465784
+p2sh,2018,multisig-3-of-4-all-compressed,its own script was spent before,2023,3,1800
+p2sh,2018,multisig-3-of-4-all-compressed,its own script was spent before,2025,4,2346
+p2sh,2018,multisig-3-of-5-all-compressed,its own script was spent before,2018,187,160144282
+p2sh,2018,multisig-3-of-5-all-compressed,its own script was spent before,2019,108,2829597
+p2sh,2018,multisig-3-of-5-all-compressed,its own script was spent before,2020,79,1656306
+p2sh,2018,multisig-3-of-5-all-compressed,its own script was spent before,2021,31,622515
+p2sh,2018,multisig-3-of-5-all-compressed,its own script was spent before,2022,1,35952
+p2sh,2018,multisig-3-of-5-all-compressed,its own script was spent before,2023,3,158724
+p2sh,2018,multisig-3-of-5-not-all-compressed,its own script was spent before,2018,1,104803
+p2sh,2018,multisig-3-of-6-all-compressed,its own script was spent before,2018,12,364918
+p2sh,2018,multisig-3-of-6-all-compressed,its own script was spent before,2019,10,508523
+p2sh,2018,multisig-3-of-6-all-compressed,its own script was spent before,2020,6,646682
+p2sh,2018,multisig-3-of-6-all-compressed,its own script was spent before,2022,1,80000
+p2sh,2018,multisig-3-of-6-all-compressed,its own script was spent before,2023,1,600
+p2sh,2018,multisig-3-of-6-all-compressed,its own script was spent before,2024,1,1000
+p2sh,2018,multisig-3-of-6-not-all-compressed,its own script was spent before,2018,7,1101700
+p2sh,2018,multisig-3-of-7-all-compressed,its own script was spent before,2020,14,32989
+p2sh,2018,multisig-3-of-7-all-compressed,its own script was spent before,2021,16,19282
+p2sh,2018,multisig-3-of-7-all-compressed,its own script was spent before,2023,19,41797
+p2sh,2018,multisig-3-of-8-all-compressed,its own script was spent before,2018,1,2186992
+p2sh,2018,multisig-3-of-8-all-compressed,its own script was spent before,2019,1,634930
+p2sh,2018,multisig-4-of-4-all-compressed,its own script was spent before,2018,5,162893
+p2sh,2018,multisig-4-of-4-all-compressed,its own script was spent before,2019,3,1638
+p2sh,2018,multisig-4-of-4-all-compressed,its own script was spent before,2020,23,12740
+p2sh,2018,multisig-4-of-4-all-compressed,its own script was spent before,2021,14,7661
+p2sh,2018,multisig-4-of-4-all-compressed,its own script was spent before,2025,4,2189
+p2sh,2018,multisig-4-of-4-all-compressed,its own script was spent before,2026,1,546
+p2sh,2018,multisig-4-of-6-all-compressed,its own script was spent before,2018,50,12261660
+p2sh,2018,multisig-4-of-6-all-compressed,its own script was spent before,2019,29,149498
+p2sh,2018,multisig-4-of-6-all-compressed,its own script was spent before,2020,6,22294
+p2sh,2018,multisig-4-of-6-all-compressed,its own script was spent before,2021,1,38800
+p2sh,2018,multisig-5-of-5-all-compressed,its own script was spent before,2018,11,222110
+p2sh,2018,multisig-5-of-6-all-compressed,its own script was spent before,2018,1,93787
+p2sh,2018,multisig-5-of-7-all-compressed,its own script was spent before,2018,54,87549543535
+p2sh,2018,multisig-5-of-7-all-compressed,its own script was spent before,2019,7,15655
+p2sh,2018,multisig-5-of-7-all-compressed,its own script was spent before,2020,6,3388
+p2sh,2018,multisig-5-of-7-all-compressed,its own script was spent before,2021,6,3282
+p2sh,2018,multisig-5-of-7-all-compressed,its own script was spent before,2023,1,600
+p2sh,2018,multisig-5-of-7-all-compressed,its own script was spent before,2025,5,2859
+p2sh,2018,multisig-5-of-8-all-compressed,its own script was spent before,2020,1,547
+p2sh,2018,multisig-8-of-15-all-compressed,its own script was spent before,2018,3,1000000
+p2sh,2018,multisig-8-of-15-all-compressed,its own script was spent before,2019,3,95962
+p2sh,2018,multisig-8-of-15-all-compressed,its own script was spent before,2020,1,911
+p2sh,2018,other,its own script was spent before,2018,57,12752461
+p2sh,2018,other,its own script was spent before,2019,13,2719714
+p2sh,2018,other,its own script was spent before,2020,18,3624131
+p2sh,2018,other,its own script was spent before,2021,18,421337
+p2sh,2018,other,its own script was spent before,2024,1,48378
+p2sh,2018,other,its own script was spent before,2025,2,1093
+p2sh,2018,other,its own script was spent before,2026,1,4999991255
+p2sh,2018,other,the key was shown elsewhere,2018,9,159048
+p2sh,2018,wrapped-p2wpkh,its own script was spent before,2018,72383,810819882849
+p2sh,2018,wrapped-p2wpkh,its own script was spent before,2019,43939,559239894261
+p2sh,2018,wrapped-p2wpkh,its own script was spent before,2020,24369,478813881181
+p2sh,2018,wrapped-p2wpkh,its own script was spent before,2021,13362,25065568423460
+p2sh,2018,wrapped-p2wpkh,its own script was spent before,2022,8586,75619381108
+p2sh,2018,wrapped-p2wpkh,its own script was spent before,2023,5857,48674729905
+p2sh,2018,wrapped-p2wpkh,its own script was spent before,2024,8289,31437870457
+p2sh,2018,wrapped-p2wpkh,its own script was spent before,2025,3786,41613229136
+p2sh,2018,wrapped-p2wpkh,its own script was spent before,2026,3621,20578805753719
+p2sh,2018,wrapped-p2wpkh,the key was shown elsewhere,2018,175,1085705852
+p2sh,2018,wrapped-p2wpkh,the key was shown elsewhere,2019,53,118280479
+p2sh,2018,wrapped-p2wpkh,the key was shown elsewhere,2020,19,24839792
+p2sh,2018,wrapped-p2wpkh,the key was shown elsewhere,2021,2,2778230
+p2sh,2018,wrapped-p2wsh,its own script was spent before,2018,10336,3384791078
+p2sh,2018,wrapped-p2wsh,its own script was spent before,2019,4560,2219515664
+p2sh,2018,wrapped-p2wsh,its own script was spent before,2020,2255,839135431
+p2sh,2018,wrapped-p2wsh,its own script was spent before,2021,989,508750531
+p2sh,2018,wrapped-p2wsh,its own script was spent before,2022,374,458956445
+p2sh,2018,wrapped-p2wsh,its own script was spent before,2023,972,693634650
+p2sh,2018,wrapped-p2wsh,its own script was spent before,2024,1396,369330080
+p2sh,2018,wrapped-p2wsh,its own script was spent before,2025,171,59829950
+p2sh,2018,wrapped-p2wsh,its own script was spent before,2026,73,213971550
+p2sh,2019,multisig-1-of-1-all-compressed,its own script was spent before,2019,20,2227194
+p2sh,2019,multisig-1-of-1-all-compressed,its own script was spent before,2020,3,1641
+p2sh,2019,multisig-1-of-1-all-compressed,its own script was spent before,2021,1,547
+p2sh,2019,multisig-1-of-1-all-compressed,its own script was spent before,2022,2,19297501
+p2sh,2019,multisig-1-of-1-all-compressed,its own script was spent before,2023,1,16419708
+p2sh,2019,multisig-1-of-1-all-compressed,its own script was spent before,2024,1,8205706
+p2sh,2019,multisig-1-of-1-all-compressed,its own script was spent before,2025,4,60936135
+p2sh,2019,multisig-1-of-1-all-compressed,its own script was spent before,2026,3,65622658
+p2sh,2019,multisig-1-of-2-all-compressed,its own script was spent before,2019,33,3978320
+p2sh,2019,multisig-1-of-2-all-compressed,its own script was spent before,2020,150,1951050859
+p2sh,2019,multisig-1-of-2-all-compressed,its own script was spent before,2021,74,7546423052
+p2sh,2019,multisig-1-of-2-all-compressed,its own script was spent before,2022,1,164498
+p2sh,2019,multisig-1-of-2-all-compressed,its own script was spent before,2023,3,1800
+p2sh,2019,multisig-1-of-2-all-compressed,its own script was spent before,2025,1,600
+p2sh,2019,multisig-1-of-3-all-compressed,its own script was spent before,2019,15,812999
+p2sh,2019,multisig-1-of-5-all-compressed,its own script was spent before,2021,1,873610
+p2sh,2019,multisig-11-of-15-all-compressed,its own script was spent before,2019,32,646317109
+p2sh,2019,multisig-11-of-15-all-compressed,its own script was spent before,2020,1,80001
+p2sh,2019,multisig-11-of-15-all-compressed,its own script was spent before,2021,1,69873
+p2sh,2019,multisig-11-of-15-all-compressed,its own script was spent before,2023,4,2400
+p2sh,2019,multisig-11-of-15-all-compressed,its own script was spent before,2025,1,600
+p2sh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2019,1492,1187104705
+p2sh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2020,250,167746019
+p2sh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2021,170,123304092
+p2sh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2022,23,13892782
+p2sh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2023,19,37405976
+p2sh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2024,35,1929502
+p2sh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2025,19,48216928
+p2sh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2026,51,150727457
+p2sh,2019,multisig-2-of-2-not-all-compressed,its own script was spent before,2019,3,1341315
+p2sh,2019,multisig-2-of-2-not-all-compressed,its own script was spent before,2020,3,235583
+p2sh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2019,71746,34035889853
+p2sh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2020,33334,78354609576
+p2sh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2021,9385,530890608174
+p2sh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2022,2738,30330014830
+p2sh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2023,1168,33626536596
+p2sh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2024,725,33350269927
+p2sh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2025,929,154726175673
+p2sh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2026,1638,864638295797
+p2sh,2019,multisig-2-of-3-not-all-compressed,its own script was spent before,2019,14,246065
+p2sh,2019,multisig-2-of-3-not-all-compressed,its own script was spent before,2020,9,693703
+p2sh,2019,multisig-2-of-3-not-all-compressed,its own script was spent before,2021,17,189340
+p2sh,2019,multisig-2-of-3-not-all-compressed,its own script was spent before,2022,1,540
+p2sh,2019,multisig-2-of-3-not-all-compressed,its own script was spent before,2023,5,1199605
+p2sh,2019,multisig-2-of-3-not-all-compressed,its own script was spent before,2025,1,677
+p2sh,2019,multisig-2-of-3-not-all-compressed,its own script was spent before,2026,18,410476
+p2sh,2019,multisig-2-of-4-all-compressed,its own script was spent before,2019,70,40733692
+p2sh,2019,multisig-2-of-4-all-compressed,its own script was spent before,2020,19,1713344375
+p2sh,2019,multisig-2-of-4-all-compressed,its own script was spent before,2021,13,680983
+p2sh,2019,multisig-2-of-4-all-compressed,its own script was spent before,2022,12,15327935
+p2sh,2019,multisig-2-of-4-all-compressed,its own script was spent before,2023,4,689678
+p2sh,2019,multisig-2-of-4-all-compressed,its own script was spent before,2026,1,477655063
+p2sh,2019,multisig-2-of-5-all-compressed,its own script was spent before,2019,12,9793342
+p2sh,2019,multisig-2-of-5-all-compressed,its own script was spent before,2020,24,132208
+p2sh,2019,multisig-2-of-5-all-compressed,its own script was spent before,2022,2,1100000
+p2sh,2019,multisig-2-of-6-all-compressed,its own script was spent before,2019,6,606560
+p2sh,2019,multisig-2-of-6-all-compressed,its own script was spent before,2020,7,9310444
+p2sh,2019,multisig-2-of-8-all-compressed,its own script was spent before,2020,6,114603
+p2sh,2019,multisig-3-of-3-all-compressed,its own script was spent before,2019,97,87977548
+p2sh,2019,multisig-3-of-3-all-compressed,its own script was spent before,2020,4,666583
+p2sh,2019,multisig-3-of-3-all-compressed,its own script was spent before,2021,2,1094
+p2sh,2019,multisig-3-of-3-all-compressed,its own script was spent before,2024,1,237073600
+p2sh,2019,multisig-3-of-3-all-compressed,its own script was spent before,2025,2,1200
+p2sh,2019,multisig-3-of-4-all-compressed,its own script was spent before,2019,25,1350759
+p2sh,2019,multisig-3-of-4-all-compressed,its own script was spent before,2020,14,3206418
+p2sh,2019,multisig-3-of-4-all-compressed,its own script was spent before,2021,2,1093
+p2sh,2019,multisig-3-of-4-all-compressed,its own script was spent before,2022,14,9249
+p2sh,2019,multisig-3-of-4-not-all-compressed,its own script was spent before,2019,2,382956
+p2sh,2019,multisig-3-of-5-all-compressed,its own script was spent before,2019,592,121438003
+p2sh,2019,multisig-3-of-5-all-compressed,its own script was spent before,2020,241,894400723
+p2sh,2019,multisig-3-of-5-all-compressed,its own script was spent before,2021,227,977411899
+p2sh,2019,multisig-3-of-5-all-compressed,its own script was spent before,2022,1,100000
+p2sh,2019,multisig-3-of-5-all-compressed,its own script was spent before,2023,5,3000
+p2sh,2019,multisig-3-of-5-all-compressed,its own script was spent before,2024,2,200600
+p2sh,2019,multisig-3-of-5-all-compressed,its own script was spent before,2025,5,491247
+p2sh,2019,multisig-3-of-5-all-compressed,its own script was spent before,2026,1,1708756
+p2sh,2019,multisig-3-of-5-not-all-compressed,its own script was spent before,2019,6,708268
+p2sh,2019,multisig-3-of-6-all-compressed,its own script was spent before,2019,4,14847
+p2sh,2019,multisig-3-of-6-all-compressed,its own script was spent before,2020,10,869192
+p2sh,2019,multisig-3-of-6-all-compressed,its own script was spent before,2021,3,1641
+p2sh,2019,multisig-3-of-6-all-compressed,its own script was spent before,2022,1,164518287
+p2sh,2019,multisig-3-of-6-all-compressed,its own script was spent before,2023,2,20321
+p2sh,2019,multisig-3-of-6-all-compressed,its own script was spent before,2025,1,81115
+p2sh,2019,multisig-3-of-6-all-compressed,its own script was spent before,2026,1,10124014
+p2sh,2019,multisig-3-of-7-all-compressed,its own script was spent before,2019,36,325463
+p2sh,2019,multisig-3-of-7-all-compressed,its own script was spent before,2020,92,2163360
+p2sh,2019,multisig-3-of-7-all-compressed,its own script was spent before,2021,24,120032
+p2sh,2019,multisig-3-of-7-all-compressed,its own script was spent before,2022,2,155113
+p2sh,2019,multisig-3-of-7-all-compressed,its own script was spent before,2023,11,6492
+p2sh,2019,multisig-3-of-7-all-compressed,its own script was spent before,2024,1,546
+p2sh,2019,multisig-3-of-7-all-compressed,its own script was spent before,2025,1,1000
+p2sh,2019,multisig-3-of-8-all-compressed,its own script was spent before,2020,2,1094
+p2sh,2019,multisig-3-of-8-all-compressed,its own script was spent before,2024,1,208686
+p2sh,2019,multisig-3-of-8-all-compressed,its own script was spent before,2025,2,1200
+p2sh,2019,multisig-3-of-8-all-compressed,its own script was spent before,2026,2,777361
+p2sh,2019,multisig-4-of-4-all-compressed,its own script was spent before,2019,6,2711721
+p2sh,2019,multisig-4-of-4-all-compressed,its own script was spent before,2020,3,1529034
+p2sh,2019,multisig-4-of-5-all-compressed,its own script was spent before,2019,5,181638
+p2sh,2019,multisig-4-of-5-all-compressed,its own script was spent before,2020,2,27383
+p2sh,2019,multisig-4-of-5-all-compressed,its own script was spent before,2024,1,3479
+p2sh,2019,multisig-4-of-6-all-compressed,its own script was spent before,2019,53,3534109
+p2sh,2019,multisig-4-of-6-all-compressed,its own script was spent before,2020,32,98715
+p2sh,2019,multisig-4-of-6-all-compressed,its own script was spent before,2021,6,29003
+p2sh,2019,multisig-4-of-7-all-compressed,its own script was spent before,2019,1,20958907
+p2sh,2019,multisig-4-of-8-all-compressed,its own script was spent before,2021,1,400000000000
+p2sh,2019,multisig-4-of-8-all-compressed,its own script was spent before,2024,3,250000305784
+p2sh,2019,multisig-4-of-8-all-compressed,its own script was spent before,2025,6,3350
+p2sh,2019,multisig-4-of-8-all-compressed,its own script was spent before,2026,9,88353016829
+p2sh,2019,multisig-4-of-9-all-compressed,its own script was spent before,2021,3,72978
+p2sh,2019,multisig-5-of-5-all-compressed,its own script was spent before,2019,2,1951525
+p2sh,2019,multisig-6-of-9-all-compressed,its own script was spent before,2019,1,10000
+p2sh,2019,other,its own script was spent before,2019,50,20544359884
+p2sh,2019,other,its own script was spent before,2020,54,6242604637
+p2sh,2019,other,its own script was spent before,2021,81,1445665238
+p2sh,2019,other,its own script was spent before,2022,70,8326620268
+p2sh,2019,other,its own script was spent before,2023,7,54700358
+p2sh,2019,other,its own script was spent before,2024,30,282713180
+p2sh,2019,other,its own script was spent before,2025,32,2651672409
+p2sh,2019,other,its own script was spent before,2026,33,10247784483
+p2sh,2019,other,the key was shown elsewhere,2019,31,68415979
+p2sh,2019,wrapped-p2wpkh,its own script was spent before,2019,233795,1268385755102
+p2sh,2019,wrapped-p2wpkh,its own script was spent before,2020,76234,258188443593
+p2sh,2019,wrapped-p2wpkh,its own script was spent before,2021,24948,173425976521
+p2sh,2019,wrapped-p2wpkh,its own script was spent before,2022,11572,6932370174786
+p2sh,2019,wrapped-p2wpkh,its own script was spent before,2023,10642,26521224604
+p2sh,2019,wrapped-p2wpkh,its own script was spent before,2024,5513,130960532092
+p2sh,2019,wrapped-p2wpkh,its own script was spent before,2025,4475,129598611076
+p2sh,2019,wrapped-p2wpkh,its own script was spent before,2026,3827,338720889218
+p2sh,2019,wrapped-p2wpkh,the key was shown elsewhere,2019,751,6628755309
+p2sh,2019,wrapped-p2wpkh,the key was shown elsewhere,2020,9,164509596
+p2sh,2019,wrapped-p2wpkh,the key was shown elsewhere,2021,17,19837024
+p2sh,2019,wrapped-p2wpkh,the key was shown elsewhere,2022,11,22446327
+p2sh,2019,wrapped-p2wpkh,the key was shown elsewhere,2023,4,4876886
+p2sh,2019,wrapped-p2wpkh,the key was shown elsewhere,2024,1,2907022
+p2sh,2019,wrapped-p2wpkh,the key was shown elsewhere,2025,2,2596550
+p2sh,2019,wrapped-p2wpkh,the key was shown elsewhere,2026,3,50702913
+p2sh,2019,wrapped-p2wsh,its own script was spent before,2019,8551,19611631179
+p2sh,2019,wrapped-p2wsh,its own script was spent before,2020,3443,13220521340
+p2sh,2019,wrapped-p2wsh,its own script was spent before,2021,1553,3946400665
+p2sh,2019,wrapped-p2wsh,its own script was spent before,2022,498,1256069140
+p2sh,2019,wrapped-p2wsh,its own script was spent before,2023,637,688257111
+p2sh,2019,wrapped-p2wsh,its own script was spent before,2024,261,133276097
+p2sh,2019,wrapped-p2wsh,its own script was spent before,2025,210,101060696
+p2sh,2019,wrapped-p2wsh,its own script was spent before,2026,241,77742802496
+p2sh,2020,multisig-1-of-1-all-compressed,its own script was spent before,2020,90,1666291
+p2sh,2020,multisig-1-of-1-all-compressed,its own script was spent before,2021,4,62667
+p2sh,2020,multisig-1-of-1-all-compressed,its own script was spent before,2022,3,6189
+p2sh,2020,multisig-1-of-2-all-compressed,its own script was spent before,2020,58,286553128
+p2sh,2020,multisig-1-of-2-all-compressed,its own script was spent before,2021,16,14076311
+p2sh,2020,multisig-1-of-2-all-compressed,its own script was spent before,2026,3,3567
+p2sh,2020,multisig-1-of-3-all-compressed,its own script was spent before,2020,9,7055172
+p2sh,2020,multisig-1-of-4-all-compressed,its own script was spent before,2020,2,1094
+p2sh,2020,multisig-1-of-4-all-compressed,its own script was spent before,2026,1,11942
+p2sh,2020,multisig-1-of-5-all-compressed,its own script was spent before,2020,3,1641
+p2sh,2020,multisig-1-of-5-all-compressed,its own script was spent before,2025,1,4806
+p2sh,2020,multisig-1-of-6-all-compressed,its own script was spent before,2020,11,215589
+p2sh,2020,multisig-1-of-6-all-compressed,its own script was spent before,2021,36,75576
+p2sh,2020,multisig-1-of-6-all-compressed,its own script was spent before,2022,1,4203
+p2sh,2020,multisig-11-of-15-all-compressed,its own script was spent before,2021,2,4046144044
+p2sh,2020,multisig-2-of-2-all-compressed,its own script was spent before,2020,1373,998306947
+p2sh,2020,multisig-2-of-2-all-compressed,its own script was spent before,2021,342,452078101
+p2sh,2020,multisig-2-of-2-all-compressed,its own script was spent before,2022,290,42906846
+p2sh,2020,multisig-2-of-2-all-compressed,its own script was spent before,2023,252,19746117
+p2sh,2020,multisig-2-of-2-all-compressed,its own script was spent before,2024,279,5015614728
+p2sh,2020,multisig-2-of-2-all-compressed,its own script was spent before,2025,295,21601065
+p2sh,2020,multisig-2-of-2-all-compressed,its own script was spent before,2026,303,71932882
+p2sh,2020,multisig-2-of-2-not-all-compressed,its own script was spent before,2020,5,3188796
+p2sh,2020,multisig-2-of-3-all-compressed,its own script was spent before,2020,18006,14329752934
+p2sh,2020,multisig-2-of-3-all-compressed,its own script was spent before,2021,7803,19121656546
+p2sh,2020,multisig-2-of-3-all-compressed,its own script was spent before,2022,2082,5588942334
+p2sh,2020,multisig-2-of-3-all-compressed,its own script was spent before,2023,1119,8061205882
+p2sh,2020,multisig-2-of-3-all-compressed,its own script was spent before,2024,872,1724259134
+p2sh,2020,multisig-2-of-3-all-compressed,its own script was spent before,2025,767,1578576331
+p2sh,2020,multisig-2-of-3-all-compressed,its own script was spent before,2026,1051,160170921885
+p2sh,2020,multisig-2-of-3-not-all-compressed,its own script was spent before,2020,24,146137
+p2sh,2020,multisig-2-of-3-not-all-compressed,its own script was spent before,2021,6,142205
+p2sh,2020,multisig-2-of-3-not-all-compressed,its own script was spent before,2024,1,110000
+p2sh,2020,multisig-2-of-3-not-all-compressed,its own script was spent before,2026,12,390307
+p2sh,2020,multisig-2-of-4-all-compressed,its own script was spent before,2020,104,63696973
+p2sh,2020,multisig-2-of-4-all-compressed,its own script was spent before,2021,98,1584958
+p2sh,2020,multisig-2-of-4-all-compressed,its own script was spent before,2022,13,5185438
+p2sh,2020,multisig-2-of-4-all-compressed,its own script was spent before,2023,98,10283098
+p2sh,2020,multisig-2-of-5-all-compressed,its own script was spent before,2020,25,25148244
+p2sh,2020,multisig-2-of-5-all-compressed,its own script was spent before,2021,23,216551169
+p2sh,2020,multisig-2-of-5-all-compressed,its own script was spent before,2022,6,26969910
+p2sh,2020,multisig-2-of-6-all-compressed,its own script was spent before,2020,15,105923
+p2sh,2020,multisig-2-of-6-all-compressed,its own script was spent before,2021,14,958668
+p2sh,2020,multisig-2-of-7-all-compressed,its own script was spent before,2020,1,547
+p2sh,2020,multisig-2-of-7-all-compressed,its own script was spent before,2021,13,26563
+p2sh,2020,multisig-2-of-7-all-compressed,its own script was spent before,2022,1,7622
+p2sh,2020,multisig-3-of-3-all-compressed,its own script was spent before,2020,6,483760
+p2sh,2020,multisig-3-of-3-all-compressed,its own script was spent before,2021,3,21876323
+p2sh,2020,multisig-3-of-3-all-compressed,its own script was spent before,2022,3,144213602
+p2sh,2020,multisig-3-of-3-all-compressed,its own script was spent before,2023,1,600
+p2sh,2020,multisig-3-of-3-not-all-compressed,its own script was spent before,2020,2,100000
+p2sh,2020,multisig-3-of-4-all-compressed,its own script was spent before,2020,77,951066
+p2sh,2020,multisig-3-of-4-all-compressed,its own script was spent before,2021,42,25701
+p2sh,2020,multisig-3-of-4-all-compressed,its own script was spent before,2022,3,42003340
+p2sh,2020,multisig-3-of-4-not-all-compressed,its own script was spent before,2020,2,95000
+p2sh,2020,multisig-3-of-5-all-compressed,its own script was spent before,2020,344,111418557632
+p2sh,2020,multisig-3-of-5-all-compressed,its own script was spent before,2021,83,20036939536
+p2sh,2020,multisig-3-of-5-all-compressed,its own script was spent before,2023,1,600
+p2sh,2020,multisig-3-of-5-all-compressed,its own script was spent before,2025,6,53335352243
+p2sh,2020,multisig-3-of-6-all-compressed,its own script was spent before,2020,9,113213
+p2sh,2020,multisig-3-of-6-all-compressed,its own script was spent before,2021,19,1074946
+p2sh,2020,multisig-3-of-6-all-compressed,its own script was spent before,2022,20,116368
+p2sh,2020,multisig-3-of-6-all-compressed,its own script was spent before,2023,2,17721
+p2sh,2020,multisig-3-of-6-all-compressed,its own script was spent before,2024,1,35000
+p2sh,2020,multisig-3-of-6-all-compressed,its own script was spent before,2025,1,546
+p2sh,2020,multisig-3-of-7-all-compressed,its own script was spent before,2020,2401,32051208
+p2sh,2020,multisig-3-of-7-all-compressed,its own script was spent before,2021,3012,30252330
+p2sh,2020,multisig-3-of-7-all-compressed,its own script was spent before,2022,1,7075
+p2sh,2020,multisig-3-of-7-all-compressed,its own script was spent before,2023,53,31800
+p2sh,2020,multisig-3-of-8-all-compressed,its own script was spent before,2025,1,1653498
+p2sh,2020,multisig-4-of-4-all-compressed,its own script was spent before,2020,3,1641
+p2sh,2020,multisig-4-of-4-all-compressed,its own script was spent before,2021,1,547
+p2sh,2020,multisig-4-of-5-all-compressed,its own script was spent before,2020,11,296186
+p2sh,2020,multisig-4-of-5-all-compressed,its own script was spent before,2021,9,1718072
+p2sh,2020,multisig-4-of-5-all-compressed,its own script was spent before,2024,1,1106
+p2sh,2020,multisig-4-of-6-all-compressed,its own script was spent before,2020,225,456233
+p2sh,2020,multisig-4-of-6-all-compressed,its own script was spent before,2021,179,4585882
+p2sh,2020,multisig-4-of-6-all-compressed,its own script was spent before,2022,9,9300
+p2sh,2020,multisig-4-of-6-all-compressed,its own script was spent before,2023,4,2400
+p2sh,2020,multisig-4-of-7-all-compressed,its own script was spent before,2020,2,785071
+p2sh,2020,multisig-4-of-9-all-compressed,its own script was spent before,2020,1,547
+p2sh,2020,multisig-4-of-9-all-compressed,its own script was spent before,2022,2,20000
+p2sh,2020,multisig-4-of-9-all-compressed,its own script was spent before,2024,1,500000
+p2sh,2020,multisig-5-of-6-all-compressed,its own script was spent before,2020,1,5000
+p2sh,2020,multisig-5-of-7-all-compressed,its own script was spent before,2020,2,648912999
+p2sh,2020,multisig-5-of-8-all-compressed,its own script was spent before,2020,4,211348
+p2sh,2020,multisig-5-of-8-all-compressed,its own script was spent before,2021,7,31566028
+p2sh,2020,multisig-5-of-8-all-compressed,its own script was spent before,2022,3,500000
+p2sh,2020,multisig-5-of-9-all-compressed,its own script was spent before,2020,4,899038
+p2sh,2020,multisig-5-of-9-all-compressed,its own script was spent before,2023,1,600
+p2sh,2020,other,its own script was spent before,2020,465,34571803025
+p2sh,2020,other,its own script was spent before,2021,273,2212785529
+p2sh,2020,other,its own script was spent before,2022,89,3978479385
+p2sh,2020,other,its own script was spent before,2023,23,18670821039
+p2sh,2020,other,its own script was spent before,2024,84,10490041416
+p2sh,2020,other,its own script was spent before,2025,110,24175617730
+p2sh,2020,other,its own script was spent before,2026,75,131398363664
+p2sh,2020,other,the key was shown elsewhere,2020,3,149140
+p2sh,2020,wrapped-p2wpkh,its own script was spent before,2020,162826,1373319864238
+p2sh,2020,wrapped-p2wpkh,its own script was spent before,2021,51099,274600280536
+p2sh,2020,wrapped-p2wpkh,its own script was spent before,2022,17819,194567933390
+p2sh,2020,wrapped-p2wpkh,its own script was spent before,2023,11206,84709130698
+p2sh,2020,wrapped-p2wpkh,its own script was spent before,2024,7173,111222428251
+p2sh,2020,wrapped-p2wpkh,its own script was spent before,2025,9053,63459279021
+p2sh,2020,wrapped-p2wpkh,its own script was spent before,2026,10174,272997495490
+p2sh,2020,wrapped-p2wpkh,the key was shown elsewhere,2020,698,7781847155
+p2sh,2020,wrapped-p2wpkh,the key was shown elsewhere,2021,26,1377775526
+p2sh,2020,wrapped-p2wpkh,the key was shown elsewhere,2022,5,343573680
+p2sh,2020,wrapped-p2wpkh,the key was shown elsewhere,2023,5,10461237
+p2sh,2020,wrapped-p2wpkh,the key was shown elsewhere,2024,12,667049200
+p2sh,2020,wrapped-p2wpkh,the key was shown elsewhere,2025,5,6966960
+p2sh,2020,wrapped-p2wpkh,the key was shown elsewhere,2026,2,184082
+p2sh,2020,wrapped-p2wsh,its own script was spent before,2020,20894,12024302428
+p2sh,2020,wrapped-p2wsh,its own script was spent before,2021,5538,3994663978
+p2sh,2020,wrapped-p2wsh,its own script was spent before,2022,2060,2080651455
+p2sh,2020,wrapped-p2wsh,its own script was spent before,2023,1358,1128061731
+p2sh,2020,wrapped-p2wsh,its own script was spent before,2024,698,389598988
+p2sh,2020,wrapped-p2wsh,its own script was spent before,2025,661,568795948
+p2sh,2020,wrapped-p2wsh,its own script was spent before,2026,631,4852457962
+p2sh,2020,wrapped-p2wsh,the key was shown elsewhere,2020,22,67230
+p2sh,2021,multisig-1-of-1-all-compressed,its own script was spent before,2021,17,102084
+p2sh,2021,multisig-1-of-1-all-compressed,its own script was spent before,2022,3,2585377
+p2sh,2021,multisig-1-of-2-all-compressed,its own script was spent before,2021,38,78077562
+p2sh,2021,multisig-1-of-2-all-compressed,its own script was spent before,2022,87,222197853
+p2sh,2021,multisig-1-of-2-all-compressed,its own script was spent before,2023,11,28048003
+p2sh,2021,multisig-1-of-2-all-compressed,its own script was spent before,2024,2,2000
+p2sh,2021,multisig-1-of-2-all-compressed,its own script was spent before,2025,2,1075707
+p2sh,2021,multisig-1-of-3-all-compressed,its own script was spent before,2021,14,16852577
+p2sh,2021,multisig-1-of-4-all-compressed,its own script was spent before,2021,2,1094
+p2sh,2021,multisig-1-of-6-all-compressed,its own script was spent before,2021,10,2827885
+p2sh,2021,multisig-11-of-15-all-compressed,its own script was spent before,2021,6,444910
+p2sh,2021,multisig-11-of-15-all-compressed,its own script was spent before,2022,1,80000
+p2sh,2021,multisig-2-of-15-all-compressed,its own script was spent before,2023,1,600
+p2sh,2021,multisig-2-of-15-all-compressed,its own script was spent before,2024,28,17011
+p2sh,2021,multisig-2-of-15-all-compressed,its own script was spent before,2025,25,239931
+p2sh,2021,multisig-2-of-2-all-compressed,its own script was spent before,2021,735,18113716487
+p2sh,2021,multisig-2-of-2-all-compressed,its own script was spent before,2022,37,63036001
+p2sh,2021,multisig-2-of-2-all-compressed,its own script was spent before,2023,20,3246332
+p2sh,2021,multisig-2-of-2-all-compressed,its own script was spent before,2024,5,4492493
+p2sh,2021,multisig-2-of-2-all-compressed,its own script was spent before,2025,10,5838
+p2sh,2021,multisig-2-of-2-all-compressed,its own script was spent before,2026,14,24255265
+p2sh,2021,multisig-2-of-2-not-all-compressed,its own script was spent before,2021,3,165473
+p2sh,2021,multisig-2-of-2-not-all-compressed,its own script was spent before,2022,3,54000
+p2sh,2021,multisig-2-of-3-all-compressed,its own script was spent before,2021,30997,39925659791
+p2sh,2021,multisig-2-of-3-all-compressed,its own script was spent before,2022,13600,9689803177
+p2sh,2021,multisig-2-of-3-all-compressed,its own script was spent before,2023,3624,11760826116
+p2sh,2021,multisig-2-of-3-all-compressed,its own script was spent before,2024,2388,17777439009
+p2sh,2021,multisig-2-of-3-all-compressed,its own script was spent before,2025,2247,15638919345
+p2sh,2021,multisig-2-of-3-all-compressed,its own script was spent before,2026,2989,36307557600
+p2sh,2021,multisig-2-of-3-not-all-compressed,its own script was spent before,2021,7,1001954156
+p2sh,2021,multisig-2-of-3-not-all-compressed,its own script was spent before,2022,1,48170
+p2sh,2021,multisig-2-of-3-not-all-compressed,its own script was spent before,2023,1,10815
+p2sh,2021,multisig-2-of-3-not-all-compressed,its own script was spent before,2024,1,66988
+p2sh,2021,multisig-2-of-3-not-all-compressed,its own script was spent before,2025,1,546
+p2sh,2021,multisig-2-of-3-not-all-compressed,its own script was spent before,2026,12,10946631645
+p2sh,2021,multisig-2-of-4-all-compressed,its own script was spent before,2021,93,2004596
+p2sh,2021,multisig-2-of-4-all-compressed,its own script was spent before,2022,18,293814
+p2sh,2021,multisig-2-of-4-all-compressed,its own script was spent before,2023,79,6969016
+p2sh,2021,multisig-2-of-4-all-compressed,its own script was spent before,2025,1,5900000
+p2sh,2021,multisig-2-of-4-all-compressed,its own script was spent before,2026,1,77122261900
+p2sh,2021,multisig-2-of-5-all-compressed,its own script was spent before,2021,2,1094
+p2sh,2021,multisig-2-of-5-all-compressed,its own script was spent before,2023,1,600
+p2sh,2021,multisig-2-of-5-all-compressed,its own script was spent before,2024,4,4080
+p2sh,2021,multisig-2-of-5-all-compressed,its own script was spent before,2025,1,600
+p2sh,2021,multisig-2-of-6-all-compressed,its own script was spent before,2021,4,2641
+p2sh,2021,multisig-3-of-3-all-compressed,its own script was spent before,2021,13,248080339
+p2sh,2021,multisig-3-of-3-all-compressed,its own script was spent before,2022,1,36029279
+p2sh,2021,multisig-3-of-3-all-compressed,its own script was spent before,2024,1,54063400
+p2sh,2021,multisig-3-of-4-all-compressed,its own script was spent before,2021,23,698762
+p2sh,2021,multisig-3-of-4-all-compressed,its own script was spent before,2022,2,137741
+p2sh,2021,multisig-3-of-4-all-compressed,its own script was spent before,2025,1,546
+p2sh,2021,multisig-3-of-5-all-compressed,its own script was spent before,2021,35,140992906
+p2sh,2021,multisig-3-of-5-all-compressed,its own script was spent before,2022,39,142919797
+p2sh,2021,multisig-3-of-5-all-compressed,its own script was spent before,2023,35,17534998
+p2sh,2021,multisig-3-of-5-all-compressed,its own script was spent before,2024,103,125866890
+p2sh,2021,multisig-3-of-5-all-compressed,its own script was spent before,2025,4,3200
+p2sh,2021,multisig-3-of-6-all-compressed,its own script was spent before,2021,5,962821
+p2sh,2021,multisig-3-of-6-all-compressed,its own script was spent before,2023,1,168179
+p2sh,2021,multisig-3-of-6-all-compressed,its own script was spent before,2025,1,547
+p2sh,2021,multisig-3-of-6-all-compressed,its own script was spent before,2026,2,16979897
+p2sh,2021,multisig-3-of-7-all-compressed,its own script was spent before,2021,51,90342179
+p2sh,2021,multisig-3-of-7-all-compressed,its own script was spent before,2022,5,27218841
+p2sh,2021,multisig-3-of-7-all-compressed,its own script was spent before,2023,17,10200
+p2sh,2021,multisig-4-of-4-all-compressed,its own script was spent before,2021,1,547
+p2sh,2021,multisig-4-of-5-all-compressed,its own script was spent before,2024,1,16052
+p2sh,2021,multisig-4-of-6-all-compressed,its own script was spent before,2021,149,327714
+p2sh,2021,multisig-4-of-6-all-compressed,its own script was spent before,2022,2,3740
+p2sh,2021,multisig-4-of-6-all-compressed,its own script was spent before,2023,9,724725
+p2sh,2021,multisig-4-of-6-all-compressed,its own script was spent before,2024,11,7482
+p2sh,2021,multisig-4-of-6-all-compressed,its own script was spent before,2025,2,1146
+p2sh,2021,multisig-5-of-6-all-compressed,its own script was spent before,2021,39,21333
+p2sh,2021,multisig-5-of-9-all-compressed,its own script was spent before,2021,2,19060
+p2sh,2021,multisig-7-of-13-all-compressed,its own script was spent before,2021,13,4478042
+p2sh,2021,multisig-7-of-13-all-compressed,its own script was spent before,2022,16,109805275
+p2sh,2021,multisig-7-of-13-all-compressed,its own script was spent before,2023,1,600
+p2sh,2021,multisig-9-of-9-all-compressed,its own script was spent before,2021,1,4541
+p2sh,2021,other,its own script was spent before,2021,745,35158513145
+p2sh,2021,other,its own script was spent before,2022,632,26583434312
+p2sh,2021,other,its own script was spent before,2023,277,8326123581
+p2sh,2021,other,its own script was spent before,2024,212,19741873752
+p2sh,2021,other,its own script was spent before,2025,354,19455833639
+p2sh,2021,other,its own script was spent before,2026,392,93102459423
+p2sh,2021,other,the key was shown elsewhere,2021,10,10175521
+p2sh,2021,wrapped-p2wpkh,its own script was spent before,2021,134430,5117777466631
+p2sh,2021,wrapped-p2wpkh,its own script was spent before,2022,66199,454133376477
+p2sh,2021,wrapped-p2wpkh,its own script was spent before,2023,46543,185598858106
+p2sh,2021,wrapped-p2wpkh,its own script was spent before,2024,20828,551276435665
+p2sh,2021,wrapped-p2wpkh,its own script was spent before,2025,20880,263482266513
+p2sh,2021,wrapped-p2wpkh,its own script was spent before,2026,20725,1983856654293
+p2sh,2021,wrapped-p2wpkh,the key was shown elsewhere,2021,739,7632190733
+p2sh,2021,wrapped-p2wpkh,the key was shown elsewhere,2022,28,815893759
+p2sh,2021,wrapped-p2wpkh,the key was shown elsewhere,2023,11,41973560
+p2sh,2021,wrapped-p2wpkh,the key was shown elsewhere,2024,17,242987642
+p2sh,2021,wrapped-p2wpkh,the key was shown elsewhere,2025,2,2406476
+p2sh,2021,wrapped-p2wpkh,the key was shown elsewhere,2026,1,43099103
+p2sh,2021,wrapped-p2wsh,its own script was spent before,2021,24851,67002023114
+p2sh,2021,wrapped-p2wsh,its own script was spent before,2022,7857,16051615944
+p2sh,2021,wrapped-p2wsh,its own script was spent before,2023,5357,5568794023
+p2sh,2021,wrapped-p2wsh,its own script was spent before,2024,3795,1944422800
+p2sh,2021,wrapped-p2wsh,its own script was spent before,2025,5275,2177992339
+p2sh,2021,wrapped-p2wsh,its own script was spent before,2026,5019,16470678263
+p2sh,2021,wrapped-p2wsh,the key was shown elsewhere,2021,34,111335
+p2sh,2022,multisig-1-of-1-all-compressed,its own script was spent before,2022,10,1149358
+p2sh,2022,multisig-1-of-1-all-compressed,its own script was spent before,2023,3,18489
+p2sh,2022,multisig-1-of-1-all-compressed,its own script was spent before,2025,2,472209
+p2sh,2022,multisig-1-of-1-all-compressed,its own script was spent before,2026,6,2615159710
+p2sh,2022,multisig-1-of-2-all-compressed,its own script was spent before,2022,19,5992016
+p2sh,2022,multisig-1-of-2-all-compressed,its own script was spent before,2023,7,1170158
+p2sh,2022,multisig-1-of-2-all-compressed,its own script was spent before,2024,3,22149
+p2sh,2022,multisig-1-of-2-all-compressed,its own script was spent before,2025,2,1200
+p2sh,2022,multisig-1-of-3-all-compressed,its own script was spent before,2024,1,9053
+p2sh,2022,multisig-1-of-6-all-compressed,its own script was spent before,2022,158,3370220
+p2sh,2022,multisig-11-of-15-all-compressed,its own script was spent before,2022,3,38429903
+p2sh,2022,multisig-11-of-15-all-compressed,its own script was spent before,2024,1,1000
+p2sh,2022,multisig-2-of-15-all-compressed,its own script was spent before,2023,6,3600
+p2sh,2022,multisig-2-of-15-all-compressed,its own script was spent before,2024,3,2600
+p2sh,2022,multisig-2-of-15-all-compressed,its own script was spent before,2025,8,272054
+p2sh,2022,multisig-2-of-2-all-compressed,its own script was spent before,2022,126,925213164
+p2sh,2022,multisig-2-of-2-all-compressed,its own script was spent before,2023,38,8872895
+p2sh,2022,multisig-2-of-2-all-compressed,its own script was spent before,2024,37,1198672
+p2sh,2022,multisig-2-of-2-all-compressed,its own script was spent before,2025,27,1017799
+p2sh,2022,multisig-2-of-2-all-compressed,its own script was spent before,2026,16,164677451
+p2sh,2022,multisig-2-of-3-all-compressed,its own script was spent before,2022,15772,20810239025
+p2sh,2022,multisig-2-of-3-all-compressed,its own script was spent before,2023,10977,19047635400
+p2sh,2022,multisig-2-of-3-all-compressed,its own script was spent before,2024,4207,2407880057
+p2sh,2022,multisig-2-of-3-all-compressed,its own script was spent before,2025,3299,1474308570
+p2sh,2022,multisig-2-of-3-all-compressed,its own script was spent before,2026,6551,7183665651
+p2sh,2022,multisig-2-of-3-not-all-compressed,its own script was spent before,2022,6,222019
+p2sh,2022,multisig-2-of-3-not-all-compressed,its own script was spent before,2023,1,36124
+p2sh,2022,multisig-2-of-3-not-all-compressed,its own script was spent before,2026,3,24101
+p2sh,2022,multisig-2-of-4-all-compressed,its own script was spent before,2022,8,1449716
+p2sh,2022,multisig-2-of-4-all-compressed,its own script was spent before,2024,9,6350
+p2sh,2022,multisig-2-of-4-all-compressed,its own script was spent before,2025,5,6173
+p2sh,2022,multisig-2-of-5-all-compressed,its own script was spent before,2022,38,113048
+p2sh,2022,multisig-2-of-5-all-compressed,its own script was spent before,2023,7,360822
+p2sh,2022,multisig-2-of-5-all-compressed,its own script was spent before,2024,36,16215013
+p2sh,2022,multisig-2-of-5-all-compressed,its own script was spent before,2025,5,107526
+p2sh,2022,multisig-2-of-6-all-compressed,its own script was spent before,2022,1,1000
+p2sh,2022,multisig-3-of-3-all-compressed,its own script was spent before,2022,2,33001000
+p2sh,2022,multisig-3-of-3-all-compressed,its own script was spent before,2023,2,9320802
+p2sh,2022,multisig-3-of-3-all-compressed,its own script was spent before,2025,1,1668
+p2sh,2022,multisig-3-of-4-all-compressed,its own script was spent before,2022,6,617666
+p2sh,2022,multisig-3-of-4-all-compressed,its own script was spent before,2024,1,7527
+p2sh,2022,multisig-3-of-4-not-all-compressed,its own script was spent before,2022,2,13686
+p2sh,2022,multisig-3-of-4-not-all-compressed,its own script was spent before,2025,1,3966
+p2sh,2022,multisig-3-of-5-all-compressed,its own script was spent before,2022,15,1306558
+p2sh,2022,multisig-3-of-5-all-compressed,its own script was spent before,2023,10,163138246
+p2sh,2022,multisig-3-of-5-all-compressed,its own script was spent before,2024,3,46230
+p2sh,2022,multisig-3-of-5-all-compressed,its own script was spent before,2025,16,8810
+p2sh,2022,multisig-3-of-5-all-compressed,its own script was spent before,2026,23,1000011435
+p2sh,2022,multisig-3-of-6-all-compressed,its own script was spent before,2022,1,1000
+p2sh,2022,multisig-4-of-4-all-compressed,its own script was spent before,2022,1,1000
+p2sh,2022,multisig-4-of-4-not-all-compressed,its own script was spent before,2022,2,1897400
+p2sh,2022,multisig-4-of-5-all-compressed,its own script was spent before,2022,1,1000
+p2sh,2022,multisig-4-of-5-all-compressed,its own script was spent before,2024,1,11677
+p2sh,2022,multisig-4-of-6-all-compressed,its own script was spent before,2022,6,6600
+p2sh,2022,multisig-4-of-6-all-compressed,its own script was spent before,2023,4,3660
+p2sh,2022,multisig-4-of-6-all-compressed,its own script was spent before,2024,4,2184
+p2sh,2022,multisig-4-of-6-all-compressed,its own script was spent before,2025,4,2346
+p2sh,2022,multisig-5-of-5-all-compressed,its own script was spent before,2022,2,2566
+p2sh,2022,multisig-5-of-6-all-compressed,its own script was spent before,2022,1,1000
+p2sh,2022,other,its own script was spent before,2022,1086,19720100177
+p2sh,2022,other,its own script was spent before,2023,368,816007787996
+p2sh,2022,other,its own script was spent before,2024,161,1298234169607
+p2sh,2022,other,its own script was spent before,2025,242,2884672394341
+p2sh,2022,other,its own script was spent before,2026,268,537154631269
+p2sh,2022,other,the key was shown elsewhere,2022,10,22725080
+p2sh,2022,wrapped-p2wpkh,its own script was spent before,2022,63738,666467942058
+p2sh,2022,wrapped-p2wpkh,its own script was spent before,2023,47526,180078768797
+p2sh,2022,wrapped-p2wpkh,its own script was spent before,2024,26548,240072795967
+p2sh,2022,wrapped-p2wpkh,its own script was spent before,2025,18812,120053673603
+p2sh,2022,wrapped-p2wpkh,its own script was spent before,2026,18499,564816292936
+p2sh,2022,wrapped-p2wpkh,the key was shown elsewhere,2022,568,3852641356
+p2sh,2022,wrapped-p2wpkh,the key was shown elsewhere,2023,30,71387333
+p2sh,2022,wrapped-p2wpkh,the key was shown elsewhere,2024,19,160623953
+p2sh,2022,wrapped-p2wpkh,the key was shown elsewhere,2025,14,90642392
+p2sh,2022,wrapped-p2wpkh,the key was shown elsewhere,2026,7,95314158
+p2sh,2022,wrapped-p2wsh,its own script was spent before,2022,50728,44625927642
+p2sh,2022,wrapped-p2wsh,its own script was spent before,2023,12883,6240344763
+p2sh,2022,wrapped-p2wsh,its own script was spent before,2024,2557,2924556687
+p2sh,2022,wrapped-p2wsh,its own script was spent before,2025,2376,4492295286
+p2sh,2022,wrapped-p2wsh,its own script was spent before,2026,2812,242648205923
+p2sh,2022,wrapped-p2wsh,the key was shown elsewhere,2022,14,144811759
+p2sh,2023,multisig-1-of-1-all-compressed,its own script was spent before,2023,70,7952046
+p2sh,2023,multisig-1-of-1-all-compressed,its own script was spent before,2024,25,14411947
+p2sh,2023,multisig-1-of-1-all-compressed,its own script was spent before,2025,10,474013
+p2sh,2023,multisig-1-of-1-all-compressed,its own script was spent before,2026,1,149731
+p2sh,2023,multisig-1-of-2-all-compressed,its own script was spent before,2023,41,212501567
+p2sh,2023,multisig-1-of-2-all-compressed,its own script was spent before,2024,3,2946
+p2sh,2023,multisig-1-of-2-all-compressed,its own script was spent before,2025,1,1195
+p2sh,2023,multisig-2-of-2-all-compressed,its own script was spent before,2023,113,47888589
+p2sh,2023,multisig-2-of-2-all-compressed,its own script was spent before,2024,186,67175254
+p2sh,2023,multisig-2-of-2-all-compressed,its own script was spent before,2025,78,11057654186
+p2sh,2023,multisig-2-of-2-all-compressed,its own script was spent before,2026,56,8921904955
+p2sh,2023,multisig-2-of-2-not-all-compressed,its own script was spent before,2025,1,214463
+p2sh,2023,multisig-2-of-3-all-compressed,its own script was spent before,2023,15911,7177900265
+p2sh,2023,multisig-2-of-3-all-compressed,its own script was spent before,2024,8684,6200304365
+p2sh,2023,multisig-2-of-3-all-compressed,its own script was spent before,2025,8585,19608911749
+p2sh,2023,multisig-2-of-3-all-compressed,its own script was spent before,2026,14679,35491391643
+p2sh,2023,multisig-2-of-3-not-all-compressed,its own script was spent before,2023,3,21024
+p2sh,2023,multisig-2-of-3-not-all-compressed,its own script was spent before,2025,1,546
+p2sh,2023,multisig-2-of-3-not-all-compressed,its own script was spent before,2026,6,177194
+p2sh,2023,multisig-2-of-4-all-compressed,its own script was spent before,2023,6,93061
+p2sh,2023,multisig-2-of-4-all-compressed,its own script was spent before,2026,1,105895
+p2sh,2023,multisig-3-of-3-all-compressed,its own script was spent before,2023,5,28740
+p2sh,2023,multisig-3-of-3-all-compressed,its own script was spent before,2024,4,26864505
+p2sh,2023,multisig-3-of-3-all-compressed,its own script was spent before,2025,3,1507767
+p2sh,2023,multisig-3-of-3-all-compressed,its own script was spent before,2026,3,587260
+p2sh,2023,multisig-3-of-4-all-compressed,its own script was spent before,2023,1,12345
+p2sh,2023,multisig-3-of-4-all-compressed,its own script was spent before,2025,4,2239
+p2sh,2023,multisig-3-of-5-all-compressed,its own script was spent before,2023,4,1017620
+p2sh,2023,multisig-3-of-5-all-compressed,its own script was spent before,2024,7,1009881
+p2sh,2023,multisig-3-of-5-all-compressed,its own script was spent before,2026,1,996996600
+p2sh,2023,multisig-3-of-6-all-compressed,its own script was spent before,2024,6,18661
+p2sh,2023,multisig-3-of-6-all-compressed,its own script was spent before,2025,1,600
+p2sh,2023,multisig-3-of-7-all-compressed,its own script was spent before,2023,1,10000
+p2sh,2023,multisig-3-of-9-all-compressed,its own script was spent before,2023,4,2400
+p2sh,2023,multisig-3-of-9-all-compressed,its own script was spent before,2024,13,8115
+p2sh,2023,multisig-3-of-9-all-compressed,its own script was spent before,2025,28,1401095
+p2sh,2023,multisig-3-of-9-all-compressed,its own script was spent before,2026,46,25056
+p2sh,2023,multisig-4-of-5-all-compressed,its own script was spent before,2023,1043,3901040
+p2sh,2023,multisig-4-of-5-all-compressed,its own script was spent before,2024,9,24351
+p2sh,2023,multisig-4-of-5-all-compressed,its own script was spent before,2025,1,100000000
+p2sh,2023,multisig-4-of-6-all-compressed,its own script was spent before,2023,10,218900
+p2sh,2023,multisig-4-of-6-all-compressed,its own script was spent before,2024,48,28500
+p2sh,2023,multisig-4-of-6-all-compressed,its own script was spent before,2025,16,10070
+p2sh,2023,multisig-4-of-6-all-compressed,its own script was spent before,2026,5,75895920894
+p2sh,2023,multisig-5-of-5-all-compressed,its own script was spent before,2023,7,125592
+p2sh,2023,multisig-5-of-6-all-compressed,its own script was spent before,2023,3,12600
+p2sh,2023,multisig-5-of-6-all-compressed,its own script was spent before,2024,14,28650
+p2sh,2023,multisig-5-of-6-all-compressed,its own script was spent before,2025,3,1641
+p2sh,2023,multisig-7-of-12-all-compressed,its own script was spent before,2023,1,11500
+p2sh,2023,multisig-7-of-12-all-compressed,its own script was spent before,2024,21,13733
+p2sh,2023,multisig-7-of-12-all-compressed,its own script was spent before,2025,12,8697
+p2sh,2023,multisig-9-of-15-all-compressed,its own script was spent before,2024,12,8003
+p2sh,2023,multisig-9-of-15-all-compressed,its own script was spent before,2025,3,1755
+p2sh,2023,other,its own script was spent before,2023,709,714903454
+p2sh,2023,other,its own script was spent before,2024,91,127193506333
+p2sh,2023,other,its own script was spent before,2025,181,92392759667
+p2sh,2023,other,its own script was spent before,2026,126,61881969223
+p2sh,2023,other,the key was shown elsewhere,2023,8,207764
+p2sh,2023,wrapped-p2wpkh,its own script was spent before,2023,701677,948302210072
+p2sh,2023,wrapped-p2wpkh,its own script was spent before,2024,596484,280648930699
+p2sh,2023,wrapped-p2wpkh,its own script was spent before,2025,90341,459624754292
+p2sh,2023,wrapped-p2wpkh,its own script was spent before,2026,57531,5019279872316
+p2sh,2023,wrapped-p2wpkh,the key was shown elsewhere,2023,1159,2267072098
+p2sh,2023,wrapped-p2wpkh,the key was shown elsewhere,2024,34,331639875
+p2sh,2023,wrapped-p2wpkh,the key was shown elsewhere,2025,13,9311567
+p2sh,2023,wrapped-p2wpkh,the key was shown elsewhere,2026,7,216842687
+p2sh,2023,wrapped-p2wsh,its own script was spent before,2023,9022,50369360045
+p2sh,2023,wrapped-p2wsh,its own script was spent before,2024,3585,72349493525
+p2sh,2023,wrapped-p2wsh,its own script was spent before,2025,3061,271301614303
+p2sh,2023,wrapped-p2wsh,its own script was spent before,2026,3222,407576150272
+p2sh,2023,wrapped-p2wsh,the key was shown elsewhere,2023,4,6626155
+p2sh,2024,multisig-1-of-1-all-compressed,its own script was spent before,2024,87,53652646
+p2sh,2024,multisig-1-of-1-all-compressed,its own script was spent before,2025,21,2914916
+p2sh,2024,multisig-1-of-1-all-compressed,its own script was spent before,2026,4,16920
+p2sh,2024,multisig-1-of-2-all-compressed,its own script was spent before,2024,32,8567839
+p2sh,2024,multisig-1-of-2-all-compressed,its own script was spent before,2025,20,2828211
+p2sh,2024,multisig-1-of-2-all-compressed,its own script was spent before,2026,1,1114
+p2sh,2024,multisig-2-of-2-all-compressed,its own script was spent before,2024,101,991531802
+p2sh,2024,multisig-2-of-2-all-compressed,its own script was spent before,2025,91,5479106924
+p2sh,2024,multisig-2-of-2-all-compressed,its own script was spent before,2026,23,4100845390
+p2sh,2024,multisig-2-of-3-all-compressed,its own script was spent before,2024,16533,33070572993
+p2sh,2024,multisig-2-of-3-all-compressed,its own script was spent before,2025,17282,4944430850
+p2sh,2024,multisig-2-of-3-all-compressed,its own script was spent before,2026,16969,54142597642
+p2sh,2024,multisig-2-of-3-not-all-compressed,its own script was spent before,2024,2,16600
+p2sh,2024,multisig-2-of-3-not-all-compressed,its own script was spent before,2026,7,189974
+p2sh,2024,multisig-2-of-4-all-compressed,its own script was spent before,2024,17,1843683347
+p2sh,2024,multisig-2-of-4-all-compressed,its own script was spent before,2025,3,326905646
+p2sh,2024,multisig-2-of-4-all-compressed,its own script was spent before,2026,26,13440459939
+p2sh,2024,multisig-2-of-5-all-compressed,its own script was spent before,2024,2,9164020
+p2sh,2024,multisig-2-of-5-all-compressed,its own script was spent before,2025,4,51820010
+p2sh,2024,multisig-3-of-3-all-compressed,its own script was spent before,2024,4,4903945
+p2sh,2024,multisig-3-of-3-all-compressed,its own script was spent before,2025,1,600
+p2sh,2024,multisig-3-of-3-all-compressed,its own script was spent before,2026,1,339370845
+p2sh,2024,multisig-3-of-4-all-compressed,its own script was spent before,2024,1,44263
+p2sh,2024,multisig-3-of-4-all-compressed,its own script was spent before,2025,2,1200
+p2sh,2024,multisig-3-of-5-all-compressed,its own script was spent before,2024,59,132884773529
+p2sh,2024,multisig-3-of-5-all-compressed,its own script was spent before,2025,52,302876288098
+p2sh,2024,multisig-3-of-5-all-compressed,its own script was spent before,2026,72,985586277430
+p2sh,2024,multisig-3-of-6-all-compressed,its own script was spent before,2024,2,8950
+p2sh,2024,multisig-3-of-6-all-compressed,its own script was spent before,2025,2,65800
+p2sh,2024,multisig-3-of-9-all-compressed,its own script was spent before,2025,1,600
+p2sh,2024,multisig-4-of-4-all-compressed,its own script was spent before,2024,1,1000
+p2sh,2024,multisig-4-of-4-all-compressed,its own script was spent before,2025,2,1547
+p2sh,2024,multisig-4-of-5-all-compressed,its own script was spent before,2024,1,100000
+p2sh,2024,multisig-4-of-5-all-compressed,its own script was spent before,2026,1,200368147
+p2sh,2024,multisig-4-of-6-all-compressed,its own script was spent before,2024,97,62752
+p2sh,2024,multisig-4-of-6-all-compressed,its own script was spent before,2025,137,101006
+p2sh,2024,multisig-5-of-6-all-compressed,its own script was spent before,2024,214,154091
+p2sh,2024,multisig-5-of-6-all-compressed,its own script was spent before,2025,666,382213
+p2sh,2024,multisig-5-of-6-all-compressed,its own script was spent before,2026,1,546
+p2sh,2024,multisig-9-of-15-all-compressed,its own script was spent before,2024,3,1740
+p2sh,2024,multisig-9-of-15-all-compressed,its own script was spent before,2025,9,5693
+p2sh,2024,multisig-9-of-15-all-compressed,its own script was spent before,2026,3,2740
+p2sh,2024,other,its own script was spent before,2024,971,1371955541881
+p2sh,2024,other,its own script was spent before,2025,90,184939205400
+p2sh,2024,other,its own script was spent before,2026,221,82940453146
+p2sh,2024,other,the key was shown elsewhere,2024,8,14508
+p2sh,2024,wrapped-p2wpkh,its own script was spent before,2024,755510,1100673211706
+p2sh,2024,wrapped-p2wpkh,its own script was spent before,2025,119777,532270406856
+p2sh,2024,wrapped-p2wpkh,its own script was spent before,2026,61911,1273917685675
+p2sh,2024,wrapped-p2wpkh,the key was shown elsewhere,2024,1472,6206969113
+p2sh,2024,wrapped-p2wpkh,the key was shown elsewhere,2025,13,120517929
+p2sh,2024,wrapped-p2wpkh,the key was shown elsewhere,2026,1,809740
+p2sh,2024,wrapped-p2wsh,its own script was spent before,2024,7726,10683740883742
+p2sh,2024,wrapped-p2wsh,its own script was spent before,2025,3943,519359754255
+p2sh,2024,wrapped-p2wsh,its own script was spent before,2026,3643,1681221514056
+p2sh,2024,wrapped-p2wsh,the key was shown elsewhere,2024,7,37278
+p2sh,2024,wrapped-p2wsh,the key was shown elsewhere,2025,2,15204
+p2sh,2025,multisig-1-of-1-all-compressed,its own script was spent before,2025,14,53037838
+p2sh,2025,multisig-1-of-1-all-compressed,its own script was spent before,2026,5,11005193
+p2sh,2025,multisig-1-of-2-all-compressed,its own script was spent before,2025,4,6315
+p2sh,2025,multisig-1-of-2-all-compressed,its own script was spent before,2026,2,5775
+p2sh,2025,multisig-1-of-3-all-compressed,its own script was spent before,2025,1,1077
+p2sh,2025,multisig-2-of-2-all-compressed,its own script was spent before,2025,86,96213879
+p2sh,2025,multisig-2-of-2-all-compressed,its own script was spent before,2026,51,12450361
+p2sh,2025,multisig-2-of-2-not-all-compressed,its own script was spent before,2026,1,379994000
+p2sh,2025,multisig-2-of-3-all-compressed,its own script was spent before,2025,12435,3067389606
+p2sh,2025,multisig-2-of-3-all-compressed,its own script was spent before,2026,12728,7515036728
+p2sh,2025,multisig-2-of-3-not-all-compressed,its own script was spent before,2025,4,60974
+p2sh,2025,multisig-2-of-3-not-all-compressed,its own script was spent before,2026,3,42682
+p2sh,2025,multisig-2-of-4-all-compressed,its own script was spent before,2025,16,61196948
+p2sh,2025,multisig-2-of-4-all-compressed,its own script was spent before,2026,50,26429187646
+p2sh,2025,multisig-2-of-5-all-compressed,its own script was spent before,2026,32,1183836045
+p2sh,2025,multisig-3-of-3-all-compressed,its own script was spent before,2025,3,120166
+p2sh,2025,multisig-3-of-3-all-compressed,its own script was spent before,2026,2,20176
+p2sh,2025,multisig-3-of-4-all-compressed,its own script was spent before,2025,2,3662
+p2sh,2025,multisig-3-of-5-all-compressed,its own script was spent before,2025,51,317092847182
+p2sh,2025,multisig-3-of-5-all-compressed,its own script was spent before,2026,185,551989263287
+p2sh,2025,multisig-3-of-6-all-compressed,its own script was spent before,2025,2,1092
+p2sh,2025,multisig-3-of-6-all-compressed,its own script was spent before,2026,35,99863656500
+p2sh,2025,multisig-4-of-4-all-compressed,its own script was spent before,2025,1,546
+p2sh,2025,multisig-4-of-6-all-compressed,its own script was spent before,2025,126,75785
+p2sh,2025,multisig-4-of-6-all-compressed,its own script was spent before,2026,4,62777524
+p2sh,2025,multisig-4-of-8-all-compressed,its own script was spent before,2025,1,3537
+p2sh,2025,multisig-5-of-5-all-compressed,its own script was spent before,2025,1,1888
+p2sh,2025,multisig-5-of-6-all-compressed,its own script was spent before,2025,618,5629207208
+p2sh,2025,multisig-5-of-6-all-compressed,its own script was spent before,2026,34,41000985261
+p2sh,2025,multisig-7-of-12-all-compressed,its own script was spent before,2025,1,546
+p2sh,2025,other,its own script was spent before,2025,90,5901193378
+p2sh,2025,other,its own script was spent before,2026,543,98230845452
+p2sh,2025,other,the key was shown elsewhere,2025,2,4490
+p2sh,2025,wrapped-p2wpkh,its own script was spent before,2025,80996,1648888679008
+p2sh,2025,wrapped-p2wpkh,its own script was spent before,2026,36951,1999152273606
+p2sh,2025,wrapped-p2wpkh,the key was shown elsewhere,2025,610,9020939876
+p2sh,2025,wrapped-p2wpkh,the key was shown elsewhere,2026,33,91569442
+p2sh,2025,wrapped-p2wsh,its own script was spent before,2025,4012,66927039497
+p2sh,2025,wrapped-p2wsh,its own script was spent before,2026,3535,123750886896
+p2sh,2025,wrapped-p2wsh,the key was shown elsewhere,2025,5,31110
+p2sh,2026,multisig-1-of-1-all-compressed,its own script was spent before,2026,4,737890
+p2sh,2026,multisig-1-of-2-all-compressed,its own script was spent before,2026,8,37150543
+p2sh,2026,multisig-1-of-3-all-compressed,its own script was spent before,2026,1,12542
+p2sh,2026,multisig-2-of-2-all-compressed,its own script was spent before,2026,167,23196696910
+p2sh,2026,multisig-2-of-3-all-compressed,its own script was spent before,2026,26469,27571489051
+p2sh,2026,multisig-2-of-3-not-all-compressed,its own script was spent before,2026,16,500762
+p2sh,2026,multisig-2-of-4-all-compressed,its own script was spent before,2026,1,1513
+p2sh,2026,multisig-3-of-15-all-compressed,its own script was spent before,2026,49,1452188358909
+p2sh,2026,multisig-3-of-3-all-compressed,its own script was spent before,2026,5,3080153331
+p2sh,2026,multisig-3-of-4-all-compressed,its own script was spent before,2026,3,13365
+p2sh,2026,multisig-3-of-5-all-compressed,its own script was spent before,2026,877,634102580047
+p2sh,2026,multisig-5-of-6-all-compressed,its own script was spent before,2026,39,11709920251
+p2sh,2026,multisig-7-of-12-all-compressed,its own script was spent before,2026,3,245715771902
+p2sh,2026,other,its own script was spent before,2026,135,20691322179
+p2sh,2026,other,the key was shown elsewhere,2026,1,700
+p2sh,2026,wrapped-p2wpkh,its own script was spent before,2026,59448,3950013054440
+p2sh,2026,wrapped-p2wpkh,the key was shown elsewhere,2026,763,7041247609
+p2sh,2026,wrapped-p2wsh,its own script was spent before,2026,11189,333145018940
+p2sh,2026,wrapped-p2wsh,the key was shown elsewhere,2026,3,1988872
+p2wpkh,2017,compressed,its own script was spent before,2017,19,2199838078
+p2wpkh,2017,compressed,its own script was spent before,2018,8,23548623
+p2wpkh,2017,compressed,its own script was spent before,2019,16,11699644
+p2wpkh,2017,compressed,its own script was spent before,2020,34,14991807
+p2wpkh,2017,compressed,its own script was spent before,2021,19,17928405
+p2wpkh,2017,compressed,its own script was spent before,2022,13,3824485
+p2wpkh,2017,compressed,its own script was spent before,2023,11,2804742
+p2wpkh,2017,compressed,its own script was spent before,2024,13,759881
+p2wpkh,2017,compressed,its own script was spent before,2025,22,7976485
+p2wpkh,2017,compressed,its own script was spent before,2026,55,351340910
+p2wpkh,2017,compressed,the key was shown elsewhere,2017,2,117099
+p2wpkh,2017,uncompressed,the key was shown elsewhere,2017,1,180000
+p2wpkh,2018,compressed,its own script was spent before,2018,763,227518517580
+p2wpkh,2018,compressed,its own script was spent before,2019,155,354498062
+p2wpkh,2018,compressed,its own script was spent before,2020,211,329678147
+p2wpkh,2018,compressed,its own script was spent before,2021,219,3167256236
+p2wpkh,2018,compressed,its own script was spent before,2022,157,448165120
+p2wpkh,2018,compressed,its own script was spent before,2023,98,185972188
+p2wpkh,2018,compressed,its own script was spent before,2024,116,788090481
+p2wpkh,2018,compressed,its own script was spent before,2025,134,943543306
+p2wpkh,2018,compressed,its own script was spent before,2026,196,5308583002
+p2wpkh,2018,compressed,the key was shown elsewhere,2018,213,445596116
+p2wpkh,2018,compressed,the key was shown elsewhere,2023,2,1092
+p2wpkh,2018,uncompressed,the key was shown elsewhere,2018,1,15900
+p2wpkh,2019,compressed,its own script was spent before,2019,8225,72037583565
+p2wpkh,2019,compressed,its own script was spent before,2020,8791,38269552702
+p2wpkh,2019,compressed,its own script was spent before,2021,6714,35772159054
+p2wpkh,2019,compressed,its own script was spent before,2022,4397,58108309499
+p2wpkh,2019,compressed,its own script was spent before,2023,3865,30221439453
+p2wpkh,2019,compressed,its own script was spent before,2024,3725,28686425851
+p2wpkh,2019,compressed,its own script was spent before,2025,5158,23117918047
+p2wpkh,2019,compressed,its own script was spent before,2026,7234,119430697704
+p2wpkh,2019,compressed,the key was shown elsewhere,2019,367,1530050526
+p2wpkh,2019,compressed,the key was shown elsewhere,2020,5,488598
+p2wpkh,2019,uncompressed,the key was shown elsewhere,2019,5,1283814
+p2wpkh,2020,compressed,its own script was spent before,2020,84425,1160304818470
+p2wpkh,2020,compressed,its own script was spent before,2021,58291,2654659854628
+p2wpkh,2020,compressed,its own script was spent before,2022,26849,222525485996
+p2wpkh,2020,compressed,its own script was spent before,2023,30318,155666626326
+p2wpkh,2020,compressed,its own script was spent before,2024,20864,135048784128
+p2wpkh,2020,compressed,its own script was spent before,2025,23312,102187531320
+p2wpkh,2020,compressed,its own script was spent before,2026,35276,464893276896
+p2wpkh,2020,compressed,the key was shown elsewhere,2020,597,2856300423
+p2wpkh,2020,compressed,the key was shown elsewhere,2021,31,95203972
+p2wpkh,2020,compressed,the key was shown elsewhere,2022,22,79984207
+p2wpkh,2020,compressed,the key was shown elsewhere,2023,1,30059
+p2wpkh,2020,compressed,the key was shown elsewhere,2024,9,100219504
+p2wpkh,2020,compressed,the key was shown elsewhere,2026,1,294
+p2wpkh,2020,uncompressed,the key was shown elsewhere,2020,2,10019783
+p2wpkh,2021,compressed,its own script was spent before,2021,382212,1268247207415
+p2wpkh,2021,compressed,its own script was spent before,2022,336398,907333513442
+p2wpkh,2021,compressed,its own script was spent before,2023,180579,384845602566
+p2wpkh,2021,compressed,its own script was spent before,2024,117978,339329605803
+p2wpkh,2021,compressed,its own script was spent before,2025,117422,315306717161
+p2wpkh,2021,compressed,its own script was spent before,2026,127930,1130482203080
+p2wpkh,2021,compressed,the key was shown elsewhere,2021,1240,7255376531
+p2wpkh,2021,compressed,the key was shown elsewhere,2022,38,89298771
+p2wpkh,2021,compressed,the key was shown elsewhere,2023,13,29036653
+p2wpkh,2021,compressed,the key was shown elsewhere,2024,6,19972215
+p2wpkh,2021,compressed,the key was shown elsewhere,2025,15,17972054
+p2wpkh,2021,compressed,the key was shown elsewhere,2026,5,921893
+p2wpkh,2021,uncompressed,the key was shown elsewhere,2021,1,12932
+p2wpkh,2022,compressed,its own script was spent before,2022,602982,2894362533209
+p2wpkh,2022,compressed,its own script was spent before,2023,335493,1454412102829
+p2wpkh,2022,compressed,its own script was spent before,2024,184027,748748123435
+p2wpkh,2022,compressed,its own script was spent before,2025,185213,641267931946
+p2wpkh,2022,compressed,its own script was spent before,2026,219238,4840417897739
+p2wpkh,2022,compressed,the key was shown elsewhere,2022,1159,4904064535
+p2wpkh,2022,compressed,the key was shown elsewhere,2023,15,15168896
+p2wpkh,2022,compressed,the key was shown elsewhere,2024,8,9616710
+p2wpkh,2022,compressed,the key was shown elsewhere,2025,4,416923
+p2wpkh,2022,compressed,the key was shown elsewhere,2026,5,9785327
+p2wpkh,2022,uncompressed,the key was shown elsewhere,2022,3,23865
+p2wpkh,2023,compressed,its own script was spent before,2023,5118049,5152113459339
+p2wpkh,2023,compressed,its own script was spent before,2024,2061359,8187370742154
+p2wpkh,2023,compressed,its own script was spent before,2025,487451,1292168699048
+p2wpkh,2023,compressed,its own script was spent before,2026,345289,8119358093370
+p2wpkh,2023,compressed,the key was shown elsewhere,2023,1025,2049112853
+p2wpkh,2023,compressed,the key was shown elsewhere,2024,32,32901335
+p2wpkh,2023,compressed,the key was shown elsewhere,2025,7,88631437
+p2wpkh,2023,compressed,the key was shown elsewhere,2026,16,102969735
+p2wpkh,2024,compressed,its own script was spent before,2024,3463541,4363156654671
+p2wpkh,2024,compressed,its own script was spent before,2025,1339932,3709174322951
+p2wpkh,2024,compressed,its own script was spent before,2026,656055,16816081126320
+p2wpkh,2024,compressed,the key was shown elsewhere,2024,1618,6503903177
+p2wpkh,2024,compressed,the key was shown elsewhere,2025,242,221448779
+p2wpkh,2024,compressed,the key was shown elsewhere,2026,139,190170731
+p2wpkh,2024,uncompressed,the key was shown elsewhere,2024,2,92748
+p2wpkh,2025,compressed,its own script was spent before,2025,1608768,26696885953056
+p2wpkh,2025,compressed,its own script was spent before,2026,1192150,82515867688263
+p2wpkh,2025,compressed,the key was shown elsewhere,2025,1256,6749512006
+p2wpkh,2025,compressed,the key was shown elsewhere,2026,139,8189009127
+p2wpkh,2025,uncompressed,the key was shown elsewhere,2025,3,38713
+p2wpkh,2026,compressed,its own script was spent before,2026,2099508,37507325966593
+p2wpkh,2026,compressed,the key was shown elsewhere,2026,2947,8203851784
+p2wsh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2017,1,99595679
+p2wsh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2019,1,60000
+p2wsh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2020,1,1000
+p2wsh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2021,2,11000
+p2wsh,2017,multisig-2-of-2-all-compressed,its own script was spent before,2024,1,10000
+p2wsh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2019,1,29407
+p2wsh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2020,1,10869
+p2wsh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2021,3,68711
+p2wsh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2022,4,88931
+p2wsh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2023,7,81191014
+p2wsh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2024,8,163446
+p2wsh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2025,6,9173
+p2wsh,2017,multisig-2-of-3-all-compressed,its own script was spent before,2026,258,3950012967
+p2wsh,2017,multisig-3-of-5-all-compressed,its own script was spent before,2018,1,888
+p2wsh,2018,multisig-2-of-2-all-compressed,its own script was spent before,2018,272,99686172
+p2wsh,2018,multisig-2-of-2-all-compressed,its own script was spent before,2019,8,1164028408
+p2wsh,2018,multisig-2-of-2-all-compressed,its own script was spent before,2025,215,315776936
+p2wsh,2018,multisig-2-of-2-all-compressed,its own script was spent before,2026,1,330
+p2wsh,2018,multisig-2-of-3-all-compressed,its own script was spent before,2018,11,3534186
+p2wsh,2018,multisig-2-of-3-all-compressed,its own script was spent before,2019,1,546
+p2wsh,2018,multisig-2-of-3-all-compressed,its own script was spent before,2021,1,550
+p2wsh,2018,multisig-2-of-3-all-compressed,its own script was spent before,2024,1,1000
+p2wsh,2018,multisig-2-of-3-all-compressed,its own script was spent before,2025,6,2197
+p2wsh,2018,multisig-2-of-3-all-compressed,the key was shown elsewhere,2018,1,30206
+p2wsh,2018,multisig-2-of-4-all-compressed,its own script was spent before,2018,2,968100
+p2wsh,2018,multisig-3-of-4-all-compressed,its own script was spent before,2018,2,554528
+p2wsh,2018,multisig-3-of-5-all-compressed,its own script was spent before,2018,3,198957
+p2wsh,2018,multisig-3-of-5-all-compressed,its own script was spent before,2019,2,1092
+p2wsh,2018,multisig-3-of-5-all-compressed,its own script was spent before,2021,1,546
+p2wsh,2018,multisig-3-of-5-all-compressed,its own script was spent before,2023,2,1200
+p2wsh,2018,multisig-3-of-5-all-compressed,its own script was spent before,2024,1,1000
+p2wsh,2018,other,its own script was spent before,2018,73,4919863
+p2wsh,2018,other,its own script was spent before,2019,1,6556
+p2wsh,2018,other,its own script was spent before,2025,3,225540
+p2wsh,2019,multisig-1-of-1-all-compressed,its own script was spent before,2019,45,48728
+p2wsh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2019,35,6025950
+p2wsh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2020,13,6242466
+p2wsh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2021,6,101778742
+p2wsh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2022,5,303175
+p2wsh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2024,3,255965757
+p2wsh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2025,1,569
+p2wsh,2019,multisig-2-of-2-all-compressed,its own script was spent before,2026,4,8719800995
+p2wsh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2019,81,693906776
+p2wsh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2020,47,396393871
+p2wsh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2021,463,3804796209
+p2wsh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2022,9,31153614
+p2wsh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2023,17,13629
+p2wsh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2024,2,326300
+p2wsh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2025,14,42434929
+p2wsh,2019,multisig-2-of-3-all-compressed,its own script was spent before,2026,44,4074112004
+p2wsh,2019,multisig-2-of-4-all-compressed,its own script was spent before,2019,1,10025054
+p2wsh,2019,multisig-2-of-4-all-compressed,its own script was spent before,2025,2,12871
+p2wsh,2019,multisig-2-of-5-all-compressed,its own script was spent before,2026,2,6907772
+p2wsh,2019,multisig-3-of-3-all-compressed,its own script was spent before,2019,1,105941
+p2wsh,2019,multisig-3-of-3-all-compressed,its own script was spent before,2020,25,2322176
+p2wsh,2019,multisig-3-of-3-all-compressed,its own script was spent before,2021,38,3476928
+p2wsh,2019,multisig-3-of-3-all-compressed,its own script was spent before,2022,1,90012
+p2wsh,2019,multisig-3-of-5-all-compressed,its own script was spent before,2019,2,778777
+p2wsh,2019,multisig-3-of-5-all-compressed,its own script was spent before,2024,1,100000
+p2wsh,2019,multisig-3-of-5-all-compressed,its own script was spent before,2025,28,13001007869048
+p2wsh,2019,multisig-3-of-5-all-compressed,its own script was spent before,2026,41,2700000468215
+p2wsh,2019,multisig-3-of-7-all-compressed,its own script was spent before,2019,1,10775
+p2wsh,2019,multisig-3-of-7-all-compressed,its own script was spent before,2023,1,600
+p2wsh,2019,multisig-6-of-11-all-compressed,its own script was spent before,2019,5,8038
+p2wsh,2019,other,its own script was spent before,2019,22,136218
+p2wsh,2019,other,its own script was spent before,2020,3,844018
+p2wsh,2019,other,its own script was spent before,2023,7,12972664
+p2wsh,2019,other,its own script was spent before,2024,4,1218604
+p2wsh,2019,other,its own script was spent before,2025,8,2954882
+p2wsh,2019,other,its own script was spent before,2026,2,576514
+p2wsh,2020,multisig-1-of-1-all-compressed,its own script was spent before,2020,182,74235346
+p2wsh,2020,multisig-2-of-2-all-compressed,its own script was spent before,2020,56,35947855
+p2wsh,2020,multisig-2-of-2-all-compressed,its own script was spent before,2021,11,3846389
+p2wsh,2020,multisig-2-of-2-all-compressed,its own script was spent before,2022,2,200351359
+p2wsh,2020,multisig-2-of-2-all-compressed,its own script was spent before,2023,7,4655062
+p2wsh,2020,multisig-2-of-2-all-compressed,its own script was spent before,2024,3,70693000
+p2wsh,2020,multisig-2-of-3-all-compressed,its own script was spent before,2020,595,2497024290
+p2wsh,2020,multisig-2-of-3-all-compressed,its own script was spent before,2021,397,582457069
+p2wsh,2020,multisig-2-of-3-all-compressed,its own script was spent before,2022,625,783658887
+p2wsh,2020,multisig-2-of-3-all-compressed,its own script was spent before,2023,628,153602469
+p2wsh,2020,multisig-2-of-3-all-compressed,its own script was spent before,2024,159,479581197
+p2wsh,2020,multisig-2-of-3-all-compressed,its own script was spent before,2025,528,835570139
+p2wsh,2020,multisig-2-of-3-all-compressed,its own script was spent before,2026,529,52730003542
+p2wsh,2020,multisig-2-of-3-all-compressed,the key was shown elsewhere,2020,24,76414
+p2wsh,2020,multisig-2-of-4-all-compressed,its own script was spent before,2020,2,406143950
+p2wsh,2020,multisig-2-of-4-all-compressed,its own script was spent before,2022,3,1212480
+p2wsh,2020,multisig-2-of-4-all-compressed,its own script was spent before,2025,2,16919
+p2wsh,2020,multisig-2-of-5-all-compressed,its own script was spent before,2021,1,32174
+p2wsh,2020,multisig-3-of-3-all-compressed,its own script was spent before,2020,2,10028671
+p2wsh,2020,multisig-3-of-3-all-compressed,its own script was spent before,2021,1,796
+p2wsh,2020,multisig-3-of-3-all-compressed,its own script was spent before,2022,3,1500
+p2wsh,2020,multisig-3-of-3-all-compressed,its own script was spent before,2023,9,8540
+p2wsh,2020,multisig-3-of-3-all-compressed,its own script was spent before,2024,60,3466088357
+p2wsh,2020,multisig-3-of-3-all-compressed,its own script was spent before,2025,124,17707308722
+p2wsh,2020,multisig-3-of-3-all-compressed,its own script was spent before,2026,134,38506406468
+p2wsh,2020,multisig-3-of-4-all-compressed,its own script was spent before,2023,1,2261000
+p2wsh,2020,multisig-3-of-5-all-compressed,its own script was spent before,2020,7,1714997555
+p2wsh,2020,multisig-3-of-5-all-compressed,its own script was spent before,2021,2,300000546
+p2wsh,2020,multisig-3-of-5-all-compressed,its own script was spent before,2022,15,151846303
+p2wsh,2020,multisig-3-of-5-all-compressed,its own script was spent before,2023,14,893345614
+p2wsh,2020,multisig-3-of-5-all-compressed,its own script was spent before,2025,4,15414533
+p2wsh,2020,multisig-3-of-5-all-compressed,its own script was spent before,2026,2,660
+p2wsh,2020,multisig-3-of-6-all-compressed,its own script was spent before,2020,4,15247569
+p2wsh,2020,multisig-3-of-7-all-compressed,its own script was spent before,2020,8,100340404
+p2wsh,2020,multisig-3-of-7-all-compressed,its own script was spent before,2025,1,10047692
+p2wsh,2020,multisig-4-of-5-all-compressed,its own script was spent before,2023,1,600
+p2wsh,2020,multisig-4-of-5-all-compressed,its own script was spent before,2024,6,275000000546
+p2wsh,2020,multisig-4-of-5-all-compressed,its own script was spent before,2025,11,4932
+p2wsh,2020,multisig-4-of-5-all-compressed,its own script was spent before,2026,1,244824
+p2wsh,2020,multisig-4-of-7-all-compressed,its own script was spent before,2020,1,213547
+p2wsh,2020,other,its own script was spent before,2020,67,2230702
+p2wsh,2020,other,its own script was spent before,2021,1,451167
+p2wsh,2020,other,the key was shown elsewhere,2020,1,55344
+p2wsh,2021,multisig-1-of-1-all-compressed,its own script was spent before,2021,788,5025095
+p2wsh,2021,multisig-1-of-2-all-compressed,its own script was spent before,2021,14,102946097
+p2wsh,2021,multisig-1-of-2-all-compressed,its own script was spent before,2023,4,19406
+p2wsh,2021,multisig-1-of-2-all-compressed,its own script was spent before,2024,2,471369
+p2wsh,2021,multisig-1-of-2-all-compressed,its own script was spent before,2026,1,330
+p2wsh,2021,multisig-2-of-2-all-compressed,its own script was spent before,2021,629,305010445717
+p2wsh,2021,multisig-2-of-2-all-compressed,its own script was spent before,2022,415,501971260
+p2wsh,2021,multisig-2-of-2-all-compressed,its own script was spent before,2023,191,190747900
+p2wsh,2021,multisig-2-of-2-all-compressed,its own script was spent before,2024,155,97580459
+p2wsh,2021,multisig-2-of-2-all-compressed,its own script was spent before,2025,91,16821849
+p2wsh,2021,multisig-2-of-2-all-compressed,its own script was spent before,2026,38,7495269
+p2wsh,2021,multisig-2-of-2-all-compressed,the key was shown elsewhere,2021,1,48568
+p2wsh,2021,multisig-2-of-3-all-compressed,its own script was spent before,2021,758,9807076665
+p2wsh,2021,multisig-2-of-3-all-compressed,its own script was spent before,2022,694,1410500921
+p2wsh,2021,multisig-2-of-3-all-compressed,its own script was spent before,2023,360,478651645
+p2wsh,2021,multisig-2-of-3-all-compressed,its own script was spent before,2024,230,202989926
+p2wsh,2021,multisig-2-of-3-all-compressed,its own script was spent before,2025,182,439839037
+p2wsh,2021,multisig-2-of-3-all-compressed,its own script was spent before,2026,251,605191910
+p2wsh,2021,multisig-2-of-3-all-compressed,the key was shown elsewhere,2021,76,186101
+p2wsh,2021,multisig-2-of-4-all-compressed,its own script was spent before,2021,11,123811833
+p2wsh,2021,multisig-2-of-4-all-compressed,its own script was spent before,2022,39,28448170475
+p2wsh,2021,multisig-2-of-4-all-compressed,its own script was spent before,2023,30,44034071
+p2wsh,2021,multisig-2-of-4-all-compressed,its own script was spent before,2024,8,10151784480
+p2wsh,2021,multisig-2-of-4-all-compressed,its own script was spent before,2025,34,721533668
+p2wsh,2021,multisig-2-of-4-all-compressed,its own script was spent before,2026,30,35542347283
+p2wsh,2021,multisig-2-of-5-all-compressed,its own script was spent before,2021,3,286400
+p2wsh,2021,multisig-2-of-5-all-compressed,its own script was spent before,2022,15,522800
+p2wsh,2021,multisig-2-of-5-all-compressed,its own script was spent before,2024,1,6800
+p2wsh,2021,multisig-2-of-6-all-compressed,its own script was spent before,2022,1,1000
+p2wsh,2021,multisig-3-of-3-all-compressed,its own script was spent before,2021,6,101638510
+p2wsh,2021,multisig-3-of-4-all-compressed,its own script was spent before,2021,33,58186298
+p2wsh,2021,multisig-3-of-4-all-compressed,its own script was spent before,2026,3,2346582236
+p2wsh,2021,multisig-3-of-5-all-compressed,its own script was spent before,2021,20,208532759
+p2wsh,2021,multisig-3-of-5-all-compressed,its own script was spent before,2022,17,1486973
+p2wsh,2021,multisig-3-of-5-all-compressed,its own script was spent before,2023,8,305879726238
+p2wsh,2021,multisig-3-of-5-all-compressed,its own script was spent before,2024,10,571752472
+p2wsh,2021,multisig-3-of-5-all-compressed,its own script was spent before,2025,28,6200004773
+p2wsh,2021,multisig-3-of-5-all-compressed,its own script was spent before,2026,54,9610323127135
+p2wsh,2021,multisig-3-of-6-all-compressed,its own script was spent before,2021,4,399865000
+p2wsh,2021,multisig-3-of-6-all-compressed,its own script was spent before,2022,2,199000000
+p2wsh,2021,multisig-3-of-6-all-compressed,its own script was spent before,2025,8,316382
+p2wsh,2021,multisig-3-of-6-all-compressed,its own script was spent before,2026,2,660
+p2wsh,2021,multisig-3-of-7-all-compressed,its own script was spent before,2021,24,359661634
+p2wsh,2021,multisig-3-of-7-all-compressed,its own script was spent before,2022,15,50343128
+p2wsh,2021,multisig-3-of-7-all-compressed,its own script was spent before,2023,5,38938925
+p2wsh,2021,multisig-3-of-7-all-compressed,its own script was spent before,2024,2,672087
+p2wsh,2021,multisig-3-of-7-all-compressed,its own script was spent before,2025,1,55095264
+p2wsh,2021,multisig-4-of-7-all-compressed,its own script was spent before,2021,2,21772951
+p2wsh,2021,multisig-5-of-7-all-compressed,its own script was spent before,2021,7,37379
+p2wsh,2021,multisig-5-of-7-all-compressed,its own script was spent before,2023,1,600
+p2wsh,2021,multisig-5-of-7-all-compressed,its own script was spent before,2025,1,566
+p2wsh,2021,multisig-5-of-9-all-compressed,its own script was spent before,2021,1,550
+p2wsh,2021,multisig-6-of-11-all-compressed,its own script was spent before,2021,1,172933
+p2wsh,2021,other,its own script was spent before,2021,547,5580010
+p2wsh,2021,other,its own script was spent before,2022,5,4988776
+p2wsh,2021,other,its own script was spent before,2023,6,1707962
+p2wsh,2021,other,its own script was spent before,2025,2,660
+p2wsh,2021,other,its own script was spent before,2026,3,863589
+p2wsh,2021,other,the key was shown elsewhere,2021,2,13912
+p2wsh,2022,multisig-1-of-1-all-compressed,its own script was spent before,2022,1,17987
+p2wsh,2022,multisig-1-of-1-all-compressed,its own script was spent before,2023,3,1800293
+p2wsh,2022,multisig-1-of-2-all-compressed,its own script was spent before,2022,98,303496043
+p2wsh,2022,multisig-1-of-2-all-compressed,its own script was spent before,2023,97,269620554
+p2wsh,2022,multisig-1-of-2-all-compressed,its own script was spent before,2024,58,40444256
+p2wsh,2022,multisig-1-of-2-all-compressed,its own script was spent before,2025,351,165261655
+p2wsh,2022,multisig-1-of-2-all-compressed,its own script was spent before,2026,225,130248979
+p2wsh,2022,multisig-1-of-3-all-compressed,its own script was spent before,2026,3,24282
+p2wsh,2022,multisig-1-of-4-all-compressed,its own script was spent before,2022,1,1000
+p2wsh,2022,multisig-1-of-4-all-compressed,its own script was spent before,2026,2,11013488
+p2wsh,2022,multisig-1-of-5-all-compressed,its own script was spent before,2022,1,26744
+p2wsh,2022,multisig-2-of-2-all-compressed,its own script was spent before,2022,1747,8954915043
+p2wsh,2022,multisig-2-of-2-all-compressed,its own script was spent before,2023,916,1191153496
+p2wsh,2022,multisig-2-of-2-all-compressed,its own script was spent before,2024,536,486830413
+p2wsh,2022,multisig-2-of-2-all-compressed,its own script was spent before,2025,399,245899835
+p2wsh,2022,multisig-2-of-2-all-compressed,its own script was spent before,2026,318,2147251534560
+p2wsh,2022,multisig-2-of-2-all-compressed,the key was shown elsewhere,2022,2,250000000
+p2wsh,2022,multisig-2-of-2-all-compressed,the key was shown elsewhere,2023,1,482476
+p2wsh,2022,multisig-2-of-3-all-compressed,its own script was spent before,2022,1372,53155548677
+p2wsh,2022,multisig-2-of-3-all-compressed,its own script was spent before,2023,976,12375375517
+p2wsh,2022,multisig-2-of-3-all-compressed,its own script was spent before,2024,1187,4412755749
+p2wsh,2022,multisig-2-of-3-all-compressed,its own script was spent before,2025,1287,7660605457
+p2wsh,2022,multisig-2-of-3-all-compressed,its own script was spent before,2026,793,96803105445
+p2wsh,2022,multisig-2-of-3-all-compressed,the key was shown elsewhere,2022,13,61932
+p2wsh,2022,multisig-2-of-4-all-compressed,its own script was spent before,2022,24,9008667398
+p2wsh,2022,multisig-2-of-4-all-compressed,its own script was spent before,2023,9,3600406870
+p2wsh,2022,multisig-2-of-4-all-compressed,its own script was spent before,2024,8,27500563
+p2wsh,2022,multisig-2-of-4-all-compressed,its own script was spent before,2025,21,1008867088
+p2wsh,2022,multisig-2-of-5-all-compressed,its own script was spent before,2022,1,178900
+p2wsh,2022,multisig-2-of-5-all-compressed,its own script was spent before,2023,2,1305250
+p2wsh,2022,multisig-3-of-3-all-compressed,its own script was spent before,2022,9,680871902
+p2wsh,2022,multisig-3-of-3-all-compressed,its own script was spent before,2023,20,4766055
+p2wsh,2022,multisig-3-of-3-all-compressed,its own script was spent before,2024,2,547579
+p2wsh,2022,multisig-3-of-3-all-compressed,its own script was spent before,2025,1,566
+p2wsh,2022,multisig-3-of-4-all-compressed,its own script was spent before,2022,2,156633
+p2wsh,2022,multisig-3-of-4-all-compressed,its own script was spent before,2023,1,235360
+p2wsh,2022,multisig-3-of-4-all-compressed,its own script was spent before,2025,3,6897000330
+p2wsh,2022,multisig-3-of-5-all-compressed,its own script was spent before,2022,10,51672752
+p2wsh,2022,multisig-3-of-5-all-compressed,its own script was spent before,2023,8,35245700
+p2wsh,2022,multisig-3-of-5-all-compressed,its own script was spent before,2024,1,10778300
+p2wsh,2022,multisig-3-of-5-all-compressed,its own script was spent before,2025,2,930
+p2wsh,2022,multisig-3-of-5-all-compressed,its own script was spent before,2026,15,9693273753573
+p2wsh,2022,multisig-3-of-6-all-compressed,its own script was spent before,2022,1,199700000
+p2wsh,2022,multisig-3-of-6-all-compressed,its own script was spent before,2023,2,220160677
+p2wsh,2022,multisig-3-of-6-all-compressed,its own script was spent before,2024,5,2536
+p2wsh,2022,multisig-3-of-6-all-compressed,its own script was spent before,2025,9,2970
+p2wsh,2022,multisig-3-of-6-all-compressed,its own script was spent before,2026,1,330
+p2wsh,2022,multisig-3-of-7-all-compressed,its own script was spent before,2022,7,874146384
+p2wsh,2022,multisig-3-of-7-all-compressed,its own script was spent before,2023,1,600
+p2wsh,2022,multisig-3-of-7-all-compressed,its own script was spent before,2025,3,25467725
+p2wsh,2022,multisig-3-of-7-all-compressed,its own script was spent before,2026,1,330
+p2wsh,2022,multisig-3-of-8-all-compressed,its own script was spent before,2022,1,100000
+p2wsh,2022,multisig-4-of-5-all-compressed,its own script was spent before,2022,1,16982
+p2wsh,2022,multisig-5-of-7-all-compressed,its own script was spent before,2022,10,58592
+p2wsh,2022,multisig-5-of-7-all-compressed,its own script was spent before,2023,1,9031
+p2wsh,2022,other,its own script was spent before,2022,320,97943239
+p2wsh,2022,other,its own script was spent before,2023,18,17092642
+p2wsh,2022,other,its own script was spent before,2024,5,4108115
+p2wsh,2022,other,its own script was spent before,2025,6,1229766
+p2wsh,2022,other,its own script was spent before,2026,3,48104
+p2wsh,2022,other,the key was shown elsewhere,2022,1,3000
+p2wsh,2023,multisig-1-of-1-all-compressed,its own script was spent before,2023,12,8860888
+p2wsh,2023,multisig-1-of-2-all-compressed,its own script was spent before,2023,98,87302084
+p2wsh,2023,multisig-1-of-2-all-compressed,its own script was spent before,2024,86,1036474
+p2wsh,2023,multisig-1-of-2-all-compressed,its own script was spent before,2025,20,5845893
+p2wsh,2023,multisig-1-of-2-all-compressed,its own script was spent before,2026,13,7148306
+p2wsh,2023,multisig-1-of-3-all-compressed,its own script was spent before,2025,2,248532
+p2wsh,2023,multisig-1-of-3-all-compressed,its own script was spent before,2026,8,712278
+p2wsh,2023,multisig-1-of-4-all-compressed,its own script was spent before,2025,14,1781168
+p2wsh,2023,multisig-10-of-14-all-compressed,its own script was spent before,2024,1,32244
+p2wsh,2023,multisig-2-of-2-all-compressed,its own script was spent before,2023,1802,8811344723
+p2wsh,2023,multisig-2-of-2-all-compressed,its own script was spent before,2024,4852,690384156
+p2wsh,2023,multisig-2-of-2-all-compressed,its own script was spent before,2025,557,318804948
+p2wsh,2023,multisig-2-of-2-all-compressed,its own script was spent before,2026,449,347967694
+p2wsh,2023,multisig-2-of-2-all-compressed,the key was shown elsewhere,2023,2,34797195
+p2wsh,2023,multisig-2-of-3-all-compressed,its own script was spent before,2023,18119,21646905863
+p2wsh,2023,multisig-2-of-3-all-compressed,its own script was spent before,2024,13354,1669703838
+p2wsh,2023,multisig-2-of-3-all-compressed,its own script was spent before,2025,7033,2049494518
+p2wsh,2023,multisig-2-of-3-all-compressed,its own script was spent before,2026,11465,37169295046
+p2wsh,2023,multisig-2-of-3-all-compressed,the key was shown elsewhere,2023,14,372533
+p2wsh,2023,multisig-2-of-4-all-compressed,its own script was spent before,2023,543,82093170
+p2wsh,2023,multisig-2-of-4-all-compressed,its own script was spent before,2024,565,346241332
+p2wsh,2023,multisig-2-of-4-all-compressed,its own script was spent before,2025,38,37055102
+p2wsh,2023,multisig-2-of-4-all-compressed,its own script was spent before,2026,52,105610126
+p2wsh,2023,multisig-2-of-5-all-compressed,its own script was spent before,2023,3,1741304
+p2wsh,2023,multisig-2-of-5-all-compressed,its own script was spent before,2024,4,32219000
+p2wsh,2023,multisig-2-of-5-all-compressed,its own script was spent before,2026,2,605647
+p2wsh,2023,multisig-2-of-6-all-compressed,its own script was spent before,2025,1,1410380
+p2wsh,2023,multisig-2-of-7-all-compressed,its own script was spent before,2023,1,7187
+p2wsh,2023,multisig-3-of-3-all-compressed,its own script was spent before,2023,13,364287775
+p2wsh,2023,multisig-3-of-3-all-compressed,its own script was spent before,2024,4,6661363
+p2wsh,2023,multisig-3-of-3-all-compressed,its own script was spent before,2025,18,205077952
+p2wsh,2023,multisig-3-of-3-all-compressed,its own script was spent before,2026,1,330
+p2wsh,2023,multisig-3-of-4-all-compressed,its own script was spent before,2023,2,4165461
+p2wsh,2023,multisig-3-of-4-all-compressed,its own script was spent before,2024,7,1483160
+p2wsh,2023,multisig-3-of-4-all-compressed,its own script was spent before,2025,38,10121469
+p2wsh,2023,multisig-3-of-4-all-compressed,its own script was spent before,2026,17,6995166
+p2wsh,2023,multisig-3-of-5-all-compressed,its own script was spent before,2023,38,9815238454
+p2wsh,2023,multisig-3-of-5-all-compressed,its own script was spent before,2024,513,19945053152
+p2wsh,2023,multisig-3-of-5-all-compressed,its own script was spent before,2025,1501,57241980163
+p2wsh,2023,multisig-3-of-5-all-compressed,its own script was spent before,2026,534,1400245212090
+p2wsh,2023,multisig-3-of-6-all-compressed,its own script was spent before,2023,8,1202117349
+p2wsh,2023,multisig-3-of-6-all-compressed,its own script was spent before,2024,104,252875711
+p2wsh,2023,multisig-3-of-6-all-compressed,its own script was spent before,2025,31,15423
+p2wsh,2023,multisig-3-of-6-all-compressed,its own script was spent before,2026,22,2063358
+p2wsh,2023,multisig-3-of-7-all-compressed,its own script was spent before,2025,1,23010749
+p2wsh,2023,multisig-3-of-7-all-compressed,its own script was spent before,2026,1,720325110
+p2wsh,2023,multisig-4-of-4-all-compressed,its own script was spent before,2026,1,4140249467
+p2wsh,2023,multisig-5-of-7-all-compressed,its own script was spent before,2023,29,755257
+p2wsh,2023,multisig-5-of-7-all-compressed,its own script was spent before,2024,1,20000
+p2wsh,2023,multisig-5-of-7-all-compressed,its own script was spent before,2025,3,45401
+p2wsh,2023,multisig-6-of-6-all-compressed,its own script was spent before,2023,1,2285
+p2wsh,2023,multisig-7-of-10-all-compressed,its own script was spent before,2026,1,3560080
+p2wsh,2023,multisig-7-of-7-all-compressed,its own script was spent before,2023,1,7244
+p2wsh,2023,other,its own script was spent before,2023,4490,91307310
+p2wsh,2023,other,its own script was spent before,2024,108,14323957
+p2wsh,2023,other,its own script was spent before,2025,20,6276689
+p2wsh,2023,other,its own script was spent before,2026,25,5629570
+p2wsh,2023,other,the key was shown elsewhere,2023,7,214000
+p2wsh,2024,multisig-1-of-1-all-compressed,its own script was spent before,2024,134,451624
+p2wsh,2024,multisig-1-of-1-all-compressed,its own script was spent before,2025,5,33368
+p2wsh,2024,multisig-1-of-2-all-compressed,its own script was spent before,2024,2105,384247765
+p2wsh,2024,multisig-1-of-2-all-compressed,its own script was spent before,2025,544,209793961
+p2wsh,2024,multisig-1-of-2-all-compressed,its own script was spent before,2026,387,22963343
+p2wsh,2024,multisig-1-of-3-all-compressed,its own script was spent before,2024,2,900909
+p2wsh,2024,multisig-1-of-3-all-compressed,its own script was spent before,2025,1,606
+p2wsh,2024,multisig-1-of-3-all-compressed,its own script was spent before,2026,12,6224851
+p2wsh,2024,multisig-1-of-4-all-compressed,its own script was spent before,2026,1,29921
+p2wsh,2024,multisig-2-of-2-all-compressed,its own script was spent before,2024,30833,2414715587258
+p2wsh,2024,multisig-2-of-2-all-compressed,its own script was spent before,2025,3302,37058338071
+p2wsh,2024,multisig-2-of-2-all-compressed,its own script was spent before,2026,1167,4180751170503
+p2wsh,2024,multisig-2-of-2-all-compressed,the key was shown elsewhere,2024,26,1436805
+p2wsh,2024,multisig-2-of-2-all-compressed,the key was shown elsewhere,2025,50,705662
+p2wsh,2024,multisig-2-of-2-all-compressed,the key was shown elsewhere,2026,32,156869
+p2wsh,2024,multisig-2-of-3-all-compressed,its own script was spent before,2024,24271,653596522988
+p2wsh,2024,multisig-2-of-3-all-compressed,its own script was spent before,2025,10886,258625895118
+p2wsh,2024,multisig-2-of-3-all-compressed,its own script was spent before,2026,18419,153897695519
+p2wsh,2024,multisig-2-of-3-all-compressed,the key was shown elsewhere,2024,8,40768
+p2wsh,2024,multisig-2-of-4-all-compressed,its own script was spent before,2024,94,2029852147
+p2wsh,2024,multisig-2-of-4-all-compressed,its own script was spent before,2025,573,547212699
+p2wsh,2024,multisig-2-of-4-all-compressed,its own script was spent before,2026,233,273392237
+p2wsh,2024,multisig-2-of-5-all-compressed,its own script was spent before,2024,30,252267460
+p2wsh,2024,multisig-2-of-5-all-compressed,its own script was spent before,2025,55,130360354
+p2wsh,2024,multisig-2-of-5-all-compressed,its own script was spent before,2026,26,19673107
+p2wsh,2024,multisig-2-of-6-all-compressed,its own script was spent before,2024,1,3136
+p2wsh,2024,multisig-3-of-3-all-compressed,its own script was spent before,2024,40,30049616
+p2wsh,2024,multisig-3-of-3-all-compressed,its own script was spent before,2025,25,358971
+p2wsh,2024,multisig-3-of-3-all-compressed,its own script was spent before,2026,11,187582
+p2wsh,2024,multisig-3-of-4-all-compressed,its own script was spent before,2024,469,1860301656
+p2wsh,2024,multisig-3-of-4-all-compressed,its own script was spent before,2025,457,1047951244
+p2wsh,2024,multisig-3-of-4-all-compressed,its own script was spent before,2026,235,4411538916
+p2wsh,2024,multisig-3-of-5-all-compressed,its own script was spent before,2024,8223,7860521937
+p2wsh,2024,multisig-3-of-5-all-compressed,its own script was spent before,2025,738,246273688950
+p2wsh,2024,multisig-3-of-5-all-compressed,its own script was spent before,2026,347,7884206949337
+p2wsh,2024,multisig-3-of-6-all-compressed,its own script was spent before,2024,50,3450540736337
+p2wsh,2024,multisig-3-of-6-all-compressed,its own script was spent before,2025,25,370017075108
+p2wsh,2024,multisig-3-of-6-all-compressed,its own script was spent before,2026,104,17480761
+p2wsh,2024,multisig-3-of-7-all-compressed,its own script was spent before,2024,5,5697764
+p2wsh,2024,multisig-3-of-7-all-compressed,its own script was spent before,2025,4,225923858
+p2wsh,2024,multisig-3-of-8-all-compressed,its own script was spent before,2026,1,330
+p2wsh,2024,multisig-4-of-15-all-compressed,its own script was spent before,2025,1,566
+p2wsh,2024,multisig-4-of-4-all-compressed,its own script was spent before,2024,15,275578309
+p2wsh,2024,multisig-4-of-5-all-compressed,its own script was spent before,2024,46,482396
+p2wsh,2024,multisig-4-of-6-all-compressed,its own script was spent before,2024,5,410519
+p2wsh,2024,multisig-4-of-7-all-compressed,its own script was spent before,2024,6,143446028
+p2wsh,2024,multisig-4-of-7-all-compressed,its own script was spent before,2025,10,40928815245
+p2wsh,2024,multisig-4-of-7-all-compressed,its own script was spent before,2026,7,12381185209
+p2wsh,2024,multisig-5-of-6-all-compressed,its own script was spent before,2025,1,84912
+p2wsh,2024,multisig-5-of-7-all-compressed,its own script was spent before,2024,1101,51554818
+p2wsh,2024,multisig-5-of-7-all-compressed,its own script was spent before,2025,20,65860769
+p2wsh,2024,multisig-6-of-6-all-compressed,its own script was spent before,2025,1,4088
+p2wsh,2024,multisig-8-of-13-all-compressed,its own script was spent before,2024,1,546
+p2wsh,2024,multisig-8-of-15-all-compressed,its own script was spent before,2024,22,11975
+p2wsh,2024,multisig-8-of-15-all-compressed,its own script was spent before,2025,88,47409
+p2wsh,2024,multisig-8-of-15-all-compressed,its own script was spent before,2026,190,89939011
+p2wsh,2024,other,its own script was spent before,2024,3545,1245468307
+p2wsh,2024,other,its own script was spent before,2025,1290,122487765901
+p2wsh,2024,other,its own script was spent before,2026,290,73551257101
+p2wsh,2024,other,the key was shown elsewhere,2024,1,546
+p2wsh,2025,multisig-1-of-1-all-compressed,its own script was spent before,2025,308,1210573
+p2wsh,2025,multisig-1-of-1-all-compressed,its own script was spent before,2026,23,563000
+p2wsh,2025,multisig-1-of-2-all-compressed,its own script was spent before,2025,1474,258293681
+p2wsh,2025,multisig-1-of-2-all-compressed,its own script was spent before,2026,1548,518315313
+p2wsh,2025,multisig-1-of-3-all-compressed,its own script was spent before,2025,1,3000
+p2wsh,2025,multisig-1-of-4-all-compressed,its own script was spent before,2025,1,200622
+p2wsh,2025,multisig-1-of-4-all-compressed,its own script was spent before,2026,2,102775
+p2wsh,2025,multisig-2-of-2-all-compressed,its own script was spent before,2025,5248,7611796065
+p2wsh,2025,multisig-2-of-2-all-compressed,its own script was spent before,2026,2508,6162261776487
+p2wsh,2025,multisig-2-of-2-all-compressed,the key was shown elsewhere,2025,1,9527
+p2wsh,2025,multisig-2-of-3-all-compressed,its own script was spent before,2025,46158,1356734778716
+p2wsh,2025,multisig-2-of-3-all-compressed,its own script was spent before,2026,49148,1578295736519
+p2wsh,2025,multisig-2-of-4-all-compressed,its own script was spent before,2025,686,10481236583
+p2wsh,2025,multisig-2-of-4-all-compressed,its own script was spent before,2026,59,1513273192
+p2wsh,2025,multisig-2-of-5-all-compressed,its own script was spent before,2025,5,105387545
+p2wsh,2025,multisig-2-of-5-all-compressed,its own script was spent before,2026,16,491610292
+p2wsh,2025,multisig-2-of-6-all-compressed,its own script was spent before,2026,5,8814000
+p2wsh,2025,multisig-2-of-8-all-compressed,its own script was spent before,2026,1,3976
+p2wsh,2025,multisig-3-of-3-all-compressed,its own script was spent before,2025,44,885860455
+p2wsh,2025,multisig-3-of-3-all-compressed,its own script was spent before,2026,8,35075921
+p2wsh,2025,multisig-3-of-4-all-compressed,its own script was spent before,2025,56,1507636246
+p2wsh,2025,multisig-3-of-4-all-compressed,its own script was spent before,2026,42,9646980
+p2wsh,2025,multisig-3-of-5-all-compressed,its own script was spent before,2025,130,61632306461
+p2wsh,2025,multisig-3-of-5-all-compressed,its own script was spent before,2026,250,260214926270
+p2wsh,2025,multisig-3-of-6-all-compressed,its own script was spent before,2025,29,2572879
+p2wsh,2025,multisig-3-of-6-all-compressed,its own script was spent before,2026,226,216316023885
+p2wsh,2025,multisig-3-of-7-all-compressed,its own script was spent before,2025,2,310952183
+p2wsh,2025,multisig-3-of-7-all-compressed,its own script was spent before,2026,50,80362295312
+p2wsh,2025,multisig-3-of-8-all-compressed,its own script was spent before,2025,3,344834240
+p2wsh,2025,multisig-4-of-4-all-compressed,its own script was spent before,2025,1,84701
+p2wsh,2025,multisig-4-of-5-all-compressed,its own script was spent before,2025,2,10041432
+p2wsh,2025,multisig-4-of-5-all-compressed,its own script was spent before,2026,1,13914400
+p2wsh,2025,multisig-4-of-6-all-compressed,its own script was spent before,2025,1,29102
+p2wsh,2025,multisig-4-of-7-all-compressed,its own script was spent before,2025,44,505000041396
+p2wsh,2025,multisig-4-of-7-all-compressed,its own script was spent before,2026,73,239662219886
+p2wsh,2025,multisig-4-of-8-all-compressed,its own script was spent before,2025,1,330
+p2wsh,2025,multisig-7-of-7-all-compressed,its own script was spent before,2025,1,500
+p2wsh,2025,other,its own script was spent before,2025,1141,1832119973
+p2wsh,2025,other,its own script was spent before,2026,68,3018000572
+p2wsh,2026,multisig-1-of-1-all-compressed,its own script was spent before,2026,236,18939708
+p2wsh,2026,multisig-1-of-2-all-compressed,its own script was spent before,2026,808,2002481379
+p2wsh,2026,multisig-1-of-3-all-compressed,its own script was spent before,2026,33,58233533
+p2wsh,2026,multisig-1-of-4-all-compressed,its own script was spent before,2026,2,1765939
+p2wsh,2026,multisig-1-of-5-all-compressed,its own script was spent before,2026,1,343
+p2wsh,2026,multisig-10-of-10-all-compressed,its own script was spent before,2026,2,12359
+p2wsh,2026,multisig-15-of-15-all-compressed,its own script was spent before,2026,1,4613
+p2wsh,2026,multisig-2-of-15-all-compressed,its own script was spent before,2026,1,3614
+p2wsh,2026,multisig-2-of-2-all-compressed,its own script was spent before,2026,3226,3299740690527
+p2wsh,2026,multisig-2-of-3-all-compressed,its own script was spent before,2026,89294,2247700269086
+p2wsh,2026,multisig-2-of-4-all-compressed,its own script was spent before,2026,56,12980735269
+p2wsh,2026,multisig-2-of-5-all-compressed,its own script was spent before,2026,118,133682087
+p2wsh,2026,multisig-2-of-6-all-compressed,its own script was spent before,2026,4,46098219
+p2wsh,2026,multisig-3-of-3-all-compressed,its own script was spent before,2026,579,21127533132
+p2wsh,2026,multisig-3-of-4-all-compressed,its own script was spent before,2026,1969,17605484452
+p2wsh,2026,multisig-3-of-5-all-compressed,its own script was spent before,2026,573,51787742259
+p2wsh,2026,multisig-3-of-6-all-compressed,its own script was spent before,2026,45,1364324228
+p2wsh,2026,multisig-3-of-7-all-compressed,its own script was spent before,2026,72,937943009089
+p2wsh,2026,multisig-3-of-8-all-compressed,its own script was spent before,2026,2,154004
+p2wsh,2026,multisig-3-of-9-all-compressed,its own script was spent before,2026,4,111165507
+p2wsh,2026,multisig-4-of-5-all-compressed,its own script was spent before,2026,3,861914818
+p2wsh,2026,multisig-4-of-6-all-compressed,its own script was spent before,2026,19,56791
+p2wsh,2026,multisig-4-of-7-all-compressed,its own script was spent before,2026,8,38338461653
+p2wsh,2026,multisig-5-of-5-all-compressed,its own script was spent before,2026,8,46859
+p2wsh,2026,multisig-5-of-6-all-compressed,its own script was spent before,2026,2,1092
+p2wsh,2026,multisig-5-of-7-all-compressed,its own script was spent before,2026,1,33436
+p2wsh,2026,multisig-5-of-8-all-compressed,its own script was spent before,2026,2,147983
+p2wsh,2026,multisig-6-of-8-all-compressed,its own script was spent before,2026,12,40952554
+p2wsh,2026,other,its own script was spent before,2026,33830,327076038153

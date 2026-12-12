@@ -1,0 +1,47 @@
+PASS  first-paid, p2pkh: exposed coins and satoshis equal the summary's
+PASS  first-paid, p2pkh: all coins and satoshis equal the type table's
+PASS  first-paid, p2wpkh: exposed coins and satoshis equal the summary's
+PASS  first-paid, p2wpkh: all coins and satoshis equal the type table's
+PASS  first-paid, p2sh: exposed coins and satoshis equal the summary's
+PASS  first-paid, p2sh: all coins and satoshis equal the type table's
+PASS  first-paid, p2wsh: exposed coins and satoshis equal the summary's
+PASS  first-paid, p2wsh: all coins and satoshis equal the type table's
+PASS  first-paid: scripts sum to the snapshot's distinct hashed scripts
+PASS  first-paid: exposed satoshis by class and year equal the tool's exposed-hashed table, cell by cell
+PASS  before-or-after, p2pkh: coins and satoshis equal the summary's exposed
+PASS  before-or-after, p2wpkh: coins and satoshis equal the summary's exposed
+PASS  before-or-after, p2sh: coins and satoshis equal the summary's exposed
+PASS  before-or-after, p2wsh: coins and satoshis equal the summary's exposed
+
+exposed coins by the order of creation and first publication:
+  before: 6,916,390 coins (15.73%), 451,264.99 BTC (8.54%)
+  same block: 3,227,209 coins (7.34%), 242,789.22 BTC (4.59%)
+  after: 33,824,037 coins (76.93%), 4,591,335.08 BTC (86.87%)
+  p2pkh: after 81.4%
+  p2wpkh: after 84.8%
+  p2sh: after 88.9%
+  p2wsh: after 97.7%
+
+hashed value by the period in which the script was first paid:
+  2009 to 2011: exposed 15,898 scripts, 115,447.48 BTC (2.18% of exposed); not exposed 392,484 scripts, 440,632.27 BTC (3.41%); exposed share 20.8%
+  2012 to 2013: exposed 541,277 scripts, 126,940.35 BTC (2.40% of exposed); not exposed 636,859 scripts, 548,856.83 BTC (4.25%); exposed share 18.8%
+  2014 to 2016: exposed 1,153,725 scripts, 135,298.05 BTC (2.56% of exposed); not exposed 3,646,694 scripts, 602,827.10 BTC (4.66%); exposed share 18.3%
+  2017 to 2019: exposed 1,467,017 scripts, 1,020,757.02 BTC (19.31% of exposed); not exposed 8,182,924 scripts, 1,443,148.71 BTC (11.16%); exposed share 41.4%
+  2020 to 2022: exposed 1,950,593 scripts, 939,658.22 BTC (17.78% of exposed); not exposed 10,267,810 scripts, 1,823,163.91 BTC (14.10%); exposed share 34.0%
+  2023 to 2026: exposed 3,847,592 scripts, 2,947,288.18 BTC (55.76% of exposed); not exposed 19,887,782 scripts, 8,070,510.24 BTC (62.42%); exposed share 26.8%
+PASS  periods cover every row
+  first paid 2009 to 2011: exposed 115,447.48 BTC (2.18%), not exposed 440,632.27 BTC (3.41%)
+  first paid 2009 to 2013: exposed 242,387.83 BTC (4.59%), not exposed 989,489.10 BTC (7.65%)
+  first paid 2020 to 2026: exposed 3,886,946.39 BTC (73.54%), not exposed 9,893,674.16 BTC (76.52%)
+
+exposed value older than BIP 32: P2PK created 2009 to 2011 1,690,600.40 BTC (99.28% of P2PK) + exposed hashed on scripts first paid 2009 to 2011 115,447.48 = 1,806,047.88 BTC, 93.6% of it P2PK
+PASS  p2pk by key: the pass over the snapshot saw the same coins, satoshis and P2PK totals
+PASS  concentration: its exposed and unexposed totals equal the tables'
+PASS  coins per script, p2pkh: coins and satoshis equal the type table's
+PASS  coins per script, p2wpkh: coins and satoshis equal the type table's
+PASS  coins per script, p2sh: coins and satoshis equal the type table's
+PASS  coins per script, p2wsh: coins and satoshis equal the type table's
+PASS  coins per script: scripts sum to the snapshot's distinct hashed scripts
+  scripts holding several coins: 1,267,001,255,783,103 satoshis, 12,670,012.56 BTC
+
+RESULT PASS

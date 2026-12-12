@@ -1,0 +1,11 @@
+Matched BIP 143 digest; surviving pairs 127/127 after removal, reversal, sponsorship and fee change.
+Changing the paired value by one satoshi or changing the destination changed that input's digest.
+Illustrative all-or-nothing batch survival for 128 independent inputs, each 99% likely unspent: 0.2762516676992086031162215252
+CHECKED byte-identical results.tsv: 127565 bytes, sha256 c2eb17eb492492aac982684193a4a707c2544e13eff05af91fbf0da31d0caf20
+CHECKED byte-identical sizes.json: 604 bytes, sha256 fc4ded7877a6513afcb81bf5c2c663865ee4d3bc087eba9756b56ed114bf884e
+CHECKED byte-identical REPORT.md: 80977 bytes, sha256 3408b8e3fbd829b6d015b5d9354624ca7367935f99cdeca9d068db73b7ddf081
+CHECKED original results.tsv digest and all original root and signature fingerprints.
+CHECKED 12 source hashes, 315 unique result rows, reference output, rule fixtures, exact small distributions.
+wall 10.220 s
+
+Exit code 0

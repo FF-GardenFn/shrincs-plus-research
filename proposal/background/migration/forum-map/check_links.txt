@@ -1,0 +1,5 @@
+Index matches 72 topics, 48 tagged, 183 distinct handles.
+Recorded readings in all 17 questions, 159 confirmed, 12 weak, 2 wrong.
+OK. 816 posts, 17 questions, 516 distinct links, 2153 citations, 21 quotations.
+
+Exit code 0

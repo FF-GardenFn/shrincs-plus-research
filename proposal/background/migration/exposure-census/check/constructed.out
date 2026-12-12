@@ -1,0 +1,6 @@
+by-type          cells expected    4  tool    4  differing 0
+hashed-all       cells expected    6  tool    6  differing 0
+exposed-hashed   cells expected   12  tool   12  differing 0
+p2pk             cells expected    0  tool    0  differing 0
+snapshot coins 18; exposed hashed coins expected 16; crafted cases 18
+INDEPENDENT CHECK PASS

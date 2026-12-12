@@ -1,0 +1,468 @@
+# Keys and scripts already published at block {block}
+
+**Question.** [seed-cat](https://delvingbitcoin.org/t/676-byte-knowledge-asymmetry-utxo-rescue-and-stateless-lattice-pq-mpc-for-legacy-supply-migration/3116/2) asked how much predates BIP 32.
+[duncan0k](https://delvingbitcoin.org/t/post-quantum-recovery-framework/3099/2) had counted how much was already public, without a split by age.
+We measured the year a script was first paid, the year each unspent output was created and the first
+block that showed a matching key or script. Those dates can occur in different orders.
+
+**Result.** At block **{block}**, {exposed} BTC ({exposed_pct} of unspent value) had a visible key by
+type or a matching publication on Bitcoin under the rules below. The scale agrees with the
+[earlier counts](../earlier-measurements/). The two splits we add are the order of payment and
+publication across the unspent set, and first payment year for both matched and unmatched scripts.
+
+Of the {hit} BTC in matched hash outputs, **{after} BTC** arrived in a later block than the first
+publication. Scripts first paid through 2011 account for **{old_hit} BTC** of this matched value.
+P2PK outputs created through 2011 add **{early_pk} BTC**. These are dates on the chain.
+They do not identify a derivation, a backup, a person or a decision to migrate.
+
+[Publication rule](#the-publication-rule) | [Payment order](#payment-before-or-after-publication) |
+[Script age](#the-age-of-the-script-and-of-the-coin) | [P2PK](#p2pk) |
+[Coins per script](#coins-per-script) | [Comparison](#comparison-with-earlier-measurements) |
+[Commands](#repeating-the-pass) | [Files](#checks-and-files)
+
+**Check the figures.** From this folder the following commands need only the files here.
+
+```sh
+python3 -I -B crosscheck.py
+python3 -I -B extra_totals.py
+python3 -I -B verify_readme.py
+python3 -I -B check/offline.py
+python3 -I -B check/queries.py
+python3 -I -B check/check.py census/census.py --constructed
+```
+
+The [full pass](#repeating-the-pass) needs an unpruned archive and a snapshot.
+[RUNS.md](RUNS.md) records the order, elapsed times and printed counts.
+
+## What we counted
+
+A coin is one unspent transaction output at the base block. Value means the sum of these outputs,
+including coinbase outputs. The denominator throughout the first table is **{supply_sat} satoshis**.
+We round each BTC amount independently to two decimals unless the source gives less precision. We count each
+coin once even when several publications match.
+
+{snapshot}
+
+The first check compares [our type table](tables/by-type.csv) with
+[Written in Bitcoin](https://github.com/SpdVpr/written-in-bitcoin-data) at the same block.
+All rows agree in both integer columns. The public exposure column uses type only.
+
+{types}
+
+Excluding nonstandard, unknown witness and anchor (P2A) removes {other_n} outputs. This gives
+**{modeled}** outputs, of which **{visible_n}** are visible by type, reproducing the rounded counts in
+[vnprc's study](https://delvingbitcoin.org/t/covenants-can-smooth-a-pq-migration-but-cannot-make-it-cheap/3489/1).
+
+## The publication rule
+
+- **Visible in the output.** Count P2PK, P2TR and bare multisig by type. In Taproot the output point is
+  visible regardless of how the internal key was obtained. Other unclassified outputs stay separate.
+- **Targets.** For P2PKH and P2WPKH the target is HASH160 of a serialized key. For P2SH it is HASH160 of
+  a redeem script and for P2WSH it is SHA-256 of a witness script. HASH160 applies RIPEMD-160 to SHA-256.
+  The script class and the full 20 or 32 bytes must agree. A prefix hit only saves work.
+- **History.** Follow the base hash back to genesis. Include the base block. Count each selected block
+  once, including outputs later spent. Record the lowest payment height and the lowest publication height
+  for each target. A publication can precede the first payment. A later payment to the same script shares
+  that history. Repeated payments alone do not publish a key.
+- **Keys.** Read each complete push in a non-coinbase scriptSig, every witness item, bare P2PK and
+  each key in bare multisig. Accept 33 bytes starting with 02 or 03, or 65 starting with 04, 06 or 07
+  (hex). Try the bytes as given. For a 65-byte string also try compressed, uncompressed and hybrid
+  encodings of those coordinates with the parity of y. We do not expand compressed keys or try the
+  opposite point. For each encoding test both key-hash classes and the P2SH hash of the corresponding
+  version-zero key-hash program.
+- **Scripts.** Test the final push of scriptSig for P2SH and the last witness item for P2WSH, also
+  testing the P2SH wrapper of that witness program. With at least two witness items and a last one
+  starting with hex 50, use the preceding item as the script candidate. Check complete key pushes
+  inside either candidate, including nonstandard scripts. A malformed final push cannot supply a
+  redeem script. Earlier complete key pushes still count.
+- **Kind and time.** Label a matched key by the encoding that matched. Label a script as a wrapped
+  witness program, a recognized multisig with threshold, key count and compression, or other.
+  On a tie at the first height use the lowest kind number in [state.py](census/btcensus/state.py).
+  Compare heights for order, leaving equal heights separate. Read calendar years in UTC from the block
+  headers at those heights. Header times need not increase.
+
+**Where the publication occurred.** The scan infers a spend from the same script from input shape.
+The following rules choose at most one such candidate per input.
+
+| What the input contains | Own candidate |
+|---|---|
+| Last scriptSig push is a key, no witness | P2PKH of exactly that serialization |
+| Other final scriptSig push | P2SH of the pushed bytes, including a pushed witness program |
+| Empty scriptSig, two witness items ending in a key | P2WPKH of that serialization |
+| Empty scriptSig, other nonempty witness | P2WSH of the script candidate above |
+
+Other matches include keys in scripts, bare outputs, re-encodings and matches through another class.
+The scan retains both flags. Any own match takes precedence in the CSV route column, even if it came
+later. The route is an inference because we did not look up each previous output. An input spending a
+different script can have the same shape. The coin in the snapshot is still unspent.
+
+**Limits.** These rules check byte shapes. They do not validate every point, execute a script or establish
+that a spend is possible. A script can conceal keys or require several signatures. We do not interpret
+Taproot x-only keys, control blocks or leaves to find further matches. The generic witness rules still
+run. A key can be constructed by a program or published in an unchecked position. Mempool transactions,
+stale blocks, disclosures outside the chain and [other chains](https://delvingbitcoin.org/t/a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains/3255/1) are outside this measurement.
+A missing match means only that this search found none at the positions checked. It cannot be mapped to the negative level of
+[duncan0k's draft](https://delvingbitcoin.org/t/standardizing-an-exposure-classification-for-existing-outputs-pre-bip/2866/1). A break of the elliptic-curve signatures would not by itself supply
+every other condition of a script.
+
+## Matched hash outputs
+
+Of {scripts} funded scripts, {hit_s} ({hit_s_pct}) have a match. They account for {hit_n} of
+{hashed_n} coins ({hit_n_pct}) and {matched_value_pct} of {hashed} BTC. The last two columns
+partition matched value. The share in each row is of all value in that class.
+
+{classes}
+
+{routes}
+
+An own match occurs for {own_n} coins on {own_s} scripts. The remaining {away_n} coins on
+{away_s} scripts match only elsewhere on Bitcoin. The two amounts are {own_sat} and {away_sat}
+satoshis respectively. The separate flag balances in the query are rounded.
+
+### What was shown
+
+{kinds}
+
+The first four rows make up the single-key forms ({single_share} of matched value). A wrapped
+key-hash program can be revealed without showing its inner key. For {rest} BTC the first match
+was another script form. We recognize multisig for {multi_pct} of that remainder. The largest
+recognized multisig kind by value is P2WSH 3-of-5. The wrapped P2WSH row is in the remainder.
+We do not infer its inner threshold from the wrapper.
+
+### Concentration
+
+We sum the coins of each script and sort balances from largest to smallest within each group.
+The entry is the smallest number of scripts reaching the stated share.
+
+{concentration}
+
+{bands}
+
+These bands give the share of the matched balance in each band. To compare with a share of all
+hashed value within a band, we also use the unmatched balances in the
+[concentration query](tables/extra/extra-concentration.txt). Matched value accounts for {low_share}
+below 1,000 BTC, {large_share} from 1,000 BTC and {largest_share} from 10,000 BTC, using the printed cents.
+
+Each lower endpoint is included. The upper endpoint is excluded. The last two bands together give
+{large_s} scripts and about {large} BTC, adding balances printed to cents.
+[shridlock](https://delvingbitcoin.org/t/pqc-output-type-discussion/2749/48) had already measured concentration on spent-from addresses.
+
+## Payment before or after publication
+
+[shridlock](https://delvingbitcoin.org/t/pqc-output-type-discussion/2749/48) measured reuse in a window of new P2WPKH outputs.
+[LearnBitcoin.com](https://delvingbitcoin.org/t/after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now/3197/10) gave a later example of a large payment after a small spend.
+[sorukumar](https://delvingbitcoin.org/t/practical-quantum-safe-bitcoin/3228/4) counted later receipts on used one-time locks.
+Here we compare the creation height of every matched unspent hash output with the first matching
+height anywhere in the selected chain.
+
+{order}
+
+The later payments account for **{after_value_pct} of value and {after_coins_pct} of coins** after rounding.
+By class the later shares of matched value are {after_classes}. A coin in the first row need not be
+change left by a spend. A match elsewhere also puts it in that row. A later payment does not show
+who selected the address or whether anyone can still spend it.
+
+## The age of the script and of the coin
+
+The first table assigns every coin to the first payment to its script, even when that payment has
+since been spent. The last column divides matched BTC by all hashed BTC in the row.
+
+{payments}
+
+Since 2020 the first-payment rows account for {recent_hit} BTC ({recent_hit_share} of matched value)
+and {recent_miss} BTC ({recent_miss_share} of unmatched value). Scripts first paid before 2012
+account for {old_paid} BTC, of which {old_hit} BTC matched and {old_miss} BTC did not.
+
+In the next table the first three numerical columns group by the creation of the coin instead.
+The last column regroups the matched value by the first publication. It can include payments made
+in a different period. The full joint breakdown by first payment, creation, class, route and kind
+is in [exposed-hashed.csv](tables/exposed-hashed.csv).
+
+{creation}
+
+## P2PK
+
+{pk_years}
+
+The run notes describe [Written in Bitcoin's year table](tables/public/quantum-by-year-2026-12-06.csv)
+as grouping by 1,000-block intervals. The CSV gives years only. With header times the 2009 row is {pk_shift} BTC larger. Our 2010 and 2011 rows are
+{pk_2010} and {pk_2011} BTC smaller. Both methods give **{early_pk_sat} satoshis** for 2009 through
+2011 and **{p2pk_sat} satoshis** in all. Each difference above uses unrounded inputs.
+
+The origin and key encoding rows partition P2PK separately.
+
+{pk_breakdown}
+
+Creation through 2011 accounts for {early_pk} BTC ({early_pct}). Across all years, {reward_n}
+coinbase outputs account for {reward} BTC ({reward_share}). Of these, {early_cb_n} outputs worth
+{early_cb} BTC date from 2009 and 2010. We count distinct serialized P2PK keys in another pass
+over the snapshot. There are {keys}.
+
+{pk_sizes}
+
+Exactly 50 BTC occurs on {fifty} keys with {fifty_btc} BTC in all. There are {fifty_out} individual
+outputs of that size. A key can have more than one output. The largest balance is {largest_pk} BTC,
+all in one output.
+
+**Before BIP 32.** Add {early_pk} BTC in P2PK created through 2011 to {old_hit} BTC on matched hash
+scripts first paid through 2011. That gives **{bound} BTC** ({bound_sat} satoshis), {bound_share}
+in P2PK. The first payment dates the script. A coin currently paying it can be much younger.
+The sum measures two specified groups. Other visible types are outside this sum. It gives no count
+of recoverable coins.
+
+## Coins per script
+
+All four hash types enter, including those with no match. The saved query gives whole BTC by band.
+
+{buckets}
+
+The {many_s} scripts with several coins ({many_s_pct}) account for {many_n} outputs ({many_n_pct})
+and about {many} BTC ({many_pct}). This estimate subtracts the rounded single-coin band from the
+rounded total. Adding the independently rounded bands gives {band_sum} BTC. The exact total is
+{hashed_sat} satoshis. The saved output cannot recover band amounts to cents. A later run of [the same query printing integers](queries/coins_per_script_exact.py) gives
+[the exact bands](tables/extra/extra-coins-per-script.csv): the scripts with several coins hold
+1,267,001,255,783,103 satoshis, 12,670,012.56 BTC.
+
+If one signature could cover every output paying the same script in one transaction, the count
+would fall from {hashed_n} to {scripts}, saving {saved} signatures ({reduction}). This arithmetic
+ignores transaction limits and multisig requirements. [billymcbip's OP_CC](https://delvingbitcoin.org/t/op-cc-a-simple-introspection-opcode-to-enable-cheaper-consolidations/2177/1) needs a
+suitable spending path. An existing output cannot acquire a new leaf retroactively.
+
+## Comparison with earlier measurements
+
+The relative change uses the earlier value as denominator. These are comparisons across blocks,
+apart from the type check above.
+
+{differences}
+
+[duncan0k](https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088/1) counted {gap_a} blocks earlier. His key tables cover six encodings. Our matched
+total is {change_hit} higher. [shridlock's revised count](https://delvingbitcoin.org/t/a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains/3255/1), with the value also reported
+by [sorukumar](https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088/5), is {gap_b} blocks earlier. We find {more_funded} more funded scripts,
+{fewer_own} fewer with an own match and {change_own} less value on them. These comparisons confirm
+the scale. Individual classes differ by more than the aggregate. Neither the spent-from gap nor the
+difference between {list_away} and {away_s} elsewhere-only matches has been reconciled.
+
+Against [shridlock's P2PK count](https://delvingbitcoin.org/t/2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026/3199/1), we find {fewer_p2pk} fewer outputs and {fewer_keys}
+fewer keys. The value difference to cents equals {rewards} rewards of 50 BTC. This does not count
+spends. The [earlier reconciliation](https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088/4) ends at his snapshot and his
+[reward follow-up](https://delvingbitcoin.org/t/2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026/3199/8) extends past ours.
+
+The table keeps each earlier rule and height. A different height can change a balance even when
+the rules agree. Unless a row reports an equality or an explained difference, the amount of the
+gap is **not reconciled**. [Earlier measurements](../earlier-measurements/) gives the classification
+history, the same-height comparisons and the separate counts of spending activity.
+
+{comparison}
+
+The age bands of [shridlock](https://delvingbitcoin.org/t/pqc-output-type-discussion/2749/48) are rolling years. We cannot reconstruct those dates from
+calendar years. We also cannot turn a [repeat signing rate](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/32), a [flow of P2PK spends](https://delvingbitcoin.org/t/2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026/3199/3),
+a [two-list intersection](https://delvingbitcoin.org/t/a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains/3255/11) or [disclosures on other chains](https://delvingbitcoin.org/t/a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains/3255/8) into a comparable balance
+with these files. The two later Bitcoin lists differ over [encodings and coverage](https://delvingbitcoin.org/t/a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains/3255/13).
+The same-height difference between [sorukumar](https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088/5) and duncan0k has a separate explanation
+in the key extraction and witness filters. Our run cannot settle their remaining differences.
+
+## Repeating the pass
+
+Run from this folder with Python 3.11 or later on a POSIX system with SQLite and RIPEMD-160 in
+the standard library. Use a fresh work directory. The node and release verification commands below
+describe the original prerequisites. The analysis itself runs offline.
+
+### Release and snapshot
+
+We used [Bitcoin Core {run[release]}](https://bitcoincore.org/bin/bitcoin-core-{run[release]}/),
+`bitcoin-{run[release]}-x86_64-linux-gnu.tar.gz`. Before unpacking we required the archive and the exact
+entry in `SHA256SUMS` to agree with this SHA-256.
+
+```
+{run[archive_sha256]}
+```
+
+We pinned the hash after checking the checksum file under {builders} builders' signatures. At installation
+we required valid signatures by at least {run[required_builders]} distinct pinned primary keys and rejected
+any bad signature. Expired and revoked signatures or keys did not count. The fingerprints are in
+[run.json](tables/run.json). For the repeat check put the archive, checksum file and detached
+`SHA256SUMS.asc` in `release/` and a clean checkout of the
+[builder keys](https://github.com/bitcoin-core/guix.sigs/tree/{run[keys_commit]}/builder-keys)
+in `guix.sigs/` at the pinned revision. Use a fresh keyring. Some signatures can be from unknown keys.
+Only status lines from a fresh verification are input to [release.py](check/release.py).
+
+```sh
+set -e
+test "$(git -C guix.sigs rev-parse HEAD)" = "{run[keys_commit]}"
+test -z "$(git -C guix.sigs status --porcelain)"
+mkdir -m 700 release/keyring
+export GNUPGHOME="$PWD/release/keyring"
+for key in guix.sigs/builder-keys/*.gpg
+do
+    gpg --batch --import "$key" || echo "Key not imported"
+done
+gpg --batch --status-fd 1 --verify release/SHA256SUMS.asc release/SHA256SUMS > release/status.txt || true
+python3 -I -B check/release.py release
+```
+
+Use the verified binaries for an unpruned mainnet sync. For a fresh sync the first command requests a
+stop at the base. Wait for that process to exit. The run reached {tip} on shutdown. Restart offline
+and use rollback so the file describes exactly the requested block. For an existing validated archive,
+start with the offline restart if the node has sufficient rollback history.
+
+```sh
+mkdir node archive
+bitcoind -datadir="$PWD/node" -blocksdir="$PWD/archive" -dbcache={run[dbcache]} -listen=0 -server=1 -stopatheight={height}
+bitcoind -datadir="$PWD/node" -blocksdir="$PWD/archive" -dbcache={run[dbcache]} -listen=0 -server=1 -connect=0 -dnsseed=0 -stopatheight=0 -daemonwait
+bitcoin-cli -datadir="$PWD/node" dumptxoutset "$PWD/utxo.dat" rollback '{{"rollback":{height}}}'
+bitcoin-cli -datadir="$PWD/node" stop
+```
+
+Check the returned base hash and UTXO set hash, in that order. The latter is the node's commitment
+to the set. The snapshot has {supply_n} coins and occupied {snapshot_bytes} bytes here.
+
+```
+{base}
+{run[txoutset_hash]}
+```
+
+Wait for shutdown. Keep the files unchanged, including `xor.dat`. The program follows parent hashes
+back to mainnet genesis and checks transaction Merkle roots. It relies on the node for consensus,
+proof of work, signatures, witness commitments and snapshot validity. Transaction IDs do not
+authenticate witness bytes.
+
+### Snapshot, pilot, scan and tables
+
+The snapshot step groups version-{params[snapshot_version]} coins by class, digest and creation height.
+The first check reads the database before any scan. The pilot selects evenly spaced files and saves
+complete checkpoints for reuse. Both scans index the headers. We process the selected transactions
+once across the two scans. Keep the same archive and work directory for both invocations.
+
+```sh
+python3 -I -B census/census.py snapshot --snapshot utxo.dat --work work --bitmap-bits {params[bitmap_bits]}
+python3 -I -B queries/first_check.py work/snapshot/coins.db work/snapshot/meta.json tables/public/quantum-by-type-2026-12-06.csv
+python3 -I -B census/census.py scan --blocks archive/blocks --work work --workers {params[workers]} --pilot {run[pilot_files]}
+python3 -I -B census/census.py scan --blocks archive/blocks --work work --workers {params[workers]}
+python3 -I -B census/census.py tables --work work --out repeat
+```
+
+The bitmap filters candidate observations. Workers reduce them to one record per tagged digest per
+file. The join checks full hashes in sorted order and keeps the minimum heights and both route flags.
+An interrupted scan can reuse completed files. The join removes checkpoints after success.
+The archived input supplied {files} block files, {blocks} selected blocks and {discarded_frames} discarded
+frames. The selected blocks contain **{transactions} transactions**, **{inputs} inputs** including
+coinbase, and **{outputs} outputs**. Coinbase inputs contribute no publication.
+
+{probes}
+
+The full scan reused {run[pilot_files]} pilot files and processed the remaining {pending}. A match in this
+diagnostic table is an observation. Repeated observations do not multiply the value.
+
+### Read-only queries
+
+Keep the databases and the original snapshot until the queries finish. The first query needs only
+the snapshot database and ran during the scan. The next three walk both databases. The last reads
+the snapshot itself. The comparison checks the four CSVs, the invariant fields in the summary and
+the five saved query reports. A different archive layout can change record counts and timings.
+
+```sh
+mkdir repeat/extra
+python3 -I -B queries/coins_per_script.py work/snapshot/coins.db > repeat/extra/coins-per-script-{height}.txt
+python3 -I -B queries/exposed_concentration.py work > repeat/extra/extra-concentration.txt
+python3 -I -B queries/first_paid_all.py work > repeat/extra/extra-first-paid.csv
+python3 -I -B queries/before_or_after.py work > repeat/extra/extra-before-after.csv
+PYTHONPATH=census python3 -B queries/p2pk_keys.py utxo.dat > repeat/extra/extra-p2pk-keys.txt
+python3 -I -B check/replay.py repeat
+```
+
+### Size and elapsed time
+
+The run used {params[workers]} processes for block files, {run[header_threads]} threads for the header index
+and a node cache setting of {dbcache} MiB during sync. The snapshot step peaked at {run[snapshot_peak_mb]} MB.
+The pilot recorded up to {run[pilot_peak_mb]} MB for one worker including its mapping of the shared bitmap.
+The run record does not give total installed memory or processor count.
+
+| Step | Time measured |
+|---|---|
+| Node snapshot | About {dump_min} minutes |
+| Snapshot database and bitmap | {snapshot_seconds} seconds |
+| Pilot header index | {run[pilot_headers_seconds]} seconds |
+| Full header index and remaining files | {header_and_scan_seconds} seconds |
+| Join | {join_seconds} seconds |
+| Write tables | About {tables_min} minutes |
+
+The full pass from {run[scan_start]} through {run[tables_end]} Eastern excludes sync, dump and pilot.
+Worker time sums to {worker_wall_sum_seconds} seconds elapsed and {worker_cpu_sum_seconds} CPU seconds
+across workers including the pilot files. These times overlap.
+
+**Disk.** In addition to the node's archive, undo data, chain state and snapshot, allow space for
+the work files. The sizing study assumed roughly {bench[archive_gb]} GB of block data and free space of
+{bench[fast_free_gb]} GB on the fast disk and {bench[slow_free_gb]} GB on the other volume. These are planning
+figures. The sort writes 45 bytes per coin ({sort_gb} GB) plus temporary merge space and a growing
+database. The snapshot database was about {run[db_gb]} GB. Sort runs are gone before the scan.
+The pilot projected {run[pilot_record_gb]} GB for checkpoints. We actually wrote {records} records,
+**{record_bytes} bytes** ({record_gb} GB). With up to {bitmap_gb} GB for the shared bitmap and an
+estimated {result_gb} GB for the result database, this gives roughly {work_gb} GB at join before
+overhead. Budget 20 GB of free work space for this density, in addition to the snapshot and node data. [RUNS.md](RUNS.md) gives the estimate and
+the distinction between the measured and budgeted space. For another archive, check the pilot's
+byte estimate before continuing. Use the same `--parts-dir` on both scans to move checkpoints
+to a separate volume.
+
+## Checks and files
+
+**Without the archive.** The commands at the top rerun the class and year checks, query totals,
+page computation, local tests, a small query check and the constructed comparison. The following commands reconstruct the
+first comparison from the type table and exercise the comparison program on the saved files.
+
+```sh
+python3 -I -B queries/first_check.py --tables
+python3 -I -B check/replay.py tables
+```
+
+The reconstruction is marked as such. The original pre-scan check requires the database.
+Passing `tables` to the replay program is only a test of the command. Use `repeat` to compare a new pass.
+The page check independently reads the saved measurements. It sums coins and integer satoshis by
+class, route, first payment, creation year and order where the tables overlap. It reads ranks and
+rounded balances at their saved precision. Recomputing the ranks from individual scripts requires
+the query. Run settings and earlier observations are transcribed inputs, separate from the chain
+totals. The [source check](../earlier-measurements/check_links.py) uses the forum export.
+With both pages beside each other and the forum export rebuilt by
+[the map's fetch script](../forum-map/fetch_forum.py), run the following command.
+
+```sh
+python3 -I -B ../earlier-measurements/check_links.py ../forum-map/forum-export
+```
+
+**Tests.** The [offline run](check/offline.out) passed {offline[tests]} tests. It lists the remaining
+tests by name. The [query test](check/queries.py) runs a small linked example through the pilot,
+scan and table writer, then checks all six query programs against the constructed history
+([output](check/queries.out)). The [separate reader](check/check.py) writes its own snapshot and computes expected
+cells without importing the scan. The [offline comparison](check/constructed.out) used {offline[constructed]}
+constructed outputs and found {offline[exposed]} matches, with every cell in agreement. It supplies
+a fixed public point and one publication in place of the real input. The original test used the
+public blocks as well. Its {independent[coins]:,} test coins included {independent[exposed]} matches.
+
+With access to the public sample, use the following commands. Only the first fetches data. It checks
+the raw files against the [pinned manifest](check/fixtures-MANIFEST.json). Use an unused work name.
+
+```sh
+python3 -I -B check/fetch_fixtures.py fixtures
+export CENSUS_INPUTS="$PWD/fixtures"
+(cd census && python3 -I -B -m unittest)
+(cd census && python3 -I -B tests/mutants.py)
+python3 -I -B check/check.py census/census.py fixtures full-check
+```
+
+| Folder or file | What it contains |
+|---|---|
+| [RUNS.md](RUNS.md) | Run record, test requirements and changes to the publication copy |
+| [census/](census/) and [tests](census/tests/) | Snapshot reader, scan, join, reporting and tests |
+| [check/](check/) | Independent comparison, test manifest, fetch and offline drivers, release and replay checks |
+| [queries/](queries/) | The six read-only queries, including the first check |
+| [tables/](tables/) | Four CSVs, [summary.json](tables/summary.json), [query results](tables/extra/), [run settings](tables/run.json) and [comparison inputs](tables/earlier.csv) |
+| [crosscheck.py](crosscheck.py) and [output](crosscheck.out) | Exact reconciliations, yearly figures and comparisons across heights |
+| [extra_totals.py](extra_totals.py) and [output](extra_totals.out) | Check of the first-payment and order queries against the pass |
+| [verify_readme.py](verify_readme.py), [page text](check/study.in) and [output](verify_readme.out) | Recompute the tables and prose figures and compare the entire page. Use `--print` to print the expected page. |
+| [Earlier measurements](../earlier-measurements/) | Original posts, definitions, revisions and differences |
+
+**Public data.** The [type](tables/public/quantum-by-type-2026-12-06.csv) and
+[year](tables/public/quantum-by-year-2026-12-06.csv) tables are unchanged copies from
+[Written in Bitcoin](https://github.com/SpdVpr/written-in-bitcoin-data), dated 2026-12-06,
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We used the project's MIT-licensed
+snapshot reader as format documentation. Our reader is separate. The comparisons and the other
+tables here are our calculations.

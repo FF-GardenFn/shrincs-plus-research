@@ -1,0 +1,37 @@
+{
+  "block_limit_WU": 4000000,
+  "relay_limit_WU": 400000,
+  "cutoff": 1000000,
+  "margin": 6,
+  "slots": 128,
+  "depth": 7,
+  "siblings_bytes": 32,
+  "proof_fields": [
+    4,
+    4,
+    1
+  ],
+  "proof_payload_bytes": 233,
+  "proof_output_bytes": 245,
+  "old_witness_items": 2,
+  "key_bytes": 32,
+  "control_bytes": 1,
+  "anchor_vB": {
+    "root": 157,
+    "record": 193
+  },
+  "later": [
+    {
+      "signature_bytes": 5777,
+      "stripped": 94,
+      "witness": 5820,
+      "vB": 1549
+    },
+    {
+      "signature_bytes": 548,
+      "stripped": 94,
+      "witness": 591,
+      "vB": 242
+    }
+  ]
+}

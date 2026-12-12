@@ -1,0 +1,3 @@
+OK. Active records and roots, changed terms, missing history, rollback, repair and cutoff.
+
+Exit code 0

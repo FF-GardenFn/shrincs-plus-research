@@ -1,0 +1,53 @@
+{
+  "runs": [
+    {
+      "script": "offline_migration_bip143_check.py",
+      "exit": 0,
+      "log": "digest"
+    },
+    {
+      "script": "rulecheck.py",
+      "exit": 0,
+      "log": "rulecheck"
+    },
+    {
+      "script": "sim.py",
+      "exit": 0,
+      "log": "simulation"
+    },
+    {
+      "script": "verify.py --data-only",
+      "exit": 0,
+      "log": "data"
+    },
+    {
+      "script": "runs.py",
+      "exit": 0,
+      "log": "runs"
+    },
+    {
+      "script": "verify.py",
+      "exit": 0,
+      "log": "verify"
+    },
+    {
+      "script": "verify_readme.py",
+      "exit": 0,
+      "log": "readme"
+    }
+  ],
+  "products": {
+    "results.tsv": {
+      "bytes": 127565,
+      "sha256": "c2eb17eb492492aac982684193a4a707c2544e13eff05af91fbf0da31d0caf20"
+    },
+    "sizes.json": {
+      "bytes": 604,
+      "sha256": "fc4ded7877a6513afcb81bf5c2c663865ee4d3bc087eba9756b56ed114bf884e"
+    },
+    "REPORT.md": {
+      "bytes": 80977,
+      "sha256": "3408b8e3fbd829b6d015b5d9354624ca7367935f99cdeca9d068db73b7ddf081"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+Needs block files tests.test_00_real.RealBlocks.test_real_blocks_and_sampled_inputs
+Needs block files tests.test_formats.ChainAndScripts.test_merkle_corruption
+Needs block files tests.test_pipeline.EndToEnd.test_cli_rejects_damage
+Needs block files tests.test_pipeline.EndToEnd.test_plain_and_xor
+Needs block files tests.test_pipeline.EndToEnd.test_reuse_file_checkpoints_after_join_interruption
+Needs block files tests.test_scale.Storage.test_pilot_reuses_evenly_spaced_checkpoints
+test_fork_and_gap (tests.test_formats.ChainAndScripts.test_fork_and_gap) ... ok
+test_publication_positions (tests.test_formats.ChainAndScripts.test_publication_positions) ... ok
+test_ripemd_diagnostic (tests.test_formats.ChainAndScripts.test_ripemd_diagnostic) ... ok
+test_script_classes (tests.test_formats.ChainAndScripts.test_script_classes) ... ok
+test_damage (tests.test_formats.SnapshotFormat.test_damage) ... ok
+test_key_hash_and_script_hash (tests.test_formats.SnapshotFormat.test_key_hash_and_script_hash) ... ok
+test_raw_and_exponents (tests.test_formats.SnapshotFormat.test_raw_and_exponents) ... ok
+test_special_pubkeys (tests.test_formats.SnapshotFormat.test_special_pubkeys) ... ok
+test_actual_branch_and_routes (tests.test_linked.Linked.test_actual_branch_and_routes) ... ok
+test_duplicated_odd_merkle_leaf (tests.test_linked.Linked.test_duplicated_odd_merkle_leaf) ... ok
+test_repeated_coins_share_one_observation (tests.test_linked.Linked.test_repeated_coins_share_one_observation) ... ok
+test_sparse_own_shape_needs_no_source (tests.test_linked.Linked.test_sparse_own_shape_needs_no_source) ... ok
+test_hash_each_preimage_once_in_input (tests.test_scale.Positions.test_hash_each_preimage_once_in_input) ... ok
+test_non_multisig_and_reencoding (tests.test_scale.Positions.test_non_multisig_and_reencoding) ... ok
+test_second_push_and_witness_items (tests.test_scale.Positions.test_second_push_and_witness_items) ... ok
+test_wrapped_is_own_only_if_actually_pushed (tests.test_scale.Positions.test_wrapped_is_own_only_if_actually_pushed) ... ok
+test_bitmap_fifth_byte (tests.test_scale.Storage.test_bitmap_fifth_byte) ... ok
+test_external_sort_loads_in_order (tests.test_scale.Storage.test_external_sort_loads_in_order) ... ok
+test_multiple_sort_runs_group_repeated_coins (tests.test_scale.Storage.test_multiple_sort_runs_group_repeated_coins) ... snapshot: 4 coins, 1 distinct hashed scripts, 30 satoshis
+ok
+test_reprocess_file_and_exact_join (tests.test_scale.Storage.test_reprocess_file_and_exact_join) ... snapshot: 13 coins, 7 distinct hashed scripts, 142 satoshis
+join: 11 per-file records, 12 payment and 18 publication matches
+join: 11 per-file records, 12 payment and 18 publication matches
+ok
+test_sorted_checkpoint_minima_and_replay (tests.test_scale.Storage.test_sorted_checkpoint_minima_and_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.766s
+
+OK

@@ -1,0 +1,5 @@
+Matched BIP 143 digest; surviving pairs 127/127 after removal, reversal, sponsorship and fee change.
+Changing the paired value by one satoshi or changing the destination changed that input's digest.
+Illustrative all-or-nothing batch survival for 128 independent inputs, each 99% likely unspent: 0.2762516676992086031162215252
+
+Exit code 0

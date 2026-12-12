@@ -1,0 +1,80 @@
+1. by class and exposure
+  p2pkh exposed: 3,874,102 scripts, 16,886,320 coins, 116005011674568 sats (1,160,050.12 BTC)
+  p2pkh not exposed: 16,961,790 scripts, 26,123,213 coins, 330035907038781 sats (3,300,359.07 BTC)
+  p2sh exposed: 1,050,918 scripts, 5,138,431 coins, 120228700075425 sats (1,202,287.00 BTC)
+  p2sh not exposed: 4,937,317 scripts, 6,243,999 coins, 244448338874577 sats (2,444,483.39 BTC)
+  p2wpkh exposed: 3,954,557 scripts, 21,502,474 coins, 214876668426328 sats (2,148,766.68 BTC)
+  p2wpkh not exposed: 19,995,430 scripts, 28,191,592 coins, 620304557403535 sats (6,203,045.57 BTC)
+  p2wsh exposed: 96,525 scripts, 440,411 coins, 77428548986172 sats (774,285.49 BTC)
+  p2wsh not exposed: 1,120,016 scripts, 2,387,014 coins, 98125103902025 sats (981,251.04 BTC)
+  all exposed: 8,976,102 scripts, 43,967,636 coins, 528538929162493 sats (5,285,389.29 BTC)
+  all not exposed: 43,014,553 scripts, 62,945,818 coins, 1292913907218918 sats (12,929,139.07 BTC)
+2. by balance of the script
+  exposed | under 0.001 BTC | 6,487,046 scripts | 935.49 BTC | 0.02% of the value
+  exposed | 0.001 to 0.01 BTC | 1,352,964 scripts | 4,767.20 BTC | 0.09% of the value
+  exposed | 0.01 to 0.1 BTC | 704,340 scripts | 24,358.67 BTC | 0.46% of the value
+  exposed | 0.1 to 1 BTC | 329,014 scripts | 103,221.04 BTC | 1.95% of the value
+  exposed | 1 to 10 BTC | 86,204 scripts | 228,015.05 BTC | 4.31% of the value
+  exposed | 10 to 100 BTC | 12,390 scripts | 339,172.91 BTC | 6.42% of the value
+  exposed | 100 to 1,000 BTC | 3,531 scripts | 1,062,838.81 BTC | 20.11% of the value
+  exposed | 1,000 to 10,000 BTC | 551 scripts | 1,274,799.09 BTC | 24.12% of the value
+  exposed | 10,000 and more BTC | 62 scripts | 2,247,281.02 BTC | 42.52% of the value
+  not exposed | under 0.001 BTC | 21,228,590 scripts | 4,431.72 BTC | 0.03% of the value
+  not exposed | 0.001 to 0.01 BTC | 10,395,233 scripts | 38,754.79 BTC | 0.30% of the value
+  not exposed | 0.01 to 0.1 BTC | 7,441,041 scripts | 250,072.93 BTC | 1.93% of the value
+  not exposed | 0.1 to 1 BTC | 3,123,668 scripts | 952,045.41 BTC | 7.36% of the value
+  not exposed | 1 to 10 BTC | 728,557 scripts | 1,793,355.68 BTC | 13.87% of the value
+  not exposed | 10 to 100 BTC | 82,002 scripts | 2,138,287.27 BTC | 16.54% of the value
+  not exposed | 100 to 1,000 BTC | 14,080 scripts | 3,979,344.42 BTC | 30.78% of the value
+  not exposed | 1,000 to 10,000 BTC | 1,350 scripts | 2,890,124.17 BTC | 22.35% of the value
+  not exposed | 10,000 and more BTC | 32 scripts | 882,722.69 BTC | 6.83% of the value
+3. concentration, largest scripts first
+  exposed: 8,976,102 scripts, 5,285,389.29 BTC
+    50% of the value is on the largest 125 scripts
+    90% of the value is on the largest 7,081 scripts
+    99% of the value is on the largest 276,009 scripts
+    the largest 10 hold 1,200,979.20 BTC, 22.72%
+    the largest 100 hold 2,519,751.53 BTC, 47.67%
+    the largest 1,000 hold 3,794,826.85 BTC, 71.80%
+    the largest 10,000 hold 4,833,996.47 BTC, 91.46%
+    the largest 100,000 hold 5,149,368.88 BTC, 97.43%
+    the largest 1,000,000 hold 5,278,123.59 BTC, 99.86%
+  not exposed: 43,014,553 scripts, 12,929,139.07 BTC
+    50% of the value is on the largest 7,073 scripts
+    90% of the value is on the largest 778,412 scripts
+    99% of the value is on the largest 6,672,886 scripts
+    the largest 10 hold 567,425.37 BTC, 4.39%
+    the largest 100 hold 1,331,503.38 BTC, 10.30%
+    the largest 1,000 hold 3,388,990.75 BTC, 26.21%
+    the largest 10,000 hold 7,110,790.75 BTC, 55.00%
+    the largest 100,000 hold 9,915,835.18 BTC, 76.69%
+    the largest 1,000,000 hold 11,843,935.94 BTC, 91.61%
+4. exposed scripts by coins held
+  one: 5,931,212 scripts, 642,599.63 BTC
+  two to ten: 2,598,202 scripts, 1,403,110.87 BTC
+  more than ten: 446,688 scripts, 3,239,678.79 BTC
+   exposed scripts by route flags (1 own script spent, 2 key shown elsewhere, 3 both)
+  flags 1: 8,086,478 scripts, 4,181,291.12 BTC
+  flags 2: 57,333 scripts, 2,615.66 BTC
+  flags 3: 832,291 scripts, 1,101,482.51 BTC
+5. the twenty largest exposed scripts
+  p2sh | 248,597.59 BTC | 5,118 coins | first paid 2018 | first shown 2018 | flags 3 | 0223e522dfc6656a8fda3d47b4fa53f7585ac758cd
+  p2sh | 195,854.64 BTC | 209 coins | first paid 2018 | first shown 2018 | flags 3 | 02d401a46b6d847399a45878b1f25f499aad959830
+  p2wsh | 157,010.08 BTC | 69 coins | first paid 2019 | first shown 2020 | flags 1 | 034364063fac8829a931a752ecd9049e43425e2cebf83681876c556002bf389b00
+  p2wpkh | 140,849.99 BTC | 66 coins | first paid 2023 | first shown 2023 | flags 1 | 01fd4a46f4339753fa2d58094400c9d9d05a8d9885
+  p2wsh | 96,932.41 BTC | 10 coins | first paid 2022 | first shown 2022 | flags 1 | 039760928a37f3a32806d75a3ab4048c60901ea9ce6abe37e6f459ab51e49355bd
+  p2wsh | 91,850.12 BTC | 19 coins | first paid 2021 | first shown 2022 | flags 1 | 036d490c8afb205cb251b377b0798094bd26643cc0833b94b5e09d2c08a98e9b80
+  p2pkh | 86,722.20 BTC | 3,166 coins | first paid 2022 | first shown 2022 | flags 1 | 006d57097a904ea9a39337d44d0254a9a36bff0f9d
+  p2sh | 68,200.01 BTC | 117 coins | first paid 2019 | first shown 2022 | flags 3 | 02cec49f4d16b05fe163e41b15856732d985d36277
+  p2wpkh | 60,657.51 BTC | 56 coins | first paid 2025 | first shown 2025 | flags 1 | 0179362b408fae96ca88e75c293df3d0a7abcdcddb
+  p2sh | 54,304.67 BTC | 298 coins | first paid 2022 | first shown 2022 | flags 1 | 02db3c50683a29ab188f80a11da3452b70b061710d
+  p2wpkh | 45,373.97 BTC | 76 coins | first paid 2026 | first shown 2026 | flags 1 | 017ca94c71659b55839d739c13cfada6d17583fd7a
+  p2wsh | 42,703.53 BTC | 152 coins | first paid 2024 | first shown 2024 | flags 1 | 03acbc9c7ce23509fa6a4f7cec0c88a24c53a42018bb842c4297919c0bc1066758
+  p2pkh | 42,252.58 BTC | 147 coins | first paid 2023 | first shown 2023 | flags 1 | 00f4ac4a8dd7e146240cdec9869c44386d04a2bd1d
+  p2pkh | 41,461.54 BTC | 1,408 coins | first paid 2025 | first shown 2025 | flags 1 | 009759f9e12f62447071e8e11d17834383ff6c350e
+  p2wpkh | 39,484.18 BTC | 35 coins | first paid 2025 | first shown 2025 | flags 1 | 012478e55ad5a72456409450e49b91bb52e6dd5c79
+  p2wpkh | 38,877.00 BTC | 1 coins | first paid 2025 | first shown 2025 | flags 1 | 017423550ff6bc057a1c6b9c6821bbce7fb41e08f1
+  p2wsh | 38,194.37 BTC | 52 coins | first paid 2024 | first shown 2024 | flags 1 | 03eab3cd0683f9554a66261793846f509ceaefd2cd4dfc20adf400689eb4addc09
+  p2sh | 37,926.98 BTC | 99 coins | first paid 2021 | first shown 2026 | flags 3 | 02cd49d5f5215aaaa0fdbf1bd2e454250edf8a54e2
+  p2wpkh | 31,643.40 BTC | 4,855 coins | first paid 2020 | first shown 2020 | flags 1 | 013156afc4249915008020f932783319f3e610b97d
+  p2pkh | 31,000.08 BTC | 269 coins | first paid 2010 | first shown 2010 | flags 1 | 0012d5a845f2b212ce0c3bd65a4035881d9219090e

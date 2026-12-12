@@ -1,0 +1,73 @@
+topic	title	url	posts	created	last_post	views
+1303	op_CAT vs op_CTV vs XMR	https://delvingbitcoin.org/t/op-cat-vs-op-ctv-vs-xmr/1303	3	2024-12-03	2024-12-30	336
+1584	Post Quantum Signatures and Scaling Bitcoin with STARKs	https://delvingbitcoin.org/t/post-quantum-signatures-and-scaling-bitcoin-with-starks/1584	1	2025-04-07	2025-04-07	607
+1730	Bitcoin and Quantum Computing	https://delvingbitcoin.org/t/bitcoin-and-quantum-computing/1730	7	2025-05-28	2025-08-29	1028
+1811	Changes to BIP-360 - Pay to Quantum Resistant Hash (P2QRH)	https://delvingbitcoin.org/t/changes-to-bip-360-pay-to-quantum-resistant-hash-p2qrh/1811	33	2025-07-07	2026-08-04	2335
+1854	Post-Quantum HD-Wallets, Silent Payments, Key Aggregation, and Threshold Signatures	https://delvingbitcoin.org/t/post-quantum-hd-wallets-silent-payments-key-aggregation-and-threshold-signatures/1854	4	2025-07-20	2026-03-12	859
+1929	Proposal: Per-Block Legacy Transition Budget as Quantum Mitigation (Soft Fork)	https://delvingbitcoin.org/t/proposal-per-block-legacy-transition-budget-as-quantum-mitigation-soft-fork/1929	1	2025-08-17	2025-08-17	147
+2111	Thoughts on a network policy for quantum-vulnerable UTXOs (long-exposure quantum attacks)	https://delvingbitcoin.org/t/thoughts-on-a-network-policy-for-quantum-vulnerable-utxos-long-exposure-quantum-attacks/2111	4	2025-11-17	2026-10-30	439
+2158	SHRINCS: 324-byte stateful post-quantum signatures with static backups	https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/2158	30	2025-12-11	2026-12-12	4591
+2168	A quantum resistance script only using op_ctv/op_txhash and no new signatures	https://delvingbitcoin.org/t/a-quantum-resistance-script-only-using-op-ctv-op-txhash-and-no-new-signatures/2168	5	2025-12-18	2026-02-20	729
+2177	OP_CC: A simple introspection opcode to enable cheaper consolidations	https://delvingbitcoin.org/t/op-cc-a-simple-introspection-opcode-to-enable-cheaper-consolidations/2177	16	2025-12-30	2026-02-07	686
+2241	Algorithm agility to defeat quantum and classical attacks on Bitcoin's signature algorithms	https://delvingbitcoin.org/t/algorithm-agility-to-defeat-quantum-and-classical-attacks-on-bitcoins-signature-algorithms/2241	1	2026-02-09	2026-02-09	229
+2275	A Discussion on Quantum-Resistant Upgrade Paths for Bitcoin	https://delvingbitcoin.org/t/a-discussion-on-quantum-resistant-upgrade-paths-for-bitcoin/2275	1	2026-02-20	2026-02-20	360
+2355	SHRIMPS: 2.5 KB post-quantum signatures across multiple stateful devices	https://delvingbitcoin.org/t/shrimps-2-5-kb-post-quantum-signatures-across-multiple-stateful-devices/2355	7	2026-03-27	2026-04-08	2396
+2409	BIP 360 + PQ authorization as a native Bitcoin PQ vault lane?	https://delvingbitcoin.org/t/bip-360-pq-authorization-as-a-native-bitcoin-pq-vault-lane/2409	1	2026-04-11	2026-04-11	159
+2419	Commit-Reveal for PQ Migration	https://delvingbitcoin.org/t/commit-reveal-for-pq-migration/2419	5	2026-04-15	2026-05-02	573
+2421	Active Sweeping of Vulnerable Outputs after Q-day	https://delvingbitcoin.org/t/active-sweeping-of-vulnerable-outputs-after-q-day/2421	1	2026-04-16	2026-04-16	178
+2467	Post-Quantum Migrations via Commit-then-Reveal (ala BIP16) - An Alternative to Sunsetting	https://delvingbitcoin.org/t/post-quantum-migrations-via-commit-then-reveal-ala-bip16-an-alternative-to-sunsetting/2467	1	2026-04-29	2026-04-29	181
+2498	QCAP: A Bitcoin-Native Quantum Canary Alert	https://delvingbitcoin.org/t/qcap-a-bitcoin-native-quantum-canary-alert/2498	9	2026-05-11	2026-05-14	817
+2514	Bird of Prey 2: non-malleable Schnorr + PQ signatures	https://delvingbitcoin.org/t/bird-of-prey-2-non-malleable-schnorr-pq-signatures/2514	10	2026-05-18	2026-07-05	766
+2522	PQC: Lattice-based signatures	https://delvingbitcoin.org/t/pqc-lattice-based-signatures/2522	3	2026-05-21	2026-05-28	286
+2524	Quantum Attack Game Theory	https://delvingbitcoin.org/t/quantum-attack-game-theory/2524	4	2026-05-21	2026-06-05	368
+2530	P2WOTS: Post Quantum UTXO Winternitz Signatures	https://delvingbitcoin.org/t/p2wots-post-quantum-utxo-winternitz-signatures/2530	6	2026-05-24	2026-05-28	414
+2552	Reconstruction of an estimate for computing discrete logarithms (descriptive title)	https://delvingbitcoin.org/t/pqc-googles-result-on-improving-shors-algorithm-reconstructed/2552	1	2026-06-03	2026-06-03	176
+2557	P2WOTS: Live Signet & Interactive Wallet Demo	https://delvingbitcoin.org/t/p2wots-live-signet-interactive-wallet-demo/2557	1	2026-06-04	2026-06-04	150
+2603	Public key recovery for EC leaves in P2MR (BIP-360)	https://delvingbitcoin.org/t/public-key-recovery-for-ec-leaves-in-p2mr-bip-360/2603	36	2026-06-06	2026-11-04	1437
+2645	Quantum Sunset Economics: a working paper analyzing PACT adoption	https://delvingbitcoin.org/t/quantum-sunset-economics-a-working-paper-analyzing-pact-adoption/2645	5	2026-06-24	2026-06-29	260
+2682	Empirical ML-DSA-87 data from a live SHA-256 PoW chain (relevant to BIP-360 / Witness V3 sizing discussion)	https://delvingbitcoin.org/t/empirical-ml-dsa-87-data-from-a-live-sha-256-pow-chain-relevant-to-bip-360-witness-v3-sizing-discussion/2682	1	2026-07-03	2026-07-03	202
+2702	Segwit commitment to post-quantum witness data?	https://delvingbitcoin.org/t/segwit-commitment-to-post-quantum-witness-data/2702	17	2026-07-10	2026-11-27	892
+2714	Post Quantum Recovery Of Hashed Addresses With No Confiscatory Risk	https://delvingbitcoin.org/t/post-quantum-recovery-of-hashed-addresses-with-no-confiscatory-risk/2714	2	2026-07-14	2026-07-24	723
+2749	PQC output type discussion	https://delvingbitcoin.org/t/pqc-output-type-discussion/2749	48	2026-07-27	2026-12-09	2923
+2751	BIP 360 (P2MR) implemented in Bitcoin Core on regtest: vector results, measurements, spec feedback	https://delvingbitcoin.org/t/bip-360-p2mr-implemented-in-bitcoin-core-on-regtest-vector-results-measurements-spec-feedback/2751	2	2026-07-28	2026-08-01	338
+2767	PQ-single-address-backup - BIP-38 for P2MR (bc1z) - 104-char encrypted backup format	https://delvingbitcoin.org/t/pq-single-address-backup-bip-38-for-p2mr-bc1z-104-char-encrypted-backup-format/2767	9	2026-08-04	2026-08-23	367
+2866	Standardizing an exposure classification for existing outputs (pre-BIP)	https://delvingbitcoin.org/t/standardizing-an-exposure-classification-for-existing-outputs-pre-bip/2866	14	2026-09-03	2026-09-26	561
+2875	Block-wide Signature Aggregation via SNARKs	https://delvingbitcoin.org/t/block-wide-signature-aggregation-via-snarks/2875	10	2026-09-04	2026-09-16	690
+2893	PQLN: Post-Quantum Security for the Bitcoin Lightning Network's Off-Chain Surfaces	https://delvingbitcoin.org/t/pqln-post-quantum-security-for-the-bitcoin-lightning-networks-off-chain-surfaces/2893	4	2026-09-16	2026-10-01	606
+2959	From peer-to-peer cash to elite settlement layer: is the 21M cap building a new aristocracy?	https://delvingbitcoin.org/t/from-peer-to-peer-cash-to-elite-settlement-layer-is-the-21m-cap-building-a-new-aristocracy/2959	2	2026-10-14	2026-12-09	240
+2970	A Novel Post-Quantum Approach: "Proof-Of-Decay" (Cryptographic Half-Life) for Unmigrated Dormant UTXOs	https://delvingbitcoin.org/t/a-novel-post-quantum-approach-proof-of-decay-cryptographic-half-life-for-unmigrated-dormant-utxos/2970	2	2026-10-23	2026-10-23	127
+3099	Post Quantum Recovery Framework	https://delvingbitcoin.org/t/post-quantum-recovery-framework/3099	3	2026-11-20	2026-12-06	1115
+3116	676-Byte Knowledge-Asymmetry UTXO Rescue and Stateless Lattice PQ-MPC for Legacy Supply Migration	https://delvingbitcoin.org/t/676-byte-knowledge-asymmetry-utxo-rescue-and-stateless-lattice-pq-mpc-for-legacy-supply-migration/3116	3	2026-11-24	2026-12-06	179
+3122	A Bitcoin Quantum Roadmap: Combining BIP-361 and PACTs to Preserve Ownership Rights	https://delvingbitcoin.org/t/a-bitcoin-quantum-roadmap-combining-bip-361-and-pacts-to-preserve-ownership-rights/3122	4	2026-11-25	2026-12-05	607
+3128	Handling PQ signatures on the stack	https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128	21	2026-11-27	2026-12-11	1457
+3139	Introducing NAEST: Watch-Only Wallets and Stealth Addresses for Post-Quantum Bitcoin	https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139	7	2026-11-30	2026-12-04	1168
+3199	2009. a 5 year exit for the early P2PK coins instead of a freeze, and P2PK spend stats 2018-2026	https://delvingbitcoin.org/t/2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026/3199	8	2026-12-05	2026-12-07	466
+3228	Practical Quantum Safe Bitcoin	https://delvingbitcoin.org/t/practical-quantum-safe-bitcoin/3228	5	2026-12-05	2026-12-11	1850
+3255	A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains	https://delvingbitcoin.org/t/a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains/3255	13	2026-12-06	2026-12-10	509
+3261	Post-quantum succession for outputs that cannot migrate: heirs, delegates and the BIP-361 cutoff	https://delvingbitcoin.org/t/post-quantum-succession-for-outputs-that-cannot-migrate-heirs-delegates-and-the-bip-361-cutoff/3261	2	2026-12-06	2026-12-08	219
+3265	[Discussion] A pre-announced, opt-in chain split as the endgame for quantum-vulnerable legacy outputs	https://delvingbitcoin.org/t/discussion-a-pre-announced-opt-in-chain-split-as-the-endgame-for-quantum-vulnerable-legacy-outputs/3265	2	2026-12-06	2026-12-06	167
+3266	Making Bitcoin and Elliptic-Curve Assets Quantum-Safe: A Comprehensive Migration Roadmap	https://delvingbitcoin.org/t/making-bitcoin-and-elliptic-curve-assets-quantum-safe-a-comprehensive-migration-roadmap/3266	1	2026-12-06	2026-12-06	188
+3288	Separate leaf types for ECC and PQC scripts	https://delvingbitcoin.org/t/separate-leaf-types-for-ecc-and-pqc-scripts/3288	23	2026-12-06	2026-12-11	2512
+3306	PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments	https://delvingbitcoin.org/t/pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments/3306	5	2026-12-07	2026-12-08	300
+3338	Design for a Bitcoin cryptography upgrade	https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338	210	2026-12-07	2026-12-12	17190
+3374	Contested Recovery: Protecting Vulnerable Bitcoin Without Freezing It	https://delvingbitcoin.org/t/contested-recovery-protecting-vulnerable-bitcoin-without-freezing-it/3374	1	2026-12-08	2026-12-08	88
+3446	Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)	https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446	9	2026-12-09	2026-12-11	208
+3454	Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research	https://delvingbitcoin.org/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454	7	2026-12-09	2026-12-12	251
+3459	Simply Modernized Bitcoin Cryptography	https://delvingbitcoin.org/t/simply-modernized-bitcoin-cryptography/3459	13	2026-12-09	2026-12-10	388
+3489	Covenants can smooth a PQ migration, but cannot make it cheap	https://delvingbitcoin.org/t/covenants-can-smooth-a-pq-migration-but-cannot-make-it-cheap/3489	1	2026-12-10	2026-12-10	56
+3514	Why users won’t migrate from secp256k1	https://delvingbitcoin.org/t/why-users-won-t-migrate-from-secp256k1/3514	3	2026-12-10	2026-12-11	169
+3527	Some thoughts on Tripwire	https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527	4	2026-12-11	2026-12-11	168
+3544	QuHash: An efficient hash-based UTXO commitment	https://delvingbitcoin.org/t/quhash-an-efficient-hash-based-utxo-commitment/3544	1	2026-12-11	2026-12-11	65
+3552	[BIP Draft] Pay-to-script tree (P2ST) outputs: consensus layer	https://delvingbitcoin.org/t/bip-draft-pay-to-script-tree-p2st-outputs-consensus-layer/3552	1	2026-12-11	2026-12-11	135
+3574	The Squeezing Effect of Post-Quantum Signatures on Bitcoin Block Capacity	https://delvingbitcoin.org/t/the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity/3574	6	2026-12-12	2026-12-12	102
+3088	How much BTC sits behind keys or scripts already on chain (block 975,019)	https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088	5	2026-11-18	2026-12-10	548
+3485	The need for an expectation of ECC disabling in new output types	https://delvingbitcoin.org/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485	66	2026-12-10	2026-12-12	1205
+2624	Fountain Codes: a way to reduce blockchain storage costs	https://delvingbitcoin.org/t/fountain-codes-a-way-to-reduce-blockchain-storage-costs/2624	12	2026-06-20	2026-07-10	720
+2795	Libshrincs: A C implementation with a machine-checked security proof	https://delvingbitcoin.org/t/libshrincs-a-c-implementation-with-a-machine-checked-security-proof/2795	3	2026-08-11	2026-10-27	553
+3173	Ownership-continuity attestations for post-quantum migration (hash-based, no consensus changes)	https://delvingbitcoin.org/t/ownership-continuity-attestations-for-post-quantum-migration-hash-based-no-consensus-changes/3173	1	2026-12-04	2026-12-04	122
+2792	Universal opt-in replay protection?	https://delvingbitcoin.org/t/universal-opt-in-replay-protection/2792	15	2026-08-09	2026-09-14	551
+1407	ZK-gossip for lightning channel announcements	https://delvingbitcoin.org/t/zk-gossip-for-lightning-channel-announcements/1407	30	2025-01-28	2025-02-25	1524
+1528	The Ark case for CTV	https://delvingbitcoin.org/t/the-ark-case-for-ctv/1528	9	2025-03-17	2025-04-14	778
+3225	Missing a migration deadline should not cost you your Bitcoin	https://delvingbitcoin.org/t/missing-a-migration-deadline-should-not-cost-you-your-bitcoin/3225	4	2026-12-05	2026-12-06	238
+2479	Post Quantum Lightning: Layer by Layer	https://delvingbitcoin.org/t/post-quantum-lightning-layer-by-layer/2479	1	2026-05-05	2026-05-05	825
+3197	After the joint statement: what wallets should tell everyday users about quantum exposure right now	https://delvingbitcoin.org/t/after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now/3197	10	2026-12-05	2026-12-11	626
