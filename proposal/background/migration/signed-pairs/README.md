@@ -150,8 +150,9 @@ regenerates the results and report in memory and checks the original table diges
 [The page check](verify_readme.py) reads the results, sizes and digest log independently.
 
 **Changes for this folder.** [pairs.py](pairs.py) and [verify.py](verify.py) use the adjacent digest
-check. The original external serializer and its source archive were unavailable. [model.py](model.py) uses a
-[local serializer](wire.py) and checks direct packing against the original study. The manifest covers
+check. The study first read the model code of [vnprc's comparison](https://delvingbitcoin.org/t/3489/1) for
+serialized sizes. This folder carries [its own serializer](wire.py) instead: [model.py](model.py) uses it and checks
+direct packing against the original study's results. The manifest covers
 local files. [sim.py](sim.py) also writes the sizes. [rulecheck.py](rulecheck.py) now runs directly.
 [The report text](study.md), [renderer](report.py) and [run record](runs.py) use the current links,
 layout and measurements. The original results table is unchanged.
