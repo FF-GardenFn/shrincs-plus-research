@@ -1,0 +1,34 @@
+PROVED V=1..12 N=1..4 P=2,3 periods=N+2 fee=0..2 successors=0..3 depth=1..P+1
+PROVED + counts fees, 0 omits fees. Each failing block also replaces one empty block.
+PROVED 271 shapes, 181362 structural proposals
+PROVED direct search through 4 units agrees on all three peaks in 384 cases
+COUNTEREXAMPLE planted A+ split | V=2 N=2 P=2 other=0 h=0 | (2,) pay 0 fee 0 return (1, 1) | (1, 1) pay 2 fee 0 return () | gross 2 > 1
+PROVED A+ idle, live | 4352 states | 3456 forks | 624 live
+COUNTEREXAMPLE A+ bound, authority, reorg, dust, rounding | V=2 N=2 P=2 other=0 h=0 | (2,) pay 0 fee 0 return (1, 1) | (1, 1) pay 2 fee 0 return () | gross 2 > 1
+PROVED A0 idle, live | 18184 states | 3456 forks | 624 live
+COUNTEREXAMPLE A0 bound, authority, reorg | V=2 N=2 P=2 other=0 h=0 | (2,) pay 1 fee 1 return () | gross 2 > 1
+COUNTEREXAMPLE A0 dust, rounding | V=2 N=2 P=2 other=0 h=0 | (2,) pay 0 fee 0 return (1, 1) | (1, 1) pay 2 fee 0 return () | gross 2 > 1
+PROVED B+ bound, idle, live, authority, reorg, rounding, dust | 5468 states | 3456 forks | 624 live
+PROVED B0 idle, live, rounding | 14976 states | 3456 forks | 624 live
+COUNTEREXAMPLE B0 bound, authority, reorg | V=2 N=2 P=2 other=0 h=0 | (2,) pay 1 fee 1 return () | gross 2 > 1
+COUNTEREXAMPLE B0 dust | V=2 N=2 P=2 other=0 h=0 | (2,) pay 0 fee 0 return (1, 1) | (1, 1) pay 1 fee 1 return () | gross 2 > 1
+PROVED C+ bound, idle, live, authority, reorg, rounding, dust | 5468 states | 3456 forks | 624 live
+PROVED C0 idle, live, rounding | 14976 states | 3456 forks | 624 live
+COUNTEREXAMPLE C0 bound, authority, reorg | V=2 N=2 P=2 other=0 h=0 | (2,) pay 1 fee 1 return () | gross 2 > 1
+COUNTEREXAMPLE C0 dust | V=2 N=2 P=2 other=0 h=0 | (2,) pay 1 fee 0 return (1,) | (1,) pay 0 fee 1 return () | gross 2 > 1
+PROVED D+ idle, live | 42786 states | 3456 forks | 624 live
+COUNTEREXAMPLE D+ bound, authority, reorg, rounding | V=2 N=2 P=2 other=1 h=0 | (2,) pay 2 fee 0 return () | gross 2 > 1
+COUNTEREXAMPLE D+ dust | V=2 N=2 P=2 other=1 h=0 | (2,) pay 0 fee 0 return (1, 1) | (1, 1) pay 2 fee 0 return () | gross 2 > 1
+PROVED D0 idle, live | 110902 states | 3456 forks | 624 live
+COUNTEREXAMPLE D0 bound, authority, reorg | V=2 N=2 P=2 other=0 h=0 | (2,) pay 1 fee 1 return () | gross 2 > 1
+COUNTEREXAMPLE D0 dust | V=2 N=2 P=2 other=0 h=0 | (2,) pay 0 fee 0 return (1, 1) | (1, 1) pay 1 fee 1 return () | gross 2 > 1
+COUNTEREXAMPLE D0 rounding | V=2 N=2 P=2 other=1 h=0 | (2,) pay 2 fee 0 return () | gross 2 > 1
+PROVED E+ bound, idle, live, authority, reorg, rounding, dust | 5468 states | 3456 forks | 624 live
+PROVED E0 idle, live, rounding | 14976 states | 3456 forks | 624 live
+COUNTEREXAMPLE E0 bound, authority, reorg | V=2 N=2 P=2 other=0 h=0 | (2,) pay 1 fee 1 return () | gross 2 > 1
+COUNTEREXAMPLE E0 dust | V=2 N=2 P=2 other=0 h=0 | (2,) pay 0 fee 0 return (1, 1) | (1, 1) pay 1 fee 1 return () | gross 2 > 1
+PROVED F+ bound, idle, live, authority, reorg, rounding, dust | 5468 states | 3456 forks | 624 live
+PROVED F0 idle, live, rounding | 12352 states | 3456 forks | 624 live
+COUNTEREXAMPLE F0 bound, authority, reorg | V=2 N=2 P=2 other=0 h=0 | (2,) pay 1 fee 1 return () | gross 2 > 1
+COUNTEREXAMPLE F0 dust | V=3 N=3 P=2 other=0 h=0 | (3,) pay 1 fee 1 return (1,) | gross 2 > 1
+PROVED selfcheck detected A+ and passed E+ and F+ on this grid

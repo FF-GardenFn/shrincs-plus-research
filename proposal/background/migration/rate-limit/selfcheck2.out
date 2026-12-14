@@ -1,0 +1,27 @@
+PROVED grid covers 1 or 2 originals, total 1..6, N=1..4, P=2,3, ordinary and fee 0..2
+PROVED fixed point with period-normalized heights. Every trace replaces an empty block.
+PROVED surviving prefix limits, ordinary deposit reuse and miner fee probes
+PROVED F live, structural authority, replay, bound, no new authority, replacement bound | 1638 states | 120 schedules | 3240 forks
+PROVED E live, structural authority, replay, bound, no new authority, replacement bound | 3269 states | 120 schedules | 3240 forks
+PROVED A live, structural authority, replay | 3920 states | 120 schedules | 3240 forks
+COUNTEREXAMPLE A planted bound, authority, replacement V=(2,) N=2 P=2 h=0 | in=((0, 0),) ordinary=0 out=(('S', 1), ('S', 1)) fee=0 | in=((0, 0), (0, 1)) ordinary=0 out=(('W', 2),) fee=0 | loss=(2,)
+PROVED F0 live, structural authority, replay | 2111 states | 120 schedules | 3240 forks
+COUNTEREXAMPLE F0 planted bound, authority, replacement V=(2,) N=2 P=2 h=0 | in=((0, 0),) ordinary=0 out=(('W', 1),) fee=1 | loss=(2,)
+PROVED One live, structural authority, replay, bound, no new authority, replacement bound | 1638 states | 240 schedules | 6480 forks
+PROVED Shared live, structural authority, replay, bound, no new authority, replacement bound | 3269 states | 240 schedules | 6480 forks
+PROVED Back live, structural authority, replay | 2136 states | 240 schedules | 6480 forks
+COUNTEREXAMPLE Back planted bound, authority, replacement V=(2,) N=2 P=2 h=0 | in=((0, 0), (-1, 0)) ordinary=1 out=(('W', 2), ('S', 1)) fee=0 | loss=(2,)
+PROVED Waive live, structural authority, replay | 2111 states | 240 schedules | 6480 forks
+COUNTEREXAMPLE Waive planted bound, authority, replacement V=(2,) N=2 P=2 h=0 | in=((0, 0), (-1, 0)) ordinary=1 out=(('W', 2),) fee=1 | loss=(2,)
+PROVED Funded live, structural authority, replay, bound, no new authority, replacement bound | 1638 states | 240 schedules | 6480 forks
+PROVED Pair live, structural authority, replay, bound, no new authority, replacement bound | 1638 states | 240 schedules | 6480 forks
+COUNTEREXAMPLE Pair key ceiling V=(1, 1) N=2 P=2 h=0 | in=((0, 0), (1, 0)) ordinary=0 out=(('W', 2),) fee=0 | loss=(1, 1)
+PROVED Paper live, structural authority, replay | 1650 states | 240 schedules | 6480 forks
+COUNTEREXAMPLE Paper planted bound, authority, replacement V=(2, 3) N=2 P=2 h=0 | in=((0, 0), (1, 0)) ordinary=0 out=(('W', 3), ('S', 2)) fee=0 | loss=(2, 1)
+PROVED Ratio live, structural authority, replay, bound, no new authority, replacement bound | 1638 states | 240 schedules | 6480 forks
+PROVED Key live, structural authority, replay, key ceiling | 1730 states | 240 schedules | 6480 forks
+COUNTEREXAMPLE Key planted bound, authority, replacement V=(1, 2) N=2 P=2 h=0 | in=((1, 0),) ordinary=0 out=(('W', 2),) fee=0 | loss=(0, 2)
+PROVED Both live, structural authority, replay, bound, no new authority, replacement bound, key ceiling | 1598 states | 240 schedules | 6480 forks
+PROVED initial protected outcomes agree on 408240 ordered proposals through total 4
+PROVED independent state counts agree for A, F, E, One, Shared, Funded, Pair and Ratio
+PROVED detected Back (deposit), Waive (fee), Paper (two originals), Key (one key), A and F0
