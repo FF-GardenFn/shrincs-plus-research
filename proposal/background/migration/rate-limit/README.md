@@ -179,7 +179,7 @@ Periods are aligned. A spend in the last block of a period can be followed by an
 
 Neither search caps the total released per block across many coins. The mixed search can take a common key as given. Recognising one behind different scripts remains open. Neither search combines unrestricted splits and batches of different originals.
 
-The checks do not establish ownership, real signature validity, priority between claimants or a recovery path. The amount rules admit a fee-only spend with no represented output. Relay, actual transaction limits, storage cost, forks through activation and anything beyond these grids remain open.
+The checks do not establish ownership, real signature validity, priority between claimants or a recovery path. A recovery path beside the limit, for a holder whose evidence was anchored in advance, is modelled separately in [with-evidence/](with-evidence/). The amount rules admit a fee-only spend with no represented output. Relay, actual transaction limits, storage cost, forks through activation and anything beyond these grids remain open.
 
 ## Check it
 

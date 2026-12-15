@@ -1,0 +1,52 @@
+GRID V=1..4 N=1..4 P=2,3 W=1..2P v=V,V-1 t=0..N*P+W k=0,1,2,now
+CHECKED rules 3360 cases 142464 transactions 608150 edges 2071351 openings 436457
+DISTINCT rules 2040 cases 88368 (N enters only through q)
+PROVED on the grid, every state: paid to D + settled elsewhere + fees + live pieces = V
+PROVED on the grid, every release: positive, at most q, none after another in its period; no piece paid twice
+PROVED on the grid, one escrow per release, live at once: at most min(V, 1 + (W+P-2)//P)
+EXPRESSION e = min(V, q*max(0, (t+k-W)//P + 1)), with k=0 for now; in range: W >= k+2, any W for now
+ROW C+ | cases 11872 | in range 8876 | differ 420 | worst where e=0: 3 | first: V=2 N=1 q=2 P=2 W=2 v=1 t=0 k=0 loss=1 trace=0R1.1S expression=0
+ROW C- | cases 11872 | in range 8876 | differ 3578 | worst where e=0: 4 | first: V=1 N=1 q=1 P=2 W=1 v=1 t=0 k=now loss=1 trace=0R1f1 expression=0
+ROW G+ | cases 11872 | in range 8876 | differ 2428 | worst where e=0: 4 | first: V=2 N=1 q=2 P=2 W=2 v=1 t=1 k=0 loss=1 trace=1R1.2R1.3G expression=0
+ROW G- | cases 11872 | in range 8876 | differ 4057 | worst where e=0: 4 | first: V=1 N=1 q=1 P=2 W=1 v=1 t=0 k=now loss=1 trace=0R1f1 expression=0
+ROW H+ | cases 11872 | in range 8876 | differ 0 | worst where e=0: 0 | first: none
+ROW H- | cases 11872 | in range 8876 | differ 3811 | worst where e=0: 4 | first: V=1 N=1 q=1 P=2 W=1 v=1 t=0 k=now loss=1 trace=0R1f1 expression=0
+ROW I+ | cases 11872 | in range 8876 | differ 0 | worst where e=0: 0 | first: none
+ROW I- | cases 11872 | in range 8876 | differ 3560 | worst where e=0: 4 | first: V=1 N=1 q=1 P=2 W=1 v=1 t=0 k=now loss=1 trace=0R1f1 expression=0
+ROW L+ | cases 11872 | in range 8876 | differ 0 | worst where e=0: 0 | first: none
+ROW L- | cases 11872 | in range 8876 | differ 3560 | worst where e=0: 4 | first: V=1 N=1 q=1 P=2 W=1 v=1 t=0 k=now loss=1 trace=0R1f1 expression=0
+ROW R0 | cases 11872 | in range 8876 | differ 4444 | worst where e=0: 4 | first: V=1 N=1 q=1 P=2 W=1 v=1 t=0 k=now loss=1 trace=0R1 expression=0
+ROW Rb | cases 11872 | in range 8876 | differ 4340 | worst where e=0: 4 | first: V=1 N=1 q=1 P=2 W=1 v=1 t=0 k=now loss=1 trace=0R1 expression=0
+PROVED on the grid, C+ under now: the worst loss equals e in all 2968 cases
+PROVED on the grid, G+ with v=V: the worst loss is 0 or V in all 6784 cases
+GATHER G+ with v=V-1: 428 cases with a loss strictly between; first: V=2 N=1 q=2 P=2 W=2 v=1 t=1 k=0 loss=1 trace=1R1.2R1.3G
+OVER D received more than v (v=V-1, the whole coin paid to D): H+ H- I+ I-
+TABLE V=4 N=4 q=1 P=2 v=4, loss by t=0..10
+  R0  W=2 k=0 : 4 4 4 4 4 4 4 4 4 4 4
+  Rb  W=2 k=0 : 1 2 2 3 3 4 4 4 4 4 4
+  Rb  W=2 k=now : 1 1 2 2 3 3 4 4 4 4 4
+  G+  W=1 k=0 : 4 4 4 4 4 4 4 4 4 4 4
+  G+  W=2 k=0 : 0 4 4 4 4 4 4 4 4 4 4
+  G+  W=3 k=0 : 0 0 4 4 4 4 4 4 4 4 4
+  G+  W=4 k=0 : 0 0 0 4 4 4 4 4 4 4 4
+  I+  W=1 k=0 : 1 2 2 3 3 4 4 4 4 4 4
+  I+  W=2 k=0 : 0 0 1 1 2 2 3 3 4 4 4
+  I+  W=3 k=0 : 0 0 0 1 1 2 2 3 3 4 4
+  I+  W=4 k=0 : 0 0 0 0 1 1 2 2 3 3 4
+  I+  W=2 k=1 : 4 4 4 4 4 4 4 4 4 4 4
+  I+  W=3 k=1 : 0 0 1 1 2 2 3 3 4 4 4
+  I+  W=4 k=1 : 0 0 0 1 1 2 2 3 3 4 4
+  I-  W=3 k=0 : 1 2 2 3 3 4 4 4 4 4 4
+COUNTEREXAMPLE R0 R0 V=4 N=4 q=1 P=2 W=2 v=4 t=0 k=0 loss=4 trace=0R1.2R1.4R1.6R1 | to D 0, elsewhere 4, coin fee 0
+COUNTEREXAMPLE Rb Rb V=4 N=4 q=1 P=2 W=2 v=4 t=0 k=0 loss=1 trace=0R1.0S | to D 3, elsewhere 1, coin fee 0
+COUNTEREXAMPLE G G+ V=4 N=4 q=1 P=2 W=2 v=4 t=1 k=0 loss=4 trace=1R1.2R1.4R1.6R1 | to D 0, elsewhere 4, coin fee 0
+COUNTEREXAMPLE I-late I+ V=4 N=4 q=1 P=2 W=2 v=4 t=2 k=0 loss=1 trace=0R1.2S | to D 3, elsewhere 1, coin fee 0
+COUNTEREXAMPLE I-short-window I+ V=4 N=4 q=1 P=2 W=2 v=4 t=0 k=1 loss=4 trace=0R1.2R1.4R1.6R1 | to D 0, elsewhere 4, coin fee 0
+COUNTEREXAMPLE I-coin-fee I- V=4 N=4 q=1 P=2 W=3 v=4 t=0 k=0 loss=1 trace=0R1f1.0S | to D 3, elsewhere 0, coin fee 1
+COUNTEREXAMPLE C C+ V=3 N=1 q=3 P=2 W=2 v=2 t=0 k=0 loss=2 trace=0R2.1S | to D 1, elsewhere 2, coin fee 0
+COMPARE C-same-L L+ V=3 N=1 q=3 P=2 W=2 v=2 t=0 k=0 loss=0 trace=0D | to D 2, elsewhere 0, coin fee 1
+COMPARE C-same-I I+ V=3 N=1 q=3 P=2 W=2 v=2 t=0 k=0 loss=0 trace=0D | to D 2, elsewhere 0, coin fee 1
+COUNTEREXAMPLE I-replaced I+ V=2 N=2 q=1 P=2 W=2 v=2: release in block 0, its escrow challenged in block 1, loss=0; block 1 replaced by an empty block and every challenge included from block 2, loss=1
+PLANTED a piece left open to challenge after it was paid out: noticed
+PLANTED a challenge that lets the successor release again in its period: noticed
+OK
