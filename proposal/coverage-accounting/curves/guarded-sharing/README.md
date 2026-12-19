@@ -41,7 +41,7 @@ The table uses the exact curve. Group members share a uniform prefix and draw in
 
 **NUMERICAL** The last two columns give the log ratio in bits and the share of the increase carried by indices $0$ through $3$ in the [weighted sum of second differences](../../../shared-certificate/second-difference/). For Forest of Random Subsets (FORS) at the same routing, $\log_2(\sigma_g/\sigma_i)\approx2.34\times10^{-8}$ ([note §4](../../../shared-certificate/second-difference/#4-reproduction-checks)).
 
-| Set | PDF page | $C(1)$ | $C(2)$ | $\Delta^2 C(0)$ | Convex at $r$ | $\log_2(\sigma_g/\sigma_i)$ | Share at $0$–$3$ |
+| Set | PDF page | $C(1)$ | $C(2)$ | $\Delta^2 C(0)$ | Convex at $r$ | $\log_2(\sigma_g/\sigma_i)$ | Share at $0$–$`3`$ |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Ours | 3 | 4.0178030e-41 | 4.9871323e-39 | 4.9067762e-39 | 0–57 | 8.42686862e-9 | 99.999990% |
 | 128s | 24 | 4.0626024e-49 | 2.3970482e-44 | 2.3969669e-44 | 0–57 | 3.55657606e-8 | 99.707087% |

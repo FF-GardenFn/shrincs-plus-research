@@ -33,9 +33,9 @@ Each of its $k$ trees has $t=2^a$ leaves, so an $a$-bit field specifies a leaf
 ([§7.1, PDF p. 19](QUOTES.md#the-itsr-definition)).
 
 Write $H$ for the keyed hash, $u$ for a key in the key space $\mathcal K$ and $x$
-for a message. The digest map $\mathrm{MAP}_{h,k,t}$ produces a set of triples,
+for a message. The digest map $`\mathrm{MAP}_{h,k,t}`$ produces a set of triples,
 one per tree, giving the address, tree number and leaf number. Write
-$G=\mathrm{MAP}_{h,k,t}\circ H$. Definition 11 says that the oracle $O$ samples
+$`G=\mathrm{MAP}_{h,k,t}\circ H`$. Definition 11 says that the oracle $O$ samples
 a key for each message queried by adversary $A$. On our reading, a repeated
 message gets a fresh, independent uniform draw. The paper writes $M_i$ for the
 queried $\alpha$-bit message and $K_i$ for the draw.
@@ -100,19 +100,19 @@ the indicated property and time budget $\xi$ ([§2.1, PDF p. 4](QUOTES.md#game-h
 The paper uses $q_1$ for the secret-generation query budget and $q_s$ for the
 number of signing queries, here $p$.
 
-$$
+```math
 \begin{aligned}
-|S_0-S_1|&\le \mathrm{InSec}^{\mathrm{prf}}(\mathrm{PRF},\xi,q_1) &&\text{(4)}\\
-|S_1-S_2|&\le \mathrm{InSec}^{\mathrm{prf}}(\mathrm{PRF}_{\rm msg},\xi,q_s) &&\text{(5)}\\
+|S_0-S_1|&\le \mathrm{InSec}^{\mathrm{prf}}(\mathrm{PRF},\xi,q_1) &&\text{(4)}\\%
+|S_1-S_2|&\le \mathrm{InSec}^{\mathrm{prf}}(\mathrm{PRF}_{\rm msg},\xi,q_s) &&\text{(5)}\\%
 |S_2-S_3|&\le \mathrm{InSec}^{\mathrm{itsr}}(H_{\rm msg},\xi,q_s) &&\text{(6)}.
 \end{aligned}
-$$
+```
 
 - **(4)** Random values replace the PRF outputs that supply the secret-key elements
   of the tweakable Winternitz one-time signature scheme (WOTS-TW) and FORS
   ([§3, PDF p. 7](QUOTES.md#game-hops)).
 - **(5)** A random function replaces the signing oracle's message randomizer
-  generator $\mathrm{PRF}_{\rm msg}$. The message hash $H_{\rm msg}$ takes the
+  generator $`\mathrm{PRF}_{\rm msg}`$. The message hash $`H_{\rm msg}`$ takes the
   randomizer, the public seed and root, and the message to the digest and address
   ([§7.1, PDF p. 19](QUOTES.md#the-itsr-definition)).
 - **(6)** The adversary now loses on a valid forgery whose FORS secrets have all
@@ -132,10 +132,10 @@ instance index. The paper's set map $\mathrm{CM}$ reads the bits of each slice
 as an integer, using zero-based tree numbers and an exclusive right endpoint
 ([§4, PDF p. 15](QUOTES.md#itsr)).
 
-$$
+```math
 \mathrm{CM}(v,I)=
 \{(I,j,\mathrm{toint}(v[ja:(j+1)a])):0\le j<k\}.
-$$
+```
 
 ```text
 ePrint 2024-910, PDF page 16
@@ -292,9 +292,9 @@ $$
 that an independent raw target passes and is covered. With $C(r)$ now counting
 both acceptance and coverage conditional on $r$ visits, total probability gives
 
-$$
+```math
 \sigma_\pi=\sum_{\gamma=0}^p\Pr_\pi[R=\gamma]\,C(\gamma).
-$$
+```
 
 For a curve common to different routing policies, assume a fixed number of slots
 and independent uniform trials on distinct inputs. Address and encoding occupy
@@ -389,8 +389,8 @@ sampling as an independent security gain.
 - **CITED** **Chain depths.** A prior depth at least as large on the same chain,
   coordinate and bucket suffices by forward hashing. The exact block probability
   $\gamma_{s,L}(r)$ retains the budget $L$ on $s$ coordinates. For a fixed target
-  $y$, coverage has probability $1-\Pr[\bigcup_{\omega\in U^*(y)}E_\omega]$,
-  where $U^*(y)$ lists requirements and $E_\omega$ means that all histories miss
+  $y$, coverage has probability $`1-\Pr[\bigcup_{\omega\in U^*(y)}E_\omega]`$,
+  where $`U^*(y)`$ lists requirements and $E_\omega$ means that all histories miss
   requirement $\omega$. Separate blocks remain independent at fixed $r$
   ([2026/2374, §4.4, (20)–(21), (32), PDF pp. 21, 26](QUOTES.md#blockwise-pruning)).
   The separate bound $\Gamma_r\le p_{\rm raw}(r)\le\beta_C(r)^K$ drops target pruning
@@ -468,7 +468,7 @@ $$
 
 In the bound, $\sigma_\pi$ is the mean of $s(d)$ over the actual signing execution
 under policy $\pi$, conditional on success. The visit law $\Pr_\pi$ uses the same
-conditioning. We write this mean as $\sum_r\Pr_\pi[R=r]\,C(r)$ with a
+conditioning. We write this mean as $`\sum_r\Pr_\pi[R=r]\,C(r)`$ with a
 policy-independent $C$ only under the [common-curve conditions](#the-factor-in-the-quantum-estimate),
 including a fixed number of slots, each slot's address test fixed before its
 trials using only earlier routes and independent coins, the same encoding test

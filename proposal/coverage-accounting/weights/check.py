@@ -15,6 +15,9 @@ sys.dont_write_bytecode = True
 import examples
 import small
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from page_markup import page_text
+
 HERE = Path(__file__).resolve().parent
 MAX_N, MAX_H = 8, 4
 WORKED = ((3, 1), 2, 1)
@@ -175,7 +178,7 @@ def run():
 
 def compare_page(filename, statements, lines, errors):
     """Check each quoted line and locate each computed sentence once."""
-    page = (HERE / filename).read_text(encoding="utf-8")
+    page = page_text((HERE / filename).read_text(encoding="utf-8"))
     fences = re.compile(r"^```text[ \t]*\n(.*?)^```[ \t]*$", re.M | re.S)
     blocks = fences.findall(page)
     quoted = [line for block in blocks for line in block.splitlines()]

@@ -7,6 +7,7 @@ import hashlib
 from itertools import combinations
 import json
 from math import comb
+from pathlib import Path
 import re
 import sys
 
@@ -20,6 +21,9 @@ from enumerate_small import TOY, space, tests
 from parameters import Child, PUBLISHED
 from tables import detail, factors, label, small, tab
 from visits import DEG, DRAFT, PAPER_END, PRECISIONS, dec, fmt, interval, routing, twice
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from page_markup import page_text
 
 getcontext().prec = max(PRECISIONS)
 
@@ -435,7 +439,7 @@ def compare(outputs, groups, quotes):
         if not path.is_file():
             errors.append('missing ' + name)
             continue
-        page = path.read_text(encoding='utf-8')
+        page = page_text(path.read_text(encoding='utf-8'))
         quoted = [line for block in excerpt.findall(page) for line in block.splitlines()]
         for line in quoted:
             if line not in printed:

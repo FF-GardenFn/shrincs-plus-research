@@ -12,7 +12,7 @@ Fix one bottom key. A history is an earlier signature at this key. A target is a
 
 **CITED** [Ren and Yu, *Shorter Hash-Based Signatures via Guarded Sharing in a DAG Model*](https://eprint.iacr.org/2026/2502.pdf#page=6), §2.3, Eq. (1), PDF p. 6, give exactly this probability. For history list $H$ and target $Y$, their formula is $\Gamma_q=\Pr[\mathrm{Acc}(Y)\land\mathrm{Cov}(H;Y)]$. Here $\mathrm{Acc}$ means that the trial passes and $\mathrm{Cov}$ means that all its openings are computable. Their workload probability $\rho$ also averages over the random count at the target address.
 
-**DESIGN** Here the paper’s history count $q$ becomes $r$, its layer count $r$ becomes $\ell$, and its rank width $\ell$ becomes $\omega$. When restricting to a child graph in one bucket, use $n$ for the history count there and $F$ for the child curve the paper calls $C$. For an integer $s\ge0$, write $[s]=\{0,\ldots,s-1\}$.
+**DESIGN** Here the paper’s history count $q$ becomes $r$, its layer count $r$ becomes $\ell$, and its rank width $\ell$ becomes $\omega$. When restricting to a child graph in one bucket, use $n$ for the history count there and $F$ for the child curve the paper calls $C$. For an integer $s\ge0$, write $`[s]=\{0,\ldots,s-1\}`$.
 
 **CITED** A directed acyclic graph (DAG) records each hash operation, with edges from all its inputs to its output. In §2.4, PDF p. 7, “For few-time use, we first pool all values disclosed by the historical signatures, including authentication nodes, and then take their closure together with the public values.” Forward closure evaluates a hash only when every input is known. “This rule neither creates secret sources nor inverts hashes.”
 
@@ -33,10 +33,10 @@ Each nonfinal leaf hashes a separately addressed secret guard together with the 
 
 Let $k=L+1$ count the openings per layer. The vector $c$ lists the nonnegative integer chain capacities. Fix an integer total depth $E$ between zero and their sum. Each codeword belongs to the set $\mathcal L$ of size $N$. The legal encoding space $\Omega$ has size $U$. Write $[X^E]$ for coefficient extraction in the variable $X$. Sections 4.1–4.3, PDF pp. 13–15, give the spaces and counts in Eqs. (11)–(12).
 
-$$
+```math
 \mathcal L=\{e\in\mathbb Z_{\ge0}^k:e_j\le c_j\ (j\in[k]),\ \sum_j e_j=E\},
 \qquad N=[X^E]\prod_j(1+X+\cdots+X^{c_j}),
-$$
+```
 
 $$
 \Omega=\left([B]\times[O]\times([t]\times\mathcal L)^\ell\right)^K,
@@ -86,11 +86,11 @@ A same-slot history can supply a target chain opening when it starts at or befor
 
 **CITED** Fix a target codeword $e$. Let $S\subseteq[k]$ index requirements to avoid, with $L$ indexing the guard. Write $A_e(S)$ for the number of same-slot codes avoiding all of $S$ and $D_e(S)$ for the number of different-slot and code pairs doing so. Section 5.3, Eqs. (21)–(22), PDF p. 21, gives
 
-$$
+```math
 A_e(S)=\#\{e'\in\mathcal L:e'_j<e_j\ \text{for every }j\in S\},
 \qquad
 D_e(S)=\sum_{j\in[L]\setminus S}2^{L-j-1} A_e(S\cap[j]).
-$$
+```
 
 A first divergence at depth $j$ supplies sibling $j$ and can help above it. It misses the lower openings and the guard. There are $2^{L-j-1}$ slots with that divergence. Above it, avoidance requires the history to leave fewer hashes than the target on every listed chain.
 
@@ -102,7 +102,7 @@ f(m,v)=\frac1N\sum_{e\in\mathcal L}\sum_{S\subseteq[k]}(-1)^{|S|}
 \left(\frac{D_e(S)}{(t-1)N}\right)^{m-v}.
 $$
 
-For counts $(a,d)$ put $h_{a,d}=\sum_{(e,S):\,(A_e(S),D_e(S))=(a,d)}(-1)^{|S|}$. Grouping equal counts gives
+For counts $(a,d)$ put $`h_{a,d}=\sum_{(e,S):\,(A_e(S),D_e(S))=(a,d)}(-1)^{|S|}`$. Grouping equal counts gives
 
 $$
 f(m,v)=\frac{\sum_{a,d} h_{a,d}a^v d^{m-v}}{N^{m+1}(t-1)^{m-v}}.
@@ -270,9 +270,9 @@ The raw curve has the same sign since $\tau>0$. The published local cutoffs leav
 
 The paper compares a single few-time component and then evaluates complete signatures at application workloads. We use the same bottom-key parameters in both the independent and grouped experiments.
 
-**CITED** We label “Ours” from §1, Table 1, PDF p. 3, as *component* below. The table says “Ours is BGS-CC, with coverage given by Corollary 1 and numerical evaluation in Section 6.” Section 6, PDF p. 27, specifies $(K,B,O,L,\ell)=(1,16,32,7,5)$, “$c_j=3$ for every $j$, and $E=12$” and threshold $112$.
+**CITED** We label “Ours” from §1, Table 1, PDF p. 3, as *component* below. The table says “Ours is BGS-CC, with coverage given by Corollary 1 and numerical evaluation in Section 6.” Section 6, PDF p. 27, specifies $(K,B,O,L,\ell)=(1,16,32,7,5)$, “$`c_j=3`$ for every $j$, and $E=12$” and threshold $112$.
 
-The remaining BGS-CC inputs come from §6, Table 5, PDF p. 24, with the paper’s “$B=2^b$ and $O=2^u$” expanded from bucket and owner bit widths $b$ and $u$. The last three rows are limited-use settings (§6, PDF pp. 23–24). The plain example uses $\Delta=2^{32}$ to represent no rejection.
+The remaining BGS-CC inputs come from §6, Table 5, PDF p. 24, with the paper’s “$`B=2^b`$ and $O=2^u$” expanded from bucket and owner bit widths $b$ and $u$. The last three rows are limited-use settings (§6, PDF pp. 23–24). The plain example uses $\Delta=2^{32}$ to represent no rejection.
 
 **CHECKED** The last three columns give the computed codebook size, rank width and trial acceptance probability. All application acceptance rates round to those printed in Table 5.
 
@@ -382,7 +382,7 @@ All positive bases are at most $11/16$, smaller than either base on the right. T
 
 Fix a legal target. The probability of missing any particular pair of openings falls faster than the probability of missing a least likely opening. We give a uniform gap between the two rates so the same estimate works after averaging over targets.
 
-**PROVED** There are $J=K\ell(L+1)$ guard and sibling requirements. An initial guard hit supplies the outer paths, so no separate requirement for these is needed. Set $T=B\max(O,t)t$ and $V=TN$. For each requirement $\iota$, let $p_\iota$ be its one-history supply probability. Put $p_*=\min_\iota p_\iota$ and $\alpha=1-p_*$. Then
+**PROVED** There are $J=K\ell(L+1)$ guard and sibling requirements. An initial guard hit supplies the outer paths, so no separate requirement for these is needed. Set $T=B\max(O,t)t$ and $V=TN$. For each requirement $\iota$, let $p_\iota$ be its one-history supply probability. Put $`p_*=\min_\iota p_\iota`$ and $`\alpha=1-p_*`$. Then
 
 $$
 1/V\le p_*\le1/T.
@@ -531,7 +531,7 @@ The main recurrence uses integers until it forms the fixed-count probabilities. 
 
 The code groups terms with equal avoidance counts and never needs a floating-point matrix power. Clearing denominators also supplies a direct interpretation of the transition rows.
 
-**PROVED** In [local.py](local.py), the condition $e'_j<e_j$ replaces capacity $c_j$ by $e_j-1$ in the coefficient formula. There are no choices if $e_j=0$. A branch with $a=0$ contributes zero since $v\ge1$. The program sums $h_{a,d}d^{m-v}$ at fixed $a$ before multiplying by $a^v$.
+**PROVED** In [local.py](local.py), the condition $`e'_j<e_j`$ replaces capacity $`c_j`$ by $`e_j-1`$ in the coefficient formula. There are no choices if $`e_j=0`$. A branch with $`a=0`$ contributes zero since $`v\ge1`$. The program sums $`h_{a,d}d^{m-v}`$ at fixed $a$ before multiplying by $a^v$.
 
 Define $I(m,v)=\sum_{a,d}h_{a,d}a^vd^{m-v}$ and the row polynomial $R_m(X)=\sum_{v=1}^m\binom mv I(m,v)X^v$. Substitution in the transition cancels $(t-1)^{m-v}$ against the first binomial mass. For each of the $n-m$ other histories there are $N$ codes for each slot, with one slot entering the next target owner. Hence
 

@@ -12,9 +12,9 @@ A second reduction uses the published key-returning oracle once per trial. Its h
 
 **DESIGN** Fix a public, efficiently computable deterministic message hash $H$. Given a randomizer $u$ from a finite nonempty key space $\mathcal K$ and a bitstring message $x$, it returns $(v,I)$. The $h$-bit address $I$ selects a FORS instance. The string $v$ contains $k$ fields of $a$ bits, one per binary tree. The integers $h,k,a$ are positive. Each tree has $t=2^a$ leaves. The big-endian integer $\lambda_j(v)$ in field $j$ selects one leaf. The requested positions are
 
-$$
+```math
 \mathrm{CM}(v,I)=\{(I,j,\lambda_j(v)):0\le j<k\}.
-$$
+```
 
 Each position holds an independent uniform secret. A tweakable hash $F$ turns a secret into a leaf. The hash $\mathrm{TRH}$ combines ordered children. The hash $\mathrm{TRCO}$ compresses the ordered tree roots into the instance public key $P_I$. They share a uniform public seed. A tweak identifies the location of each operation as specified in [§1](PROOFS.md#1-keys-and-games). The public key contains the seed, an initialization address and the vector of all $P_I$.
 
@@ -30,16 +30,16 @@ A signature gives $u$ and each requested secret with its authentication path. Th
 
 **PROVED** For every forger $A$ making at most $N$ classical signing requests, there are reductions $D,B_0,B_1,B_2,B_3$ such that, for the generator query budget $Q=J+(N-J)L$,
 
-$$
+```math
 \begin{aligned}
 \mathrm{Adv}^{\rm EUF\text{-}CMA}_{\mathcal S}(A)
-&\le \mathrm{Adv}^{\rm PRF}_{\mathrm{MKG},Q}(D)\\
-&\quad+\mathrm{Adv}^{\rm Sel}_{H,\pi,\mathrm{CM},N}(B_0)\\
-&\quad+\mathrm{Adv}^{\rm SM\text{-}DT\text{-}OpenPRE}_{F,t_F}(B_1)\\
-&\quad+\mathrm{Adv}^{\rm SM\text{-}DT\text{-}TCR\text{-}C}_{\mathrm{TRH},\mathcal H,t_H}(B_2)\\
+&\le \mathrm{Adv}^{\rm PRF}_{\mathrm{MKG},Q}(D)\\%
+&\quad+\mathrm{Adv}^{\rm Sel}_{H,\pi,\mathrm{CM},N}(B_0)\\%
+&\quad+\mathrm{Adv}^{\rm SM\text{-}DT\text{-}OpenPRE}_{F,t_F}(B_1)\\%
+&\quad+\mathrm{Adv}^{\rm SM\text{-}DT\text{-}TCR\text{-}C}_{\mathrm{TRH},\mathcal H,t_H}(B_2)\\%
 &\quad+\mathrm{Adv}^{\rm SM\text{-}DT\text{-}TCR\text{-}C}_{\mathrm{TRCO},\mathcal H,t_C}(B_3).
 \end{aligned}
-$$
+```
 
 Here $\mathcal H$ is the tweakable hash collection. The target counts for leaves, internal nodes and root vectors are $t_F=2^hkt$, $t_H=2^hk(t-1)$ and $t_C=2^h$. The distinguisher $D$ tests the generator. The reduction $B_0$ plays the selected game and $B_1,B_2,B_3$ play the three hash games in order. The PRF term measures distinguishing advantage. Each other term is a win probability. For $\mathcal S_{\rm rand}$ delete the PRF term. Each reduction runs the forger once and pays for its simulation, including setup across the entire address space.
 

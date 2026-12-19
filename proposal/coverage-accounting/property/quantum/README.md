@@ -81,9 +81,9 @@ $$
 
 **PROVED** For uniform interleaving in FORS with $t\ge2$, [Details §§1–4](DETAILS.md) count each tree at its first match. At a chosen message, ordinary draws pay for the fraction of keys with the required matches. For rare outcomes one can prescribe the position and charge earlier queries to its pair. Searching for an exceptional message has a separate cost. The calculation tracks no-progress draws too. For a fixed positive integer tail parameter $\tau$ and query limit $Q\ge q$, let $D_Q$ be the [sum over progress counts](DETAILS.md#4-a-recurrence-for-all-budgets-through-q). Let $\delta=(k+1)3^k2^{-\lfloor10\tau/7\rfloor}$ bound the chance of exceptional counts at one fixed message and target. Then
 
-$$
+```math
 P_{\rm real}\le (2q+1)^2\{D_Q+[2(Q+N)+1]^2\delta\}.
-$$
+```
 
 **CHECKED** For every $q$, the resulting multiplier on $(2q+1)^2X$ is at most 1.85 at 128s and 1.09 at 128f. It is at most 1.00012 at 192s, 192f, 256s and 256f. Use $N=2^{64}$ and uniform randomizers of 16, 24 and 32 bytes at the respective strengths. The reference forest above gives at most 1.012 at $L=2^{128}$. The two 128-bit results use $P_{\rm real}\le1$ above their splits. These multipliers use $(2q+1)^2X$ as the baseline. The ratio to $(q+1)^2X$ can be up to four times as large. [Parameters](PARAMETERS.md) gives the splits and separate bounds without that cap.
 

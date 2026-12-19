@@ -27,6 +27,9 @@ from signs import bound_signs, signs, concave_from, raw_signs
 from trees import (bound, exact_terms, raw, raw_terms, values, tight_terms,
                    untested, Tree, shape_distribution)
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from page_markup import page_text
+
 def read(name):
     text = (HERE/name).read_text(encoding="utf-8")
     assert text.endswith("\n"), name
@@ -384,7 +387,7 @@ def main():
                                        fromfile=name, tofile="run", lineterm=""))
     for name, expected in pages.items():
         path = HERE/name
-        page = path.read_text(encoding="utf-8") if path.exists() else ""
+        page = page_text(path.read_text(encoding="utf-8")) if path.exists() else ""
         actual = [row for row in page.splitlines() if re.search(r"\d", row)]
         if name == "tables.md" and actual != expected and Counter(expected) == Counter(actual):
             errors.append(f"{name} has rows out of order.")

@@ -4,7 +4,7 @@
 
 **CITED** Abri and Katz, [Shorter Hash-Based Signatures Using Forced Pruning](https://eprint.iacr.org/2025/2069.pdf#page=8), §3.2, PDF pp. 8–10, describe one tree. “The public key is the root of the tree.” Algorithm 2 uses the encoding hash $H_2$ on the message digest with an increasing counter until the selected leaves need “at most $m_{\max}$ authentication nodes”. The signature includes “that counter value, the secret values” for the indices and the values of the authentication nodes. Algorithm 3 tests the two lengths and root. Footnote 4 says “we assume padding is used to ensure fixed-length signatures.”
 
-Their §2.1, PDF p. 5, specifies “a complete, full binary tree” and “the tree is left-filled”. Write $d_*$ for the papers’ tree height $h$, reserving $h$ for address length. With $t\ge2$ leaves, $d_*=\lceil\log_2 t\rceil$. Expand the leftmost $t-2^{d_*-1}$ leaves at depth $d_*-1$ into sibling pairs. A perfect tree has every leaf at the same depth. In §3.3, PDF p. 11, the Octopus rule on the current active set $I$ is “If $\mathrm{sib}(i)\notin I$, add $\mathrm{sib}(i)$ to $A$.” Here $\mathrm{sib}$ returns the sibling. We call that authentication set $\mathrm{Oct}(I)$ and reserve $A$ for a count.
+Their §2.1, PDF p. 5, specifies “a complete, full binary tree” and “the tree is left-filled”. Write $`d_*`$ for the papers’ tree height $`h`$, reserving $`h`$ for address length. With $`t\ge2`$ leaves, $`d_*=\lceil\log_2 t\rceil`$. Expand the leftmost $`t-2^{d_*-1}`$ leaves at depth $`d_*-1`$ into sibling pairs. A perfect tree has every leaf at the same depth. In §3.3, PDF p. 11, the Octopus rule on the current active set $I$ is “If $\mathrm{sib}(i)\notin I$, add $\mathrm{sib}(i)$ to $A$.” Here $\mathrm{sib}$ returns the sibling. We call that authentication set $\mathrm{Oct}(I)$ and reserve $A$ for a count.
 
 **CITED** Ren, Zhang and Yu, [ePrint 2026/1328](https://eprint.iacr.org/2026/1328.pdf#page=5), §2.2, PDF pp. 5–6, write “We use the left-filled full binary tree with exactly $t$ leaves.” They raise the “nodes of maximum depth” first. Their §3.1, PDF p. 9, specifies $|\mathrm{Oct}(I)|\le m_{\max}$ and says “The signature contains the counter, the $k$ selected secrets, and the authentication nodes in $\mathrm{Oct}(I)$.”
 
@@ -33,7 +33,7 @@ $$
 
 The raw curve $C_{\rm raw}$ drops both tests. Let $D(r)=C(r+2)-2C(r+1)+C(r)$. The same difference operator can be applied to a comparison curve. Use $0^0=1$ and zero for a binomial coefficient with a lower argument outside its range.
 
-**CITED** Abri and Katz, §4.1, PDF pp. 12–13, write “$\Pr[\mathrm{Size}(J)\land\mathrm{Covered}(J)]$” for the two tests with the disclosed indices fixed. In Eq. (1) the conditional bound is $\binom{kq_S}k/(\tau T)$ in our notation. Ren, Zhang and Yu, §2.4, PDF pp. 7–8, state that “the probability is also over the random signing history that determines $\mathcal I_q$”. Their §4.2, PDF p. 14, says “at most $kr$ child leaves have been revealed” and gives the capped child bound used below.
+**CITED** Abri and Katz, §4.1, PDF pp. 12–13, write “$`\Pr[\mathrm{Size}(J)\land\mathrm{Covered}(J)]`$” for the two tests with the disclosed indices fixed. In Eq. (1) the conditional bound is $\binom{kq_S}k/(\tau T)$ in our notation. Ren, Zhang and Yu, §2.4, PDF pp. 7–8, state that “the probability is also over the random signing history that determines $\mathcal I_q$”. Their §4.2, PDF p. 14, says “at most $kr$ child leaves have been revealed” and gives the capped child bound used below.
 
 **PROVED** Each passing set has history probability $\sum_{j\ge0}(1-\tau)^j/T=1/A$. Given a requested leaf, every needed sibling on its path was either supplied with the earlier opening or can be computed using that opening and the other values in its signature. All signatures use the same key. Thus inclusion supplies the authentication data. At zero visits inclusion is impossible. At one it forces equality with the accepted history, giving $C(0)=0$ and $C(1)=1/T$.
 
@@ -47,7 +47,7 @@ At two visits, fixing the first history gives a second expression. For intersect
 
 ### Costs and shapes
 
-**PROVED** For a set $S$, let $\nu(S)$ count its active internal nodes, the internal ancestors of its leaves. Set $\nu(\varnothing)=0$. For $S\ne\varnothing$ the active tree has $|S|-1$ branching nodes by edge counting. Each remaining internal node needs one sibling. Thus the authentication count is $\nu(S)-|S|+1$ and the internal budget for a final size-$k$ set is $L=m+k-1$.
+**PROVED** For a set $S$, let $\nu(S)$ count its active internal nodes, the internal ancestors of its leaves. Set $\nu(\varnothing)=0$. For $S\ne\varnothing$ the active tree has $|S|-1$ branching nodes by edge counting. Each remaining internal node needs one sibling. Thus the authentication count is $\nu(S)-|S|+1$ and the internal budget for a final size-$`k`$ set is $L=m+k-1$.
 
 Write $H(S)$ for the number of accepted sets containing $S$ and $H_0(S)$ for the number avoiding it. To count selections with $x$ marking size and $y$ marking authentication cost, give free, required and forbidden leaves polynomials $1+x,x,1$ respectively. For child polynomials $P,Q$ let subscripts $0,+$ select zero or positive size. The parent polynomial is
 
@@ -55,7 +55,7 @@ $$
 P_0Q_0+y(P_+Q_0+P_0Q_+)+P_+Q_+.
 $$
 
-A selection splits uniquely between the children and costs an extra sibling precisely when one child is active. At the root sum the coefficients of size $k$ through cost $m$. Taking all leaves free gives $A$. In a free perfect tree one may instead count $j$ leaves over $n$ active parents. Choose $j-n$ parents to double. The remaining $2n-j$ each choose a side with one charge. Multiply the size-$n$ parent polynomial by $\binom n{j-n}(2y)^{2n-j}$ and sum over feasible $n$.
+A selection splits uniquely between the children and costs an extra sibling precisely when one child is active. At the root sum the coefficients of size $k$ through cost $m$. Taking all leaves free gives $A$. In a free perfect tree one may instead count $j$ leaves over $n$ active parents. Choose $j-n$ parents to double. The remaining $2n-j$ each choose a side with one charge. Multiply the size-$`n`$ parent polynomial by $\binom n{j-n}(2y)^{2n-j}$ and sum over feasible $n$.
 
 For every accepted target, exclude the events that particular leaves remain missing. Summing first over targets containing the excluded set gives
 
@@ -65,7 +65,7 @@ $$
 
 **PROVED** A shape is an orbit under exchanges of identical child trees. Both counts are constant on each orbit. Pair child shapes in order for unlike trees, and in unordered pairs for equal trees. Multiply orbit sizes, doubling for distinct shapes at equal trees. This exhausts the independent subtree symmetries and possible exchange. The total of $H(S)$ at size $j$ with multiplicities is $A\binom kj$. For shape counts alone, join the shape polynomials of two equal children as above, add the child polynomial at $(x^2,y^2)$ and halve. This restores the diagonal, whose two identical entries need no extra sibling.
 
-For tight budgets [trees.py](trees.py) starts at the accepted shapes, splitting sizes and costs at each branch. A first branch of height $d$ has $2^{d_*-d}$ positions under a chain of unary ancestors. A lone leaf has $d=0$. Count pairs of a target and its marked subset. At size $k$ start with the orbit size. Delete one mark in every way from each size-$j$ shape, then divide the incoming count by $k-j+1$, the number of extensions in the fixed target. Divide by the smaller orbit size to get $H$. For $i<j=|S|$ the sum of $H$ over $i$-subsets of $S$ is the sum of the corresponding values over one-mark deletions divided by $j-i$, since each subset survives that many deletions. Start at $i=j$ with $H(S)$. The alternating sum of these quantities gives $H_0(S)$ by inclusion and exclusion of individually forbidden marks. Omitted shapes have $H=0$.
+For tight budgets [trees.py](trees.py) starts at the accepted shapes, splitting sizes and costs at each branch. A first branch of height $d$ has $2^{d_*-d}$ positions under a chain of unary ancestors. A lone leaf has $d=0$. Count pairs of a target and its marked subset. At size $k$ start with the orbit size. Delete one mark in every way from each size-$`j`$ shape, then divide the incoming count by $k-j+1$, the number of extensions in the fixed target. Divide by the smaller orbit size to get $H$. For $i<j=|S|$ the sum of $H$ over $i$-subsets of $S$ is the sum of the corresponding values over one-mark deletions divided by $j-i$, since each subset survives that many deletions. Start at $i=j$ with $H(S)$. The alternating sum of these quantities gives $H_0(S)$ by inclusion and exclusion of individually forbidden marks. Omitted shapes have $H=0$.
 
 ### The intersection law
 
@@ -86,9 +86,9 @@ $$
 
 and zero otherwise. At every step choose the doubled parents and orient the remaining singles. With $n$ active history parents, a fixed marked placement leaves $2u-a$ optional siblings. Each of the $n-u$ extra parents needs one or both children. The number of extensions to $n_1$ active children is
 
-$$
+```math
 K(n,u,a,n_1)=[x^{n_1-a}]\,(2x+x^2)^{n-u}(1+x)^{2u-a}.
-$$
+```
 
 For fixed marked counts at every depth, summing the products of $K$ over history counts within budget gives $H(S)$ for each placement. Square that sum before multiplying by the product of $F$ to count the common marks just once. With $\ell$ levels left and $j$ final marks, the number at $q$ levels above the leaves lies between $\max(u,\lceil j/2^q\rceil)$ and $\min(j,u2^{\ell-q})$. Sum for $1\le q\le\ell$. Prune an impossible minimum. If even the maximum plus $(k-j)(d_*-1)$ fits the remaining budget, every completion works since the root is shared. The number of suffix placements then is $\sum_{v=0}^u(-1)^v\binom uv\binom{(u-v)2^\ell}j$ by excluding empty subtrees.
 
@@ -161,7 +161,7 @@ $$
 
 The two empty sides together give 2 in $W$. For each nonempty side fix its marked prefix counts through a cut. The history transition in §2 per fixed marked placement is $K$ and the transition counting placements is $FK$. Working up from the leaves, tabulate remaining history and marked costs by both counts at the cut. Join with the prefix data there, retaining only histories within budget. The result gives the number of continuations by total marked cost per fixed prefix placement. At fixed full count sequences every marked placement has the same number of extensions, because each factor $K$ is independent of the orientation. This uniformity survives conditioning on history acceptance.
 
-**PROVED** Multiply the common-parent table through the cut. Write $o_d$ for the marked overlap at depth $d$. Disjointness requires $o_{d_*}=0$. The internal budget requires $\sum_{d<d_*}o_d\ge\nu(S_X)+\nu(S_Y)-L$, since each common node saves one unit. Subtract savings above the cut and clip the remaining requirement at zero.
+**PROVED** Multiply the common-parent table through the cut. Write $o_d$ for the marked overlap at depth $d$. Disjointness requires $`o_{d_*}=0`$. The internal budget requires $`\sum_{d<d_*}o_d\ge\nu(S_X)+\nu(S_Y)-L`$, since each common node saves one unit. Subtract savings above the cut and clip the remaining requirement at zero.
 
 With $\ell$ levels left, current counts $u,v$, overlap $o$ and requirement $s$, try every next count $u\le a\le2u$ with $a\le i\le2^{\ell-1}a$, and likewise for the second side with $k-i$. For each pair average the continuation bounds over the child overlap law of §3 with requirement $\max(0,s-o)$. Use the minimum lower and maximum upper averages. At the leaves both the overlap and the requirement must vanish. Lost overlap cannot return and $s>o+(\ell-1)\min(i,k-i)$ is impossible. For any fixed full sequences the true counts occur among the choices and the conditional placement law is the one averaged. Backward induction therefore encloses every mixture of sequences. Ignoring further restrictions only enlarges the interval.
 
@@ -205,9 +205,9 @@ A slot choice may select the same leaf twice. Its internal cost counts that leaf
 
 **PROVED** Fix $i+j=k$. Split a uniform accepted target uniformly into $S,V$ of sizes $i,j$. Each of the $e_i$ splits has equal weight and $S$ has marginal probability $H(S)/e_i$. Put $H_*(S,V)=\sum_{X\supseteq S}2^{-|X\cap V|}$ over accepted histories. Then
 
-$$
+```math
 TA^2 C(2)=\sum_{i=0}^k e_i\,\mathbb E[H_*(S,V)H_*(V,S)].
-$$
+```
 
 Across all splits, a covered target with $e$ common leaves has $2^e$ disjoint assignments, each of weight $2^{-e}$. An uncovered target contributes nothing.
 
@@ -238,13 +238,13 @@ $$
 
 **PROVED** For fixed $X$, allowing even raw choices of $Y$ shows $\Pr[Z=z]\le p_z^{\cap}=\binom kz\binom{t-k}{k-z}/A$. The sequence $f_z$ of §2 is convex by Pascal's identity. Every adjacent secant extended to the integers is a minorant. Evaluate at $\lambda$ and maximize for a lower bound on $TU(2)$. For an upper bound let $l_a$ be the line through indices 0 and $a$. It dominates on that segment. Minimize $l_a(\lambda)+\sum_{z>a}p_z^{\cap}(f_z-l_a(z))$ over $1\le a\le k$. The empty excess sum at $a=k$ is rational zero.
 
-Suppose $d_k>L$. By extension even a union with fewer distinct leaves has cost at most $d_k$. Its excess over $L$ is positive only for failures. The expected number of failed choices is at least $P_*(\mu-L)/(d_k-L)$. Subtract this from $P_*$ to bound $TC(2)$ from above, since every successful target has a valid slot choice.
+Suppose $d_k>L$. By extension even a union with fewer distinct leaves has cost at most $d_k$. Its excess over $L$ is positive only for failures. The expected number of failed choices is at least $`P_*(\mu-L)/(d_k-L)`$. Subtract this from $`P_*`$ to bound $TC(2)$ from above, since every successful target has a valid slot choice.
 
 At most $I_*=\lambda\binom{2k-2}{k-2}$ choices in expectation use both slots of a leaf, by counting repeated pairs. Suppose invalid choices have cost at most $d'$. Then the expected number of **valid** failed choices is at least
 
-$$
+```math
 F_{\rm valid}=\frac{P_*(\mu-L)-I_*\max(0,d'-L)}{d_k-L}.
-$$
+```
 
 Indeed each invalid choice contributes at most the subtracted excess per choice, and each valid failure contributes at most $d_k-L$. The basic calculation takes $d'=d_k$. The stronger one takes $d'=d_{k-1}$, since a repeated leaf leaves at most $k-1$ distinct leaves.
 
@@ -261,10 +261,10 @@ Maximize over $0\le a\le k$ and zero. Use zero if $d_k\le L$. Subtract the resul
 
 **PROVED** On any of these trees the quadratic upper bound
 
-$$
+```math
 TU(2)\le P_*-\binom{2k-1}{k-1}\lambda+
 \binom{2k-2}{k-2}\,\mathbb E\binom Z2
-$$
+```
 
 follows by excluding marked positions. For $Z=z$ strike one slot for each repeated leaf. Exactly $f_z$ choices avoid all struck slots. Subtract the count meeting each struck slot and add back the counts meeting each pair. This is an upper bound since a choice meeting $j\ge1$ struck slots contributes $1-j+\binom j2\ge0$. Average over $Z$.
 
@@ -284,7 +284,7 @@ by excluding unused histories. This bounds $B_g$ from above.
 
 ### Counting above a cut
 
-**DESIGN** [contributors.py](contributors.py) uses cut depth $c=5$ and computes bounds for $2\le g\le6$. To bound the third visit only the counts through $g=3$ are needed. The later counts enter the routing calculation. Start with the single-history counts of §4. Each history carries a nonempty marked set. Since at least two histories contribute, each marked set has fewer than $k$ leaves. Its mask is the set of depth-$c$ nodes containing marks. Retain the number of marks, the mask size, and the number of marked internal nodes from the cut down, including the cut. Store the last count as a saving from the number of marks times $d_*-c$. Each class contributes a monomial whose three exponents are mark count, mask size and saving. All three add under multiplication.
+**DESIGN** [contributors.py](contributors.py) uses cut depth $c=5$ and computes bounds for $2\le g\le6$. To bound the third visit only the counts through $g=3$ are needed. The later counts enter the routing calculation. Start with the single-history counts of §4. Each history carries a nonempty marked set. Since at least two histories contribute, each marked set has fewer than $k$ leaves. Its mask is the set of depth-$`c`$ nodes containing marks. Retain the number of marks, the mask size, and the number of marked internal nodes from the cut down, including the cut. Store the last count as a saving from the number of marks times $d_*-c$. Each class contributes a monomial whose three exponents are mark count, mask size and saving. All three add under multiplication.
 
 **PROVED** For each fixed mask the single-history counts depend only on its prefix counts through the cut. This follows from the marked-child and extra-child products of §2. Divide each count by $A$ to obtain an expected number of choices. Round down to multiples of $2^{-64}$ before forming products. This removes nonnegative mass at fixed masks and counts. Within each class one can retain that fraction of the uniform law.
 
@@ -335,7 +335,7 @@ $$
 
 In particular $E_1=1$ and $E_2=TC(2)-1-\eta$. For $g\ge2$ bound the contribution to $E_j$ from below by $B_g$ times the displayed coefficient with every $x_i$ replaced by $l_i$. The upper bound is $B_g\binom{j-1}{g-1}u_*^{j-g}$, by counting weak compositions. Each bound uses the corresponding endpoint for $B_g$. Where the cut calculation stops, use $[0,J_g]$.
 
-For $g=1$ the target equals the contributing history, hence the mean of $x_1$ is $a_*=\Pr[Z=0]-\eta$. For $j\ge2$ the mean of $x_1^{j-1}$ lies between $a_*^{j-1}$ and $a_* u_*^{j-2}$ by convexity and the pointwise upper bound. This accounts for every term using just one contributor.
+For $g=1$ the target equals the contributing history, hence the mean of $x_1$ is $`a_*=\Pr[Z=0]-\eta`$. For $`j\ge2`$ the mean of $`x_1^{j-1}`$ lies between $`a_*^{j-1}`$ and $a_* u_*^{j-2}$ by convexity and the pointwise upper bound. This accounts for every term using just one contributor.
 
 **PROVED** Sum the first-difference expansion from zero to obtain each visit value as a nonnegative linear combination of $E_j/T$. [contributors.py](contributors.py) substitutes these combinations before optimizing the routing quantities. Each coefficient enclosure from §9 is preserved because the substitution matrix is nonnegative. The two separate tail coordinates stay unchanged. The same calculation applies to each signed share and each local second difference. Each coefficient is shared across all retained visits. Different coefficients have separate intervals, so the box can still contain impossible combinations.
 
@@ -363,11 +363,11 @@ The finite expansions express the second difference as a signed sum of powers. T
 
 **PROVED** Write either expansion as $\sum_b a_b b^r/(T' A'^r)$, with $(T',A')=(T,A)$ for accepted histories and $(1,T)$ for raw histories. Clearing the positive denominator gives coefficients $c_b=a_b(A'-b)^2$. At $r>0$ discard the zero base and terms of coefficient zero. An empty sum stays zero. Otherwise let $B_*$ be the largest remaining base.
 
-**CHECKED** For the nonempty sums handled by [signs.py](signs.py), $c_{B_*}<0$. The script finds an index $E$ at which the sum over positive coefficients of $c_b(b/B_*)^E$ is below $-c_{B_*}$, rounding powers up. Every positive term after division by $B_*^r$ is nonincreasing, so this suffices thereafter.
+**CHECKED** For the nonempty sums handled by [signs.py](signs.py), $`c_{B_*}<0`$. The script finds an index $`E`$ at which the sum over positive coefficients of $`c_b(b/B_*)^E`$ is below $`-c_{B_*}`$, rounding powers up. Every positive term after division by $`B_*^r`$ is nonincreasing, so this suffices thereafter.
 
-**PROVED** To reach this cutoff from the direct rational checks, write $z_b=(B_*-b)/B_*$. The initial forward differences of the normalized sum are $d_j=\sum_b c_b(-z_b)^j$. Retain $j<J_*$ and add each next difference to its predecessor in increasing order, keeping the last fixed. Pascal’s identity gives $\sum_{j<J_*}\binom rj d_j$ in the first cell after $r$ steps.
+**PROVED** To reach this cutoff from the direct rational checks, write $`z_b=(B_*-b)/B_*`$. The initial forward differences of the normalized sum are $d_j=\sum_b c_b(-z_b)^j$. Retain $`j<J_*`$ and add each next difference to its predecessor in increasing order, keeping the last fixed. Pascal’s identity gives $`\sum_{j<J_*}\binom rj d_j`$ in the first cell after $r$ steps.
 
-The absolute Taylor remainder of $(1-z_b)^r$ on $[0,1]$ is at most $\binom E{J_*}z_b^{J_*}$ for $r\le E$, and zero for $r<J_*$. Multiply the largest such bound by $\sum_b|c_b|$. At integer scale $Q$, flooring the initial differences costs at most $(E+1)^{J_*}/Q$ in the first cell since this bounds the sum of retained binomial multipliers divided by $Q$. The updates are exact additions. Use a sign only when its magnitude exceeds both errors combined.
+The absolute Taylor remainder of $(1-z_b)^r$ on $[0,1]$ is at most $`\binom E{J_*}z_b^{J_*}`$ for $r\le E$, and zero for $`r<J_*`$. Multiply the largest such bound by $`\sum_b|c_b|`$. At integer scale $`Q`$, flooring the initial differences costs at most $`(E+1)^{J_*}/Q`$ in the first cell since this bounds the sum of retained binomial multipliers divided by $Q$. The updates are exact additions. Use a sign only when its magnitude exceeds both errors combined.
 
 ### A shorter test for large raw sets
 
@@ -395,7 +395,7 @@ For late visits it is enough to count individual missing leaves and pairs. This 
 
 **PROVED** On the perfect tree with $0<k<t$, condition on target acceptance. Put $q=1-\rho$. For two distinct leaves $u,v$ let $\rho_{uv}$ be the probability that an accepted history contains both and $q_{uv}=1-2\rho+\rho_{uv}$ the probability it misses both. Let $Z_r$ count the target leaves missing after $r$ visits.
 
-For $Z_r=1$ the conditional second difference is $-\rho^2$. It is zero for $Z_r=0$. With more misses, a positive contribution requires the two new histories to cover jointly while neither suffices alone, by [the note, §2](../../../shared-certificate/second-difference/). Indeed, for a still-missing target, subtracting the two single-addition indicators from the joint one gives $+1$ in that case, $-1$ if both suffice alone and zero otherwise. Some missing pair must split, with each leaf supplied exclusively by a different addition. For any given pair this has probability $2(\rho-\rho_{uv})^2$. Using $\mathbf1_{\{Z_r=1\}}\ge Z_r-2\binom{Z_r}2$ and summing over possible split pairs yields
+For $Z_r=1$ the conditional second difference is $-\rho^2$. It is zero for $Z_r=0$. With more misses, a positive contribution requires the two new histories to cover jointly while neither suffices alone, by [the note, §2](../../../shared-certificate/second-difference/). Indeed, for a still-missing target, subtracting the two single-addition indicators from the joint one gives $+1$ in that case, $-1$ if both suffice alone and zero otherwise. Some missing pair must split, with each leaf supplied exclusively by a different addition. For any given pair this has probability $2(\rho-\rho_{uv})^2$. Using $`\mathbf1_{\{Z_r=1\}}\ge Z_r-2\binom{Z_r}2`$ and summing over possible split pairs yields
 
 $$
 \frac{D(r)}{\tau}\le-k\rho^2q^r+
@@ -423,7 +423,7 @@ $$
 \delta=\sigma_g-\sigma_i=\sum_r w_r D(r).
 $$
 
-Convolution with $(1-z)^{-2}$ expresses $w_r$ as the grouped minus independent expectation of $(r+1-R)_+$, where $x_+=\max(x,0)$. Equal means allow the equivalent payoff $(R-r-1)_+$. Both have nonnegative second differences. Conditional on the other groups contributing $u$ visits, the expectation of either payoff $f$ at $u+\operatorname{Bin}(c_j,\theta)$ is convex in $\theta$. Differentiating the binomial sum twice gives $c_j(c_j-1)$ times the expected second difference at $u+\operatorname{Bin}(c_j-2,\theta)$ for $c_j\ge2$. Smaller sizes give affine functions. Randomizing $\theta$ between zero and $p/s$ with mean $p$ therefore increases the expectation weakly by Jensen. Replace one group at a time to get $w_r\ge0$.
+Convolution with $(1-z)^{-2}$ expresses $w_r$ as the grouped minus independent expectation of $`(r+1-R)_+`$, where $`x_+=\max(x,0)`$. Equal means allow the equivalent payoff $(R-r-1)_+$. Both have nonnegative second differences. Conditional on the other groups contributing $u$ visits, the expectation of either payoff $f$ at $u+\operatorname{Bin}(c_j,\theta)$ is convex in $\theta$. Differentiating the binomial sum twice gives $c_j(c_j-1)$ times the expected second difference at $u+\operatorname{Bin}(c_j-2,\theta)$ for $c_j\ge2$. Smaller sizes give affine functions. Randomizing $\theta$ between zero and $p/s$ with mean $p$ therefore increases the expectation weakly by Jensen. Replace one group at a time to get $w_r\ge0$.
 
 The mass $M=\sum_r w_r$ equals half the difference of the second derivatives at one. It counts excess pairs hitting the target. Pairs in different groups are unchanged, so $M=p^2(2^b-1)\sum_j\binom{c_j}2$. For $\delta\ne0$ the signed share $s_r=w_rD(r)/\delta$ is a fraction of the change. Use the chosen comparison curve throughout when computing its own change.
 

@@ -15,6 +15,9 @@ import small
 import certificate
 import stress
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from page_markup import page_text
+
 HERE = Path(__file__).resolve().parent
 METRICS = {
     "independent": "Independent factor at $N$",
@@ -138,7 +141,7 @@ def compare(record, expected):
         errors.extend(unified_diff(saved.splitlines(True), record.splitlines(True),
                                     fromfile="selfcheck.out", tofile="run"))
     for page, rows in expected.items():
-        actual = Counter(s for s in read(page).splitlines() if pages.tracked(s))
+        actual = Counter(s for s in page_text(read(page)).splitlines() if pages.tracked(s))
         wanted = Counter(rows)
         for s in (wanted - actual).elements():
             errors.append(f"{page} missing or changed: {s}\n")

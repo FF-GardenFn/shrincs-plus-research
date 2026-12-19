@@ -32,19 +32,19 @@ This is the [routing average](../../README.md), denoted by $\sigma_i$ for indepe
 
 **PROVED** Put $B=2^b$, $s=1/B$ and $\rho=\alpha s$. Each prefix has $K\rho$ passing cells per row in expectation. A passing cell's category is its prefix. Failures have a separate category. For $\rho<1$ choose $0<\eta<1$ and put
 
-$$
+```math
 \delta=\min\{1,2B(N+q+1)2^{-\lfloor K\rho\eta^2/3\rfloor}\}.
-$$
+```
 
 For $\rho=1$ set $\eta=\delta=0$. Define
 
-$$
+```math
 \begin{aligned}
-L&=K\rho(1-\eta),\\
+L&=K\rho(1-\eta),\\%
 \theta&=\min\left\{1,\frac{K\rho(1+\eta)}{\max(1,K-N-q)}\right\},&
 \lambda&=\min\left\{1,s\frac{1+\eta}{1-\eta}\right\}.
 \end{aligned}
-$$
+```
 
 Write $(q)_j$ for the product of $j$ successive integers descending from $q$, with empty product one. For an argument $z$ put
 

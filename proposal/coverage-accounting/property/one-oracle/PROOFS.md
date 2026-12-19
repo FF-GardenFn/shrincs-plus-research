@@ -16,10 +16,10 @@ Call the counts good if every passing category of every prepared row has count i
 
 For a binomial variable $Z$ of mean $\mu$, independence and $1+y\le e^y$ give $\mathbb E[e^{wZ}]\le\exp(\mu(e^w-1))$ for real $w$. For relative deviation $0<\epsilon<1$, apply Markov's inequality with $w=\log(1+\epsilon)$ above the mean and $w=\log(1-\epsilon)$ below it. In the latter case smaller values of $Z$ give larger exponentials. The negative log bounds divided by $\mu$ are respectively
 
-$$
+```math
 \int_0^\epsilon\log(1+y)\,dy\ge\epsilon^2/2-\epsilon^3/6\ge\epsilon^2/3,\qquad
 \int_0^\epsilon-\log(1-y)\,dy\ge\epsilon^2/2.
-$$
+```
 
 Differentiation gives $\log(1+y)\ge y-y^2/2$ and $-\log(1-y)\ge y$ on the integration interval. Here $\log$ is natural. For $y\ge0$, $e^{-y}\le 2^{-\lfloor y\rfloor}$.
 
@@ -216,9 +216,9 @@ On an actual transcript without a repeated observed leaf, a successful compariso
 
 At transcript $\tau$ let $U(\tau)$ be the largest number of compatible worlds won by one final pair. For each available action $\chi$ and reply $y$ write $\tau(\chi,y)$ for the extended transcript. The optimal count $W(\tau)$ satisfies
 
-$$
+```math
 W(\tau)=\max\left\{U(\tau),\ \max_\chi\sum_y W(\tau(\chi,y))\right\}.
-$$
+```
 
 Omit the inner maximum when no action remains. The classes of replies partition the compatible worlds, except for signing failures with zero reward. Backward induction proves the recursion. Randomization mixes available choices and cannot improve the maximum. Divide by the initial world count. A repeated public read reveals nothing and can be omitted. Every signing message, including a repeat, is considered.
 
@@ -243,13 +243,13 @@ The policies illustrate the role of a public answer in choosing a disclosure.
 * In the prefix game, probe both cells of the first row. On identical digests, sign there once and output its other cell. On equal prefixes with different leaves, sign that message twice and guess in the second row. On different prefixes, start in the second row, follow in the first and output the unselected cell of the second. This attains $61/288$, above both fixed lengths.
 * With public pruning and $10$ valid leaves, probe the first counter of every message. For a duplicate valid answer, sign one corresponding row and output the other cell of the matching pair. Otherwise sign an observed valid first counter and guess an unused second counter. If all first counters failed, sign one row and guess the second counter of another. This gives $836450/1771561$, above $5/11$ but below the optimal policy.
 
-**CHECKED** [Further games](stress.py) include the five rows. For each selector take one or two keys, one to three messages, $t\in\{2,17\}$ and $0\le q\le2$. Use a prefix pair with or without a following singleton, or one or two independent slots for the other selectors. Add two-slot games with two messages, three keys, $t\in\{3,31\}$ and the same query budgets. Finally add two-slot games with two messages, two keys, $t=97$ and $q=2$.
+**CHECKED** [Further games](stress.py) include the five rows. For each selector take one or two keys, one to three messages, $`t\in\{2,17\}`$ and $0\le q\le2$. Use a prefix pair with or without a following singleton, or one or two independent slots for the other selectors. Add two-slot games with two messages, three keys, $`t\in\{3,31\}`$ and the same query budgets. Finally add two-slot games with two messages, two keys, $t=97$ and $q=2$.
 
 Of $321$ games, $3$ beat the bare count and $35$ gain from optional stopping over requiring every slot. None exceeds the applicable bound. In the two-key, two-message counter game with two leaves, one slot and one query, the optimum is $32/81$ against $8/9$ from the main formula and $7/9$ from §4. For prefix sharing at $t=97$ the optimum is $531/37636$ against $2702/9409$ using both refinements of §3. At $\eta=1/2$ the original allowance $\delta$ equals one for all prefix games here.
 
 **CHECKED** A separate uniform game uses two keys, two messages, two signing slots, two public queries and two trees of eight leaves at one address. Here $d=2$ and different cells may supply the two leaves. For each fixed output the hidden fields of the two trees remain independent, so multiply their conditional hit probabilities before maximizing over outputs. The same recursion gives $22289/262144$ against $4725/8192$ for the main formula and $3375/8192$ with the public and final positions counted separately.
 
-The tests also cover $24$ games with free digest feedback, two keys, two messages, eleven leaves, two slots, zero to two queries and caps of one or two trials per request. The $24$ relaxed trial games give the digest with each key and use two messages, one or two keys, $t\in\{2,17\}$, zero or one query and one to three trials.
+The tests also cover $24$ games with free digest feedback, two keys, two messages, eleven leaves, two slots, zero to two queries and caps of one or two trials per request. The $24$ relaxed trial games give the digest with each key and use two messages, one or two keys, $`t\in\{2,17\}`$, zero or one query and one to three trials.
 
 The conditional tests cover $359$ combinations of good counts and ordered labels exposed through length three, allowing every order consistent with the counts, even if a schedule cannot produce it. They use $K=12$, $\alpha=2/3$, $B=2$, $\eta=1/4$, $N=2$ and $q=1$. The largest probabilities for a new cell of the desired category, a matching leader and a specified eligible cell are $5/9$, $5/8$ and $1/3$. The witness tests use all $20$ monotone predicates on sets of three marks, with lists through length three. [Additional finite sums](small.py) check trial laws, tails, completion, replacements, thinning, the public pools, the forest curve and the generating functions.
 

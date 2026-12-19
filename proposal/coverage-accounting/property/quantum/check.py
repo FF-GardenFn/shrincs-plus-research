@@ -18,6 +18,9 @@ sys.dont_write_bytecode = True
 import parameters
 from page_checks import EXCERPTS, FENCE, INVENTORY, PLACEHOLDER, numbered_lines
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from page_markup import page_text
+
 HERE = Path(__file__).resolve().parent
 PARAMS = (2**40, 45, 9, 20)
 K, A = 10, 13
@@ -956,7 +959,7 @@ def compare_pages(run):
         used.add(key)
         return str(figures[key])
     for name, expected in INVENTORY.items():
-        page = (HERE / name).read_text(encoding="utf-8")
+        page = page_text((HERE / name).read_text(encoding="utf-8"))
         actual_quotes = FENCE.findall(page)
         wanted_quotes = [passage for _, _, passage in
                          (EXCERPTS[:1] if name == "README.md" else EXCERPTS[1:])]

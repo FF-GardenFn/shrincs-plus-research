@@ -14,6 +14,9 @@ sys.dont_write_bytecode = True
 import experiments
 from passages import blocks, check_links, inventory, normalize, read_pages
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from page_markup import page_text
+
 HERE = Path(__file__).resolve().parent
 # Each number is one continuous passage, in order within its document and paper.
 # The record also fingerprints the content, distinguishing excerpts on the same page.
@@ -243,7 +246,7 @@ def main():
     papers = None
     if args.papers is not None:
         papers = {pid: read_pages(args.papers, pid) for pid in PAPERS}
-    files = {name: (HERE / name).read_text(encoding="utf-8") for name in PASSAGES}
+    files = {name: page_text((HERE / name).read_text(encoding="utf-8")) for name in PASSAGES}
     lines, required = run(files, papers)
     if args.verify:
         if not verify(lines, required, files["README.md"]):

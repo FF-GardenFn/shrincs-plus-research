@@ -8,6 +8,9 @@ from functools import lru_cache
 from collections import defaultdict
 from typing import NamedTuple
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from page_markup import page_text
+
 if not __debug__:
     raise SystemExit("Assertions must be enabled. Remove -O.")
 HERE = Path(__file__).resolve().parent
@@ -577,7 +580,7 @@ def differences(result):
                 expected.extend(tables[entry[6:]])
             else:
                 expected.append(PLACEHOLDER.sub(fill,entry))
-        actual = (HERE/name).read_text(encoding="utf-8").splitlines()
+        actual = page_text((HERE/name).read_text(encoding="utf-8")).splitlines()
         errors.extend(unified_diff([s+"\n" for s in expected],[s+"\n" for s in actual],
                                    "Expected statements and rows",name,n=1))
     assert used == set(figures), (set(figures)-used,used-set(figures))

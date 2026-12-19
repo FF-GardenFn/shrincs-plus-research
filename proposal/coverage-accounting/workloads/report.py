@@ -1,8 +1,13 @@
 """Explicit computed sentences and table rows, plus the fixed numbered lines."""
 from collections import Counter
 from fractions import Fraction as F
+from pathlib import Path
 import re
+import sys
 from givens import GIVENS
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from page_markup import page_text
 
 if not __debug__:
     raise RuntimeError('Run without -O')
@@ -290,7 +295,7 @@ def numbered(text):
 def page_errors(folder,blocks):
     errors=[]
     for name,parts in blocks.items():
-        actual=(folder/name).read_text(encoding='utf8')
+        actual=page_text((folder/name).read_text(encoding='utf8'))
         expected=Counter(GIVENS[name]+numbered('\n'.join(parts.values())))
         seen=Counter(numbered(actual))
         for line in (expected-seen).elements():

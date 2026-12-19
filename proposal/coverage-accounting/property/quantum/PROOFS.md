@@ -52,11 +52,11 @@ This argument uses just the marginal bound on the marks and independence of the 
 
 Square first and then average over the successful executions from §1. With $\mathcal D$ the selected digest list, this gives
 
-$$
+```math
 \Pr[\mathrm{win}\mid\mathrm{signing\ succeeds}]
 \le (2q+1)^2\,\mathbb E[s(\mathcal D)\mid\mathrm{signing\ succeeds}]
 =(2q+1)^2\sigma_\pi\le 4(q+1)^2\sigma_\pi.
-$$
+```
 
 The same linear averaging applies to the cited bound. One can cap probabilities at one. For classical search, conditional on all answers so far each first look at a remaining input hits with probability $s(d)$. Repeats add no event. A union bound over the queries and final guess gives $(q+1)\sigma_\pi$.
 
@@ -86,19 +86,19 @@ Align the runs just before each successive trial. Between these points use the s
 
 Just after a draw, let $Q$ act as $Q_z$ for a first trial at $z$ and as zero for repeats or dummy steps. In either game let $\tau_c$ be the unnormalized vector before this draw on record $c$, $\mathcal U_c$ the unused cells there and $\mu_c(z)$ the conditional sampling probability. The record includes the chosen message, even if chosen using earlier quantum measurements. The fresh draw is independent of $\tau_c$ on this record. The expectation of $Q$ is
 
-$$
+```math
 \sum_c\sum_{z\in\mathcal U_c}\mu_c(z)\|Q_z \tau_c\|^2
 \le \frac1\ell\sum_c q\|\tau_c\|^2\le q/\ell .
-$$
+```
 
 This averages over the draw. No pointwise estimate on the particular cell after seeing the key is needed. The two games need not have the same distribution of records.
 
 Write $\psi,\phi$ for the real and replacement states before the optional swap, omitting the fresh register. Taking the matrix element of a swap against $|+\rangle$ on that register gives $J_z$ on the cell, since the vector $|y\rangle|+\rangle$ becomes $|+\rangle|y\rangle$ and contraction of the second register gives $|+\rangle\langle+|y\rangle$. Thus their inner product changes from $\langle\psi|\phi\rangle$ to $\langle\psi|(I-Q)|\phi\rangle$. The change in squared distance is
 
-$$
+```math
 2\operatorname{Re}\langle Q\psi\mid Q\phi\rangle
 \le 2\|Q\psi\|\,\|Q\phi\|\le 2q/\ell.
-$$
+```
 
 The trial read, copying and returning a key or digest, and all subsequent common isometries preserve the distance. Starting from equal states, add the upper bounds on the increments of squared distance over the $T$ trial positions, allowing an increment to be negative. The resulting distance is at most $\sqrt{2Tq/\ell}$. The common final projection onto wins, evaluated on each run's current table and record, contracts distance. The triangle inequality gives (1). Summing a separate norm bound for each swap would give the weaker $T\sqrt{2q/\ell}$.
 
@@ -120,9 +120,9 @@ Here $\sigma_i$ uses the full independent list. There is no assumption of distin
 
 **PROVED** In the uniform game give the adversary both key and digest after each draw. Either restricted interface can be simulated by ignoring part of the reply. Fix a raw target $y$ and let $P_{\rm known}(y)$ be the supremum probability of covering it with the same budgets, given $y$ from the start. There is no output requirement in this auxiliary game. Include acceptance of $y$ in the event. For a uniform independent $Y$,
 
-$$
+```math
 P_{\rm real}\le (2q+1)^2\,\mathbb E_Y P_{\rm known}(Y). \tag{3}
-$$
+```
 
 Here pair freshness excludes every trial. To see why that matters, take a direct sum over independent $H,Y$ with probability weights as in §2, and over possible output pairs $z$ with counting measure. In component $z$ use the table $H^{z\gets Y}$ obtained by changing just cell $z$. Project at the end onto output $z$, no signing at $z$, and coverage and acceptance of $Y$. The squared norm summed this way is exactly $P_{\rm real}$.
 
@@ -158,10 +158,10 @@ The proof tracks how much a public query can change the chance of a later succes
 
 Let $F_{j,z}$ be the computational-basis projector onto the passing digest set for test $j$ on cell $z$. On that cell,
 
-$$
+```math
 F_{j,z}=F_{j,z}J_z+F_{j,z}Q_z,\qquad
 \|F_{j,z}J_z\|=\sqrt{\lambda_j}.
-$$
+```
 
 The norm follows by applying $F_{j,z}$ to the uniform vector. Expand the successful state into terms indexed by subsets $W$ of the prescribed tests. At test $j$ use the second summand when $j\in W$ and the first otherwise, immediately before copying out the digest. Sum amplitudes at the end. Individual summands need no probabilistic interpretation.
 
@@ -173,9 +173,9 @@ $$
 
 For $S\subseteq W$ define the nonnegative potential $a_S$ by the following squared sum. On a branch let $D$ be the members of $W$ already completed. Contribute zero unless $D\subseteq S$. Otherwise sum
 
-$$
+```math
 \left\|\left(\prod_{j\in S\setminus D} B_{j,z_j}\right)\xi\right\|^2
-$$
+```
 
 over ordered assignments of distinct unused cells $z_j$ to the remaining labels in $S$. Sum over branches and take the square root. The empty product has one assignment. Initially $a_\varnothing=1$ and all other $a_S$ vanish since $Q_z|+\rangle=0$.
 
@@ -183,22 +183,22 @@ Between public queries no $a_S$ increases.
 
 * Ordinary computation and classical branching preserve the sum of squared norms or discard paths. An ordinary signing read keeps only assignments avoiding the retired cell. For those assignments it commutes with the displayed operators. A repeat reads only retired data.
 * A prescribed test outside $W$ also applies $F_{j,z}J_z/\sqrt{\lambda_j}$, a contraction on the newly retired cell.
-* At a test $j\in W$, branches after it count only for $j\in S$. Take the entire step from just before the independent key draw. The normalized operation for the drawn pair is $\sqrt L\,B_{j,z}$ followed by the classical read. Its squared factor $L$ cancels the probability $1/L$ of each possible key on the chosen message. The remaining assignments avoid $z$. Summing over keys therefore uses a subset of the previous assignments, with $z_j=z$. The copies of the keys keep the summands orthogonal.
+* At a test $j\in W$, branches after it count only for $j\in S$. Take the entire step from just before the independent key draw. The normalized operation for the drawn pair is $`\sqrt L\,B_{j,z}`$ followed by the classical read. Its squared factor $L$ cancels the probability $1/L$ of each possible key on the chosen message. The remaining assignments avoid $z$. Summing over keys therefore uses a subset of the previous assignments, with $z_j=z$. The copies of the keys keep the summands orthogonal.
 
 These comparisons work separately on each incoming record before summing. A missed required call gives no final contribution. In particular, between the same two public queries different branches may complete different sets of tests.
 
 At a public query $U$ to the real table, with a separate input register left unchanged by the read, the bound is
 
-$$
+```math
 a_S^{\rm after}\le a_S^{\rm before}
 +2\sum_{j\in S}a_{S\setminus\{j\}}^{\rm before}. \tag{5}
-$$
+```
 
 Indeed $F_{j,z}$ commutes with the read controlled by the digest. On the part querying $z$, the commutator $[B_{j,z},U]=B_{j,z}U-UB_{j,z}$ has norm at most two. Use $B_{j,z}=(F_{j,z}-F_{j,z}J_z)/\sqrt{\lambda_j}$ and the contraction above. In fact $[B_{j,z},U]=-[F_{j,z}J_z/\sqrt{\lambda_j},U]$ is a difference of two contractions. Off that input the commutator is zero.
 
 Move $U$ to the left through the product. Its main term preserves the norm. In the difference for label $j$, the query input must be $z_j$, so all other factors commute there by distinctness.
 
-For each assignment of the other labels, let $\chi$ be the vector with just those other factors applied. Use the input projections $\Pi_z$ of §4. The sum of squared norms of the commutator terms over eligible $z_j$ is at most $4\sum_{z_j}\|\Pi_{z_j}\chi\|^2\le4\|\chi\|^2$ by orthogonality. Here $j$ was still pending, so $D\subseteq S\setminus\{j\}$. Take the triangle inequality in the direct sum over branches and assignments to get (5).
+For each assignment of the other labels, let $\chi$ be the vector with just those other factors applied. Use the input projections $\Pi_z$ of §4. The sum of squared norms of the commutator terms over eligible $z_j$ is at most $`4\sum_{z_j}\|\Pi_{z_j}\chi\|^2\le4\|\chi\|^2`$ by orthogonality. Here $j$ was still pending, so $`D\subseteq S\setminus\{j\}`$. Take the triangle inequality in the direct sum over branches and assignments to get (5).
 
 After $q$ queries, induction gives
 
@@ -255,9 +255,9 @@ $$
 
 For larger $q$, retaining just one and two visits gives
 
-$$
+```math
 X\ge (1-Np)\left[Np\,C(1)+\binom N2 p^2 C(2)\right]>2^{-131}.
-$$
+```
 
 This uses $(1-p)^{N-r}\ge1-Np$. In (2) the squared ratio of the second term to the first satisfies
 
@@ -290,12 +290,12 @@ $$
 
 Take $q_0=125\cdot10^{14}$. For $q\le q_0$ use (6), and for $q>q_0$ use (2). The respective comparisons are
 
-$$
+```math
 (1+q_0/2^{63})^{20}\frac{6237}{6227}<\frac{103}{100},
 \qquad
 \frac{N\,10^{43}}{2\cdot 2^{128}q_0\cdot6227}<\frac{1}{68^2},
 \qquad (1+1/68)^2<\frac{103}{100}.
-$$
+```
 
 The middle expression bounds the squared relative error in (2). All the displayed comparisons can be made by clearing positive denominators. Both split points suffice. Neither needs to coincide with the exact crossover.
 
@@ -414,7 +414,7 @@ $$
 \Phi_g(\zeta)=\prod_j[1+2^{-b}((1+2^bp(\zeta-1))^{c_j}-1)].
 $$
 
-Expanding the power in the FORS curve gives a second calculation for either law, indexed by $\nu\in\{i,g\}$,
+Expanding the power in the FORS curve gives a second calculation for either law, indexed by $`\nu\in\{i,g\}`$,
 
 $$
 \sigma_\nu=\sum_{j=0}^k(-1)^j\binom kj \Phi_\nu((1-1/t)^j).

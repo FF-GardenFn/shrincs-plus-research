@@ -8,7 +8,7 @@ With 65,536 leaves, 12 openings and a limit of 112 authentication nodes, the exa
 
 ## The experiment
 
-**CITED** In [Abri and Katz, ePrint 2025/2069](https://eprint.iacr.org/2025/2069.pdf#page=9), §3.2, PDF p. 9, the signer maps the digest and a counter to “$k$ distinct indices” until Octopus returns “at most $m_{\max}$ authentication nodes”. Octopus combines the paths of the selected leaves. The counter and the selected secrets are separate from this node budget.
+**CITED** In [Abri and Katz, ePrint 2025/2069](https://eprint.iacr.org/2025/2069.pdf#page=9), §3.2, PDF p. 9, the signer maps the digest and a counter to “$`k`$ distinct indices” until Octopus returns “at most $m_{\max}$ authentication nodes”. Octopus combines the paths of the selected leaves. The counter and the selected secrets are separate from this node budget.
 
 **DESIGN** The tree has $t$ leaves. A raw draw is a uniform set of $k$ leaves. The budget is $m=m_{\max}$. Of $T=\binom tk$ possible sets, $A>0$ pass. Write $\tau=A/T$ for the acceptance probability. Each signing slot uses its own independent raw trials until success. Call its accepted set a history. The target is one independent raw draw at the same key.
 
@@ -37,7 +37,7 @@ With two raw histories, coverage is 2.0633350322e-43. Selecting the histories ra
 
 ## Other parameters
 
-**CITED** [Ren, Zhang and Yu, ePrint 2026/1328](https://eprint.iacr.org/2026/1328.pdf#page=4), §1.1, Table 1, PDF p. 4, specify “For PORS+FP, $(t,k,m_{\max})=(65536,12,112)$.” Abri and Katz, §1.1, Table 1, PDF p. 4, use “$k=2^4$”, “$T=t=6400$” and “$m_{\max}=107$”. Their $T$ counts leaves.
+**CITED** [Ren, Zhang and Yu, ePrint 2026/1328](https://eprint.iacr.org/2026/1328.pdf#page=4), §1.1, Table 1, PDF p. 4, specify “For PORS+FP, $(t,k,m_{\max})=(65536,12,112)$.” Abri and Katz, §1.1, Table 1, PDF p. 4, use “$`k=2^4`$”, “$`T=t=6400`$” and “$`m_{\max}=107`$”. Their $T$ counts leaves.
 
 **CHECKED** At $(131072,10,103)$ the exact pair probability rounds to 3.69436897e-41. At $(6400,16,107)$ it lies in [5.13558e-42, 1.18505e-39]. The [parameter tables](tables.md#3-parameter-rows) include 96 appendix rows under the tree-size reading in [Details §1](DETAILS.md#1-sources-and-parameters).
 

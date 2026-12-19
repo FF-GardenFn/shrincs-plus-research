@@ -10,10 +10,10 @@ An encoding specifies which chains to open and how far each opening lies from it
 
 **CITED** Wang, Liu, Cui, Hu and Yu call their few-time signature (FTS) with buckets, hash chains and blockwise forced pruning BPORS-C+BFP. See [*Shorter Few-Time Signatures from Hash Chains and Blockwise Forced Pruning*, §§2.4 and 3.2, PDF pp. 7 and 10–11](https://eprint.iacr.org/2026/2374.pdf#page=10), Eqs. (1), (3)–(5). Each of $K$ independent raw coordinates chooses uniformly a bucket among $B=2^b$ buckets, a support $S$ of $k$ distinct chains among $t$, and a tuple of opening depths. The bucket height is $b$. In increasing order of chain index, the depths are integers from zero to $c$ with sum $E$. Write $\mathcal L_{k,c,E}$ for the tuple set, $N=N_{k,c,E}$ for its size and $D$ for the number of choices in a fixed bucket.
 
-$$
+```math
 \mathcal L_{k,c,E}=\{e\in\{0,\ldots,c\}^k:\textstyle\sum_{\ell=1}^k e_\ell=E\},
 \qquad N=|\mathcal L_{k,c,E}|,\qquad D=\binom tk N.
-$$
+```
 
 **CITED** The child Merkle tree in [§2.2, PDF pp. 5–6](https://eprint.iacr.org/2026/2374.pdf#page=5) starts complete at depth $\lceil\log_2 t\rceil-1$. Expand its leftmost leaves into pairs until it has $t$ leaves. The authentication set $\mathrm{Oct}(S)$ consists of roots of maximal unselected subtrees adjacent to the paths from $S$. Its cost is $m(S):=|\mathrm{Oct}(S)|$. Partition the coordinates into blocks $\mathcal B_i$ of sizes $s_i$ with budgets $L_i$. With $S_v$ the support of coordinate $v$ in encoding $y$, the pruning tests are
 
@@ -38,16 +38,16 @@ $$
 
 The paper counts failures by marking requirements that no earlier signature supplies. One joint avoidance probability handles dependence within a block.
 
-**CITED** [Section 4.4, PDF p. 21](https://eprint.iacr.org/2026/2374.pdf#page=21) states “The histories are conditioned on acceptance. The target is drawn before pruning, and its acceptance remains part of the event in (20).” For one block of size $s$ and budget $L$, restrict the experiment of §1 to this block and call its probability $\gamma_{s,L}(r)$. For a fixed target $y$, write $U^*(y)$ for its $sk$ requirements and $F_\xi$ for the event that every history misses requirement $\xi$. For $T\subseteq U^*(y)$ let $p_T$ be the probability that **one** accepted encoding supplies none of $T$. Equations (20)–(23) give
+**CITED** [Section 4.4, PDF p. 21](https://eprint.iacr.org/2026/2374.pdf#page=21) states “The histories are conditioned on acceptance. The target is drawn before pruning, and its acceptance remains part of the event in (20).” For one block of size $s$ and budget $L$, restrict the experiment of §1 to this block and call its probability $\gamma_{s,L}(r)$. For a fixed target $y$, write $`U^*(y)`$ for its $`sk`$ requirements and $`F_\xi`$ for the event that every history misses requirement $`\xi`$. For $`T\subseteq U^*(y)`$ let $p_T$ be the probability that **one** accepted encoding supplies none of $T$. Equations (20)–(23) give
 
-$$
+```math
 \begin{aligned}
-\gamma_{s,L}(r)&=\Pr[\mathrm{Acc}(Y)\wedge\mathrm{Cov}(H;Y)] &&(20)\\
-\Pr[\mathrm{Cov}(H;y)]&=1-\Pr\left[\bigcup_{\xi\in U^*(y)} F_\xi\right] &&(21)\\
-\Pr\left[\bigcap_{\xi\in T} F_\xi\right]&=p_T^r &&(22)\\
+\gamma_{s,L}(r)&=\Pr[\mathrm{Acc}(Y)\wedge\mathrm{Cov}(H;Y)] &&(20)\\%
+\Pr[\mathrm{Cov}(H;y)]&=1-\Pr\left[\bigcup_{\xi\in U^*(y)} F_\xi\right] &&(21)\\%
+\Pr\left[\bigcap_{\xi\in T} F_\xi\right]&=p_T^r &&(22)\\%
 \Pr[\mathrm{Cov}(H;y)]&=\sum_{T\subseteq U^*(y)}(-1)^{|T|}p_T^r. &&(23)
 \end{aligned}
-$$
+```
 
 The power uses independence between histories. The empty product gives $p_T^0=1$ even if $p_T=0$. The empty set has $p_\varnothing=1$.
 
@@ -60,10 +60,10 @@ $$
 
 **CITED** [Theorem 2, §4.4, PDF pp. 22–24 and 26](https://eprint.iacr.org/2026/2374.pdf#page=24) groups equal marked sets across targets. Buckets are independent of pruning, so all target bucket tuples contribute equally. Fix them to zero. Let $\mathcal M$ be the family of distinct requirement subsets of these raw targets, $B_T^{\rm acc}$ the number of these targets passing pruning and containing $T$, and $W_{s,L}$ the number of passing support tuples. Write $\tau_{s,L}$ for the block acceptance probability. Equations (26), (28), (30) and (31) yield
 
-$$
+```math
 \tau_{s,L}=\frac{W_{s,L}}{\binom{t}{k}^{s}},\qquad
 p_T=\frac{\#\{\text{accepted single encodings avoiding }T\}}{W_{s,L}(BN)^s},
-$$
+```
 
 $$
 \gamma_{s,L}(r)=D^{-s}\sum_{T\in\mathcal M}(-1)^{|T|} B_T^{\rm acc}p_T^r.
@@ -112,14 +112,14 @@ $$
 \binom kj\frac{j!}{\prod_d n_d!}N_{k-j,c,E-f}
 $$
 
-choices of marked positions and complete target tuples. The factors choose the positions, order the marks and fill the remainder. For any $\ell$ specified leaves, $\binom{t-\ell}{k-\ell}$ supports contain them. The inclusion–exclusion sum of §3 counts the choices in the matching bucket supplying at least one mark. Subtract that count from $BD$, raise the avoidance count to $r$ and multiply by the displayed multiplicity with sign $(-1)^j$. Divide the sum by $N(BD)^r$. Independence gives the $K$th power of this one-coordinate answer.
+choices of marked positions and complete target tuples. The factors choose the positions, order the marks and fill the remainder. For any $\ell$ specified leaves, $\binom{t-\ell}{k-\ell}$ supports contain them. The inclusion–exclusion sum of §3 counts the choices in the matching bucket supplying at least one mark. Subtract that count from $BD$, raise the avoidance count to $r$ and multiply by the displayed multiplicity with sign $(-1)^j$. Divide the sum by $N(BD)^r$. Independence gives the $`K`$th power of this one-coordinate answer.
 
 With free target supports, choose the $j$ marked leaves among all $t$. Each assignment is a different marked set and is counted once if the remaining sum is feasible. Across $s$ coordinates this yields the ungrouped size in Theorem 2,
 
-$$
+```math
 |\mathcal M|=\left(\sum_{j=0}^k \binom tj
   \sum_{\substack{0\le f\le jc \\ 0\le E-f\le(k-j)c}} N_{j,c,f}\right)^s.
-$$
+```
 
 **CITED** [Theorem 1 and the full FTS bound, §4.3, PDF pp. 18–20](https://eprint.iacr.org/2026/2374.pdf#page=18), Eqs. (16), (18) and (19), count each occurrence of a chain as a distinct virtual copy. Let $x$ count selected copies and $z$ track their total target depth. Use $[x^k z^E]$ to extract the indicated coefficient and put
 
@@ -130,11 +130,11 @@ $$
 
 For $a$ previous signatures selecting the target bucket, let $\alpha_C(a)$ be the child bound. Average it over the binomial bucket count to obtain the coordinate bound $\beta_C(r)$. The cap applies before averaging.
 
-$$
+```math
 \alpha_C(a)=\min\left\{1,\frac{[x^k z^E]P(x,z)^a}{\binom tk N^{a+1}}\right\},\quad
 \alpha_C(0)=0,\qquad
 \beta_C(r)=\sum_{a=0}^r\binom ra B^{-a}(1-B^{-1})^{r-a}\alpha_C(a).
-$$
+```
 
 The paper’s $p_{\rm raw}$ retains accepted histories and drops only the target test. With $U$ denoting its bound curve, the paper gives
 
@@ -313,10 +313,10 @@ $$
 
 Let $M$ be the last visit count used. The independent sum runs through $M$ and the weighted change through $M-2$. For the probability generating functions $\Phi_i(z)=\mathbb E_i[z^R]$ and $\Phi_g(z)=\mathbb E_g[z^R]$, use $T_*=\max(\Phi_i(512),\Phi_g(512))/512^{60}$. By the note, §4, this bounds each visit tail from 60 and the weight tail from 58. The absolute remainders are at most
 
-$$
+```math
 \varepsilon_i=T_*+\sum_{r=M+1}^{59}P_i(r)U(r),\qquad
 \varepsilon_\delta=T_*+\sum_{r=M-1}^{57}w_r U(r+2).
-$$
+```
 
 **NUMERICAL** [visits.py](visits.py) evaluates the draft law at 220 and 280 decimal digits. The record abbreviates probability generating function as `PGF`.
 
@@ -356,13 +356,13 @@ Each limited-use setting has one block covering the entire signature. The calcul
 | 192-24 | 7.79067542e-69 | 8.41073750e-66 | 8.39515615e-66 | 5.25253e+53 |
 | 256-24 | 8.53292202e-88 | 4.59243457e-86 | 4.42177613e-86 | 5.72252e+61 |
 
-**PROVED** For each $r>2$, the unknown $C(r)$ lies in $[C(2),U(r)]$. For the direct difference, use the known terms through two visits, then multiply this interval by $P_g(r)-P_i(r)$ at each count through 59. Reverse the endpoints when the multiplier is negative. Add $[-T_*,T_*]$ for the remaining difference because each nonnegative omitted expectation is at most $T_*$. Intersect with
+**PROVED** For each $r>2$, the unknown $C(r)$ lies in $[C(2),U(r)]$. For the direct difference, use the known terms through two visits, then multiply this interval by $P_g(r)-P_i(r)$ at each count through 59. Reverse the endpoints when the multiplier is negative. Add $`[-T_*,T_*]`$ for the remaining difference because each nonnegative omitted expectation is at most $T_*$. Intersect with
 
 $$
 [w_0\Delta^2 C(0)-\varepsilon_\delta,\ w_0\Delta^2 C(0)+\varepsilon_\delta].
 $$
 
-Call the endpoints $\delta_-,\delta_+$. Let $\widehat{\sigma}_i$ be the retained independent sum. When $\delta_->0$, the log ratio increases with the change and decreases with independent coverage. Its interval is therefore
+Call the endpoints $\delta_-,\delta_+$. Let $`\widehat{\sigma}_i`$ be the retained independent sum. When $`\delta_->0`$, the log ratio increases with the change and decreases with independent coverage. Its interval is therefore
 
 $$
 \left[\log_2\left(1+\frac{\delta_-}{\widehat{\sigma}_i+\varepsilon_i}\right),

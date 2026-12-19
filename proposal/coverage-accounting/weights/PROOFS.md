@@ -27,13 +27,13 @@ A group of size $c=c_j$ can contribute only if it contains a pair. The factoriza
 
 **PROVED** Let $D_j=(A_j-I_j)/(1-z)^2$. Subtract $P^c-1$ from $s(Q^c-1)$. Since $s(Q-1)=P-1=p(z-1)$, the finite geometric sums give
 
-$$
+```math
 \begin{aligned}
 A_j-I_j
- &=p(z-1)\sum_{k=0}^{c-1}(Q^k-P^k)\\
+ &=p(z-1)\sum_{k=0}^{c-1}(Q^k-P^k)\\%
  &=p(q-p)(1-z)^2\sum_{\substack{d_q,d_p\ge0\\d_q+d_p\le c-2}}Q^{d_q}P^{d_p} .
 \end{aligned}
-$$
+```
 
 For the second line, the term at $k=0$ vanishes. Each $k\ge1$ contributes $(Q-P)\sum_{d_q+d_p=k-1}Q^{d_q}P^{d_p}$, and $Q-P=(q-p)(z-1)$. Thus $D_j$ has nonnegative coefficients, degree at most $c-2$ if nonzero, and mass
 
@@ -45,16 +45,16 @@ At one, each of the $\sum_{k=1}^{c-1} k$ terms contributes one inside the sum. F
 
 **PROVED** Write $[z^r]$ for coefficient extraction and $x_+=\max(x,0)$. For $0\le r\le c-2$ the coefficient $d_{j,r}=[z^r]D_j$ is
 
-$$
+```math
 \begin{aligned}
 d_{j,r}
-&=\mathbb E[(X_j^g-r-1)_+]-\mathbb E[(X_j^i-r-1)_+]\\
+&=\mathbb E[(X_j^g-r-1)_+]-\mathbb E[(X_j^i-r-1)_+]\\%
 &=\sum_{k=r+2}^{c}(k-r-1)\binom ck
  \left[sq^k(1-q)^{c-k}-p^k(1-p)^{c-k}\right].
 \end{aligned}
-$$
+```
 
-Extend $d_{j,r}$ by zero outside its range. The coefficient at $k$ in $A_j-I_j$ is $d_{j,k}-2d_{j,k-1}+d_{j,k-2}$. Multiplying by $f(k)=(k-r-1)_+$ and summing gives $\sum_k d_{j,k}\Delta^2 f(k)$. The second difference is one at $k=r$ and zero elsewhere. This proves the first line. In the original sum $f(k)$ vanishes for $k<r+2$, so the mismatch atom at zero drops out. The remaining binomial probabilities give the second line, using $0^0=1$.
+Extend $d_{j,r}$ by zero outside its range. The coefficient at $k$ in $A_j-I_j$ is $d_{j,k}-2d_{j,k-1}+d_{j,k-2}$. Multiplying by $`f(k)=(k-r-1)_+`$ and summing gives $`\sum_k d_{j,k}\Delta^2 f(k)`$. The second difference is one at $k=r$ and zero elsewhere. This proves the first line. In the original sum $f(k)$ vanishes for $k<r+2$, so the mismatch atom at zero drops out. The remaining binomial probabilities give the second line, using $0^0=1$.
 
 ### All groups
 
@@ -96,26 +96,26 @@ $$
 
 At fixed $r$, set $u=r-\lambda$. The first row below gives the two conditional product averages used in the proof. The second gives the finite correction $F_r$ and its simpler version $T_r$. The last defines $\ell$ and $\theta_r$, which control the remainder.
 
-$$
+```math
 \begin{aligned}
 K_1&=\frac{u}{N(1-p)},&
-K_2&=\frac{u^2-r+2pr-Np^2}{N(N-1)(1-p)^2},\\
+K_2&=\frac{u^2-r+2pr-Np^2}{N(N-1)(1-p)^2},\\%
 F_r&=(\alpha-2)K_1+\beta K_2,&
-T_r&=\frac{(\alpha-2)u}{N}+\frac{\nu(u^2-r)}{2N^2},\\
+T_r&=\frac{(\alpha-2)u}{N}+\frac{\nu(u^2-r)}{2N^2},\\%
 \ell&=\frac{r+(N-r)p/(1-p)}{N},&
 \theta_r&=\gamma\ell+\nu\ell^2/2 .
 \end{aligned}
-$$
+```
 
 **PROVED** If $\theta_r<1$, take $E_r=(\ell+\theta_r)^2/(1-\theta_r)$. Then
 
-$$
+```math
 \begin{aligned}
-|\rho_r-1-F_r|&\le E_r,\\
-|\rho_r-1-T_r|&\le \eta_r=E_r+|F_r-T_r|,\\
+|\rho_r-1-F_r|&\le E_r,\\%
+|\rho_r-1-T_r|&\le \eta_r=E_r+|F_r-T_r|,\\%
 |\rho_r-1|&\le \varepsilon_r=E_r+|F_r|.
 \end{aligned}
-$$
+```
 
 Only the first estimate requires a series bound. The other two follow by the triangle inequality. We prove the first in the next three steps.
 
@@ -193,9 +193,9 @@ $$
 
 Choose the nonempty set $S$ of groups supplying a nonconstant term to $H$. With $d=|S|$ its contribution to $L$ is
 
-$$
+```math
 \frac{(1-t)^2}{\nu}\,t^{2(d-1)}\prod_{j\in S}B_j(t).
-$$
+```
 
 Introduce a variable $v$ before collecting terms. Choose degree $e$ from $(1-t)^2$ and degrees $k_j$ from the $B_j$. The resulting power of $t$ is $2(d-1)+e+\sum_{j\in S}k_j$. Attach the factor $v^{d-1+e+\sum_{j\in S}k_j}$ and replace the resulting $t^k$ by $K_k$. Setting $v=1$ recovers $\rho_r$.
 
@@ -207,15 +207,15 @@ The constant in $v$ comes from $d=1$, $e=0$ and a single quadratic in $H_j$. It 
 
 Their sum is $F_r$. To bound the remaining coefficients, take absolute values term by term and use $|K_k|\le\ell^k$. The prefactor now gives $(1+\ell v)^2$, each additional group gives $\ell^2v$ and each internal polynomial gives $B_j(\ell v)$. This yields the following coefficientwise bounds on the resulting nonnegative series.
 
-$$
+```math
 \begin{aligned}
 \frac{(1+\ell v)^2}{\nu}
  \sum_{d\ge1}(\ell^2v)^{d-1}\sum_{|S|=d}\prod_{j\in S}B_j(\ell v)
 &\preceq (1+\ell v)^2
- \sum_{d\ge1}\frac{(\nu\ell^2v)^{d-1}}{d!(1-\gamma\ell v)^d}\\
+ \sum_{d\ge1}\frac{(\nu\ell^2v)^{d-1}}{d!(1-\gamma\ell v)^d}\\%
 &\preceq \frac{(1+\ell v)^2}{1-\theta_r v}.
 \end{aligned}
-$$
+```
 
 For the first inequality, use the bound for $B_j$ and expand $\nu^d=(\sum_j (B-1)t_j)^d$. Discard the nonnegative terms with repeated indices. Each subset of $d$ distinct indices occurs in $d!$ orders. Thus $\sum_{|S|=d}\prod_{j\in S}((B-1)t_j)\le\nu^d/d!$.
 
@@ -287,11 +287,11 @@ We use the pointwise estimate where it is effective. Beyond a chosen cutoff a si
 
 **PROVED** Suppose $|\Delta^2 C(r)|\le L_*$ for $0\le r\le N$. Choose an integer $0\le m\le N+1$ such that $\theta_r<1$ for all $r<m$, and take $x>1$. Extending the weights by zero, subtract the independent approximation from the identity in A. The error is the sum of $(w_r-M\pi_r)\Delta^2C(r)$ through $N$. Below $m$ the absolute coefficient is $M\pi_r|\rho_r-1|\le M\pi_r\varepsilon_r$. At and above $m$ use
 
-$$
+```math
 \sum_{r=m}^N|w_r-M\pi_r|\,|\Delta^2 C(r)|
 \le L_*\sum_{r=m}^N (w_r+M\pi_r)x^{r-m}
 \le L_*\frac{W(x)+M G_i(x)}{x^m}=\mathcal T .
-$$
+```
 
 The first inequality uses nonnegativity and $x^{r-m}\ge1$. The second adds nonnegative terms. Consequently
 
@@ -300,7 +300,7 @@ $$
 M\sum_{r<m}\varepsilon_r\pi_r|\Delta^2 C(r)|+\mathcal T .
 $$
 
-For a curve in $[0,1]$, first differences lie in $[-1,1]$, so $L_*=2$ suffices. For a nondecreasing curve they lie in $[0,1]$, giving $L_*=1$. These conditions include the extension used by the approximation.
+For a curve in $[0,1]$, first differences lie in $[-1,1]$, so $`L_*=2`$ suffices. For a nondecreasing curve they lie in $`[0,1]`$, giving $`L_*=1`$. These conditions include the extension used by the approximation.
 
 ## C. Different means
 
@@ -344,18 +344,18 @@ $$
 
 Let $X$ count hits in $\tau$ independent trials with hit probability $p$. Then
 
-$$
+```math
 1-X\le\mathbf 1_{\{X=0\}}\le1-X+\binom X2.
-$$
+```
 
 At zero there is equality. At positive integers the lower expression is nonpositive and the upper is $(X-1)(X-2)/2\ge0$. Take expectations, using $\mathbb E X=\tau p$ and $\mathbb E\binom X2=\binom{\tau}2p^2$ by summing hit and pair indicators. Multiplication by $b_r$ proves the bracket.
 
 **PROVED** For $L_*=1$ and integer $x>1$, set
 
-$$
+```math
 e_x=\left\lceil\lambda(x-1)Q(x)^{c_*-1}\right\rceil,\qquad
 T_*=\frac{3^{e_x}}{x^m}\left(\frac1{(x-1)^2}+M\right).
-$$
+```
 
 Since $Q(x)\ge1$, the finite geometric sum satisfies
 
@@ -374,13 +374,13 @@ Here $\exp(1)<3$, for example by summing the exponential series with $k!\ge2^{k-
 
 **PROVED** Under these hypotheses suppose also that $\Delta^2 C(r)\ge0$ and $\theta_r<1$ for $r<m$. Put
 
-$$
+```math
 A_*=M\sum_{r<m}u_r\varepsilon_r\Delta^2 C(r)+T_*,
 \qquad
 D_*=M\sum_{r<m}l_r\Delta^2 C(r)-T_*-A_* .
-$$
+```
 
-Using the upper bracket in the coverage bound of B gives $|\delta-\widehat\delta|\le A_*$. For the approximation alone the retained sum is at least $M\sum_{r<m}l_r\Delta^2 C(r)$. Its omitted tail can be negative, but its absolute value is at most $M G_i(x)/x^m\le T_*$. Thus $\widehat\delta\ge D_*+A_*$. Subtracting the possible error gives $\delta\ge D_*$. If $D_*>0$, the error relative to $|\delta|$ is at most $A_*/D_*$.
+Using the upper bracket in the coverage bound of B gives $`|\delta-\widehat\delta|\le A_*`$. For the approximation alone the retained sum is at least $`M\sum_{r<m}l_r\Delta^2 C(r)`$. Its omitted tail can be negative, but its absolute value is at most $`M G_i(x)/x^m\le T_*`$. Thus $`\widehat\delta\ge D_*+A_*`$. Subtracting the possible error gives $`\delta\ge D_*`$. If $`D_*>0`$, the error relative to $|\delta|$ is at most $`A_*/D_*`$.
 
 **CHECKED** With the partial group included, all retained second differences are nonnegative and $D_*>0$. The strict bounds below use rational arithmetic.
 

@@ -14,9 +14,9 @@ $$
 
 Fix a positive integer $\tau$ and a query limit $Q\ge q$. Let $D_Q$ be the sum from [Details §4](DETAILS.md#4-a-recurrence-for-all-budgets-through-q), and $\delta=(k+1)3^k 2^{-\lfloor10\tau/7\rfloor}$ the probability bound for a bad row at a fixed target from [§3](DETAILS.md#3-bounds-on-counts-within-a-message). Then the real win probability $P$ satisfies
 
-$$
+```math
 P\le (2q+1)^2\{D_Q+[2(Q+N)+1]^2\delta\}.
-$$
+```
 
 A request may supply several trees for the first time. An ordinary step bounds how many keys at that message give the required matches. For a rarer outcome we can instead prescribe the supplying position. When several prescribed cells and the output cell change, group the query differences by the last label at fixed insertion slots. In a common stored tuple, those last labels occupy distinct basis states of the same input register immediately after that slot. The proof adds the other contributions in norm.
 
@@ -45,10 +45,10 @@ Through $Q$ use $(D_Q+[2(Q+N)+1]^2\delta)/X$ from (13). Above $Q$, use either th
 
 **PROVED** [Details §2](DETAILS.md#2-a-bound-without-counting-all-suppliers) gives the simpler bound (11) with $Q=q$. Assign each tree to its first supplier and drop the no-progress requirements. Then
 
-$$
+```math
 P\le (2q+1)^2 X\,(1+q\sqrt{2/L})^{2k}
 [1-p(1-(1-1/t)^k)]^{-N}.
-$$
+```
 
 **CHECKED** At 128f the last factor is below 1.107, compared with $V/X$ rounding to 7.782843. The displayed simplification still pays a query factor for up to $k$ positions. The recurrence retains the zero steps and charges the query factor only at prescribed positions. It has no multiplier $V/X$.
 

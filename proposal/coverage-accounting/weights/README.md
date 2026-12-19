@@ -48,17 +48,17 @@ The shortcut uses the binomial probabilities $\pi_r=\binom Nr p^r(1-p)^{N-r}$. S
 
 Write $t_j=\binom{c_j}2$, $S_d=\sum_j\binom{c_j}d$ and $\nu=M/p^2$. Triples within groups contribute through $\alpha=(B-2)S_3/S_2$, and pairs in distinct groups through $\beta=(B-1)\sum_{j<l}t_jt_l/S_2$. The correction is $F_r=(\alpha-2)K_1+\beta K_2$.
 
-Let $\ell=[r+(N-r)p/(1-p)]/N$ be the mean absolute draw and $c_*=\max_j c_j$. Put $\theta_r=(B-1)(c_*-2)\ell/3+\nu\ell^2/2$. When $\theta_r<1$, the residual $|\rho_r-1-F_r|$ is at most $E_r=(\ell+\theta_r)^2/(1-\theta_r)$. Thus $|\rho_r-1|\le\varepsilon_r=E_r+|F_r|$.
+Let $\ell=[r+(N-r)p/(1-p)]/N$ be the mean absolute draw and $`c_*=\max_j c_j`$. Put $`\theta_r=(B-1)(c_*-2)\ell/3+\nu\ell^2/2`$. When $\theta_r<1$, the residual $|\rho_r-1-F_r|$ is at most $E_r=(\ell+\theta_r)^2/(1-\theta_r)$. Thus $|\rho_r-1|\le\varepsilon_r=E_r+|F_r|$.
 
 Choose an integer cutoff $0\le m\le N+1$ with $\theta_r<1$ at every count below it. Let $x>1$ and let $L_*$ bound $|\Delta^2 C(r)|$ through $N$. Then the [error bound](PROOFS.md#error-in-the-change-of-coverage) is
 
-$$
+```math
 \boxed{|\delta-\widehat\delta|
 \le M\sum_{r<m}\pi_r\varepsilon_r|\Delta^2C(r)|
 +L_*\,\frac{W(x)+M G_i(x)}{x^m}.}
-$$
+```
 
-The first term weights each local error by how much the gain changes at that count. The second bounds both tails. Increasing $x$ discounts low counts more strongly but can inflate the generating functions. For a curve in $[0,1]$ take $L_*=2$, or $L_*=1$ if it is nondecreasing.
+The first term weights each local error by how much the gain changes at that count. The second bounds both tails. Increasing $x$ discounts low counts more strongly but can inflate the generating functions. For a curve in $[0,1]$ take $`L_*=2`$, or $`L_*=1`$ if it is nondecreasing.
 
 **PROVED** Put $u=r-\lambda$. A simpler correction is $T_r=(\alpha-2)u/N+\nu(u^2-r)/(2N^2)$. For $n$ [equal groups](PROOFS.md#equal-groups) of size $c\ge2$, this becomes
 

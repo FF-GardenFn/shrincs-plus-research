@@ -13,9 +13,9 @@ formula. Let $R$ be the number of earlier signatures at the target's key. Let $C
 raw trial digest at that key passes the scheme's own acceptance test (the size limit under forced pruning; FORS
 has none) and needs only values that $r$ earlier accepted signatures at that key revealed. The term is
 
-$$
+```math
 \sigma_\pi=\sum_r\Pr_\pi[R=r]\,C(r),
-$$
+```
 
 with the law of $R$ set by the signing policy $\pi$ and the curve $C$ set by the few-time scheme.
 
@@ -41,7 +41,7 @@ tests read disjoint parts of the digest, and each slot's address test is fixed b
 and the formula above is the result ([property/](property/)).
 
 **The cost of a routing policy is a mass times an average of second differences.** For groups fixed in advance,
-$\sigma_g-\sigma_i=M\,\mathbb E[\Delta^2C(U+V)]$. Here $M=p^2(2^b-1)\sum_j\binom{c_j}2$ is the excess expected
+$`\sigma_g-\sigma_i=M\,\mathbb E[\Delta^2C(U+V)]`$. Here $M=p^2(2^b-1)\sum_j\binom{c_j}2$ is the excess expected
 number of same-group pairs that both land on the target's key, and $U+V$ is a visit count with an explicit
 sampling description. Replacing that count by the ordinary binomial one gives a shortcut whose error is bounded;
 at the reference routing below the bound is three parts in $10^9$ of the change ([weights/](weights/)).

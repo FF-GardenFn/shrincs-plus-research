@@ -18,21 +18,21 @@ For a forest let $k_F$ count trees, $a$ be their usual height and $a'$ the final
 
 ### Components
 
-**CITED** Ren, Zhang and Yu, §1.1, Table 1, PDF p. 4, specify “$q_0\sim\mathrm{Bin}(2^{64},2^{-64})$”, “For FORS, $(t,k)=(7168,12)$”, “For PORS+FP, $(t,k,m_{\max})=(65536,12,112)$” and “For BPORS+FP, $(K,B,t,k,m_{\max})=(4,7,132,5,87)$”. Their §3.1, PDF p. 9, describes “$t=2^b$ leaves”.
+**CITED** Ren, Zhang and Yu, §1.1, Table 1, PDF p. 4, specify “$`q_0\sim\mathrm{Bin}(2^{64},2^{-64})`$”, “For FORS, $(t,k)=(7168,12)$”, “For PORS+FP, $(t,k,m_{\max})=(65536,12,112)$” and “For BPORS+FP, $(K,B,t,k,m_{\max})=(4,7,132,5,87)$”. Their §3.1, PDF p. 9, describes “$`t=2^b`$ leaves”.
 
 **DESIGN** For the component comparison we use a uniform alphabet of 7168 leaves per tree from Table 1, with the per-tree selection rule of §3.1. Name the forest and single tree component and the bucket entry intro.
 
-**CITED** Ren and Yu, §1, Table 1, PDF p. 3, state “Here $n=16$, $Q=2^{64}$ and $h=64$”. Section 6, “Component parameters”, p. 25, specifies “$(2^{21},7)$ for FORS”, “$(5\,767\,168,7,99)$” for PORS+FP, “$(2,10,1\,792,6,77)$” for BPORS+FP and “$(3,12,41,5,48,48)$ and one block with an authentication budget of 18 nodes” for BPORS-C+BFP. On p. 27 the guarded row uses “$K=1$, $B=16$, $O=32$, $L=7$, $r=5$”, “$c_j=3$ for every $j$, and $E=12$” and “threshold 112”.
+**CITED** Ren and Yu, §1, Table 1, PDF p. 3, state “Here $n=16$, $Q=2^{64}$ and $h=64$”. Section 6, “Component parameters”, p. 25, specifies “$`(2^{21},7)`$ for FORS”, “$`(5\,767\,168,7,99)`$” for PORS+FP, “$`(2,10,1\,792,6,77)`$” for BPORS+FP and “$`(3,12,41,5,48,48)`$ and one block with an authentication budget of 18 nodes” for BPORS-C+BFP. On p. 27 the guarded row uses “$`K=1`$, $B=16$, $O=32$, $L=7$, $r=5$”, “$`c_j=3`$ for every $j$, and $E=12$” and “threshold 112”.
 
 **DESIGN** Call these four comparisons GS-comp and the guarded entry component. The chain tuple gives $K,B,t,k,\gamma,E$. The guarded $B$ in the quotation is a bucket count, called $D$ here. Both component comparisons use $e=h=64$.
 
 ### Additional forests and single trees
 
-**CITED** Abri and Katz, [2025/2069](https://eprint.iacr.org/2025/2069.pdf#page=19), §5, Tables 2 and 3, PDF pp. 19–20, compare “FORS/FORS+C” and “PORS+FP” while “assuming $q_S=2^{64}$”. In §3.1, footnote 3, p. 8, “we modify the final FORS tree in the same way (without forcing the final index to be 0)”. In §5.1, p. 21, the first set assume “$q_S=2^{24}$” and the second “$q_S=2^{30}$”. Table 8, p. 22, gives “Parameter sets for schemes in Table 7”. Table 1, §1.1, p. 4, says “Security assumes $q_S=2$”.
+**CITED** Abri and Katz, [2025/2069](https://eprint.iacr.org/2025/2069.pdf#page=19), §5, Tables 2 and 3, PDF pp. 19–20, compare “FORS/FORS+C” and “PORS+FP” while “assuming $q_S=2^{64}$”. In §3.1, footnote 3, p. 8, “we modify the final FORS tree in the same way (without forcing the final index to be 0)”. In §5.1, p. 21, the first set assume “$`q_S=2^{24}`$” and the second “$`q_S=2^{30}`$”. Table 8, p. 22, gives “Parameter sets for schemes in Table 7”. Table 1, §1.1, p. 4, says “Security assumes $q_S=2$”.
 
 **DESIGN** Keep separate opening counts from Table 3 and the final forest size from the $t'$ column. Merge the standard names ending in 1 and the rls names with the shared workloads. Exclude the standalone two-query comparison, which gives no address length. Read Table 8's $\log t$ as the per-tree exponent $a$ and use $k2^a$ leaves for the single tree, following the [acceptance-rate comparison](../curves/pors-fp/tables.md#5-source-crosswalk).
 
-**CITED** Abri and Katz, §5.1, PDF p. 22, vary “the maximum number of allowed signatures ($q_S\in\{2^{10},2^{20},2^{30},2^{40},2^{50}\}$)” and use “the smallest value of $m_{\max}$ for which signing remains below the given bound”. Appendix B, §§B.1–B.3, Tables 9–11, PDF pp. 30–32, says “In all cases, signing and verification times are in terms of hash evaluations, and signature length is in bytes”. The columns include “$q_S$”, “ID”, “$h$”, “$\log t$”, “$k$” and “$m_{\max}$”. In §4.3, PDF p. 17, the PORS+FP signing count is “at most $\tau^{-1}+3t-1$”, with $\tau$ the acceptance rate.
+**CITED** Abri and Katz, §5.1, PDF p. 22, vary “the maximum number of allowed signatures ($`q_S\in\{2^{10},2^{20},2^{30},2^{40},2^{50}\}`$)” and use “the smallest value of $`m_{\max}`$ for which signing remains below the given bound”. Appendix B, §§B.1–B.3, Tables 9–11, PDF pp. 30–32, says “In all cases, signing and verification times are in terms of hash evaluations, and signature length is in bytes”. The columns include “$`q_S`$”, “ID”, “$`h`$”, “$`\log t`$”, “$`k`$” and “$`m_{\max}`$”. In §4.3, PDF p. 17, the PORS+FP signing count is “at most $\tau^{-1}+3t-1$”, with $\tau$ the acceptance rate.
 
 **DESIGN** Use the same size convention for the appendix as for Table 8. For a consistency check, take the printed signing cost $J$ and subtract $f=\tau^{-1}+k-1$, where $\tau$ is the acceptance probability. This is the difference between the stated cost bound and $k$ trees at $3\cdot2^a-1$ calls apiece. Compare $100f/(J-f)$ with the printed percentage increase. The threshold affects only the single tree.
 
@@ -66,11 +66,11 @@ To see nonnegativity, apply the group replacement to $\phi(x)=\max(r+1-x,0)$. Co
 
 **PROVED** The implementation uses a common positive integer scale $S$ and encloses values by pairs of integers divided by $S$. For a probability polynomial $H(z)=\sum_j \beta_j z^j$ with $\beta_0>0$ and integer $n\ge0$, write $H(z)^n=\sum_\nu u_\nu z^\nu$. Compare coefficients in $H(H^n)'=n H'H^n$ to get
 
-$$
+```math
 u_0=\beta_0^n,\qquad
 u_\nu=\frac1{\nu}\sum_{j=1}^{\min(\nu,\deg H)}
 ((n+1)j-\nu)\frac{\beta_j}{\beta_0}\,u_{\nu-j}.
-$$
+```
 
 Start with repeated squaring for the constant. Divide and round down or up after each operation, reversing endpoint choices for negative multipliers. Intersect probabilities with $[0,1]$. Multiply in the last group by ordinary convolution. Compute the weights by two prefix sums of the difference and clip the lower endpoints at zero. These operations preserve inclusion by induction. The code uses the point mass at $N$ for $h=0$ and handles $b=h$ by the same group polynomial, including $0^0=1$.
 
@@ -92,9 +92,9 @@ $$
 
 The remaining contribution has a nonnegative mixture representation. For each $2\le j\le kK$ there is a finite nonnegative measure $\mu_j$ supported on $[\ell_j,1]$, with $\ell_j=\max(0,1-j\lambda-1/A)$, such that
 
-$$
+```math
 C(r)=C_*(r)+\sum_{j=2}^{\min(r,kK)}\binom rj\int x^{r-j}\,d\mu_j(x).
-$$
+```
 
 Give the histories independent continuous uniform priorities. Exclude rejected targets and any experiment containing a full match. Repeatedly choose the first unmet item in a fixed order. Call this item the pivot. Take the lowest priority history supplying it and remove every item that history supplies. Failure to find a supplier means failure of coverage. Otherwise the process ends with a unique set of selected positions. Each step removes at least one item. Each supplier is new, since its entire contribution was removed when selected.
 
@@ -173,7 +173,7 @@ For the earlier pointwise calculation, keep the [assignment interval](../curves/
 
 ### Counting histories and possible suppliers
 
-**PROVED** For PORS+FP, $T=\binom tk$ and $A$ counts subsets within the node threshold. For BPORS+FP, $T=(D\binom tk)^K$. Multiply the accepted count with fixed labels by $D^K$ to get $A$. For chains, multiply the corresponding block counts. Each coordinate contributes a factor $[z^E]\,(1+z+\cdots+z^\gamma)^k$ for the legal depths in both counts, since depths add to $E$. The size constraint acts only on supports. Thus accepted bucket labels and legal depth tuples retain their uniform independent laws. For chains $\lambda=1/D$ suffices by bucket matching alone.
+**PROVED** For PORS+FP, $T=\binom tk$ and $A$ counts subsets within the node threshold. For BPORS+FP, $T=(D\binom tk)^K$. Multiply the accepted count with fixed labels by $D^K$ to get $A$. For chains, multiply the corresponding block counts. Each coordinate contributes a factor $`[z^E]\,(1+z+\cdots+z^\gamma)^k`$ for the legal depths in both counts, since depths add to $E$. The size constraint acts only on supports. Thus accepted bucket labels and legal depth tuples retain their uniform independent laws. For chains $\lambda=1/D$ suffices by bucket matching alone.
 
 For the two subset schemes count subsets by size and cost using the [single-tree recursion](../curves/pors-fp/trees.py). In a left-filled binary tree, the final level expands the leftmost parents of a perfect tree. At a branch the child costs add, plus one precisely when just one child is used. Mark a particular leaf by excluding the empty choice there. For BPORS+FP combine that marked polynomial with the unrestricted sibling polynomials along its path and the remaining coordinates, enforce the global budget, and take the largest marked fraction divided by $D$. Equal child subtrees are interchangeable. This implements the same cost model as [the bucket code](../curves/bpors-fp/octopus.py).
 
@@ -199,7 +199,7 @@ For BPORS+FP let $J_b$ count coordinates with different bucket labels in the two
 
 **PROVED** Every chosen history supplies the item that prompted its selection. Assign that item to it and distribute the remaining items among their suppliers. This counts every success using all $j$ positions at least once. For subsets in one coordinate with $v$ matching buckets, counting labelled copies gives $\binom{kv}k$ possibilities, even allowing repeated real leaves. For chains use the [virtual-copy count](../curves/chains-bfp/DETAILS.md#4-raw-histories-and-the-papers-bound) before capping. It counts selections of $k$ labelled copies and allowable target depths with the required sum. Average over independent historical depth tuples, divide by the raw child space and average over matching labels. Raise to $K$ at fixed history count. This counts assignments regardless of whether the target passes.
 
-As a function of $r$, this uncapped count is a polynomial of degree at most $kK$. Each assignment uses a unique set of positions, so its coefficient of $\binom rj$ counts assignments using all of $j$ specified positions. More explicitly the one-coordinate coefficient for $i$ positions is its $i$th forward difference at zero before thinning, times $D^{-i}$ since all used labels must match. The chain code obtains the same coefficient by selecting the nonconstant part of the one-history copy polynomial in each used position. Multiplying across coordinates allows a position to serve several coordinates. Taking forward differences at zero again extracts the joint coefficients by Pascal's identity. They bound $a_j$ separately. The code also intersects with the capped paper ceiling at retained $j$.
+As a function of $r$, this uncapped count is a polynomial of degree at most $kK$. Each assignment uses a unique set of positions, so its coefficient of $\binom rj$ counts assignments using all of $j$ specified positions. More explicitly the one-coordinate coefficient for $i$ positions is its $`i`$th forward difference at zero before thinning, times $D^{-i}$ since all used labels must match. The chain code obtains the same coefficient by selecting the nonconstant part of the one-history copy polynomial in each used position. Multiplying across coordinates allows a position to serve several coordinates. Taking forward differences at zero again extracts the joint coefficients by Pascal's identity. They bound $a_j$ separately. The code also intersects with the capped paper ceiling at retained $j$.
 
 ### A second lower bound for the subset schemes
 
@@ -280,9 +280,9 @@ To optimize, subtract the lower mass endpoints and start at that vertex. Each re
 
 **PROVED** First divide absolute term bounds by the positive lower endpoint of $\delta$. In the mixture calculation one can often improve them. Let $v_j=\mathcal D_j^-$, and let $Z$ cover the possible negative part of the full-match change through the cutoff, the independent tail and the sum of $|v_j|a_j$ for $v_j<0$, using upper mass endpoints. Then $\sum_{v_j>0}v_j a_j\le\delta+Z$. Again put $q_j=1-\ell_j$. From §3 the absolute contribution per unit of mass is at most
 
-$$
+```math
 E_{rj}=w_r\max\left\{\binom r{j-2}+q_j^2\binom rj,\ 2q_j\binom r{j-1}\right\}.
-$$
+```
 
 The part with positive $v_j$ of the absolute share is bounded by $(1+Z/\delta)\max_{v_j>0}(E_{rj}/v_j)$, with empty maximum zero. Charge the other terms separately by their upper masses and the full-match term by $w_r/(TA)$. Use upper weights and the lower change endpoint throughout. Take the smaller of the two share bounds at each index. A sliding sum finds a shortest window meeting the guarantee with these bounds. Since the costs are nonnegative, removing as many leftmost terms as possible at each right endpoint finds the shortest qualifying interval ending there. Charge the omitted weight tail separately. The first shares also use that all signed shares sum to one, bounding the complement by its absolute costs and possible negative contributions.
 
@@ -302,7 +302,7 @@ For the sibling control the probability of no matching pair for one group of siz
 
 **PROVED** For an exhaustive test of the mixture, group accepted histories by their masks of supplied items at a fixed target. Propagate exact counts by taking unions. Independently list the distinct selected masks in increasing priority order. A repeated mask cannot be selected twice. For an ordered list that succeeds using all positions, let $y_i$ be the number of allowed outsider masks counted with multiplicity in gap $i$ between priorities, including the two end gaps.
 
-For independent uniform priorities on $[0,1]$ and gap lengths $g_i$, the conditional survival probability is $\sum_i g_i y_i/A$. The $j+1$ gaps have density $j!$ on the unit simplex by sorting uniform priorities. Repeated integration gives the monomial moment $j!\prod_i n_i!/(j+\sum_i n_i)!$. At each integration one uses $\int_0^1 u^i(1-u)^j\,du=i!j!/(i+j+1)!$ for nonnegative integers, by integration by parts. In the multinomial expansion of $x^{r-j}$ the moment cancels all multinomial and position factors. Thus the remaining outsider count is the coefficient of $z^{r-j}$ in $\prod_i(1-y_i z)^{-1}$. Count the selected masks with their multiplicities and divide the full count by $TA^r$. Ordering selected histories already averages over their possible priority orders by exchangeability.
+For independent uniform priorities on $[0,1]$ and gap lengths $g_i$, the conditional survival probability is $\sum_i g_i y_i/A$. The $j+1$ gaps have density $j!$ on the unit simplex by sorting uniform priorities. Repeated integration gives the monomial moment $j!\prod_i n_i!/(j+\sum_i n_i)!$. At each integration one uses $`\int_0^1 u^i(1-u)^j\,du=i!j!/(i+j+1)!`$ for nonnegative integers, by integration by parts. In the multinomial expansion of $x^{r-j}$ the moment cancels all multinomial and position factors. Thus the remaining outsider count is the coefficient of $z^{r-j}$ in $\prod_i(1-y_i z)^{-1}$. Count the selected masks with their multiplicities and divide the full count by $TA^r$. Ordering selected histories already averages over their possible priority orders by exchangeability.
 
 **CHECKED** The mask test gives $C(2)=137/1344$ for three of eight leaves with a required sibling pair, 1957/57600 for two coordinates with two buckets apiece, each opening two of four leaves, with at least one sibling pair globally, and 1811/145152 for the first example with two buckets and one unit of depth on one of the three chains. The two calculations agree through counts 10, 9 and 9 respectively.
 

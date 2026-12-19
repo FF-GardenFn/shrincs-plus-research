@@ -12,7 +12,7 @@ Choose an independent uniform target address of $h$ bits and a fresh raw target 
 
 For the pure routing calculation assume the conditional coverage curve is identical for the two policies. A sufficient condition is that, conditional on $R=r$, the disclosures have the same joint distribution under both policies and the target follows the same independent law. Disclosures within a single signature may be correlated. Each construction must justify its own model of what can be computed from pooled disclosures.
 
-With $G(z)=\mathbb E[z^R]$ the coverage probability is $\sigma=\sum_r [z^r]G(z)\,C(r)$.
+With $G(z)=\mathbb E[z^R]$ the coverage probability is $`\sigma=\sum_r [z^r]G(z)\,C(r)`$.
 
 ## 2. The smallest experiment
 
@@ -24,10 +24,10 @@ $$
 
 Consequently the exact change is
 
-$$
+```math
 \sigma_{\rm shared}-\sigma_{\rm independent}
 =d\,\big[C(2)-2C(1)+C(0)\big].
-$$
+```
 
 **Interpretation.** Use one common target, $r$ baseline disclosures, and two additional independent disclosures $X,Y$ drawn from the same accepted law. Require the target to be initially uncovered in both events below. A failed target acceptance is never counted as a success. For a monotone coverage rule,
 
@@ -59,12 +59,12 @@ $$
 
 Multiplying back and pairing coefficients with $C$ gives
 
-$$
+```math
 \boxed{\sigma_g-\sigma_i=
 \sum_{r=0}^{N-2} w_r\,[C(r+2)-2C(r+1)+C(r)].}
-$$
+```
 
-**Why the weights are nonnegative here.** Expanding $(1-z)^{-2}$ expresses each coefficient as a difference of expectations of $(r+1-R)_+$, with $x_+=\max(x,0)$. Equality of means also gives
+**Why the weights are nonnegative here.** Expanding $(1-z)^{-2}$ expresses each coefficient as a difference of expectations of $`(r+1-R)_+`$, with $`x_+=\max(x,0)`$. Equality of means also gives
 
 $$
 w_r=\mathbb E[(R_g-r-1)_+]-\mathbb E[(R_i-r-1)_+].
@@ -100,7 +100,7 @@ Use $K=2,B=1,t=4,k=2,m_{\max}=5$. Each coordinate chooses a bucket and a pair of
 | Product of marginal acceptance and marginal coverage | $545/20736$ |
 | Published Theorem 1 upper bound at these toy parameters | $1/9$ |
 
-Theorem 1 of the paper bounds the cover term after $q_0$ accepted signatures by $\beta^K$, with $\beta=\mathbb E\big[\binom{\min\{kR,t\}}{k}\big/\binom tk\big]$ and $R\sim\operatorname{Bin}(q_0,2^{-B})$. Here $q_0=2$ and $\beta=\tfrac12\cdot\tfrac16+\tfrac14=\tfrac13$.
+Theorem 1 of the paper bounds the cover term after $q_0$ accepted signatures by $\beta^K$, with $`\beta=\mathbb E\big[\binom{\min\{kR,t\}}{k}\big/\binom tk\big]`$ and $R\sim\operatorname{Bin}(q_0,2^{-B})$. Here $q_0=2$ and $\beta=\tfrac12\cdot\tfrac16+\tfrac14=\tfrac13$.
 
 The product of marginals underestimates the joint event. The paper uses an upper bound that discards acceptance. The script independently recomputes the joint event by inclusion–exclusion over sets of missing secrets, keeping the global acceptance rule intact. For a related treatment of joint avoidance probabilities see [Wang et al., §4.4](https://eprint.iacr.org/2026/2374.pdf#page=21).
 
@@ -171,9 +171,9 @@ BALANCING HOST four addresses, three singles and a fourth on the minority prefix
 
 **A first-order shortcut. Numerical on this page.** At the draft parameters, for $r\le3$, $w_r$ equals $W(1)\Pr_i[R=r]$ to within 2.2 parts in $10^8$, so that
 
-$$
+```math
 \sigma_g-\sigma_i\approx W(1)\,\mathbb E_i[\Delta^2C(R)]
-$$
+```
 
 with a relative error of 3 parts in $10^9$. This page gives no proof; an exact form of the weights and a proved error bound are in [the weights folder](../../coverage-accounting/weights/). The deviation of the weights follows $2^b$ divided by the number of groups. With few groups the weights at $r\ge1$ are far from $W(1)\Pr_i[R=r]$, while the displayed formula is still met to the precision shown. On a dense small law the formula itself has the wrong sign:
 

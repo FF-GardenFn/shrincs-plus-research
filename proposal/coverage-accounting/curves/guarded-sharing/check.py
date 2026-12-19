@@ -21,6 +21,9 @@ from parameters import APPLICATIONS, COMPONENT, PLAIN, SETTINGS
 from report import curve_rows, entry, record_lines, row, sci, small_rows
 from shape import signs
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from page_markup import page_text
+
 HERE = Path(__file__).resolve().parent
 
 
@@ -431,7 +434,7 @@ def main():
     for name, statements in claims.items():
         page = HERE / name
         if page.is_file():
-            errors.extend(page_errors(name, page.read_text(encoding="utf-8"), record, rows, statements))
+            errors.extend(page_errors(name, page_text(page.read_text(encoding="utf-8")), record, rows, statements))
         else:
             errors.append(name + " is missing")
     if errors:

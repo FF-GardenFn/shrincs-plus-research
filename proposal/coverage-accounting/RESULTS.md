@@ -24,7 +24,7 @@ a 9-bit prefix.
 | 1 | The published property of the message hash (interleaved target subset resilience), its oracle with a uniform key per query, and the one game hop of the published proof that uses it. | CITED |
 | 2 | A game with two parameters, a selector for the signer and a coverage rule for the scheme, of which the published property, prefix sharing in fixed groups and forced pruning are instances. | DESIGN |
 | 3 | The factor $X$ in the literature's estimate for the published property is $\sigma_i$ for FORS. | PROVED |
-| 4 | For a policy $\pi$, $\sigma_\pi=\sum_r\Pr_\pi[R=r]\,C(r)$ with one curve for all policies, when: the number of signing slots is fixed; each slot's address test is fixed before its trials, from earlier routes and independent coins only; every slot applies the same test to the encoding; and the two tests read disjoint fields of independent uniform trials. | PROVED |
+| 4 | For a policy $\pi$, $`\sigma_\pi=\sum_r\Pr_\pi[R=r]\,C(r)`$ with one curve for all policies, when: the number of signing slots is fixed; each slot's address test is fixed before its trials, from earlier routes and independent coins only; every slot applies the same test to the encoding; and the two tests read disjoint fields of independent uniform trials. | PROVED |
 | 5 | In the classical random-oracle model, $q$ queries and a final output succeed with probability at most $(q+1)$ times the mean coverage of the actual signing history, in two restricted experiments: signing finished before search, with every input the signer evaluated excluded; or disclosures sampled in advance, independently of a separate search oracle. The game itself on one shared oracle satisfies neither. | PROVED, for those two experiments |
 | 6 | The quantum estimate for the published property is marked conjectured in the literature. | CITED |
 
@@ -45,7 +45,7 @@ Each page below opens with its status. Statements 7 to 17 are the ones a reader 
 |---|---|---|
 | 9 | With signing and public queries on one oracle, the bare count $(q+1)\sigma_\pi$ is false. In a game with one key, five messages, eight leaves and four queries the best strategy wins with probability 1313/2048, above 5/8: it looks for two inputs that agree, has one signed and outputs the other. Three of five small games beat the count. | CHECKED, exact optimal play; recomputed by the second pass with its own code, with 321 further games |
 | 10 | With private trials, groups fixed in advance and coverage witnessed by at most $d$ disclosures, $\Pr[\text{win}]\le(q+1)A\sigma_\pi+\delta$ with $A$ and $\delta$ explicit, counted against the whole signing quota even when the host stops early. At the reference routing with $2^{128}$ keys and $2^{64}$ queries, $A<1+2^{-48}$. | PROVED (draft) |
-| 11 | For forced pruning with public counters, $\Pr[\text{win}]\le(q+1)\,\mathbb E[\sigma_i(N+X)]$, where $X$ counts the passing ones among $q$ raw draws. | PROVED (draft) |
+| 11 | For forced pruning with public counters, $`\Pr[\text{win}]\le(q+1)\,\mathbb E[\sigma_i(N+X)]`$, where $X$ counts the passing ones among $q$ raw draws. | PROVED (draft) |
 | 12 | Charging every private trial to the published game can put a winning rejected input in its transcript (an example with probability 1/32). A repaired bound exists; at the reference example it is weaker than the direct bound by 42.7070995100 bits. | PROVED (draft); CHECKED |
 
 **Quantum queries** ([property/quantum/](property/quantum/))
@@ -55,7 +55,7 @@ Each page below opens with its status. Statements 7 to 17 are the ones a reader 
 | 13 | When signing finishes before the search and every input evaluated so far is excluded, $\Pr[\text{win}\mid\text{signing succeeds}]\le(2q+1)^2\sigma_\pi$. | PROVED (draft) |
 | 14 | With signing and quantum queries interleaved on one oracle, uniform signing over $L$ randomizer keys and both key and digest returned, $\sqrt{P}\le(2q+1)\sqrt{\sigma_i}+\sqrt{2Nq/L}$. | PROVED (draft) |
 | 15 | For a forest of 10 trees of height 13 with $N=2^{40}$, $h=45$ and $L\ge2^{128}$: $P\le(103/100)(2q+1)^2X$ for every $q$, where $X$ is the factor of statement 3. This is an upper bound of the order of the estimate that statement 6 reports as conjectured. No lower bound is given. | PROVED (draft) |
-| 16 | A further bound for the same game, by a recurrence over first matches, gives $P\le c\,(2q+1)^2X$ for every $q$ at the six forest shapes of SLH-DSA with $2^{64}$ signatures and a randomizer of the hash length: $c\le1.85$ at 128s, $1.09$ at 128f and $1.00012$ at the four larger shapes, and $1.012$ at the reference forest. The two 128-bit constants use $P\le1$ at large budgets; without it they are 7.45 and 2.66. The two bounds of statements 14 and 15 alone peak near 275 and 226 at those two shapes ([the table](property/quantum/PARAMETERS.md)). | PROVED (draft); arithmetic CHECKED by rational enclosures |
+| 16 | A further bound for the same game, by a recurrence over first matches, gives $`P\le c\,(2q+1)^2X`$ for every $q$ at the six forest shapes of SLH-DSA with $2^{64}$ signatures and a randomizer of the hash length: $c\le1.85$ at 128s, $1.09$ at 128f and $1.00012$ at the four larger shapes, and $1.012$ at the reference forest. The two 128-bit constants use $P\le1$ at large budgets; without it they are 7.45 and 2.66. The two bounds of statements 14 and 15 alone peak near 275 and 226 at those two shapes ([the table](property/quantum/PARAMETERS.md)). | PROVED (draft); arithmetic CHECKED by rational enclosures |
 | 17 | For selection with private trials on the shared oracle, a bound of the same form whose replacement cost counts every trial, including rejected ones. | PROVED (draft) |
 | 18 | The same reduction for forced pruning and the other schemes; a lower bound for statements 15 and 16, and a constant that does not depend on the parameters; hosts that adapt; a target chosen with the transcript; the relation to the property of ePrint 2026/1708 (see [README.md](README.md#what-is-not-established)). | OPEN |
 
@@ -63,11 +63,11 @@ Each page below opens with its status. Statements 7 to 17 are the ones a reader 
 
 | # | Statement | Status |
 |---|---|---|
-| 19 | For groups fixed in advance, the weights $w_r$ of the second-difference identity are a mass $M$ times a probability law with an explicit sampling description, so $\sigma_g-\sigma_i=M\,\mathbb E[\Delta^2C(U_J+V_J)]$. In particular $w_r\ge0$, by a proof that uses one group at a time. | PROVED; CHECKED on every partition of at most 8 signatures |
-| 20 | The first-order formula $\widehat\delta=M\,\mathbb E_i[\Delta^2C(R)]$ has an explicit error bound, also for unequal groups. | PROVED |
+| 19 | For groups fixed in advance, the weights $w_r$ of the second-difference identity are a mass $M$ times a probability law with an explicit sampling description, so $`\sigma_g-\sigma_i=M\,\mathbb E[\Delta^2C(U_J+V_J)]`$. In particular $w_r\ge0$, by a proof that uses one group at a time. | PROVED; CHECKED on every partition of at most 8 signatures |
+| 20 | The first-order formula $`\widehat\delta=M\,\mathbb E_i[\Delta^2C(R)]`$ has an explicit error bound, also for unequal groups. | PROVED |
 | 21 | At the reference routing with the FORS curve, the change is 1.011755082730e-47 (NUMERICAL), and the first-order formula is within $3.04\times10^{-56}$ of it, which is $3.01\times10^{-9}$ of the change (CHECKED, rational bounds). | NUMERICAL; CHECKED |
 | 22 | For $n$ equal groups the ratio of a weight to its first-order value is $1+T_r+O((B/n)^2)$ with $T_r$ explicit, where $B=2^b$; the mean number of visits enters at first order. | PROVED |
-| 23 | When two policies have different means, $\sigma_g-\sigma_i=\sum_r(\Pr_g[R>r]-\Pr_i[R>r])\,(C(r+1)-C(r))$. | PROVED |
+| 23 | When two policies have different means, $`\sigma_g-\sigma_i=\sum_r(\Pr_g[R>r]-\Pr_i[R>r])\,(C(r+1)-C(r))`$. | PROVED |
 | 24 | The first-order formula can fail: with few groups single weights are far from their first-order values, and on a dense small law the formula has the wrong sign. | NUMERICAL; CHECKED |
 | 25 | Policies whose groups depend on what the host has seen. | OPEN |
 

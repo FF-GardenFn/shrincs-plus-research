@@ -38,9 +38,9 @@ A public call uses all changes whose indices are present. For each absent index 
 
 To see the identity, fix the eventual tuple. On a public slot let $U_S$ use the changes already installed at a set $S$ of labels. Let $\Pi_z$ project onto public input $z$. With $F$ the full label set and $z_b$ the cell of label $b$,
 
-$$
+```math
 U_F=U_S+\sum_{b\in F\setminus S}(U_{S\cup\{b\}}-U_S)\Pi_{z_b}.
-$$
+```
 
 Distinct cells give disjoint supports. Each difference installs just its own change. A prior signing read at an absent cell can use the base entry since that path will fail when the label appears. Ordinary reads at past prescribed pairs use their installed values. A prescribed key's amplitude occurs exactly once. This proves the fixed-tuple expansion by distributivity. Before an index is made, surviving prefixes have no need for it. Their norm is taken over the indices already made, with no multiplicity for absent ones. A missed prescribed call loses. Keep no copy of the expansion choices in the final sum.
 
@@ -54,11 +54,11 @@ For a fixed prefix of the slot list and a fixed set $S'$ of $l$ difference label
 
 Different stored partial tuples are orthogonal. Within one common labelled tuple, the group ending with $b$ has input register exactly $z_b$ at this public slot. Translation leaves that register unchanged. Different last labels therefore occupy orthogonal subspaces of the same register at the same instant. With the preceding common contractions included, induction gives
 
-$$
+```math
 \|\psi_{S'}\|^2
 \le \sum_{b\in S'} d_b^2 (l-1)!\prod_{c\in S'\setminus\{b\}}d_c^2
 = l!\prod_{b\in S'}d_b^2 .
-$$
+```
 
 The control data for subsequent operations are the stored indices and the record. For this same inserted set and remaining schedule these operations are common contractions. They may destroy orthogonality. The argument uses no orthogonality after them, across different slot lists, or across the two choices for installing the output.
 
@@ -71,10 +71,10 @@ $$
 
 It vanishes for $s>q$. For $s\le q$, the bracket equals
 
-$$
+```math
 \frac{(q)_s}{\sqrt{(s+1)!}}\,[\sqrt{s+1}+2(q-s)]
 \le (2q+1)q^s\,2^{-s/2}.
-$$
+```
 
 Here $(q)_s$ denotes the falling factorial and zeroth powers are one. Use $\sqrt{s+1}\le 2s+1$ and $(s+1)!\ge2^s$. Adding norms over the $\binom ms$ subsets at each size gives at most $(2q+1)(1+q\sqrt{2/L})^m$. Restore the check factors, square and restore the uniform target weight. Since $q\le Q$, this proves (10).
 
@@ -82,11 +82,11 @@ Here $(q)_s$ denotes the falling factorial and zeroth powers are one. Use $\sqrt
 
 **PROVED** The [assignment argument](PROOFS.md#6-fors-on-a-shared-oracle) with (10) gives $(2q+1)^2 G_Q^k V$ where $V=\mathbb E[R^k]/t^k$. There is also the bound
 
-$$
+```math
 P\le (2q+1)^2G_Q^k X\,[1-p(1-\omega^k)]^{-N}. \tag{11}
-$$
+```
 
-Follow the uncovered trees of the actual output digest. Start with all $k$. At each signing position record exactly the subset first supplied there. If $i$ remain and $j>0$ are supplied, that position must be a first signing use. For a specified subset the test mass is $p\,t^{-j}\omega^{i-j}$. The trees already supplied are unrestricted. For each successful path of subsets these tests are fixed in advance. Once all trees are supplied keep the empty set through the quota, even if signing stops. A stop before coverage loses.
+Follow the uncovered trees of the actual output digest. Start with all $k$. At each signing position record exactly the subset first supplied there. If $i$ remain and $j>0$ are supplied, that position must be a first signing use. For a specified subset the test mass is $`p\,t^{-j}\omega^{i-j}`$. The trees already supplied are unrestricted. For each successful path of subsets these tests are fixed in advance. Once all trees are supplied keep the empty set through the quota, even if signing stops. A stop before coverage loses.
 
 Apply (10) to the $m\le k$ positive steps of a fixed path. Dropping the zero-step conditions may produce overlapping events, so sum their bounds. Only for comparison, generate the path with independent disclosures. Its probability there is the product of the positive test masses times $1-p+p\omega^i$ at each zero step with $i$ remaining. A completed suffix pays one. Every zero factor is at least $1-p+p\omega^k>0$.
 
@@ -102,12 +102,12 @@ $$
 
 We also use the count matching the address and at least one member of $D$, of mean $Lp(1-\omega^i)$. Choose a positive integer $\tau$ and define
 
-$$
+```math
 U(\mu)=\min\left\{\mu+\sqrt{2\tau\mu}+2\tau/3,\;
 \min_{1\le l\le8}\frac{1000[\tau+(2^l-1)\mu]}{693l}\right\},
 \quad
 \delta=(k+1)3^k\,2^{-\lfloor10\tau/7\rfloor}.
-$$
+```
 
 Call the row good if every positive count is at most $U(\mu)$ and every at-least-one count is at least its mean minus $\sqrt{2\tau Lp}$. A relaxed row allows one further unit on each side. The number $\delta$ bounds the probability of a bad row for a fixed target. It can exceed one.
 
@@ -133,17 +133,17 @@ Each classical signing call reads the message bit once and uses the correspondin
 
 **DESIGN** List how many trees each draw supplies for the first time. Read the list backwards. A state $(i,f)$ represents a suffix supplying $i$ trees, of which $f$ are reserved for prescribed positions in that suffix. Equivalently $i$ is the number still uncovered on entry to that suffix in forward time. Start at $(0,0)$ with mass one. A zero step keeps $(i,f)$ with coefficient
 
-$$
+```math
 1-p+p\,z_i,\qquad
 z_i=\min\left\{1,\omega^i+\frac{\sqrt{2\tau Lp}+2k+2}{Lp}\right\}.
-$$
+```
 
 For a positive size $1\le j\le i\le k$ go from $(i-j,f)$ to a state with $i$ trees. There are $v=i-f\ge j$ available outside the reservations. Form $\mu$ as in §3. Fix a choice of column for each $(i,f,j)$ using only these sizes and the parameters.
 
 | Quantity | Ordinary step | Prescribed step |
 |---|---:|---:|
 | New state | $(i,f)$ | $(i,f+j)$ |
-| Coefficient | $p\binom ij [U(\mu)+k+2]/[Lp\binom vj]$ | $p\binom ij G_Q\,t^{-j}$ |
+| Coefficient | $p\binom ij [U(\mu)+k+2]/[Lp\binom vj]$ | $`p\binom ij G_Q\,t^{-j}`$ |
 
 For example, suppose three trees are supplied in two steps. The first supplies one by an ordinary draw and the second supplies two at a prescribed position. Read backwards, the states are $(0,0),(2,2),(3,2)$. At the first draw only one of the three trees is allowed. There are three choices for the reserved pair. The ordinary coefficient therefore uses $v=1$ and includes $\binom31/\binom11=3$.
 
@@ -179,7 +179,7 @@ Indeed a first use at an ordinary step reads the base value. Already installed f
 
 For a zero step the base count of keys giving some progress is at least $Lp(1-\omega^i)-\sqrt{2\tau Lp}-k-2$. If the first signing use of a pair was ordinary, a repeat cannot give a base match on the remaining trees. The first read was on $H$, all matches then required were deleted, and the remaining set only shrinks. This remains true in each expansion term by the ordinary updates. A repeat of a past prescribed pair can be allowed as a zero regardless of its base value. There are at most $k$ such pairs. Excluding known future or output pairs cannot increase the number allowed. Hence at most a fraction $1-p+pz_i$ of the keys can contribute. At $i=0$ this is one, also for padding.
 
-These counts hold before the fresh draw for a fixed incoming record and base table. If the set of permitted keys is $K'$ and the incoming vector is $\xi$, the squared norm after their draw and reply is at most $|K'|\|\xi\|^2/L$. Each key has amplitude $1/\sqrt L$ and an orthogonal record. Summing this inequality over the orthogonal base-table and record blocks proves the required bound even on coherent sums of expansion terms.
+These counts hold before the fresh draw for a fixed incoming record and base table. If the set of permitted keys is $K'$ and the incoming vector is $\xi$, the squared norm after their draw and reply is at most $`|K'|\|\xi\|^2/L`$. Each key has amplitude $1/\sqrt L$ and an orthogonal record. Summing this inequality over the orthogonal base-table and record blocks proves the required bound even on coherent sums of expansion terms.
 
 Tracking uses only the record so far, the target and the fixed reservations. A later installation that would change a past ordinary answer already fails first use or freshness. Leave the final check on the actual rows until all indices are known. No step conditions a random draw on the success of a later search.
 
@@ -197,7 +197,7 @@ Multiply the bound for one prescription by this quotient. The ordinary factor fr
 
 For the binomial visit law compute $X$ by the finite expansion in [Proofs §9](PROOFS.md#9-numerical-and-finite-checks). Each power $(1-p+p\omega^j)^N$ is enclosed by repeated squaring. Reverse endpoints at negative coefficients. Independently sum the first visit masses from zero through $160$, multiplying each by $(1-\omega^r)^k$. Start at $(1-p)^N$ and use successive ratio $(N-r+1)p/[r(1-p)]$ at $r\ge1$ for the tabulated $p<1$. Bound the rest by $\binom N{161}p^{161}$, the expected number of visiting subsets of that size. The two intervals must overlap. In finite tests with $p=1$ use a point mass at $N$.
 
-For an independent binomial count on $n'$ slots let $\mathcal M(n',j)$ denote its $j$th moment. Put $\mathcal M(n',0)=1$ and $\mathcal M(0,j)=0$ for $j>0$. Single out the slot for the first labelled tree. Conditional on its visit, the other slots still have their independent law. Thus
+For an independent binomial count on $n'$ slots let $\mathcal M(n',j)$ denote its $`j`$th moment. Put $\mathcal M(n',0)=1$ and $\mathcal M(0,j)=0$ for $j>0$. Single out the slot for the first labelled tree. Conditional on its visit, the other slots still have their independent law. Thus
 
 $$
 \mathcal M(n',j)=n'p\sum_{l=0}^{j-1}\binom{j-1}l \mathcal M(n'-1,l)
@@ -217,9 +217,9 @@ The backward step is $(1-p)I+pA$ on column vectors, with $A$ given by §4 after 
 
 Use rational upper coefficients for both choices before selecting the smaller. In particular $G_Q$ uses an upper square root. To check a decision, enclose both costs also from below and require the upper endpoint of the chosen cost to be below the lower endpoint of the other. If the intervals overlap the prescribed rounding rule still gives a valid bound, but this comparison cannot certify the exact smaller choice. Round matrix entries and each resulting vector upwards to multiples of $2^{-768}$. The power enclosures and visit masses also use the $2^{-768}$ grid, with the respective directions for lower and upper endpoints. All matrix entries are nonnegative. Let $B$ bound every row sum of the rounded matrix and let $J$ count retained coordinates with $i=k$. Then each exact coordinate at exponent $r$ is at most $B^r$ by induction. With $z=BNp<162$ the omitted total is at most
 
-$$
+```math
 J\,\frac{z^{161}}{161!}\frac{1}{1-z/162}.
-$$
+```
 
 Indeed the mass at $r$ is at most $(Np)^r/r!$, and the majorant has successive ratio at most $z/162$ in the tail. The finite sum uses the rounded vectors only as upper bounds. The tail applies to the unrounded powers. This avoids raising a rounded step to the full signing quota.
 
@@ -253,7 +253,7 @@ A second calculation expands scalar histories of the public inputs. It groups or
 
 For row search, mark a message if enough keys give the fixed digest. The binary example requires both keys. The rare examples require a count strictly above $U(L/t)+1$, the relaxed upper limit. Read and uncompute all $L$ entries to phase the message, so including the initial lookup there are $1+2L$ public calls. Sign the measured message with a uniform key. Even if the row is unmarked, some keys can win.
 
-For these searches start with uniform amplitudes and reflect once about the uniform state after the phase. For $m$ candidates with phase signs $s_b\in\{-1,1\}$ the resulting amplitude at $b$ is $(2\sum_c s_c-ms_b)/(m\sqrt m)$ by the reflection formula. Sum squared amplitudes with the exact row multiplicities. A row with $c$ hits has $\binom Lc(t-1)^{L-c}$ realizations for a fixed target and conditional win probability $c/L$. The target message is separate. Direct enumeration of all bits gives the same binary result. The sign-first controls instead start with a signing reply and search 16 fresh inputs for a hit using a read and its inverse.
+For these searches start with uniform amplitudes and reflect once about the uniform state after the phase. For $m$ candidates with phase signs $`s_b\in\{-1,1\}`$ the resulting amplitude at $b$ is $(2\sum_c s_c-ms_b)/(m\sqrt m)$ by the reflection formula. Sum squared amplitudes with the exact row multiplicities. A row with $c$ hits has $\binom Lc(t-1)^{L-c}$ realizations for a fixed target and conditional win probability $c/L$. The target message is separate. Direct enumeration of all bits gives the same binary result. The sign-first controls instead start with a signing reply and search 16 fresh inputs for a hit using a read and its inverse.
 
 In the adaptive example, start uniformly on the four pairs and choose two phase masks, each followed by a Walsh transform. Sign message zero. Choose the last mask and the second message from the first reply. Apply the third query and transform, sign and measure. For each observed transcript maximize over fresh outputs after summing over compatible tables. Then maximize the later choices by first reply and the first masks unconditionally. The second version measures immediately after the third transform and chooses the second message using that measurement as well. Maximize the message choice separately for each measured value before summing over those values and optimizing the mask. Both optima are confined to these finite families. Repeated signing pairs keep their original digest.
 

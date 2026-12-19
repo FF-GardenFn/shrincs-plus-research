@@ -20,13 +20,13 @@ An honest opening hashes to the stored leaf. If the current node is authentic, i
 * In SM-DT-TCR-C the first stage can query the target function on a tweak and input, registering that pair and receiving the output. It can also evaluate collection members by the collection oracle. Both oracles use the same hidden seed. Target tweaks must be distinct and disjoint from all collection queries. After the seed is given out, the second stage returns a valid target index and a different input with the same output at that tweak.
 * The PRF advantage is the probability of output one with the keyed function minus that probability with a random function of the same domain and range. Replacing this signed difference by its absolute value also gives a bound. In the other games use the probability of winning. Each advantage is for the particular reduction with its actual time and query costs. The subscripts $t_F,t_H,t_C$ bound target lists, $N$ bounds selected calls and $Q$ bounds generator calls as in the [theorem](README.md#the-reduction).
 
-The key-returning interleaved target subset resilience (ITSR) oracle samples a uniform independent $u$ on every query $x$, appends $(u,x)$ to a list $\mathcal T$ and returns $u$. In the selected game the selector supplies the key, with failure terminal. In either game the exact win test on an output $(u^*,x^*)$ here is
+The key-returning interleaved target subset resilience (ITSR) oracle samples a uniform independent $u$ on every query $x$, appends $(u,x)$ to a list $\mathcal T$ and returns $u$. In the selected game the selector supplies the key, with failure terminal. In either game the exact win test on an output $`(u^*,x^*)`$ here is
 
-$$
+```math
 (u^*,x^*)\notin\mathcal T\quad\land\quad
 \mathrm{CM}(H(u^*,x^*))\subseteq
 \bigcup_{(u,x)\in\mathcal T}\mathrm{CM}(H(u,x)).
-$$
+```
 
 We use the inclusion reading documented in [§9](#9-source-passages). The [property page](../README.md#the-original-subset-test) explains the difference from the mapped-output interface. The selector for the generalized game recovers the next slot from the length of its list of selected pairs. A follower recovers its required prefix by evaluating $H$ at the group's recorded leader. Thus it needs no record of rejected trials or hidden signer state.
 
@@ -79,11 +79,11 @@ Here both random probabilities use the truncated experiment. The last term is bo
 
 ## 3. The selected history
 
-**PROVED** In the random branch write $W$ for success as above, $(u^*,x^*)$ for the output randomizer and message, and $U$ for the union of positions requested by the issued signatures. On well-formed outputs let
+**PROVED** In the random branch write $W$ for success as above, $`(u^*,x^*)`$ for the output randomizer and message, and $U$ for the union of positions requested by the issued signatures. On well-formed outputs let
 
-$$
+```math
 E_M=\{\mathrm{CM}(H(u^*,x^*))\subseteq U\}.
-$$
+```
 
 This is the event about *positions* used in the [§4 proof of Barbosa et al.](#9-source-passages). It need not assert that the secret strings supplied by the forger equal any previously seen strings. Removing $W\cap E_M$ from the winning event is the changed property hop.
 
@@ -93,7 +93,7 @@ Couple the two experiments with the same forest, adversary coins and independent
 
 This argument uses only classical messages at the signing interface. If the forger has private quantum state, start with identical states in both runs. Given the same classical history and identical conditional states, its next operation has the same distribution of classical requests or outputs and the same conditional residual states. Identical replies preserve the induction. No bound on the cost of searching with quantum queries follows.
 
-On a valid fresh forgery return $(u^*,x^*)$. If play ends with another output, return an arbitrary well-formed pair. On $W$ no query had message $x^*$, so the forged pair is fresh. The oracle recorded exactly the ordered pairs released to the forger. A repeated pair appears once per completed request. Pair freshness tests nonmembership and coverage tests the union, so multiplicity changes neither. Thus
+On a valid fresh forgery return $`(u^*,x^*)`$. If play ends with another output, return an arbitrary well-formed pair. On $W$ no query had message $x^*$, so the forged pair is fresh. The oracle recorded exactly the ordered pairs released to the forger. A repeated pair appears once per completed request. Pair freshness tests nonmembership and coverage tests the union, so multiplicity changes neither. Thus
 
 $$
 \Pr[W\cap E_M]\le \mathrm{Adv}^{\rm Sel}_{H,\pi,\mathrm{CM},N}(B_0).
@@ -107,13 +107,13 @@ For the [parent page’s uncapped selector](../README.md#a-game-with-two-paramet
 
 **PROVED** On $W\setminus E_M$ choose the least tree number whose requested position $\omega$ is absent from $U$. This fixes a witness even if several trees lack openings and would give different types of witnesses. Use this deterministic choice throughout. Let $E_F$ mean that the candidate leaf at $\omega$ equals the authentic leaf there. When they differ, let $E_T$ mean equality of the corresponding candidate and authentic tree roots. Restricting both events to the branches where they are used gives the disjoint decomposition
 
-$$
+```math
 \begin{aligned}
-\Pr[W]={}&\Pr[W\cap E_M]+\Pr[W\cap\neg E_M\cap E_F]\\
-&+\Pr[W\cap\neg E_M\cap\neg E_F\cap E_T]\\
+\Pr[W]={}&\Pr[W\cap E_M]+\Pr[W\cap\neg E_M\cap E_F]\\%
+&+\Pr[W\cap\neg E_M\cap\neg E_F\cap E_T]\\%
 &+\Pr[W\cap\neg E_M\cap\neg E_F\cap\neg E_T].
 \end{aligned}
-$$
+```
 
 In each remaining reduction, run the selection loop locally with fresh uniform keys, with the stated cap and before obtaining any opening. Supply the same public data and issued signatures as in §3. It suffices that the reduction wins on its designated event. On other outcomes, including malformed output or failure, it may give an arbitrary legal-format answer. No reduction guesses a tree, an address or a signing slot.
 
@@ -133,7 +133,7 @@ $$
 \Pr[W\cap\neg E_M\cap\neg E_F\cap E_T]\le \mathrm{Adv}^{\rm SM\text{-}DT\text{-}TCR\text{-}C}_{\mathrm{TRH},\mathcal H,t_H}(B_2).
 $$
 
-**PROVED** For $B_3$ sample the same kind of array before seed disclosure. Use the collection oracle for every leaf and internal node, and register each ordered root vector with the $\mathrm{TRCO}$ target oracle. This gives $t_C$ targets and $t_F+t_H$ collection calls with the same disjointness. After seed disclosure simulate as for $B_2$. On the last event at least the chosen root differs. The encoded root vector differs, yet validity requires its compression to equal $P_{I^*}$ at the forged instance $I^*$, the index in $H(u^*,x^*)$. Return that target index and the forged root vector. Hence
+**PROVED** For $B_3$ sample the same kind of array before seed disclosure. Use the collection oracle for every leaf and internal node, and register each ordered root vector with the $\mathrm{TRCO}$ target oracle. This gives $t_C$ targets and $t_F+t_H$ collection calls with the same disjointness. After seed disclosure simulate as for $B_2$. On the last event at least the chosen root differs. The encoded root vector differs, yet validity requires its compression to equal $`P_{I^*}`$ at the forged instance $`I^*`$, the index in $`H(u^*,x^*)`$. Return that target index and the forged root vector. Hence
 
 $$
 \Pr[W\cap\neg E_M\cap\neg E_F\cap\neg E_T]\le \mathrm{Adv}^{\rm SM\text{-}DT\text{-}TCR\text{-}C}_{\mathrm{TRCO},\mathcal H,t_C}(B_3).
@@ -149,15 +149,15 @@ With stored nodes each simulation needs at most one complete forest construction
 
 Let $\mathcal S_{\rm msg}$ use independent uniform secrets and one random function of the message alone, as in our reading of [Listing 3](#9-source-passages). For a forger $A$ against this scheme the bound becomes
 
-$$
+```math
 \begin{aligned}
 \mathrm{Adv}^{\rm EUF\text{-}CMA}_{\mathcal S_{\rm msg}}(A)
 &\le\mathrm{Adv}^{\rm ITSR}_{H,\mathrm{CM}}(B_0)
-+\mathrm{Adv}^{\rm SM\text{-}DT\text{-}OpenPRE}_{F,t_F}(B_1)\\
++\mathrm{Adv}^{\rm SM\text{-}DT\text{-}OpenPRE}_{F,t_F}(B_1)\\%
 &\quad+\mathrm{Adv}^{\rm SM\text{-}DT\text{-}TCR\text{-}C}_{\mathrm{TRH},\mathcal H,t_H}(B_2)
 +\mathrm{Adv}^{\rm SM\text{-}DT\text{-}TCR\text{-}C}_{\mathrm{TRCO},\mathcal H,t_C}(B_3).
 \end{aligned}
-$$
+```
 
 Wrap $A$ in a forger against $\mathcal S_{\rm rand}$ with singleton groups. Forward only the first request for each message. Cache that signature and return it unchanged on repeats. On a first request, conditional on the view, the returned key has exactly the law of a new random-function entry. On repeats, the key, digest and honest signature for the same message are fixed. Induction gives identical views through adaptive stopping. The set of forwarded messages equals the set queried by $A$, so returning its output preserves success in both directions. Apply the random-branch bound to this wrapper in all four reductions.
 
@@ -178,7 +178,7 @@ This recovers the four terms and counts. The time accounting here is the cost of
 
 **DESIGN** Use ordinary indexed composition as in [§6 of Barbosa et al.](#9-source-passages). Let $\mathcal X$ be a hypertree with uniform secret elements sampled independently of each other, the forest and the public seed, and $2^h$ bottom indices. It shares the forest's public seed and collection, including any one-time public-key compressor. All upper tweaks are disjoint from all forest tweaks. At a fixed seed and initialization address, both root computation and signing are deterministic functions of the secret array and their explicit inputs. Signing has no mutable state. At index $I$ it authenticates the instance key $P_I$.
 
-The full public key exposes the seed and upper root. The full verifier rejects malformed inputs and reconstructs a candidate $P^*$ from the bottom signature. It checks the upper signature on $P^*$ at the same index $I^*$ derived from the submitted randomizer and message. It has no stored vector against which to check $P^*$.
+The full public key exposes the seed and upper root. The full verifier rejects malformed inputs and reconstructs a candidate $`P^*`$ from the bottom signature. It checks the upper signature on $`P^*`$ at the same index $`I^*`$ derived from the submitted randomizer and message. It has no stored vector against which to check $`P^*`$.
 
 Use the indexed game for existential unforgeability under non-adaptive generic chosen-message attack (EUF-NAGCMA) for $\mathcal X$. Before seeing the public key, choose the entire ordered message list with access to the hidden-seed collection oracle. The reduction uses only non-hypertree tweaks and submits exactly $2^h$ messages. Receive the public key and one signature at each listed index. A win requires an in-range index and a valid signature on a message different from the listed message there.
 
@@ -186,22 +186,22 @@ If message hashing also takes the public seed and root, take the bottom message 
 
 **PROVED** Let $\mathcal P$ be this composition with independent secret keys for $\mathrm{SKG}$, the generator of all secret elements, and $\mathrm{MKG}$. Take both generator keys uniform and independent of the public seed. Assign each logical secret across both structures a distinct $\mathrm{SKG}$ input computable from public parameters, seed and location before computing the upper root. The random-function range is the secret space. Neither generator key has any other use. Write $q_S$ for the number of those locations, including the $t_F$ forest locations. The forger $A$ has the same query budget and termination rule as in the [theorem](README.md#the-reduction). There are reductions $D_S,D_M,A_M,A_X$ such that
 
-$$
+```math
 \begin{aligned}
 \mathrm{Adv}^{\rm EUF\text{-}CMA}_{\mathcal P}(A)
 &\le \mathrm{Adv}^{\rm PRF}_{\mathrm{SKG},q_S}(D_S)
-+\mathrm{Adv}^{\rm PRF}_{\mathrm{MKG},Q}(D_M)\\
++\mathrm{Adv}^{\rm PRF}_{\mathrm{MKG},Q}(D_M)\\%
 &\quad+\mathrm{Adv}^{\rm EUF\text{-}CMA}_{\mathcal S_{\rm rand}}(A_M)
 +\mathrm{Adv}^{\rm EUF\text{-}NAGCMA}_{\mathcal X,\mathcal H}(A_X).
 \end{aligned}
-$$
+```
 
 Apply the four random-branch terms of the theorem to $A_M$. There is only one message-generator charge. The argument follows the roles of the games in [Theorem 3, inequalities (4)–(6) of Hülsing and Kudinov](#9-source-passages), using the modular split of [Theorem 4 of Barbosa et al.](#9-source-passages).
 
 * **Secret generation (4).** In the real game $D_S$ supplies the secret array by querying its PRF oracle once per location and retaining the values. It samples the other key and runs the complete scheme, returning the win bit. Recomputations read the same array entry. In the random branch the array consists of independent uniform strings. The difference is bounded by the first term. Failed address tests never need new secret elements.
 * **Message generation (5).** With the random secret array $D_M$ supplies every trial from its oracle, including the failures, and returns the win bit. The proof of §2 applies with the additional deterministic upper signing step. The difference is bounded by the second term. In the resulting game both structures have independent uniform secret arrays and the signer has independent trial keys. Write $W_{\rm full}$ for a valid fresh full forgery without exhaustion in this game.
-* **Authentic instance key.** In that game let $E_X$ mean $P^*\ne P_{I^*}$. On a fresh valid forgery outside $E_X$ the bottom signature verifies against the actual vector. Given the bottom public key, $A_M$ samples independent upper secrets and computes the upper public key using the public seed from the bottom challenger. It gives the resulting full public key to $A$. For every request it forwards the bottom message once to its signing oracle, respects termination and appends the upper signature on the actual $P_I$ at the selected index. It learns $I$ from the returned key and the message. The simulated distribution is exact. Return the forged bottom message and bottom signature. On $W_{\rm full}\cap\neg E_X$ the candidate key matches and the forwarded message is fresh. This proves the third term.
-* **Changed instance key.** Before seed disclosure $A_X$ samples all forest secrets. It obtains all leaves, internal nodes and compressed keys by $t_F+t_H+t_C$ collection queries on forest tweaks only. It submits the list of all $P_I$ in index order. The hidden seed used for every collection answer is the one revealed in the upper key. After receiving the upper public key and indexed signatures it runs $A$, simulates selection locally with independent keys, makes the selected bottom signature and attaches the list signature for that index. Fixed-index repeats have the correct law by determinism. Only the list of instance keys must be fixed in advance. The external messages and group prefixes can wait until after this stage. On $W_{\rm full}\cap E_X$ return $(P^*,\text{upper signature},I^*)$. Full validity and inequality at that index give an indexed win, even if another index holds $P^*$. This proves the last term.
+* **Authentic instance key.** In that game let $E_X$ mean $`P^*\ne P_{I^*}`$. On a fresh valid forgery outside $E_X$ the bottom signature verifies against the actual vector. Given the bottom public key, $A_M$ samples independent upper secrets and computes the upper public key using the public seed from the bottom challenger. It gives the resulting full public key to $A$. For every request it forwards the bottom message once to its signing oracle, respects termination and appends the upper signature on the actual $P_I$ at the selected index. It learns $I$ from the returned key and the message. The simulated distribution is exact. Return the forged bottom message and bottom signature. On $W_{\rm full}\cap\neg E_X$ the candidate key matches and the forwarded message is fresh. This proves the third term.
+* **Changed instance key.** Before seed disclosure $A_X$ samples all forest secrets. It obtains all leaves, internal nodes and compressed keys by $t_F+t_H+t_C$ collection queries on forest tweaks only. It submits the list of all $P_I$ in index order. The hidden seed used for every collection answer is the one revealed in the upper key. After receiving the upper public key and indexed signatures it runs $A$, simulates selection locally with independent keys, makes the selected bottom signature and attaches the list signature for that index. Fixed-index repeats have the correct law by determinism. Only the list of instance keys must be fixed in advance. The external messages and group prefixes can wait until after this stage. On $W_{\rm full}\cap E_X$ return $`(P^*,\text{upper signature},I^*)`$. Full validity and inequality at that index give an indexed win, even if another index holds $P^*$. This proves the last term.
 
 On other outcomes, including malformed outputs or local exhaustion, $A_M$ and $A_X$ can give arbitrary formatted replies to their challengers. If the bottom oracle ends its game on failure, its reduction loses there. Summing the two disjoint contributions to $\Pr[W_{\rm full}]$ and the two signed differences proves the inequality. The simulations pay for the upper computations and indexed list in addition to the bottom costs in §4.
 
@@ -252,10 +252,10 @@ $$
 
 Each independent route hits with probability $p$. Each group matches the prefix with probability $\alpha$, then hits independently per suffix with probability $p/\alpha$. Groups are independent given the target, with the same resulting law for every target. Expanding the outer power of $C$ and averaging gives two expressions for either mean $\sigma$, where $[z^r]$ extracts a coefficient.
 
-$$
+```math
 \sigma=\sum_{r\ge0}[z^r]G(z)\,C(r)
 =\sum_{e=0}^k(-1)^e\binom{k}{e}G((1-1/t)^e).
-$$
+```
 
 **CHECKED** If the coefficient sum is stopped before $r=180$, its omitted mass is at most $G(11)/11^{180}$, since $11^{R-180}$ is at least one when $R\ge180$ and $0\le C(r)\le1$. For the independent rows $10mp\le160$. For the grouped row $\sum_\eta\alpha[(1+10p/\alpha)^{c_\eta}-1]<1$ by rational arithmetic. Applying $1+y\le\exp(y)$ to each factor gives the common truncation bound $3^{160}/11^{180}<10^{-110}$.
 
@@ -268,11 +268,11 @@ $$
 
 All other entries are zero. For any transition matrix $Z$, write $\Phi_\theta(Z)=(1-\theta)\mathrm{Id}+\theta Z$ for applying it with probability $\theta$ and otherwise using the identity. An independent slot has matrix $\Phi_p(V)$. For a group, first decide whether its prefix matches, then apply a suffix test per slot, giving
 
-$$
+```math
 \Phi_\alpha\!\left(\Phi_{p/\alpha}(V)^{c_\eta}\right).
-$$
+```
 
-Multiply the matrices in schedule order. The entry in row $k$, column zero of the product is the desired coverage probability. Equal groups can be powered together, followed by the last partial group. Independent routing takes the $m$th power of its slot matrix.
+Multiply the matrices in schedule order. The entry in row $k$, column zero of the product is the desired coverage probability. Equal groups can be powered together, followed by the last partial group. Independent routing takes the $`m`$th power of its slot matrix.
 
 In [the integer calculation](intervals.py), round down each entry after forming the initial matrix, after mixing and after every matrix product. Each operation is monotone in nonnegative entries, so all entries remain lower bounds. Each exact row sums to one. Subtracting all the other lower bounds from one gives an upper bound for the entry of interest.
 
@@ -288,15 +288,15 @@ Each block quotes a continuous passage from the indicated PDF page. The formulas
 
 ### Hülsing and Kudinov, ePrint 2022/346
 
-**CITED** In §7.2, Theorem 3, PDF p. 20, write $S_\beta$ for the probability of success in game $\beta$ and $\mathrm{InSec}$ for the maximum advantage at the stated time and query budgets. Here $\xi$ is time, $q_1$ is the budget in (4) and $q_s$ counts signing queries. The paper denotes the secret and message generators by $\mathrm{PRF}$ and $\mathrm{PRF}_{\rm msg}$ and the message hash by $H_{\rm msg}$. The three inequalities transcribe as
+**CITED** In §7.2, Theorem 3, PDF p. 20, write $S_\beta$ for the probability of success in game $\beta$ and $\mathrm{InSec}$ for the maximum advantage at the stated time and query budgets. Here $\xi$ is time, $q_1$ is the budget in (4) and $q_s$ counts signing queries. The paper denotes the secret and message generators by $\mathrm{PRF}$ and $`\mathrm{PRF}_{\rm msg}`$ and the message hash by $`H_{\rm msg}`$. The three inequalities transcribe as
 
-$$
+```math
 \begin{aligned}
-|S_0-S_1|&\le\mathrm{InSec}^{\rm prf}(\mathrm{PRF},\xi,q_1) &&\text{(4)}\\
-|S_1-S_2|&\le\mathrm{InSec}^{\rm prf}(\mathrm{PRF}_{\rm msg},\xi,q_s) &&\text{(5)}\\
+|S_0-S_1|&\le\mathrm{InSec}^{\rm prf}(\mathrm{PRF},\xi,q_1) &&\text{(4)}\\%
+|S_1-S_2|&\le\mathrm{InSec}^{\rm prf}(\mathrm{PRF}_{\rm msg},\xi,q_s) &&\text{(5)}\\%
 |S_2-S_3|&\le\mathrm{InSec}^{\rm itsr}(H_{\rm msg},\xi,q_s) &&\text{(6)}.
 \end{aligned}
-$$
+```
 
 **CITED** [§2.1, insecurity, PDF p. 4](https://eprint.iacr.org/2022/346.pdf#page=4)
 

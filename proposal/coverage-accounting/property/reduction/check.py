@@ -21,6 +21,9 @@ import finite
 import intervals
 from statements import SOURCES, page_statements
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from page_markup import page_text
+
 
 N, H, B, GROUP, K, A = 2**40, 45, 9, 20, 10, 13
 LEADERS = (N + GROUP - 1) // GROUP
@@ -466,7 +469,7 @@ def main():
     parser.add_argument("--verify", action="store_true", help="compare selfcheck.out and both pages")
     parser.add_argument("--papers", type=Path, metavar="DIR", help="check page-marked paper texts too")
     args = parser.parse_args()
-    files = {name: (HERE / name).read_text(encoding="utf-8") for name in ("README.md", "PROOFS.md")}
+    files = {name: page_text((HERE / name).read_text(encoding="utf-8")) for name in ("README.md", "PROOFS.md")}
     catalogue = quotes(files, args.papers)
     small = [
         trial_checks(), *selector_checks(), singleton_checks(), case_checks(),

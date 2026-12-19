@@ -12,7 +12,7 @@ Sharing raises coverage in every comparison in this catalogue. For large address
 
 Independent routing chooses each address independently and uniformly. Grouped routing partitions the signatures in advance into groups of size $c$ and a final group of the remaining size if needed. Each group draws its own uniform $b$-bit prefix. Its members draw independent uniform suffixes. Both policies give $Np$ visits on average.
 
-The main policy shares $b=9$ bits in groups of $c=20$. The sweep crosses $b\in\{1,5,9\}$ with $c\in\{2,20,200\}$. The [reference workload](../README.md#notation-and-the-reference-routing) has $N=2^{40}$ and $h=45$, for a mean of $1/32$. At each paper's workload we take its quota and address length. [Section 1](DETAILS.md#1-inputs-and-interpretation) gives the sources and how we read the tables.
+The main policy shares $b=9$ bits in groups of $c=20$. The sweep crosses $`b\in\{1,5,9\}`$ with $`c\in\{2,20,200\}`$. The [reference workload](../README.md#notation-and-the-reference-routing) has $N=2^{40}$ and $h=45$, for a mean of $1/32$. At each paper's workload we take its quota and address length. [Section 1](DETAILS.md#1-inputs-and-interpretation) gives the sources and how we read the tables.
 
 At the target key, draw $r$ independent histories from successful signing trials. Let $C(r)$ be the probability that one fresh **raw** target trial passes its acceptance test and that the histories supply all the openings it needs. The target gets one try. A history has already passed any pruning test. Assume the address and encoding draws are independent, as in the [separated experiment](../property/). Conditional on the count, both policies then use the same curve.
 

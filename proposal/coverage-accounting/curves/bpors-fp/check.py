@@ -17,6 +17,9 @@ from calculations import experiment, params
 from parameters import TOY
 from results import number, tables, endpoints
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from page_markup import page_text
+
 HERE = Path(__file__).resolve().parent
 QUOTES = re.compile(r"^```text\n(.*?)^```$", re.M | re.S)
 
@@ -119,7 +122,7 @@ from page_inputs import FIXED
 
 def page_errors(name, required, groups, lines):
     """Check results, fixed inputs and formulae, then reject unlisted numerals."""
-    page = (HERE / name).read_text(encoding="utf-8")
+    page = page_text((HERE / name).read_text(encoding="utf-8"))
     quotes = [line for block in QUOTES.findall(page) for line in block.splitlines()]
     errors = []
     for line in quotes:

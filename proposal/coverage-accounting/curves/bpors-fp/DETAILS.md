@@ -13,7 +13,7 @@ The signer can retry, whereas a fresh candidate gets one draw. The distinction d
 **DESIGN** Use positive integers $K$ for the number of coordinates and $B$ for the label length. The number of buckets in a coordinate is $D=2^B$. Write $t\ge2$ for the number of leaves per bucket, $1\le k\le t$ for the number opened and $m_{\max}$ for the global limit in nodes. The counts use the tuple order $(K,B,t,k,m_{\max})$ of Table 1 and the BPORS+FP columns of Tables 2 and 4 in [§9](#9-published-parameters-and-signs). All the displayed rows have $2k\le t$. We assume at least one encoding passes.
 
 **CITED** Ren, Zhang and Yu, [*Shorter Hash-based Signatures via Bucket Thinning*](https://eprint.iacr.org/2026/1328.pdf#page=10), §3.3, PDF p. 10, state “Each bucket stores the public key of one child PORS instance.” They specify the size test. “It counts the $KB$ outer authentication nodes and all child Octopus authentication nodes across the $K$ selected children.” A candidate chooses one bucket and a subset $I_c$ of $k$ distinct leaves in each coordinate $c$.
-Write $[t]=\{0,\ldots,t-1\}$ and let $\binom{[t]}k$ be the family of those subsets, of size $n=\binom tk$.
+Write $`[t]=\{0,\ldots,t-1\}`$ and let $\binom{[t]}k$ be the family of those subsets, of size $n=\binom tk$.
 The Octopus set $\mathrm{Oct}(I_c)$ contains the sibling nodes needed to authenticate those leaves together.
 The paper's candidate space $\Omega$ and test on the total node count $A_{\rm tot}$ are
 
@@ -89,19 +89,19 @@ Averaging a power $\theta^{X_r}$ replaces it by $[1-(1-\theta)/D]^r$ by the bino
 
 **CITED** Section 4.2, PDF p. 14 and Theorem 1, PDF p. 15, use the maximum possible union in a matched child. With $\alpha$ the fraction of subsets fitting in that union and $\beta$ its average, the bound is
 
-$$
+```math
 \alpha(m)=\frac{\binom{\min\{km,t\}}k}{n},\qquad
 \beta(r)=\mathbb E[\alpha(X_r)],\qquad
 p_{\rm FTS}^{\rm BPORS+FP}(r)\le\beta(r)^K=:U(r).
-$$
+```
 
-Theorem 1, PDF p. 15, gives the power bound “$p_{\rm FTS}^{\rm BPORS+FP}(q_0)\le\beta_{\rm PORS}(q_0;B,k,t)^K$”. Its proof states “the global acceptance predicate depends only on the child subsets and not on the bucket labels.” The capacity is a cardinality ceiling. The accepted histories need not realize a union that large.
+Theorem 1, PDF p. 15, gives the power bound “$`p_{\rm FTS}^{\rm BPORS+FP}(q_0)\le\beta_{\rm PORS}(q_0;B,k,t)^K`$”. Its proof states “the global acceptance predicate depends only on the child subsets and not on the bucket labels.” The capacity is a cardinality ceiling. The accepted histories need not realize a union that large.
 
-**PROVED** In fact $C(r)\le H(r)\le U(r)$. Dropping the target test gives the first inequality. For the second, condition on the labels and all history subsets. At most $\min\{km,t\}$ leaves can be available in a bucket with $m$ matches. Independent raw target subsets give a product of upper bounds, one per coordinate. Averaging that product uses only independence of the match counts. This works even with dependent accepted subsets, and it also bounds $C_{\rm raw}$.
+**PROVED** In fact $C(r)\le H(r)\le U(r)$. Dropping the target test gives the first inequality. For the second, condition on the labels and all history subsets. At most $`\min\{km,t\}`$ leaves can be available in a bucket with $m$ matches. Independent raw target subsets give a product of upper bounds, one per coordinate. Averaging that product uses only independence of the match counts. This works even with dependent accepted subsets, and it also bounds $C_{\rm raw}$.
 Couple successive counts by adding one history. The counts cannot decrease, so $\alpha$, $\beta$ and $U$ are nondecreasing.
 A single match gives capacity $k$, hence $U(1)=1/|\Omega|$ as well.
 
-**CITED** The distinction between conditioning and multiplying marginals already arises for a single tree. Abri and Katz, [*Shorter Hash-Based Signatures Using Forced Pruning*, §4.1, PDF pp. 12–13](https://eprint.iacr.org/2025/2069.pdf#page=12), give the joint probability as “$\Pr[\mathrm{Size}(J)\wedge\mathrm{Covered}(J)]=\Pr[\mathrm{Size}(J)]\cdot\Pr[\mathrm{Covered}(J)\mid\mathrm{Size}(J)]=\tau\cdot\Pr[\mathrm{Covered}(J)\mid\mathrm{Size}(J)]$”.
+**CITED** The distinction between conditioning and multiplying marginals already arises for a single tree. Abri and Katz, [*Shorter Hash-Based Signatures Using Forced Pruning*, §4.1, PDF pp. 12–13](https://eprint.iacr.org/2025/2069.pdf#page=12), give the joint probability as “$`\Pr[\mathrm{Size}(J)\wedge\mathrm{Covered}(J)]=\Pr[\mathrm{Size}(J)]\cdot\Pr[\mathrm{Covered}(J)\mid\mathrm{Size}(J)]=\tau\cdot\Pr[\mathrm{Covered}(J)\mid\mathrm{Size}(J)]`$”.
 Here $J$ is their random subset, $\mathrm{Size}$ its size test, $\tau$ its pass probability and $\mathrm{Covered}$ the event that previously disclosed leaves contain it. The second factor is conditional.
 
 ## 3. Counting the global budget
@@ -122,18 +122,18 @@ Use $[\le T]$ to sum coefficients through degree $T$. Then $A=[\le T]P^K$ counts
 
 **PROVED** Fix the target labels by symmetry. For a marked set $S$ of at most $k$ leaves in one child, let $F_S$ count target subsets containing $S$ by cost and $V_S$ count subsets disjoint from $S$ by cost. At marked leaves force selection for $F_S$ and forbid it for $V_S$. Use the same recurrence elsewhere. A history that misses every marked requirement either chooses another bucket or stays in the target bucket and avoids the marks. Its polynomial is $J_S=(D-1)P+V_S$.
 
-For a tuple of marks $\mathbf S=(S_c)_c$, define the number of eligible targets $f_{\mathbf S}$ and the number of avoiding choices for one accepted history $\nu_{\mathbf S}$ by
+For a tuple of marks $`\mathbf S=(S_c)_c`$, define the number of eligible targets $`f_{\mathbf S}`$ and the number of avoiding choices for one accepted history $\nu_{\mathbf S}$ by
 
 $$
 f_{\mathbf S}=[\le T]\prod_c F_{S_c},\qquad
 \nu_{\mathbf S}=[\le T]\prod_c J_{S_c}.
 $$
 
-There are $n^K$ raw targets with labels fixed. For each eligible target, all $r$ histories avoid the marks in $\nu_{\mathbf S}^{\,r}$ ways. A target with any missed requirements contributes zero after summing alternating signs over all subsets of its missed requirements. One with none contributes one. Thus
+There are $n^K$ raw targets with labels fixed. For each eligible target, all $r$ histories avoid the marks in $`\nu_{\mathbf S}^{\,r}`$ ways. A target with any missed requirements contributes zero after summing alternating signs over all subsets of its missed requirements. One with none contributes one. Thus
 
-$$
+```math
 C(r)=\frac{1}{n^K L^r}\sum_{\mathbf S}(-1)^{\sum_c|S_c|} f_{\mathbf S}\,\nu_{\mathbf S}^{\,r}.
-$$
+```
 
 For $H$, replace $f_{\mathbf S}$ by $\prod_c F_{S_c}(1)$. No history budget changes.
 [selection.py](selection.py) merges marks that give identical polynomial arrays at a subtree, retaining their multiplicities. At the root it groups signed target counts by $\nu_{\mathbf S}$ and uses integer powers. This makes many visit counts accessible on small trees.
@@ -302,21 +302,21 @@ $$
 
 **PROVED** In the finite calculation we retain visits through $59$ and weights through $57$. Only beyond those limits do we use the general unit bound. Indeed, a coverage curve is nondecreasing by coupling histories and takes values in $[0,1]$. Its increments lie in $[0,1]$, so their difference has magnitude at most one. The same applies to $U$.
 
-For $G_s(z)=\mathbb E_s[z^R]$, the [note, §4](../../../shared-certificate/second-difference/) bounds both omitted tails by $\max_s G_s(512)/512^{60}$. Here is an integer allowance for this particular routing. Let $p=2^{-h}$, $v=2^{b-h}$ and let $c_*=20$ denote the largest group size. For a group of size $l\le c_*$ the binomial expansion gives
+For $G_s(z)=\mathbb E_s[z^R]$, the [note, §4](../../../shared-certificate/second-difference/) bounds both omitted tails by $\max_s G_s(512)/512^{60}$. Here is an integer allowance for this particular routing. Let $p=2^{-h}$, $v=2^{b-h}$ and let $`c_*=20`$ denote the largest group size. For a group of size $`l\le c_*`$ the binomial expansion gives
 
 $$
 (1+511v)^l\le 1+\frac{511lv}{1-511c_*v}.
 $$
 
-For the weight tail, equal means give $w_r=\mathbb E_g[(R-r-1)_+]-\mathbb E_i[(R-r-1)_+]$, where the subscript $+$ takes the positive part. Summing for $r\ge58$ gives at most $\mathbb E_g[\binom{(R-58)_+}{2}]$. For $j\ge2$, $\binom j2\le512^{j-2}$ by induction. Thus this tail is at most $G_g(512)/512^{60}$. The ordinary probability tails follow by Markov’s inequality.
+For the weight tail, equal means give $`w_r=\mathbb E_g[(R-r-1)_+]-\mathbb E_i[(R-r-1)_+]`$, where the subscript $+$ takes the positive part. Summing for $r\ge58$ gives at most $\mathbb E_g[\binom{(R-58)_+}{2}]$. For $j\ge2$, $\binom j2\le512^{j-2}$ by induction. Thus this tail is at most $G_g(512)/512^{60}$. The ordinary probability tails follow by Markov’s inequality.
 
 The group estimate follows by bounding $\binom lj$ by $l c_*^{j-1}$ for $j\ge1$ and summing the geometric series. Its ratio is less than one.
 Mixing with the prefix-match probability $2^{-b}$ replaces $v$ by $p$ in the numerator on the right. The same upper bound works for independent addresses since $p\le v$. Multiply over the groups and use $1+x\le\exp(x)$ to get
 
-$$
+```math
 G_s(512)\le\exp\!\left(\frac{511Np}{1-511c_*v}\right)<3^{16},\qquad
 \frac{3^{16}}{512^{60}}<2\times10^{-155}.
-$$
+```
 
 Substitution gives $511Np/(1-511c_*v)<16$ and $\exp(1)<3$.
 Thus each finite remainder sum gets one additional allowance of $2\times10^{-155}$ for the original omitted terms.
@@ -467,7 +467,7 @@ The bound has a different child calculation. Once its gains are checked, the sam
 
 **CHECKED** For the paper bound take $d_m=\alpha(m+1)-\alpha(m)$. [shape.py](shape.py) checks positivity and every log-concavity inequality on the finite positive support for each parameter set, including the last clipped increment before the constant tail.
 
-**PROVED** Let $\rho=1/D$. Adding a visit gives the one-coordinate increment $e_r=g_{r+1}-g_r=\rho\,\mathbb E[d_{X_r}]$.
+**PROVED** Let $\rho=1/D$. Adding a visit gives the one-coordinate increment $`e_r=g_{r+1}-g_r=\rho\,\mathbb E[d_{X_r}]`$.
 Its successive ratio is $1-\rho$ plus $\rho$ times the average of $d_{m+1}/d_m$ with weights $\Pr[X_r=m]d_m$ on the positive support. A last ratio to zero is allowed.
 Successive binomial rows increase in the order $\preceq$ because their ratio on the common support is $(1-\rho)(r+1)/(r+1-m)$, increasing in $m$, with new mass to the right. The function being averaged is nonincreasing. By §10.1 the averages are nonincreasing, so $e_r$ is log-concave.
 
@@ -545,8 +545,8 @@ Thus $rx\le1$, $\psi_r\ge0$ and $\psi_r B_2+(1-q)(rx-2)>0$ certify strict convex
 
 Late in the experiment, the event that two extra histories would each suffice alone can outweigh the event that both are necessary. To compare them we need only single-leaf and pair inclusion probabilities.
 
-**PROVED** Fix an accepted target with $s_*=Kk$ required leaves. Let $p_i$ be the probability an accepted history supplies requirement $i$, including its label.
-Let $\ell$ and $u_*$ be lower and upper bounds on these probabilities, and $v_*$ an upper bound on hitting two distinct required leaves in the same coordinate.
+**PROVED** Fix an accepted target with $`s_*=Kk`$ required leaves. Let $`p_i`$ be the probability an accepted history supplies requirement $`i`$, including its label.
+Let $`\ell`$ and $`u_*`$ be lower and upper bounds on these probabilities, and $v_*$ an upper bound on hitting two distinct required leaves in the same coordinate.
 For marks $S$ of size one or two the relevant extrema come from
 
 $$
@@ -558,13 +558,13 @@ The probability that a history hits $j$ while missing $i\ne j$ is at least $\eta
 
 Let $m_i=(1-p_i)^r$ be the probability of missing $i$ after $r$ histories. In one history the probability of missing both is at most $1-p_i-\eta\le(1-p_i)(1-\eta)$. Independence over histories therefore bounds the probability of missing both by $m_i(1-\eta)^r$.
 
-Use the [two-addition identity, note §2](../../../shared-certificate/second-difference/). Indeed, take the indicator after both additions, subtract each indicator after one and add the original indicator. The result is one when both additions are necessary together, minus one when each suffices alone for an initially uncovered target, and zero otherwise. By a union bound, the chance that exactly $i$ is missing is at least $m_i[1-(s_*-1)(1-\eta)^r]$. Then the two new histories each suffice alone with probability $p_i^2$.
-If both are necessary together, some ordered pair of missing requirements must be supplied by the respective additions. For each pair this probability is at most $m_i(1-\eta)^r p_i p_j$.
-Sum the positive contributions over ordered pairs, subtract the lower bound for the negative contributions, and use $p_j/p_i\le u_*/\ell$. This bounds the conditional second difference above by
+Use the [two-addition identity, note §2](../../../shared-certificate/second-difference/). Indeed, take the indicator after both additions, subtract each indicator after one and add the original indicator. The result is one when both additions are necessary together, minus one when each suffices alone for an initially uncovered target, and zero otherwise. By a union bound, the chance that exactly $i$ is missing is at least $`m_i[1-(s_*-1)(1-\eta)^r]`$. Then the two new histories each suffice alone with probability $`p_i^2`$.
+If both are necessary together, some ordered pair of missing requirements must be supplied by the respective additions. For each pair this probability is at most $`m_i(1-\eta)^r p_i p_j`$.
+Sum the positive contributions over ordered pairs, subtract the lower bound for the negative contributions, and use $`p_j/p_i\le u_*/\ell`$. This bounds the conditional second difference above by
 
-$$
+```math
 \sum_i m_i p_i^2\left[(s_*-1)(1+u_*/\ell)(1-\eta)^r-1\right].
-$$
+```
 
 When $\eta>0$ a strictly negative bracket stays negative. The terms $m_i p_i^2$ are positive since $\ell>0$ and $p_i\le1/D<1$. Rejected targets contribute zero, and the acceptance rate is positive, so averaging preserves strict negativity.
 
@@ -643,9 +643,9 @@ As in the two-visit calculation, the shifted input is nonnegative with every fie
 
 For $s$ coordinates assigned to a particular history, let $E_s$ record their combined cost while imposing the full budget on that history. Its coefficient at cost $i$ is
 
-$$
+```math
 [z^i] E_s=([z^i]P^s)\,([\le T-i]P^{K-s}).
-$$
+```
 
 The two factors count the assigned and remaining choices separately. Sum the products of these polynomials over all assignments onto $j$ histories, choosing each next block of $s$ from the coordinates remaining. Let $W_j$ be this sum and $b_j$ the number of such assignments. The total joint mass and capacity mass of these label patterns are respectively
 
