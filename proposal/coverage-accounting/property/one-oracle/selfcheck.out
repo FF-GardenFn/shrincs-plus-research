@@ -1,0 +1,47 @@
+CHECKED  exact finite enumerations
+forest C  0  1/4  9/16  49/64
+replacement success and witness sum  1493/2048  943/1024
+two-stage thinning  405/2048
+row and trial bad words  34  1
+counter pool  14/27
+raw pool  11/32  45/64
+private and public completion  5/8  5/8
+stopping  7/64  7/220  7/110  7/55  7  55
+rejected output and relaxed trial game  1/32  397/1728
+independent games, above bare, gain from stopping, extra capped  321  3  35  24
+prefix one, both, optional, stopping gain  23/144  13/64  61/288  5/576
+counter optimum, pooled, split  32/81  8/9  7/9
+prefix large alphabet and unit bound  531/37636  2702/9409
+two-tree optimum, general and split  22289/262144  4725/8192  3375/8192
+monotone rules and tight positive moments  20  24
+category histories and maxima  359  5/9  5/8  1/3
+gap unlimited and cap four  1/32  1/64
+adaptive full mean  11/16
+relaxed games and tightest nontrivial multi-trial case  24  49/289  67/289
+lower subdistributions grouped and independent  405/2048  805/4096
+CHECKED  full tables agree with factored search for every selector
+CHECKED  both solvers and policy replay agree on all five values
+selector  keys messages leaves queries  optimum bare general leaf-bound  states
+Uniform  1  5  8  4  1313/2048  5/8  1  1313/2048  906
+Uniform  2  4  16  4  5359/16384  5/16  15/16  12293/32768  12555
+Prefix  2  2  6  2  61/288  11/24  1  4/9  945
+Private pruning  2  4  10  4  8619280/19487171  5/11  1  683/1250  41733
+Public counters  2  4  10  4  9490480/19487171  5/11  1  683/1250  41733
+CHECKED  uniform excesses 33/2048 and 239/16384  counter excess 632675/19487171
+CHECKED  simple public counter strategy 836450/1771561
+CHECKED  N=1099511627776  h=45  b=9  size=20  last=16  k=10  a=13
+DESIGN  K=2^128  q=2^64  eta=2^-54
+CHECKED  full groups 54975581388  leaders 54975581389  followers 1044536046387
+CHECKED  mean 534857431331533  slack 34359738368  cap 534891791069901
+CHECKED  row exponent 682  trial exponent 2155  both allowances 2^-512
+CHECKED  direct and trial multipliers, full-history lower multiplier within 2^-48 of one
+NUMERICAL  140 and 210 decimal digits, relative differences below 10^-70
+CHECKED  rational enclosures through 160 visits at scale 10^100, 32 logarithm terms
+| Independent factor at $N$ | 6.230748874886e-40 | 130.2377182240 |
+| Grouped factor at $N$ | 6.230748976061e-40 | 130.2377182006 |
+| Independent factor at the mean trial count | 4.471116504144e-27 | 87.5314234232 |
+| Independent factor at $T$ | 4.473481464760e-27 | 87.5306605232 |
+| Direct bound including losses | 1.149370317489e-20 | 66.2377182006 |
+| All trials including losses | 8.252356052742e-8 | 23.5306186906 |
+CHECKED  factor gaps 42.7062947774 and 42.7070576774 bits at mean and cap
+CHECKED  corrected saving 42.7070995100 bits  ratio 7.17989314e+12

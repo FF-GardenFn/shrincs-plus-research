@@ -1,0 +1,14 @@
+CHECKED 263 scheme and setting pairs, 9 policies, 2367 positive event changes, 7101 positive including diagnostics.
+CHECKED 96 appendix profiles, all signing increases within 0.05 percentage points. 45 matched event references.
+CHECKED 405 routing laws, scale 2^624, tails <= 1e-125, lengths 31 to 1025.
+CHECKED 126 small routing laws. Reference agreement < 1e-170. Scheme and arithmetic tests passed.
+CHECKED 1086 acceptance families, 924 strict certificates, minimum 1/90. Mask C(2) 137/1344 1957/57600 1811/145152.
+CHECKED 1179 whole-support signs, 4 using the second bound, 170 unresolved by the signed pointwise sum (206 with earlier inputs).
+CHECKED Smallest change lower endpoint PORS+FP uu-1 b=1 c=2 4.7414362746816e-106, tail <= 9.4363e-126.
+CHECKED Smallest bit lower endpoint PORS+FP GS-comp b=1 c=2 9.3338660339668e-22.
+CHECKED 50 smaller increases at 2^64, gap >= 4.79100e-12 bits. 15 larger at 2^24, gap >= 4.20096e-5 bits.
+CHECKED FORS ff-4 direct sigma_i 9.01210239e-60, sigma_g 6.13374369e-44, bits 52.5958.
+CHECKED Chain strict curvature through 780, 1040, 1456. Loose 256-24 change [-8.9867e-82, 1.1299e-79].
+CHECKED Four-leaf sibling change -2.830958e-5.
+CHECKED PORS+FP exact through 2 for component, 128s2 and 8 appendix rows.
+CHECKED BPORS+FP exact counts extend through 1 for GS-comp, 4 for intro, 3 for 128s, 3 for 128f, 3 for 192s, 3 for 192f, 3 for 256s, 3 for 256f, 3 for 128-24, 1 for 192-24, 2 for 256-24.

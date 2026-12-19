@@ -1,0 +1,93 @@
+== CHECKED  small exhaustive experiments ==
+follower: 16 passing subsets, 64 tapes each at cap 3
+leaders (0,), cap 2: 32768 tapes, 14336 failures, mean calls 29/8, maximum 5
+leaders (0, 2), cap 2: 4096 tapes, 1024 failures, mean calls 13/4, maximum 4
+singleton: all 8 request strings, 16 random functions and 64 fresh tapes each
+forest: changed key 163840, compression 28672, covered 45056, leaf 243712, tree 43008
+coverage grouped=False: 12880/65536 = 805/4096
+coverage grouped=True: 6480/32768 = 405/2048
+first/last/failure: 4/2/2, union-only targets: 8/64
+followers: 120 key-set, cap and predicate combinations
+loops: 106496 tapes, maximum 5, 544 nontrivial equalities at smaller budgets, 48 covered rejected pairs, 7360 unequal win rates
+singleton: 128 adaptive request policies
+registrations: 27 parameter sets and 512 opening histories
+height two: {'compression': 57344, 'covered': 49152, 'leaf': 172032, 'tree': 114688}, merges {1: 57344, 2: 57344}, 86016 equal strings at other indices, 16384 changed keys (8192 equal to the other listed key)
+hybrids (real, secret switch, both switches, cutoff, bottom, upper): (0, 0, 0, 1, 0, 0) (0, 0, 0, 1, 0, 0) (1/8, 1/4, 1/4, 1/2, 1/16, 3/16) (1/2, 1/2, 3/8, 1/4, 3/32, 9/32)
+raw streams, b/size/slots: 0/2/2=17/64, 0/2/3=205/512, 1/2/2=9/32, 1/2/3=101/256, 1/3/3=49/128
+== Reference routing ==
+N=1099511627776, h=45, b=9, group=20, last=16, k=10, a=13
+leaders=54975581389, uncapped ideal mean=534857431331533, round budget=562949953421312
+CHECKED  coefficient tail from r=180: < 3^160/11^180 < 1e-110
+integer grid=2^-384, log fraction bits=64
+CHECKED  grouped 1099511627776: 6.230748976061e-40  130.23771820 bits
+  probability width < 1e-100, log width = 2^-64
+  decimal sum at 220 digits: 6.230748976061439491e-40  130.23771820060753 bits
+  decimal sum at 280 digits: 6.230748976061439491e-40  130.23771820060753 bits
+CHECKED  independent 534857431331533: 4.471116504144e-27  87.53142342 bits
+  probability width < 1e-100, log width = 2^-64
+  decimal sum at 220 digits: 4.471116504143925050e-27  87.53142342319949 bits
+  decimal sum at 280 digits: 4.471116504143925050e-27  87.53142342319949 bits
+CHECKED  independent 562949953421312: 6.824028937621e-27  86.92143480 bits
+  probability width < 1e-100, log width = 2^-64
+  decimal sum at 220 digits: 6.824028937620549781e-27  86.92143479747240 bits
+  decimal sum at 280 digits: 6.824028937620549781e-27  86.92143479747240 bits
+== Source passages, whitespace folded, SHA-256 ==
+2022-346, PDF page 4 | §2.1, insecurity | f93e63b2435cd6175139169ef0ae3f4b18be75db7b68c33952023caf500887c5
+2022-346, PDF page 7 | §3, name of WOTS-TW | cedae2b1af6de4a37c61e3d621c788309aeca46dce1a4b1c3052f5ab2c93bb2e
+2022-346, PDF page 19 | §7.1, upper authentication | 3b89355b2eb3e7abdd0dd966ae2926fe5b17a9d89c9eb288916d656766f74edc
+2022-346, PDF page 19 | §7.1, randomizer and public context | 96bcff3e98fa54c0e335d7708f386233dd14bee7d64abb6c7b0880941aa23acb
+2022-346, PDF page 20 | §7.2, Theorem 3, replacement games | 17a3991902901814a28727709c2360b897145f485d6fb8294ce31dcf581f3aed
+2022-346, PDF page 20 | §7.2, Theorem 3, inequalities (4)–(6) | 4487939efc34721d7a299afcf5f14b77e619f8e0fd98204c50967def30db9361
+2022-346, PDF page 21 | §7.2, binary trees (7) | 47d605d220ef4efed29f812a7f6dc2372e6aa537fe9d79ad68ae578d068a6f21
+2022-346, PDF page 21 | §7.2, FORS compression (8) | 1bbea5927e32678c5d8efdfeb93fe3e669d5662b05b8b7a378d8bd71a283bc13
+2022-346, PDF page 21 | §7.2, one-time compression (9) | c44bd4afb8450144c07a1addad127683c0a0c88249f998bdd956f61db82d24a6
+2022-346, PDF page 21 | §7.2, leaf inputs (10) | 2107742cea6c3e8d8428d8fe259c0940f271f2cad127a188921eb3d923025436
+2022-346, PDF page 21 | §7.2, one-time forgery (11) | bf7d6f4fbbf9a60d3cf711643bd10b642eb95d9cacb43cceddf2ffb81d613679
+2022-346, PDF page 21 | §7.2, opening case (12) | 959f6b5c5ff0eb2e16578efc3f95249280e2a844ebce4d110afe1a4a39286323
+2022-346, PDF page 30 | Appendix A, Definition 11, mapped output and subset test | e8548cc6b129aa6a4f6f0bc72332ccc0d8cc8ac082893e1c8459934ea5808972
+2022-346, PDF page 22 | §8, Table 1, ITSR row | b97f94d5e109b43e385881858b11c007774cd9f164e5a537013bd305e72eb160
+2024-910, PDF page 1 | Keywords accompanying the abstract | 62f539164bf0e4d032e94c05140c8ce0dfe7b1eb24c077643966d0d4c7917935
+2024-910, PDF page 29 | §6, conclusion of the proof | 83d3368a5448bd45114adddd091b6f2ad190ee9ee2a7f600d09f323235e2e28e
+2024-910, PDF page 5 | §2, Figures 1–2, key-returning oracle | 6cee2e49ddfcbd3aa975173c8b79cc507776840e3d3f60584f3da7368c6085ab
+2024-910, PDF page 5 | §2, predicate below the figures | 04a6ea71a353900b121f43000ca3ea94f8e50a5a35c926efcc04ee762553c958
+2024-910, PDF page 5 | §2, Figures 3–4, random-function table | c7cea012030e8103cee0022b6b695a350f9c758a32b59237542baad64a0e12af
+2024-910, PDF page 5 | §2, signed PRF advantage | 4f3ecdc8a7d7701015018c19c451edebbc9dbbb5263fb5389bdea42a068db27f
+2024-910, PDF page 6 | §2, collection members | 0fca03d2da6c1b391e0565aa8e2e3fce7200bcfd8af16e2450cccad82bfa200f
+2024-910, PDF page 6 | §2, common seed | 3864efc46a975a3795fc561d1e29b0d6449d9e822b61b8b74e17acc74d30115d
+2024-910, PDF page 6 | §2, validity of the targets | c3a1382c02f146f6fd88d09e20eefccdc3e7cdf358c84766f30065e8ff1e049a
+2024-910, PDF page 7 | §2, Figure 5, collision test | 67ab2cea4f7dd1924503789a42cb3493e5f05e7e4819f1dfaaf58155c802614f
+2024-910, PDF page 7 | §2, Figures 6–7, target and collection queries | 288222215f3bd99bf2b4e4aa4c11a1e150d2189ab71cdd9cbb183ab369879421
+2024-910, PDF page 8 | §2, Figures 10–11, leaf challenges and openings | 04029838dc94c4bfc9ecc362356fd2a6608c0b57fa67b1c17e69fb1b70c864ef
+2024-910, PDF page 18 | §4.1, footnote 13, finite domain | cc2488148186a27551e6675a3da96b78999125edae6719835180d0cb08c0656d
+2024-910, PDF page 12 | §4, random function and addresses | f3966993e4aaa75e8169949b7f3144d35a4b711d181814bb7e71768367e7ec1e
+2024-910, PDF page 12 | §4, addressed operations | 8e37b2f0d9c940d21058483564e5fcb1595d59462eacef6864b5c3f3a057008d
+2024-910, PDF page 13 | §4, Listing 1, secret sampling | 18ef9bd36627e793cf9b9e2c441744a5af9d8ff8fccb9ec1a49d3a03b741f44d
+2024-910, PDF page 13 | §4, Listings 1–2, key generation and reconstruction | 9fb24fee7fbc84a90a5c616f13aaafcaa0c211e7532ddd94408a03e9c5e7160a
+2024-910, PDF page 14 | §4, field interpretation | 69bb8fd5d2d5eb68dab63a6775cedf627502f419aee09ceecb1c05494c937790
+2024-910, PDF page 14 | §4, Listing 3, instance count | 78361e3267b8cc20174f5b1d9a540843d494e54a878d6132e15b278d42834b3e
+2024-910, PDF page 14 | §4, Listing 3, message processing | c6fa29e70c4ea6d19ed04c156e0abb9646e3b898ce87b28e03eeb0e4d62defa8
+2024-910, PDF page 15 | §4, seed and initialization | 6af71d92dc1ed24144e395310e52da827f1db90cb8ff326f215066b23cad2111
+2024-910, PDF page 15 | §4, Figures 13–14, output and oracle | fa1712d3b99575e4bc64f59563482fecbb2ecebf0b4281f377c15f503781ef99
+2024-910, PDF page 15 | §4, position map | 6c65985108178e5e4d62945667890155854506058ea9f17ee0b91d1a0db5aa70
+2024-910, PDF page 15 | §4, Theorem 1, time comparison | 8cc104ac99c8d4a061834515c26309ef892d946fba8a79658cd22291bd2e58c1
+2024-910, PDF page 15 | §4, Theorem 1, inequality and target counts | 2152aa02e4d3c21009c4f499afb3b04ca00674b2091e3d497005104e50025e88
+2024-910, PDF page 16 | §4, Theorem 1 proof, validity | c1ef8440d8394d35d69c26626bc1e6626934c5f242871dae1038522dc543e57b
+2024-910, PDF page 16 | §4, Theorem 1 proof, signing replies | 52090a70166240c5e94c0fa70878d194c0735736e7841971b16ceeb96f6d1d3a
+2024-910, PDF page 16 | §4, Theorem 1 proof, inclusion | bfb64d7706f8997e756239079797989ba25e44f3fbdd3cee18388c73870baae5
+2024-910, PDF page 17 | §4, Theorem 1 proof, message keys | 5d318d8781529c4be590e2d383f60adb54569e3cc7c4e583ba3e54b7dd57d858
+2024-910, PDF page 17 | §4, Theorem 1 proof, openings | 20d9c2c1ff389969bd1f74bc051debc2f6f0d8abfbf3ca46dc6852fa769bbb79
+2024-910, PDF page 17 | §4, Theorem 1 proof, tree targets | 83001ad0466788c8df53a6b9afa854c9480b18d60f588db77b223a3ca50cd03d
+2024-910, PDF page 18 | §4, Theorem 1 proof, root targets | 2ef44047d23c28b8bb82341d1005befac005b3d018292ea389d0b1aafa36339d
+2024-910, PDF page 23 | §5, indexed game and selection | dbadbc03b31dc3d23bfe052cee52c4bf821575d2562df18299a0d817ecc54cad
+2024-910, PDF page 23 | §5, generic choice | 2c15c1701883600ac1999de9a14f3bb1c15884871651b166b80697657cda4079
+2024-910, PDF page 23 | §5, indexed security property | 64761cb3a57851a8d68cfbdeb89f64b67760aa0abd922a9b879d7dd256a3e2f1
+2024-910, PDF page 23 | §5, Theorem 3, collection restriction | 2b3884beb38db2a955036c58fcb8ab7b9c5799114c043ad19c8882459e140a74
+2024-910, PDF page 25 | §5, Figure 15, ordering and indexed freshness | 148816461f5aa9cebace12298faf5aee257f4297961da60ed4123574b104d1d9
+2024-910, PDF page 25 | §5, Figure 15 case discussion | 3eeef98b6c4d1cfedc2a34f196807b9792817519c31bb9231db5b9da3f948227
+2024-910, PDF page 27 | §6, Listing 6, independent seeds | 32fad4a90f7287f60200b3ae3ba7bce3c77d72c4d349169984f541dfdcdf520c
+2024-910, PDF page 27 | §6, Listing 6, signature and verification | 9d9530a336493982caf1daa780662ead9ef9f67443a4d251b2d024d7b4661706
+2024-910, PDF page 28 | §6, Theorem 4, inequality | e7d0f27090fef0ac5aa2523e698f3eb9e94dced17e437788ef1ea4f1d8bed378
+2024-910, PDF page 28 | §6, Theorem 4 proof, both generators | 06c62b0feb973543e65bf77d9e3fa2d09865c14eb5440b664eacb111bcb9c654
+2024-910, PDF page 29 | §6, Theorem 4 proof, branches | 9f81634203737823412b62b4ba83fad74cb842c253f1cbf97dcf11fe88e281ab
+2024-910, PDF page 29 | §6, Theorem 4 proof, simulation | 51dba0f3f58df00abf16a264eb759b08a6c6d9454549efebe6dd6da10bf65a89
+2024-910, PDF page 29 | §6, footnote 16, disjoint addresses | 0bedd42334251cd1c53c2b1914a3c3b974349da8e39cc7cae5a78746c5957ec5

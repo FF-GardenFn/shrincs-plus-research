@@ -1,0 +1,48 @@
+== coverage_curvature.py ==
+Guarded sharing, fixed target (2,1,0,1)
+  C(0), C(1), C(2) = 0 1/32 89/1024
+  need both, each sufficient, total = 26 1 1024
+  independent, grouped, difference = 281/16384 153/8192 25/16384
+Single one-of-two disclosure, fixed target
+  C(0), C(1), C(2) = 0 1/2 3/4
+  need both, each sufficient, total = 0 1 4
+  independent, grouped, difference = 15/64 7/32 -1/64
+BPORS+FP toy, independent raw target
+  C(0), C(1), C(2) = 0 1/144 1957/57600
+  need both, each sufficient, total = 18592 80 921600
+  independent, grouped, difference = 4357/921600 919/153600 1157/921600
+  P(cover), P(accept)*P(cover), P(accept and cover) = 109/2304 545/20736 1957/57600
+  Theorem 1 upper bound = 1/9
+Adaptive example, same count law. Coverage = 7/8 and 3/4
+Exact small routing-law checks passed = 616
+Draft FORS. Fixed groups of 20 and one final group of 16
+  independent  probability 6.2307488748859312E-40  -log2 130.237718224034149
+  grouped      probability 6.2307489760614395E-40  -log2 130.237718200607526
+  increase 1.011755082730E-47  difference in bits 2.342662267262E-8
+  sum of weights 4.311662138421E-12
+  r       weight          second difference      fraction of increase
+  0  4.17900624E-12     7.50387965E-37          30.99441794%
+  1  1.30593945E-13     4.18264480E-35          53.98817317%
+  2  2.04053041E-15     6.83055662E-34          13.77602025%
+  3  2.12555254E-17     5.66255738E-33          1.18962221%
+  4  1.66058794E-19     3.07428245E-32          0.05045803%
+  5  1.03786749E-21     1.25352261E-31          0.00128587%
+  6  5.40555996E-24     4.16243099E-31          0.00002224%
+  r=0,1,2 combined 98.758611364%
+  upper bound for omitted r >= 24 (numerical) 3.1198E-64
+All checks passed. Draft results use high precision, not interval arithmetic.
+== further checks ==
+UNEQUAL 5 grouped laws, 3 with groups of different sizes: weights nonnegative, equal to the positive-part differences, summing to p^2 (2^b - 1) sum C(c_j, 2); the identity holds in 15 cases with FORS-type curves
+SIGN with one tree (k = 1) the curve is concave and grouping lowers the coverage in all 15 cases
+GUARDED C(3) 5245/32768, by enumeration and by the paper's Eq. (7) at 1, 2 and 3 histories; second difference at r = 1: 573/32768
+BALANCING HOST four addresses, three singles and a fourth on the minority prefix: weights ['-3/128', '-3/128', '0']
+CROSS the change 1.011755083e-47 and the sum of the weights 4.311662e-12 agree with the note's script to 11 digits, with the final group of 16
+SHARE first three terms 0.9876, first four 0.9995
+FIRST ORDER W(1) * E_i[second difference] 1.011755080e-47 relative error 2.95e-9
+FIRST ORDER weight over W(1) * P_i(R = r), minus one, at r = 0, 1, 2, 3, 10, 40: -8.5e-11 2.6e-9 9.6e-9 2.1e-8 2.3e-7 3.5e-6
+FIRST ORDER 2^b over the number of groups 9.31e-9
+FIRST ORDER with few groups: the same shape with 512 groups gives weight over W(1) * P_i(R = r) at r = 1, 2, 3: 1.30 2.20 4.60; the change is still met, relative error 4.8e-9
+FIRST ORDER fails on a dense small law: h 2 b 1 three groups of 2, curve a 1 k 3: change 3.459e-03, first order -4.722e-03
+SIGN FORS a 13 k 10: second difference positive up to r = 18860 and negative from there to 120000
+BOUND W(1) * max|second difference| at most 2.42e-20 against the change 1.01e-47
+OK
