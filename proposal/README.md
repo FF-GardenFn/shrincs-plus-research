@@ -189,8 +189,8 @@ a stateless signature per input or 402.9 to 479.1 with one per eligible sweep. T
 ## The studies
 
 The five original reports call each other "lane A" to "lane E", and "the review" is
-[background/REVIEW.md](background/REVIEW.md). The next four studies were added on December 10, 2026, and the study
-of adaptive grouping on December 11.
+[background/REVIEW.md](background/REVIEW.md). The next four studies were added on December 10, 2026, the study
+of adaptive grouping on December 11, and the study of what a spend costs against an output's amount on December 22.
 
 | Lane | Folder | Question | Answer |
 |---|---|---|---|
@@ -208,6 +208,7 @@ of adaptive grouping on December 11.
 | | [coverage-accounting/](coverage-accounting/) | Can the few-time term be analysed once, in a form each signing policy and each few-time scheme plugs into? | For a fresh target the term is a sum over visit counts of the policy's visit law times the scheme's coverage curve. The policy side has an exact sampling law for the weights and a first-order formula with a proved error bound; the scheme side has the curves of five few-time schemes, exact where reachable; the property a reduction would use is stated as one game with two parameters. No reduction and no quantum bound. No priority claim. |
 | | [background/signature-budget/](background/signature-budget/) | Can a key limited to 2^20 signatures halve the draft's stateless signature? | Neither searched family reaches 2,888 bytes under the draft's verification limits. Mixed layers reach 3,527 at the draft's costs and a 128-bit reuse floor, or 3,397 with twice the signing and key-generation allowances at the draft's floor. |
 | | [background/migration/](background/migration/) | Who has to move old outputs, what has been proposed for each group, and how large are the groups? | At block 978,959, 7,189,753 BTC (35.7% of unspent value) had its key or script on chain, in line with two earlier counts on the forum. Of the 5,285,389 BTC exposed by reuse, 86.9% arrived after the key or script was already public. Exposed value on scripts older than BIP 32 is 1,806,048 BTC, 94% of it P2PK. With a map of the forum's discussion and a study of signed pairs for owners who prepare and then go offline. |
+| | [background/spend-affordability/](background/spend-affordability/) | How much of the unspent output set could pay for a one-input SHRINCS spend within a fee limit? | At block 978,959, with a fee of at most 1% of the output's amount on 54 of 60 days: 11.37 to 23.92% of outputs at the draft's 5,777 bytes and 23.92 to 28.68% at a hypothetical 1,500 bytes, holding 99.642 to 99.948% and 99.948 to 99.985% of the value. A Taproot spend of the same shape passes for 26.83 to 39.39%. The amounts are public in bands, so each share is a range. |
 
 Two findings of the background studies are worth their own line:
 

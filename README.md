@@ -141,6 +141,7 @@ comparable with the draft's: the challenge counts 64-byte blocks of an idealized
 | [proposal/mixed-layers](proposal/mixed-layers/) | a stateless design for the proposal's draft, lower on every cost; implemented and measured in [impl/](proposal/mixed-layers/impl/) | 5,131 B | PAPER; LOCAL (impl/) |
 | [proposal/shared-certificate](proposal/shared-certificate/) | one top certificate for several signatures of one key; nine test signatures from an independent implementation, accepted by the draft's reference code | 704 B per added input | LOCAL |
 | [Post-tripwire spend study](proposal/background/post-tripwire-spend/) | one owner sweeps twenty eligible inputs into one P2MR output after the ECC leaf is disabled | 30,209 vB with a draft stateless signature per input; 2,668 to 4,039 vB with one per sweep | PAPER |
+| [Spend affordability study](proposal/background/spend-affordability/) | one later spend of a SHRINCS output priced on 60 days of fees against the amounts of every unspent output at block 978,959 | 11.37 to 23.92% of outputs within a 1% fee at 5,777 B; 23.92 to 28.68% at a hypothetical 1,500 B | PAPER |
 | the other folders under [archive](archive/) | earlier encodings (fixed sums, packed and windowed wires, pads, matched fields), from 5,232 bytes down | | mostly LOCAL; each has its status in [the archive index](archive/README.md) |
 
 The unfinished 2,822-byte design contains proofs marked as skeletons (statements with the proof omitted) under

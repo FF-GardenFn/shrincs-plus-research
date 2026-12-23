@@ -37,6 +37,12 @@ License 2.0 (see [LICENSE](LICENSE)).
   [Delving Bitcoin](https://delvingbitcoin.org) are cited by link and quoted in short phrases; they belong to
   their authors and are not copied here (`forum-map/fetch_forum.py` rebuilds a local export for the link checks).
   Earlier counts by duncan0k and shridlock, and every mechanism in the map, are credited where they are used.
+- **Material used by the spend-affordability study** under `proposal/background/spend-affordability/`. The 15
+  amount bands at block 978,959 are data by [Bitview](https://bitview.space/),
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), taken from the archive by Hex Pax that the study's
+  README links, and are reformatted under `data/bands.json`. The 60 daily fee figures under `data/daily.csv` are
+  transcribed as displayed by Flash Finance US, and `data/blocks_daily.csv` sums per-block figures read from
+  [mempool.space](https://mempool.space/); both are credited in that README.
 - **Published techniques.** Constant-sum Winternitz encoding and the other published ideas the designs use are cited in
   the documents where they are used.
 
