@@ -26,7 +26,7 @@ a 9-bit prefix.
 | 3 | The factor $X$ in the literature's estimate for the published property is $\sigma_i$ for FORS. | PROVED |
 | 4 | For a policy $\pi$, $`\sigma_\pi=\sum_r\Pr_\pi[R=r]\,C(r)`$ with one curve for all policies, when: the number of signing slots is fixed; each slot's address test is fixed before its trials, from earlier routes and independent coins only; every slot applies the same test to the encoding; and the two tests read disjoint fields of independent uniform trials. | PROVED |
 | 5 | In the classical random-oracle model, $q$ queries and a final output succeed with probability at most $(q+1)$ times the mean coverage of the actual signing history, in two restricted experiments: signing finished before search, with every input the signer evaluated excluded; or disclosures sampled in advance, independently of a separate search oracle. The game itself on one shared oracle satisfies neither. | PROVED, for those two experiments |
-| 6 | The quantum estimate for the published property is marked conjectured in the literature. | CITED |
+| 6 | The quantum estimate for the published property is marked conjectured in the paper that states it. Bounds of that order with an added randomizer term are proved elsewhere (see [the folder's page](README.md), earlier and concurrent proofs). | CITED |
 
 ## Three draft proofs on the property
 
@@ -52,10 +52,10 @@ Each page below opens with its status. Statements 7 to 17 are the ones a reader 
 
 | # | Statement | Status |
 |---|---|---|
-| 13 | When signing finishes before the search and every input evaluated so far is excluded, $\Pr[\text{win}\mid\text{signing succeeds}]\le(2q+1)^2\sigma_\pi$. | PROVED (draft) |
+| 13 | When signing finishes before the search, the evaluations made before the search are classical and every input evaluated so far is excluded, $\Pr[\text{win}\mid\text{signing succeeds}]\le(2q+1)^2\sigma_\pi$. | PROVED (draft) |
 | 14 | With signing and quantum queries interleaved on one oracle, uniform signing over $L$ randomizer keys and both key and digest returned, $\sqrt{P}\le(2q+1)\sqrt{\sigma_i}+\sqrt{2Nq/L}$. | PROVED (draft) |
 | 15 | For a forest of 10 trees of height 13 with $N=2^{40}$, $h=45$ and $L\ge2^{128}$: $P\le(103/100)(2q+1)^2X$ for every $q$, where $X$ is the factor of statement 3. This is an upper bound of the order of the estimate that statement 6 reports as conjectured. No lower bound is given. | PROVED (draft) |
-| 16 | A further bound for the same game, by a recurrence over first matches, gives $`P\le c\,(2q+1)^2X`$ for every $q$ at the six forest shapes of SLH-DSA with $2^{64}$ signatures and a randomizer of the hash length: $c\le1.85$ at 128s, $1.09$ at 128f and $1.00012$ at the four larger shapes, and $1.012$ at the reference forest. The two 128-bit constants use $P\le1$ at large budgets; without it they are 7.45 and 2.66. The two bounds of statements 14 and 15 alone peak near 275 and 226 at those two shapes ([the table](property/quantum/PARAMETERS.md)). | PROVED (draft); arithmetic CHECKED by rational enclosures |
+| 16 | A further bound for the same game, by a recurrence over first matches, gives $`P\le c\,(2q+1)^2X`$ for every $q$ at the six forest shapes of SLH-DSA with $2^{64}$ signatures and a randomizer of the hash length: $c\le1.85$ at 128s, $1.09$ at 128f and $1.00012$ at the four larger shapes, and $1.012$ at the reference forest. The two 128-bit constants use $P\le1$ at large budgets; without it they are 7.45 and 2.66. Bounds (2) and (6) of the proofs alone peak near 275 and 226 at those two shapes ([the table](property/quantum/PARAMETERS.md)). | PROVED (draft); arithmetic CHECKED by rational enclosures |
 | 17 | For selection with private trials on the shared oracle, a bound of the same form whose replacement cost counts every trial, including rejected ones. | PROVED (draft) |
 | 18 | The same reduction for forced pruning and the other schemes; a lower bound for statements 15 and 16, and a constant that does not depend on the parameters; hosts that adapt; a target chosen with the transcript; the relation to the property of ePrint 2026/1708 (see [README.md](README.md#what-is-not-established)). | OPEN |
 

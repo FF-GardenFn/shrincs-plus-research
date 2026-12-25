@@ -6,7 +6,7 @@ The searcher can query a whole superposition of inputs before requesting a signa
 
 If signing finishes first and every earlier evaluation is excluded, a quadratic query factor times average coverage bounds the win probability. With interleaving and uniform signing, we obtain an upper bound of the conjectured order at six SLH-DSA forest shapes and one reference forest. The constants depend on the signing budget and key space. We give no matching lower bound. These are draft proofs. They have no machine check or outside expert assessment here. The [parameter calculation](PARAMETERS.md) uses rational enclosures.
 
-**Status of these proofs.** They are not machine-checked. They were written by AI models under the author's direction: each part was written by a session, then read line by line and revised by another that did not write it. Nobody outside this work has read them. The interleaved bounds touch an estimate that the literature marks as conjectured, so they should be treated as a claimed proof awaiting an expert reader. We did not search the literature systematically for an existing proof and claim no priority.
+**Status of these proofs.** They are not machine-checked. They were written by AI models under the author's direction: each part was written by a session, then read line by line and revised by another that did not write it. Nobody outside this work has read them. The interleaved bounds touch an estimate that the literature marks as conjectured, so they should be treated as a claimed proof awaiting an expert reader. Earlier and concurrent proofs with an added randomizer term are listed on [the folder's page](../../README.md); we claim no priority.
 
 ## Experiment
 

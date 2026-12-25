@@ -55,7 +55,8 @@ $(103/100)(2q+1)^2X$ at the reference forest when $L\ge2^{128}$; and, by a secon
 most 1.85 for every $q$ at the six forest shapes of SLH-DSA (statements 13 to 17 of
 [RESULTS.md](RESULTS.md)). These are draft proofs.
 
-**Missing.** An expert reader, first of all: the second and third bounds bear on a conjectured estimate. Then
+**Missing.** An expert reader, first of all: the last two bounds have no added randomizer term, a case the study of
+23 December 2026 leaves open. Then
 a matching lower bound; a constant that does not depend on the forest parameters (the factors in
 [property/quantum/PARAMETERS.md](property/quantum/PARAMETERS.md) are computed shape by shape, and the two
 128-bit ones lean on $P\le1$ at large budgets); an arbitrary selector; public counters under interleaving.

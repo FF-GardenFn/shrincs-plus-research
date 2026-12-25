@@ -35,7 +35,7 @@ term at 2^40 signatures, in bits above 128.
 |---|---:|---:|---:|---:|---:|
 | Draft | 5,777 | 1,577.6 / 2,792 | 1,707,229 / 1,707,286 | 292,351 | +2.238 |
 | **Mixed layers, 11-bit filter** | **5,131** | **1,571 / 1,571** | **1,632,585 / 1,662,197** | **267,263** | **+2.339** |
-| Smallest that is no worse on every cost | 5,115 | 1,570 / 1,570 | 1,523,530 / 1,641,678 | 133,631 | +0.784 |
+| Smallest found that keeps the draft's few-time scheme and is no worse on every cost | 5,115 | 1,570 / 1,570 | 1,523,530 / 1,641,678 | 133,631 | +0.784 |
 | Fixed-sum chains of one format in every layer | 4,987 | 2,247 / 2,247 | 1,452,197 / 1,924,727 | 215,039 | +0.181 |
 
 The 5,131-byte design, bottom to top: three layers of height 8 whose one-time signature has 26 chains of radix 32
@@ -44,8 +44,9 @@ height 14; a message filter of 11 zero bits. The one-time signatures are the che
 two-byte counter that the draft already uses on its stateful path.
 
 A fixed-sum signature costs the same to verify every time; the draft's checksummed one costs less than its maximum
-on an average valid signature. That is why the 4,987-byte row, although smallest and cheapest in the worst case, is
-42.4% dearer than the draft on an average valid signature, and why it is not the row proposed here.
+on an average valid signature. That is why the 4,987-byte row, although the smallest in the table and cheaper than
+the draft in the worst case (2,247 against 2,792), is 42.4% dearer than the draft on an average valid signature, and
+why it is not the row proposed here.
 
 What it changes in the specification: the stateless one-time signature, two chain formats across layers, the message
 filter, and one new address type for the stateless grinding hash. Full parameters, the search and its pruning:
@@ -137,7 +138,7 @@ README](background/signing-frontier/README.md).
 
 ## Bytes against signatures per key
 
-[The lifetime study](background/signature-budget/) gives the smallest mixed signatures in bytes at the draft's
+[The lifetime study](background/signature-budget/) gives the smallest mixed signatures found, in bytes, at the draft's
 reuse floor and verification limits. The columns cap mean signing work, its 99th percentile and stateless key
 generation at the stated multiple of the draft's costs. Even at 2^20 signatures and twice the work allowance,
 3,397 bytes is 41.2% below the draft's 5,777 but above the half-size target of 2,888.
@@ -194,7 +195,7 @@ of adaptive grouping on December 11, and the study of what a spend costs against
 
 | Lane | Folder | Question | Answer |
 |---|---|---|---|
-| E | [mixed-layers/](mixed-layers/) | What is the smallest stateless design no worse than the draft on every cost? | 5,115 bytes; 5,131 with a reuse margin above the draft's. |
+| E | [mixed-layers/](mixed-layers/) | What is the smallest stateless design that keeps the draft's few-time scheme and is no worse than the draft on every cost? | 5,115 bytes; 5,131 with a reuse margin above the draft's. |
 | D | [shared-certificate/](shared-certificate/) | Can a signer choose the overlap between signatures of one key? | Yes, 704 bytes per added input at 0.2% extra work, under an atomic signing rule. |
 | B | [background/stateless-costs/](background/stateless-costs/) | How small is a stateless signature at the proposal's own costs, family by family? | 4,987 with fixed-sum chains and a filter; about 3,300 to 3,600 projected for designs of the challenge's kind, their security unproven in this setting. |
 | A | [background/stateful/](background/stateful/) | Do the challenge's techniques shrink the stateful signature? | No: under one byte. A tidier header saves 1 to 4 bytes at the minimum size, 8 to 11 at the maximum. |
@@ -205,7 +206,7 @@ of adaptive grouping on December 11, and the study of what a spend costs against
 | | [background/post-tripwire-spend/](background/post-tripwire-spend/) | What does it cost to spend after the ECC leaf is disabled? | For twenty eligible inputs and one output, the shared certificate saves 11.0% of transaction weight; the four proposed rules that use one stateless signature save 86.6% to 91.2%. |
 | | [shared-certificate/adaptive-grouping/](shared-certificate/adaptive-grouping/) | How large can a group be before reuse falls below 128 bits? | Fair reservations pass at practical sizes. For a fresh target with paid appends the caps are 6 (draft) and 3 (filtered mixed design); with free previews no cap passes. The fair-group formula is machine-checked in Lean. |
 | | [shared-certificate/second-difference/](shared-certificate/second-difference/) | What changes when signatures share an address prefix? | The change in the probability of covering a fresh target is a sum of weights set by the routing policy times second differences of the few-time scheme's coverage curve. For groups fixed in advance the weights are nonnegative with a closed-form sum. Checked on the guarded-sharing example, a small BPORS+FP model and the draft's FORS parameters, where three terms carry 98.76% of the change. No priority claim. |
-| | [coverage-accounting/](coverage-accounting/) | Can the few-time term be analysed once, in a form each signing policy and each few-time scheme plugs into? | For a fresh target the term is a sum over visit counts of the policy's visit law times the scheme's coverage curve. The policy side has an exact sampling law for the weights and a first-order formula with a proved error bound; the scheme side has the curves of five few-time schemes, exact where reachable; the property a reduction would use is stated as one game with two parameters. No reduction and no quantum bound. No priority claim. |
+| | [coverage-accounting/](coverage-accounting/) | Can the few-time term be analysed once, in a form each signing policy and each few-time scheme plugs into? | For a fresh target the term is a sum over visit counts of the policy's visit law times the scheme's coverage curve. The policy side has an exact sampling law for the weights and a first-order formula with a proved error bound; the scheme side has the curves of five few-time schemes, exact where reachable; the property a reduction would use is stated as one game with two parameters. Three draft proofs go further: a reduction for a signer that shares a prefix, the count on one shared oracle, and upper bounds against quantum queries. None is machine-checked and nobody outside has read them. No priority claim. |
 | | [background/signature-budget/](background/signature-budget/) | Can a key limited to 2^20 signatures halve the draft's stateless signature? | Neither searched family reaches 2,888 bytes under the draft's verification limits. Mixed layers reach 3,527 at the draft's costs and a 128-bit reuse floor, or 3,397 with twice the signing and key-generation allowances at the draft's floor. |
 | | [background/migration/](background/migration/) | Who has to move old outputs, what has been proposed for each group, and how large are the groups? | At block 978,959, 7,189,753 BTC (35.7% of unspent value) had its key or script on chain, in line with two earlier counts on the forum. Of the 5,285,389 BTC exposed by reuse, 86.9% arrived after the key or script was already public. Exposed value on scripts older than BIP 32 is 1,806,048 BTC, 94% of it P2PK. With a map of the forum's discussion and a study of signed pairs for owners who prepare and then go offline. |
 | | [background/spend-affordability/](background/spend-affordability/) | How much of the unspent output set could pay for a one-input SHRINCS spend within a fee limit? | At block 978,959, with a fee of at most 1% of the output's amount on 54 of 60 days: 11.37 to 23.92% of outputs at the draft's 5,777 bytes and 23.92 to 28.68% at a hypothetical 1,500 bytes, holding 99.642 to 99.948% and 99.948 to 99.985% of the value. A Taproot spend of the same shape passes for 26.83 to 39.39%. The amounts are public in bands, so each share is a range. |

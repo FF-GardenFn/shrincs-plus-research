@@ -319,7 +319,9 @@ of changing the visit law at fixed curve and gives a second term when the curve
 also changes. The [scheme pages](../curves/) supply the curves. A pointwise
 bound curve yields an upper bound on the average.
 
-**OPEN** The quantum claim for ITSR itself remains a conjecture. The argument
+**OPEN** The quantum claim for ITSR itself remains a conjecture; bounds with an
+added randomizer term are proved elsewhere (see [the folder's page](../README.md)).
+The argument
 identifies only its one-target factor. The generalized game has no stated
 quantum bound.
 

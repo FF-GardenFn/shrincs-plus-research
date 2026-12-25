@@ -57,7 +57,8 @@ in for it ([curves/](curves/)).
 **Three draft proofs take the property further.** [A reduction](property/reduction/) for a signer that
 shares a prefix, [the count on one shared oracle](property/one-oracle/), where the bare count of one chance per
 query turns out to be false, and [upper bounds against quantum queries](property/quantum/) of the order of the
-estimate the literature marks as conjectured. Each is a full written proof, read line by line by a second pass
+estimate that the paper stating it marks as conjectured (bounds of that order with an added randomizer term are
+proved elsewhere; see the limits below). Each is a full written proof, read line by line by a second pass
 that did not write it. None is machine-checked and nobody outside has read them: they are the least settled
 pages here. [RESULTS.md](RESULTS.md) gives their statements, 7 to 17.
 
@@ -98,8 +99,8 @@ bucket parameter in the scheme folders, and $k$ is a number of trees for FORS an
 
 - **The three draft proofs are claims until someone reads them.** The reduction, the bound on one shared
   oracle and the quantum bounds are long proofs written and checked by AI models. Two sessions agreeing is not
-  a referee. The quantum page in particular bears on an estimate the literature marks as conjectured, and
-  should be read as a claimed proof awaiting an expert. The reduction covers FORS with prefix sharing only;
+  a referee. The quantum page in particular gives bounds with no added randomizer term, a case the study of
+  23 December 2026 leaves open, and should be read as a claimed proof awaiting an expert. The reduction covers FORS with prefix sharing only;
   forced pruning and the other schemes have no reduction here. Items 1 to 3 of [PROGRAM.md](PROGRAM.md) say
   what each still lacks.
 - **Related work, with the comparison in progress.** Ren, Zhang, Cui and Yu, *Prepared Episodes for Short Online Hash
@@ -116,8 +117,21 @@ bucket parameter in the scheme folders, and $k$ is a number of trees for FORS an
   published settings. For several schemes that select by size it is known only within a wide interval,
   because the weight sits on visit counts whose exact curves are not computed.
 - **Exact curves are incomplete** where a scheme selects by size: see the table in [curves/](curves/).
-- **No systematic search for earlier work.** A short search for an existing proof of the quantum bounds found
-  none, and found the paper above. No priority is claimed for anything here.
+- **Earlier and concurrent proofs.** Upper bounds of the order of the conjectured quantum estimate, with an added
+  randomizer term, are proved elsewhere. Kudinov and Zhou, *Interleaved target subset resilience: improved
+  analysis* (draft of 23 December 2026, SHRINCS/Security-Analysis at commit `86604276a98c`), treat signing
+  interleaved with queries on one oracle. They show by exact small games that the bare count of one chance per
+  query is false (Section 3.4), prove that count plus an explicit randomizer term for classical queries without
+  reprogramming (Theorem 2), and prove a bound of the conjectured order plus $2\sqrt{rq/|\mathcal K|}$ for quantum
+  queries (Theorem 3). They cite Yuan, Tibouchi and Abe (ACISP 2023; ePrint 2023/556) for an earlier proof in the
+  quantum random oracle model, whose bound also carries an added term. Statements 9, 10 for uniform signing, 13
+  and 14 here overlap with those results, and their classical randomizer term is smaller than ours. Statements 15
+  and 16 give bounds with no added randomizer term, for a randomizer space of at least $2^{128}$ at the reference
+  forest (15) and of the hash length at the six SLH-DSA shapes (16). That study asks whether the
+  randomizer-dependent loss of the known bounds is inherent or an artifact of reprogramming, and says the
+  question remains open for quantum adversaries (pages 3 and 28). The two statements bear on it at those
+  parameters only; no general statement is claimed. The short search made when these pages were written missed
+  the 2023 paper. No priority is claimed for anything here.
 - **No outside reading.** The pages and scripts were written with AI models under the author's direction. Each
   number on a page is tied to its folder's script: recomputed by it, or, for two long computations, compared
   with a saved output that a separate script regenerates. Each folder was recomputed by a second pass that did

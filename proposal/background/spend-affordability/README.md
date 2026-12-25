@@ -68,10 +68,16 @@ Python 3.7 or newer, standard library only, from this folder. Each command exits
 | `python3 reproduce.py --scan` | `Wrote scan.csv for 5,748 sizes × 60 dates = 344,880 combinations.` |
 
 RESULTS.md is a saved copy of the first command's output. "The note" in that output is the longer write-up of
-this study, whose tables it prints; the forum topic of the same title as this page (Delving Bitcoin, December
-2026) quotes a part of them. `--verify` compares each computed figure with the figure printed in that write-up.
+this study, whose tables it prints; the forum topic on this study
+([Delving Bitcoin, topic 3977](https://delvingbitcoin.org/t/how-much-of-the-utxo-set-could-pay-for-its-own-shrincs-spend/3977),
+22 December 2026) quotes a part of them. `--verify` compares each computed figure with the figure printed in that
+write-up.
 `--bounds-check` tests the four band bounds against every small case by enumeration. `--scan` rewrites `scan.csv`,
 one row for each signature size from 253 to 6,000 bytes.
+
+The stateful range of 548 to 4,615 bytes in that output is quoted from the proposal's post; the
+[implementation page](../../mixed-layers/impl/README.md) of this repository gives 4,619 for the greatest stateful
+length. No table of RESULTS.md has a row at either figure.
 
 ## Data and reuse
 

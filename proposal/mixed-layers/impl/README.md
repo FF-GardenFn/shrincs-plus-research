@@ -60,6 +60,10 @@ Each would be a sentence in a specification:
 - no suite marker inside the signature, because the draft's indicator byte has no free value (255 is stateless, every
   lower value a stateful height): the suite must be fixed by key type or leaf version; today the length alone happens
   to tell 5,131 from 5,777 and from every stateful length (548 to 4,619);
+- the order of the counter search: the signer takes the smallest two-byte counter that passes, counting up from
+  zero. The scheme's security analysis makes the same order normative for the draft's stateful one-time signatures
+  (draft of 23 December 2026, page 15). Two signers on one seed that searched in different orders would produce
+  different signatures for the same message;
 - stateless signing that can fail with negligible probability, where the draft's cannot.
 
 ## What is not established
